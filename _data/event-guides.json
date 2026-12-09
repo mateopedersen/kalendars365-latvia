@@ -55,6 +55,10 @@
         {
           "title": "Piemērotākais laiks tavam apmeklējumam",
           "text": "Dienas gaisma palīdz izlasīt etiķetes un apskatīt amatnieku darbu, savukārt vakars izceļ laukuma gaismas. Ģimenei ar mazu bērnu plāno vienu īsāku loku un sasildīšanās pauzi. Neatstāj ēšanu, pirkumu un transporta meklēšanu uz pēdējām minūtēm pirms slēgšanas. Īpašo svētku dienu darbalaiks var atšķirties no parastas nedēļas dienas, tāpēc vēlu braucienu balsti aktuālajā paziņojumā."
+        },
+        {
+          "title": "Maršruts īsai pastaigai Vecrīgā",
+          "text": "Izvēlies Doma laukumu kā vienu pieturu un ieplāno atgriešanos uz sabiedrisko transportu. 2026./2027. gada tirdziņš turpinās pāri gadu mijai. Ja iecerēta vizīte 31. decembrī vai 1. janvārī, atver tieši svētku dienas darba laiku rīkotāja programmā."
         }
       ],
       "related": [
@@ -343,6 +347,10 @@
         {
           "title": "Trīs dienas vai viens izbrauciens?",
           "text": "Īsam apmeklējumam izvēlies vienu dienu vienā vietā. Pilnai nedēļas nogalei vispirms sadali nakšņošanu un galvenās norises pa dienām; nepārņem 23. janvāra aprakstu kā visas nedēļas nogales grafiku. Kamēr detalizēti laiki vēl tiek papildināti, rezervācijas izdari ar skaidriem atcelšanas nosacījumiem. Atsevišķs biļešu koncerts nav automātiski iekļauts bezmaksas atklāšanas programmā."
+        },
+        {
+          "title": "Ja vari atbraukt tikai vienu dienu",
+          "text": "22. janvārī izvēlies pieturu Kuldīgas vai Dienvidkurzemes novadā. Liepājas pilsētai vari atvēlēt sestdienu, 23. janvāri: pastaiga pie jūras no rīta, muzejs dienā un ārtelpu norise vakarā. Koncertiem pārbaudi tieši to norises vietu, kuru esi izvēlējies."
         }
       ],
       "related": [
@@ -443,11 +451,15 @@
       "dateLabel": "06.–07.02.2027.",
       "start": "2027-02-06",
       "end": "2027-02-07",
-      "time": "Dienas grafiks vēl jāizziņo",
-      "place": "Jelgava; precīzās ieejas skati 2027. gada programmā",
-      "admission": "2027. gada cenas un atvieglojumi jāpārbauda pie rīkotāja.",
+      "time": "11.00–22.00 abās festivāla dienās",
+      "place": "Pasta sala un Čakstes bulvāris, Jelgava",
+      "admission": "Pasta salas izstādei vajadzīga biļete. Tirdziņa zonā Čakstes bulvārī ieeja ir bez maksas.",
       "photo": "new:jelgava-ice",
       "sources": [
+        {
+          "title": "Jelgavas Kultūras 2027. gada festivāla nolikums",
+          "url": "https://kultura.jelgava.lv/wp-content/uploads/2026/11/Ledus-skulpturu-NOLIKUMS-2027.pdf"
+        },
         {
           "title": "Jelgavas Kultūras festivāla lapa",
           "url": "https://kultura.jelgava.lv/starptautiskais-ledus-skulpturu-festivals/",
@@ -455,7 +467,7 @@
           "kind": "Pamatavots"
         }
       ],
-      "intro": "Jelgavas kultūras iestāde 2027. gada Ledus skulptūru festivālam norāda 6. un 7. februāri. Tas ir apstiprinātais plānošanas datums. Atsevišķo ieeju darba laiki, teritorijas karte un biļešu nosacījumi jālasa jaunās sezonas programmā.",
+      "intro": "2027. gada 6. un 7. februārī Jelgavā notiek 28. Starptautiskais ledus skulptūru festivāls. Tēma ir pasaules karnevāls. Plāno apmeklējumu Pasta salā vai pastaigu un maltīti Čakstes bulvārī.",
       "sections": [
         {
           "title": "Ko jau var ieplānot",
@@ -480,6 +492,10 @@
         {
           "title": "Biļete, laikapstākļi un ģimenes plāns",
           "text": "Pirms biļetes pirkuma atrodi tieši 2027. gada noteikumus, nevis arhīva afišu. Pārbaudi vecuma kategorijas, nepieciešamos dokumentus un to, ko darīt programmas izmaiņu gadījumā. Ar bērniem paredzi īsāku loku un sasildīšanos. Slapjdraņķis vai atkala var ietekmēt ceļu arī tad, ja pasākums notiek; izvēlies neslīdošus apavus un seko rīkotāja jaunumiem."
+        },
+        {
+          "title": "Ar biļeti uz Pasta salu vai bez biļetes uz tirdziņu",
+          "text": "6. un 7. februārī rīkotājs publicējis festivāla laiku no 11.00 līdz 22.00. Ledus skulptūru izstādei Pasta salā vajadzīga biļete. Tirdzniecības un ēdināšanas zonu Čakstes bulvārī var apmeklēt bez maksas. Izvēloties, kur doties vispirms, atstāj laiku pārejai starp abām zonām."
         }
       ],
       "related": [
@@ -624,6 +640,10 @@
         {
           "title": "Publisks pasākums un dalība mājās",
           "text": "Globālās iniciatīvas datums nenozīmē, ka katrā Latvijas pilsētā būs atsevišķs koncerts vai pastaiga. Ja izvēlies publisku norisi, atrodi vietējo paziņojumu ar adresi un organizatoru. Ja paliec mājās, vienojies ar mājiniekiem par piemērotu aktivitāti. Kalendārā saglabā Latvijas vietējo laiku, lai ceļojuma vai citas ierīces laika josla neizmainītu ieceri."
+        },
+        {
+          "title": "Ko var paveikt vienā stundā",
+          "text": "2027. gadā WWF norāda 20. martu, nevis marta pēdējo sestdienu. No 20.30 līdz 21.30 pēc Latvijas laika vari atvēlēt stundu pastaigai vai nelielam darbam dabas labā. Izslēdz nevajadzīgo apgaismojumu. Drošības apgaismojumu atstāj ieslēgtu."
         }
       ],
       "related": [
@@ -763,6 +783,10 @@
         {
           "title": "No vakances līdz apstiprinātai dalībai",
           "text": "Pirms pieteikšanās pārbaudi adresi, vecuma prasību un vajadzīgo motivāciju. Atbildes gaidīšanas laikā neveido vairākus nesavienojamus plānus. Pēc apstiprinājuma saglabā kontaktpersonu un saskaņo nokļūšanu ar skolu un ģimeni. Ja plāns mainās, savlaicīgi paziņo uzņēmumam; cits skolēns var izmantot atbrīvoto vietu. Precīzās pieteikšanās kārtas nosaka aktuālā platforma."
+        },
+        {
+          "title": "Jautājumi, ko paņemt līdzi pie darba devēja",
+          "text": "Izvēlies vienu profesiju un sagatavo trīs jautājumus: kāds ir parasts darba uzdevums, ko darbinieks iemācījās darbā un kādi priekšmeti skolā noder visvairāk. Vakarā pieraksti vienu novērojumu, kas mainīja tavu priekšstatu par šo profesiju."
         }
       ],
       "related": [
@@ -906,6 +930,10 @@
         {
           "title": "Kas notiek pēc pēdējā maisa?",
           "text": "Darbs nav pabeigts, kamēr nav skaidrs, kur novietot savākto un kurš to aizvedīs. Atkritumu šķirošanu un marķējumu precizē uz vietas. Ja atrodi bīstamu priekšmetu, to nepārvieto pašu spēkiem. Komandā iepriekš vienojieties par beigu laiku un saziņu, lai kāds nepaliek teritorijā viens pēc pārējo došanās prom."
+        },
+        {
+          "title": "Kā sagatavot talkas punktu savai grupai",
+          "text": "Pirms 24. aprīļa vienojies ar vietas koordinatoru, kur būs pulcēšanās un kur jāatstāj savāktie maisi. Ja braucat ar bērniem, izvēlies drošu vietu un pieraksti, ko darīs katrs dalībnieks. Nesāc vākt bīstamus vai nepazīstamus atkritumus. Par tiem ziņo koordinatoram."
         }
       ],
       "related": [
@@ -1055,6 +1083,10 @@
         {
           "title": "Atbalstītājiem savs maršruts",
           "text": "Ar dalībnieku vienojies par vienu skaidru atbalsta punktu un tikšanās vietu pēc finiša. Vietu izvēlies pēc aktuālās trases kartes; pieeju var norobežot. Ja vēlies pārvietoties uz otru punktu, salīdzini attālumus un reālo pāriešanas iespēju. Nesoli satikties uzreiz pie finiša līnijas, kur kustību organizē sacensību personāls."
+        },
+        {
+          "title": "Atsevišķs plāns skrējējam un skatītājam",
+          "text": "Dalībniekam kalendārā vajag konkrētās distances startu un numura saņemšanas laiku. Skatītājam noder tikšanās punkts ārpus finiša zonas. Atver distances karti pirms maršruta plānošanas, jo nedēļas nogales kopējie datumi vien nepaskaidro satiksmes izmaiņas."
         }
       ],
       "related": [
@@ -1341,6 +1373,10 @@
         {
           "title": "Vakara pārejas arī ir daļa no plāna",
           "text": "Vakariņas pirms izrādes izvēlies ar rezervi nokļūšanai līdz ieejai un garderobei. Ja nezini precīzu beigu laiku, nesaliec tūlīt pēc izrādes saistošu rezervāciju citā pilsētas galā. Ar bērnu iepriekš izvērtē darba ilgumu un norādīto vecuma piemērotību. Zāles un skatītāju kārtību pārbaudi operas oficiālajā informācijā."
+        },
+        {
+          "title": "Kā atrast īsto izrādes datumu",
+          "text": "No festivāla 2.–19. jūnija perioda izvēlies vienu iestudējumu. Biļetē pārbaudi konkrēto vakaru, sākumu un vietu zālē. Ja dodies ar vilcienu vai autobusu, sagaidāmo izrādes beigu laiku skaties pie attiecīgā iestudējuma pirms atpakaļceļa rezervēšanas."
         }
       ],
       "related": [
@@ -1479,6 +1515,10 @@
         {
           "title": "Cēsis uz vienu vai divām dienām",
           "text": "Dienas braucienam pēdējo sarunu izvēlies pēc atpakaļreisa. Divu dienu apmeklējumam vispirms noskaidro nakšņošanu un pārvietošanos no naktsmītnes līdz pasākumu vietām. Lietus gadījumā sarunas formāts un ērtākā uzturēšanās vieta var mainīt plānu. Āra programmā sagatavo gan ūdeni, gan apģērbu, bet vajadzīgos piekļuves nosacījumus skati pie konkrētās norises."
+        },
+        {
+          "title": "Kā izvēlēties divas diskusijas Cēsīs",
+          "text": "Izvēlies vienu galveno diskusiju un vienu rezerves sarunu. Ja tās ir dažādās norises vietās, atstāj laiku gājienam starp Pils parku un citām skatuvēm. Kad publicēta programma, pieraksti skatuves nosaukumu, sākuma laiku un pieejamības informāciju."
         }
       ],
       "related": [
@@ -1623,6 +1663,10 @@
         {
           "title": "Programmas vakars turpinās pēc pusnakts",
           "text": "Divu festivāla dienu norāde un teritorijas slēgšana 1. augusta rītā nav pretruna. Kalendārā atsevišķi pieraksti nakšņošanu un izbraukšanu, lai tās nejauši nepieskaitītu iepriekšējai dienai. Ar draugiem sarunājiet tikšanās punktu un rīcību, ja telefons izlādējas. Aizliegto priekšmetu un ūdens ienešanas noteikumus pārbaudi aktuālajā nolikumā."
+        },
+        {
+          "title": "Ko rezervēt pirms festivāla Liepājā",
+          "text": "Festivāla biļete un nakšņošana ir divas atsevišķas izvēles. Ja plāno palikt pēc sestdienas koncertiem, pārbaudi naktsmītnes izrakstīšanās laiku 1. augustā. Pēc tam salāgo atpakaļceļu ar rīta transportu un festivāla ieejas noteikumiem."
         }
       ],
       "related": [
@@ -1724,7 +1768,7 @@
       "dateLabel": "14.08.2027.",
       "start": "2027-08-14",
       "end": null,
-      "time": "Atsevišķu norišu laiki vēl jāizziņo",
+      "time": "14.00–02.00; konkrētu pasākumu laiki programmā",
       "place": "Vecrīga, 11. novembra krastmala un Rīgas parki",
       "admission": "LiveRiga norāda bezmaksas ieeju; blakus norises pārbaudi atsevišķi.",
       "photo": "city:riga",
@@ -1767,6 +1811,10 @@
         {
           "title": "Kas jāgaida detalizētajā programmā",
           "text": "Datums dod atskaites punktu, tomēr konkrēto mākslinieku, bērnu aktivitāšu un transporta nosacījumi jālasa jaunākajā pilsētas programmā. Neizmanto iepriekšējā gada bezmaksas transporta paziņojumu kā solījumu nākamajam. Ja plāno apmeklējumu ar ratiem vai kustību palīglīdzekli, pārbaudi izvēlētās adreses piekļuvi un alternatīvu ceļu."
+        },
+        {
+          "title": "Ja koncerts turpinās pēc pusnakts",
+          "text": "LiveRiga publicētajā pārskatā svinības sākas 14. augustā plkst. 14.00 un noslēgums iekrīt 15. augustā plkst. 02.00. Ja dodies uz vakara daļu, transporta sarakstā pārbaudi jau svētdienas datumu. Konkrēto koncertu laiki jāskatās svētku programmā."
         }
       ],
       "related": [
@@ -2047,6 +2095,10 @@
         {
           "title": "Vēls vakars nav viens nepārtraukts darba laiks",
           "text": "Kopējais norises laiks no 17.00 līdz 01.00 nenozīmē, ka ikviens darbs darbojas visas astoņas stundas. Atzīmē interesējošās norises sākumu, beigas un pēdējo ieeju, ja tāda norādīta. Braucot ar bērniem, izvēlies agrāku un īsāku loku. Mājupceļu noskaidro pirms vakara sākuma, nevis tikai pēc pēdējā darba apmeklējuma."
+        },
+        {
+          "title": "Izvēlies vienu apkaimi un pārbaudi nakts transportu",
+          "text": "Baltā nakts sākas 4. septembrī plkst. 17.00, bet kopējais laika logs beidzas 5. septembrī plkst. 01.00. Vispirms atzīmē divas norises vienā apkaimē. Kad ir izziņota programma, salīdzini gan izstāžu darba laikus, gan atpakaļceļa grafiku pēc pusnakts."
         }
       ],
       "related": [
@@ -2476,6 +2528,10 @@
         {
           "title": "Tradīcija nav jāatkārto bez uzraudzības",
           "text": "Bluķa vilkšana un uguns ir rīkotāju organizētas norises daļa. Sekojiet norādēm par līdzdalību un drošu attālumu. Ja vēlies saprast simboliku, iepazīsties ar ziemas saulgriežu skaidrojumu pirms brauciena; uz vietas būs vieglāk atšķirt tradīcijas nozīmi no konkrētā muzeja programmas. Dienas beigās ieplāno sasildīšanos, ne automātiski vēl vienu garu āra vakaru."
+        },
+        {
+          "title": "Ja uz Brīvdabas muzeju dodies ar bērniem",
+          "text": "Atvēli vienu posmu nokļūšanai līdz muzejam un vienu pašai norisei. Bluķa vakaram 19. decembrī kopējais laiks ir no 11.00 līdz 15.00. Muzeja programmā pārbaudi, kad ieplānota bluķa vilkšana, ja gribi piedalīties tieši šajā daļā."
         }
       ],
       "related": [

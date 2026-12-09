@@ -558,76 +558,76 @@
     "proseLinksSha256": "cb811a32985b4716dbfbeceae62c5b90429c907e372a0b53f3e87c9c4d64bcf5"
   },
   "/horoskops/auns/": {
-    "sha256": "c224c103efdafc60f752d378e95367db2bfdebb51d08763d10913abeac0c4186",
+    "sha256": "5c6fad1c3cd5807a3df15a5f0f665361a60514a65af23187bbd0ab091e6c975c",
     "lastmod": "2026-12-09",
     "navigationSha256": "fec7c6dc221bce92ee4624b4455fb142bfaf5bf6bc484bbc635c6ef7f1e5d552",
-    "proseLinksSha256": "98d55ccdf53dcde13c4dce2229b832f7617bd024686e4b1365545fe15d468936"
+    "proseLinksSha256": "9c7b31f316360e376a4605f7d9057e2ead977a770d36552d17b5264ae7af7c8c"
   },
   "/horoskops/dvini/": {
-    "sha256": "9de19d61191043e3d3bcc05fd49c3b2418e73675b32fa96e0d6b166b78082b04",
+    "sha256": "83db902a14508768a543e678afe2cbfb245e8e2009fc78a9b1e81ee87a678f11",
     "lastmod": "2026-12-09",
     "navigationSha256": "99a9e28cc4575aecb81a36560cdf88b96c1405bc3e05cacb96de8355cb20b5cd",
-    "proseLinksSha256": "ed3909328aefec039fdf7069dc92710e55aa0a0f415dc8ee0dd758fb1330c4d8"
+    "proseLinksSha256": "72ec55726e75640e109b23d483e1279e35f486c114bbff854e3aa6dedcd26c7f"
   },
   "/horoskops/jaunava/": {
-    "sha256": "393bb312895f0584cc3d3640111108b5f86cf614626b2493f704182b494879c2",
+    "sha256": "61304019867e29e4000edce0e37a4fc85371b104f46ac157e0d64ce5c7708442",
     "lastmod": "2026-12-09",
     "navigationSha256": "2041030f4a76bc64276c6fd8314a261b640e90ceca001d8ee4a201e316f1dc28",
-    "proseLinksSha256": "b9ab8983e9673b11f149592fcb27d0b17e69ded630fb979148b835224ac63fe8"
+    "proseLinksSha256": "b00abee5b76abe318d57188c02a275b24c07c5a531313b5bf2edbda11da1048f"
   },
   "/horoskops/lauva/": {
-    "sha256": "ffc1c107c5762ffff7cfa640997e685f607d01e0a38bba92e62c4db120cd29ec",
+    "sha256": "a622284876e4c098695f33a0c323739f05b961db0fe29bc68e4dde49acc6f240",
     "lastmod": "2026-12-09",
     "navigationSha256": "002cdca693ce4f60275bb1179ad5b1f4de351870d3261ef9f9b6d32c4bb58487",
-    "proseLinksSha256": "8066a7195fdd67482fcd8599785d8d4a4aef28b785aa09f96ff5357a3a1b2add"
+    "proseLinksSha256": "ebdcb3068d7162ed20e333e8bfeb4789a9c6aad5d17c4bab2e9a12d1ffaf9516"
   },
   "/horoskops/mezazis/": {
-    "sha256": "e2f63b98f9f94808348f5b5697e282df0d29c401bc4418d56e4d0ee7547a62fd",
+    "sha256": "72256d64f811aacf04e5a1f938ced3476e353d27d9966b5c92a85c04ec94973a",
     "lastmod": "2026-12-09",
     "navigationSha256": "c675aaa710aa5147610255197b803a226ceccf71f0092528a18e9d0d330bfe44",
-    "proseLinksSha256": "3adf993c150a99d4e85793e6f4dd8a600b5789b1a709ceba4ab010caff445ff0"
+    "proseLinksSha256": "6d87445dcc075da9d7fcbb3725d874e3cdf84a812ba69e31a5d771abf957b895"
   },
   "/horoskops/skorpions/": {
-    "sha256": "a79682bb036c4e483268024d5fc825717d778f0b820a1d15dabf9400ef377a03",
+    "sha256": "0a9aa7d78890898e2ad4cf05f6c030da48a2077f7c6cccbb9feae71107e8f0a5",
     "lastmod": "2026-12-09",
     "navigationSha256": "187b9b00b95d6cfde93e14deebb7a80e90cafa50469061de8183f176c0ada9c7",
-    "proseLinksSha256": "5d22ea30d3d4206c70112bd56f06b3ba1caec3c03bc188c904a14cc7d4a201a9"
+    "proseLinksSha256": "43d4b5283c9e6a905c3693e33e5d441aa03fca275673b2968a15faed663f292e"
   },
   "/horoskops/strelnieks/": {
-    "sha256": "0ec2861919b5260003abc8c827fb4ab9c7188ee9189b1adc0ceac3a0f3f86bc4",
+    "sha256": "fa2bec12e07d6267dbdf5e80f61950f32738a8862132870f78283ba2c4b505ba",
     "lastmod": "2026-12-09",
     "navigationSha256": "801a8c194f39a61fcef6410601955d831e203a2702dae927967cc7fddeaf4ac9",
-    "proseLinksSha256": "453379919f2316d2cfc7a4d36fd8ee0d3320b70c8068e4cc12af0f3ffd8aa2d6"
+    "proseLinksSha256": "39ee7ff98cab85850c3b5f1e1ed149630279cd93730de70e74493bae9851d0b1"
   },
   "/horoskops/svari/": {
-    "sha256": "0f3b1974ab555f9d385961535f05b409f103e108ea9d65ee39ae45f18d014bfe",
+    "sha256": "16f865ddfa84a212bf48cc03dfa6833659d4683b54927064595cf72a78f24a62",
     "lastmod": "2026-12-09",
     "navigationSha256": "d4b74f4e2a89ba7706bbc6abd5ea2c0b8d43bf9909fca9d53b38f5771d498b6b",
-    "proseLinksSha256": "062b189f82b401763c3fda96cee3d17f41947f8acc128bcdfd5f96899f51d7ec"
+    "proseLinksSha256": "54a3852e563a1ec3e8b27887d7326caaab74f6b49cc03bc9186e87379ccb0f03"
   },
   "/horoskops/udensvirs/": {
-    "sha256": "43027bc744c26d774f79076a195b90f2e88f1bc1009f7cc2de8189ed377d9250",
+    "sha256": "2cecf25067d99ee535c753a5fab25a68c76f662b8b7b0df0f2b8b2c9f99ea2e9",
     "lastmod": "2026-12-09",
     "navigationSha256": "1371edc370d848407f31d460425fe32601c9c879bdba8e1fe286ffd8b19044f2",
-    "proseLinksSha256": "2313779fe0076d4474c60ff695524fc1f407a73e8a1bcc57eba5802439dc5844"
+    "proseLinksSha256": "dcc8b04eacd4a54690639c1e792734e38fabfad6e7156239411cbfe63a5c1ed2"
   },
   "/horoskops/versis/": {
-    "sha256": "ea5249a976449ac40d710e7a61392bcf03d1600407991797e8e92e7dea68e236",
+    "sha256": "7af2c40d2b591218292a1d93e5ba369debaeffe0fe06e2bd1b8fb9eeb34b73d8",
     "lastmod": "2026-12-09",
     "navigationSha256": "5b12845258c88c1b8951d27afc4e570b838c0aabe5d73e5dc90a22992b74f706",
-    "proseLinksSha256": "40e886bf4584cebba9c4cdb7dc2a6dde24401d86d0d294c6589fa730e2f2c227"
+    "proseLinksSha256": "00bf1dbbd0c249313d271207dcdabd4d6f9f02ddcd2fa641137d46d4e6cf83b3"
   },
   "/horoskops/vezis/": {
-    "sha256": "69950a9ad5a181ec5ed400614ca574999001577439f852c6450e390440d87119",
+    "sha256": "e9c84888f1797062427f195a699b21db86b0d919065ddaed2bb5f080946b6ca9",
     "lastmod": "2026-12-09",
     "navigationSha256": "e8350c7d2d6e135e4a021a3d5c7d050ee643ce5870bb5626823be53a176e39cb",
-    "proseLinksSha256": "ca1752dfb66539e494e965b552b3ee0921ee5c192795bbf872b769b0f6902ec9"
+    "proseLinksSha256": "dcf3a14b74d450a85e38bd0ddc6e117a0652c2674ce18583476f03ccbf5636f8"
   },
   "/horoskops/zivis/": {
-    "sha256": "0a93d317713658c98f709637b770196ace88c483286afed2bfec772cfc424e5d",
+    "sha256": "3344b84d2ba574ffcdd55341c0611b2cb2e96ee326abc1dfa3d9b1bd7be18775",
     "lastmod": "2026-12-09",
     "navigationSha256": "2a6246dd346f88b312e6b33d2c3e7f77bfb6a9f4cbbb93b2d714439f81e3c3d0",
-    "proseLinksSha256": "6ca14a1c43194ee7f339f36597cf7f4c48e375c2bbad25be731094f9fe465cae"
+    "proseLinksSha256": "44c591dc6ab66afbbe2b5b3822c7ddd829d62f23f72017585dab0b416369d3ca"
   },
   "/izveidot-kalendaru/": {
     "sha256": "3ba6f03f77c4c3faceb8b09177647fb6f526c5767e5f7f38be2a0f9d02b5d0a5",
@@ -1086,22 +1086,22 @@
     "proseLinksSha256": "57f519a35695a9a0f52bd84961c5ffea7b7b10db0067ef68aa749dcfc6fcb095"
   },
   "/kontakti/": {
-    "sha256": "f4ab3363fd7d2e305ddab31751d222edeb9265ed90de57822c6818f59219197d",
-    "lastmod": "2026-11-12",
+    "sha256": "d3ddfe171baff94b897d2c4e77b90853631734d5781e766578ddb621659d7bd1",
+    "lastmod": "2026-12-09",
     "navigationSha256": "84d77430bfaf0d3bf3fbe344c26f29d512fd867ec1da2657eda7db83a05012c4",
     "proseLinksSha256": "81bb9538c928c6148461bcd43b2afff7741943152e32d78925cd7c1b6c1b8e18"
   },
   "/labojumi/": {
-    "sha256": "aba1aa4752d2dad1a2858aa0e23284e07ebce31cbb3571320d8f00f98289a188",
-    "lastmod": "2026-11-12",
+    "sha256": "9baba5a0923d05f6e28023d50875895a2438bfaf1f6e9e2536a275e5c28f9ed2",
+    "lastmod": "2026-12-09",
     "navigationSha256": "5ee88c5e2136a44dde58207490edfe40d420e0c0f600422ccbb0361da3795fd2",
-    "proseLinksSha256": "84bc7a88e33c4e5f8891cbc442687055fee37d2a43ff704387ae35e973502b52"
+    "proseLinksSha256": "f6f32422ea0e253a9607f150fe9274e5ad2d33e99632471b9e4aefb3c8fdeeea"
   },
   "/lietošanas-noteikumi/": {
-    "sha256": "3874554d8d23fdc8e2805ef7c5a558fe5462f4fed8ff3284b89ee9ab5faeab01",
-    "lastmod": "2026-11-12",
+    "sha256": "27e7d60c433ed8dee0e2edd7d7d4f4f72478c17cbcbd7d6124bb3650ca78e2be",
+    "lastmod": "2026-12-09",
     "navigationSha256": "1d35d6ff7476dbcc233ded4d035428d9fa8def158655479815d806c9223e031c",
-    "proseLinksSha256": "0998592e8424da1e389c3141952d2b8674775285db3b3fa23c8a30ec8c14ba37"
+    "proseLinksSha256": "69030bab66bcbde064280f0bd6be314108f2c907f8c92de3457f0dd81ee01c9a"
   },
   "/mainu-grafiks/": {
     "sha256": "9a975b7921476930be563b76808789175275e4211d55e483e997d70aa7b7bd84",
@@ -2010,7 +2010,7 @@
     "proseLinksSha256": "269f4d27a36a8c01f7c50cf1d7ae2753e2b3030bee3627881f4192af0908328a"
   },
   "/nedelas-kalendars/2027/05/": {
-    "sha256": "1563e7b5fdec973198281ef955aa481892612ab4f78a78db824b89d62ff6167a",
+    "sha256": "3bb1e7035ebeba41d00273b4e078e16beb5fc7100aedf5852bdd568c16040a8e",
     "lastmod": "2026-12-09",
     "navigationSha256": "2193bc9070603690f108d7aeebe823485f80ca10090f333c1a59ecbfddc27563",
     "proseLinksSha256": "8c8197fcbd5e86de3b9d3db3aba8af50b362d8b56234d2d43be19cb648bd3a0f"
@@ -2172,7 +2172,7 @@
     "proseLinksSha256": "50f816c60e12b0a8189feee33a46dbf8e3efe46faf0fc578e5ed2ea7325cbb21"
   },
   "/nedelas-kalendars/2027/32/": {
-    "sha256": "6d0283dd81c02ffa8a949c937c0b94153d7e40821107d89e663bb582d31a88cc",
+    "sha256": "32dff5f8f738cf18a92e2f52525203246eb36a5033d574c5d6cae9b853c49424",
     "lastmod": "2026-12-09",
     "navigationSha256": "12a271909370c19b2366464c3e30c2605045b075ecbc198ba3f121882e08d6e5",
     "proseLinksSha256": "e83792e9e311dd1af535a1b5507c9e802148ed39487ba89af7c774178209e597"
@@ -3264,8 +3264,8 @@
     "proseLinksSha256": "12e2d514667752f3704a4fed243d6fe0db4283a7a5a02f8e40db1bab2da8d7c8"
   },
   "/pabalstu-izmaksas/": {
-    "sha256": "6a77d3b3b96d38a918d9a14afe4693c201c56ac2d5e12a300690edb0c1f1ef96",
-    "lastmod": "2026-11-15",
+    "sha256": "4c341a6fd2da6aff28767567f64da7b3eb48285c33e9551ceeabdfb13c03eb0b",
+    "lastmod": "2026-12-09",
     "navigationSha256": "e460b7790e6cb13b8e6379f2e313ffc5c45ddeec6cd139292e193515f30b94f6",
     "proseLinksSha256": "a18d0b03ccaeb67aaaa2b8a8544484264d8f91f8cf8515d7bd3d0e67a0c8f09b"
   },
@@ -3594,8 +3594,8 @@
     "proseLinksSha256": "cb84fbca2f34f62e69c3f4429cc57fe7069d339a05e6c413856253b49f095fcf"
   },
   "/pensiju-izmaksas/": {
-    "sha256": "b8ab94db7717d85345ca678de03469c38ef4bb7d5b3c63551a3472a98e7fb258",
-    "lastmod": "2026-11-16",
+    "sha256": "5fef0c7319a55d287a67b6721972b7e18c4deef272bab2759a99a4af7d2e5941",
+    "lastmod": "2026-12-09",
     "navigationSha256": "da0ac02c08625de68fb0597e218aeea083ce000d4aeb3193c882f16048ffa1d2",
     "proseLinksSha256": "94c739d144fc7bf32ecc87ac25e9cd9ac57e71f0d79c226a6121e659a4b8ab5c"
   },
@@ -3606,8 +3606,8 @@
     "proseLinksSha256": "a649fd39458ef92640c422ae4d2458f832e250226a43fbba0edcb7bf377caaa9"
   },
   "/pieklustamiba/": {
-    "sha256": "50e4cd9666089ef6ed4a1e6bd3f9ca60071511e9d6ee7d146c9a18873241a5e7",
-    "lastmod": "2026-11-18",
+    "sha256": "a7a437eff345eca16dbe3c7843bb441c90f5da2c80fe81b497432d8b00d08f53",
+    "lastmod": "2026-12-09",
     "navigationSha256": "d8d0cb23c6ddc13bcb8f434ac169006e5c96a52618606e2adc979aca3f9f50d3",
     "proseLinksSha256": "f40b437e1f37eb5889ae334ca700cded2b7f28a68d2262af78bda561892615c5"
   },
@@ -3618,8 +3618,8 @@
     "proseLinksSha256": "6fd7bed15191a720df073b8364175f0816ab098242000345f19e6f528a91cc05"
   },
   "/privatuma-politika/": {
-    "sha256": "796e708011ef0ba74cc51a3c257fe9075aee9bfa924828792ca24ee6bd7a02bc",
-    "lastmod": "2026-11-20",
+    "sha256": "ed8bbee363e4701a717a34f958438740537564569fe82482fa0f1e4d6a564254",
+    "lastmod": "2026-12-09",
     "navigationSha256": "f73bfb4a53e72a480fad88d5d722a0cb420a34d015d38083b34dfbe142db2519",
     "proseLinksSha256": "d40325d718e24fb883240cb28a1ff429d2280b45360bba5f420764bd4dadc509"
   },
@@ -5262,10 +5262,10 @@
     "proseLinksSha256": "79945d036bce0c0552c0bfae4f24eb58b74c66bf8ce66b6bbb6dc933eb1cc62f"
   },
   "/pasakumi/ziemassvetku-tirdzins-riga/": {
-    "sha256": "22d90327ed157e21bd534caaf77832d98aeea97e94eb7bfa50f181c8695563d4",
-    "lastmod": "2026-11-16",
+    "sha256": "d86116875d8398810147246a4d42b8399557cf38d63ee2487c85ddee9f5cc0da",
+    "lastmod": "2026-12-09",
     "navigationSha256": "d19b8fd6cddff34b715a1c909b6d4150934d5e020391131390ac35b68fecf4c4",
-    "proseLinksSha256": "78103af47ecd2b94148a6912220b0421262a4183eb69d34ea0bbefe4774c08f5"
+    "proseLinksSha256": "f80fbc54a7658285c78f160589015cc99b46c9dfea73a070e425c46e6bca18b9"
   },
   "/pasakumi/18-novembris-riga/": {
     "sha256": "f437ebce55df8886c07ff87e0185340a7aebfe1c6443671b177339a99428d4e0",
@@ -5274,40 +5274,40 @@
     "proseLinksSha256": "383c1ad6a587dec47549b3145e8a47d43fcc4081a155d5cc4f89e0684294e6f5"
   },
   "/pasakumi/liepaja-2027-atklasana/": {
-    "sha256": "7aecc5928bece5451fab81fa021248cfb5b4c1b1415fe0f4317f6513e5cbc5eb",
-    "lastmod": "2026-11-15",
+    "sha256": "9da59747ca559304687c53b3ab49a02efcb7a87ec469c7e4db8d20db35502800",
+    "lastmod": "2026-12-09",
     "navigationSha256": "b15f0b41d15811d9a1fb1b7c5a20acc7750b3a0caae153220f53976fe5c897c1",
-    "proseLinksSha256": "3968623f9cba008e1127eadd1904a834df3b6d3575ce1e14939930eb96e3557a"
+    "proseLinksSha256": "2395c158498ab40dd12417afb074435fee63d05c2d130574cfff08953db11112"
   },
   "/pasakumi/ledus-skulpturu-festivals-jelgava/": {
-    "sha256": "301a66bc1dc2a4ce2346aede7fa8a121c375beb5105ae973b4d7e45ac33c3ae1",
-    "lastmod": "2026-11-15",
+    "sha256": "798a4facbcd0ece458a07901e0b82339c2837f38b8e98304fd0322d78b1eee4c",
+    "lastmod": "2026-12-09",
     "navigationSha256": "22727785b4e795a4410eb35c507663991472582b677c9978d6b9de3ed4c5a0bb",
-    "proseLinksSha256": "ee0f2f2a42142f9cb9dbf97d2b782744773cc29f1be35ef28156cac9a3dc90b9"
+    "proseLinksSha256": "075eba98c1aca3563da88c2c539e32bc17f777f89cc7c1eb3c40fa0d027b95ed"
   },
   "/pasakumi/zemes-stunda/": {
-    "sha256": "5ea9ae1783908eafd8cb77261d5045fb8e02afdb475aa3169787b92fe27ec0d8",
-    "lastmod": "2026-11-15",
+    "sha256": "ef58c3691b6e223037d80b07219d0f70dc3d286c4d3d045c14528f4e634e854c",
+    "lastmod": "2026-12-09",
     "navigationSha256": "240ed52e49a2b45a8171219fffd5b9f111c2e31f53d3b952acc6713657b835b1",
-    "proseLinksSha256": "8a8acb656c282fd25e660389679a66f552a87bb8ac2273db8289207041cb8966"
+    "proseLinksSha256": "c0b7e29bfa4c67b86703ad262289dceeaed63746296d943f61b1871b4202132b"
   },
   "/pasakumi/enu-diena/": {
-    "sha256": "3ed90465f7658d672b8f613294fd8b2e6d12ab934a33d723fe167de8d802b580",
-    "lastmod": "2026-11-16",
+    "sha256": "1ba9f3536bceb50cc4e1c7b6dde7a1a7b803b46d76fd010f8e66d0772c488e49",
+    "lastmod": "2026-12-09",
     "navigationSha256": "5b6b750f83d1f4cc5ce46fbbb604539d8f07e30141848978d8c6bbd2c27fe61d",
-    "proseLinksSha256": "700cf121d143c577e36f99a624ec45265b05d3b38347261874c32922e6c74b3c"
+    "proseLinksSha256": "b78a5a22ded283a216159ffdf085377bf278c16fb1b19589523cf299e2ec8a4e"
   },
   "/pasakumi/liela-talka/": {
-    "sha256": "734de366aa35fa74bd03880a607551e5e10930f4d83bcd25491e34d555004601",
-    "lastmod": "2026-11-16",
+    "sha256": "fbc1d0df9218392bc2ac8ec906ef171cdbfe8288a04e2e956714d694caeb6b68",
+    "lastmod": "2026-12-09",
     "navigationSha256": "439fb19b0a3f6be7cab31a21efb222dd0b7095ca5a810b908030409dab9f4f62",
-    "proseLinksSha256": "ea7eda97851a3d9012157865c53c6fad7dc2421dac0b8827e34e7cf830daec6a"
+    "proseLinksSha256": "47a825b6f1813f486e0fe04c0c9ccb4192a1a84af686ed866982de03c62731dd"
   },
   "/pasakumi/rigas-maratons/": {
-    "sha256": "063c25d2ae9cbeb26737b4eb90280523f68a4836d8339e80d7d009fdd08534dc",
-    "lastmod": "2026-11-16",
+    "sha256": "da1e5f7e0a95301ea5e2afeaa5db0dfed1b482f2d6b5a55acb871ae6ec21ae65",
+    "lastmod": "2026-12-09",
     "navigationSha256": "a564941f21090ca9b15c9a184e56c38ce1204fbf778f77afa522ad504ad3b542",
-    "proseLinksSha256": "0b6627d29893533a8e241efb8079400735bd1d5a626871d8d06039a9c0538575"
+    "proseLinksSha256": "d9b32b9ad5cad72bc763dcdf15134cc86be3eb4decb8bd5ea24eda37a7ade867"
   },
   "/pasakumi/muzeju-nakts/": {
     "sha256": "b7c22d17b269f10d3213aed8ed8277e7199d470396abfd77683cef595bb964a6",
@@ -5316,28 +5316,28 @@
     "proseLinksSha256": "8bfa1eb45aeaa30ae6fe52c76ddd46f9578d3b8e11ebfccea216c8529af604d8"
   },
   "/pasakumi/rigas-operas-festivals/": {
-    "sha256": "93f14c9a78cda484f7d3321e1000799add725636f19dfcbdeed9c35ac87a25ef",
-    "lastmod": "2026-11-15",
+    "sha256": "808d6c5659eef59acc7ac4d6a2dfadb7bf592fccf10999f8e3f05eb8a1b27ecf",
+    "lastmod": "2026-12-09",
     "navigationSha256": "a12886e2af66ec00a2ec769a86148dd9c7cb571ce88e2f24c619ef1620cfb7d0",
-    "proseLinksSha256": "43e5167a1eaccf579e7b4592d09b3419d95144a85b1f27b1f3008a73b1754f22"
+    "proseLinksSha256": "fea05037e295f639330b9dec6ac2d851985be9fc13708f9b76f8cdb84535665c"
   },
   "/pasakumi/sarunu-festivals-lampa/": {
-    "sha256": "13889eced79062be023e5299196715db6c579a2642861cfe8258c100392a0e05",
-    "lastmod": "2026-11-15",
+    "sha256": "e2178a285358e878ae08d6720dac81c5dec03178eb0495605b64dce4ddd0c754",
+    "lastmod": "2026-12-09",
     "navigationSha256": "7ba039ca5c1fa6795f2538dad65f3845e74d0488285e333d2d295307e12a65ce",
-    "proseLinksSha256": "5b229e68974533118a5c5b77850960e2afd0df81c6f48003a6e38a037b87c9b7"
+    "proseLinksSha256": "6f8cd554839c6e768abcb6a02d64b13cde1575734a481ec8aeeedf429f569852"
   },
   "/pasakumi/summer-sound/": {
-    "sha256": "cbeb641cf2f734b8f963f16cfd43bf310c361942524dfea040fd1917b5938d3a",
-    "lastmod": "2026-11-15",
+    "sha256": "ce4f5f21db2a67c77a3a7e69af25bec598ab015313a6e4de7eb2ca5002f42d6d",
+    "lastmod": "2026-12-09",
     "navigationSha256": "3db1a64f74a56816cac9b56d924f66dc20b0e216c1bc404eab79dac6d49a040d",
-    "proseLinksSha256": "e46f24d4f1fce68417867d918a76c28ec2342b842b1c807131da723b62f4663e"
+    "proseLinksSha256": "44f8f159f9695000cd714cc7f6980fdb0b927261b0611a4bf1a52fe1cebcd808"
   },
   "/pasakumi/rigas-dzimsanas-diena/": {
-    "sha256": "3e197489465ca157e6061e41ef93fdd089f45541b07e63292aa5d5bdecd39930",
-    "lastmod": "2026-11-16",
+    "sha256": "daf9af49d8c4477ea2d6a491ea84b2c8ebc56499e871606c953cafd5ebafcb5f",
+    "lastmod": "2026-12-09",
     "navigationSha256": "8df85d62246b1e8b2eb953c1c63e677cb91b8c69085517d6196def848c523320",
-    "proseLinksSha256": "d6a38815dd136f58b4d1ad0f87b047ffba55e7c3b1be260bd383730d35147233"
+    "proseLinksSha256": "28e12c0b4329fea85fc58337c08903de56bfb49fab796c01dfd76d48224c99be"
   },
   "/pasakumi/senas-uguns-nakts/": {
     "sha256": "818f7ecaaa140856fbdaccf131f88a9f4806dbeb594b02d5672c2d3099c12744",
@@ -5346,10 +5346,10 @@
     "proseLinksSha256": "068bf6166db685ca4c71a23dd26e8f4de077ea532162ef8306689e61990284d9"
   },
   "/pasakumi/balta-nakts/": {
-    "sha256": "d86779b96d686d3b599d7917a907511ec2e93ced739e62bda738bfc1ce1a7c44",
-    "lastmod": "2026-11-15",
+    "sha256": "9a6a1227ad89687d094c1b08436932f3661813205d40cf2aa030c390613d8efd",
+    "lastmod": "2026-12-09",
     "navigationSha256": "cbb8a83962439d87a6420e41367020b5561927f26e8c1573bc688e76b866a5be",
-    "proseLinksSha256": "2183763bd1db0bc5d9ffb6531d01679412136ae2ba15c624e55e7114f1d13b7e"
+    "proseLinksSha256": "230fb23d197c9f1d74e76071c935ae8d0b4d8e7365f356e0cc71b82480e4e4f8"
   },
   "/pasakumi/zinatnieku-nakts/": {
     "sha256": "e89e4e97a033ca2b6933641c752f0a9043f6f25358f95c403e9562a45e3f487f",
@@ -5364,10 +5364,10 @@
     "proseLinksSha256": "398fa4a485b289a29ce98b398de1519e41c1c8eb8d69cc2f04502febc3f74500"
   },
   "/pasakumi/bluka-vakars/": {
-    "sha256": "aa0697729dd8dcff6b6e72ea9ac4cfb4569cd7efb13d088edffb8476bb7059a7",
-    "lastmod": "2026-11-15",
+    "sha256": "4542759df9450284fde49f7bb7914b9ee9eb2dcdd41ef5062649c011205876c8",
+    "lastmod": "2026-12-09",
     "navigationSha256": "2773589942dfebb327bdf56be167a2fcf2e944f3e6ba288bca9c2b514649605d",
-    "proseLinksSha256": "82e9669146b3de52f1e6bb93609cfc80e7458a46bd4ba8a2e2d1a36ec93d25da"
+    "proseLinksSha256": "07555d354fefb37f7882f90b2f18c48f368e106aebd779437ada86daedf28f59"
   },
   "/pasakumi/melna-piektdiena/": {
     "sha256": "92eae698e4915c1623a805b7576baff6920a60b5a9fc2d44fa9d7ae3eb503c2c",
@@ -5430,50 +5430,50 @@
     "proseLinksSha256": "fc837580d9fe900cceaaed10e07e7e36bef551bc00f4bb0e701b26551d3a1fc6"
   },
   "/nodoklu-kalkulators/": {
-    "sha256": "ad721304c29171d161d4c63d9bcbe958a36b3e29e81d28206259ed5c3ed9c98f",
-    "lastmod": "2026-11-22",
+    "sha256": "2a80c1376b971b1f3e86f5cae22439a297988ff6a39f3dac75353b177b1dc190",
+    "lastmod": "2026-12-09",
     "navigationSha256": "a86622dc9f2ab57cc05c886cf953fb10c115c06d73b51975a0d0e78b1b5a97a4",
     "proseLinksSha256": "35f67182520266f30ca9018a74b3270b7ee370c4426b137b3f816ffca9b4433e"
   },
   "/copes-kalendars/": {
-    "sha256": "211646468e30a3416148056e708adade5276b37629becf0067ed126a8e169c6f",
-    "lastmod": "2026-11-16",
+    "sha256": "4075496cc2e16e03d7b79334f7ab0006dffaad07b13105bf07c5f02f6f9dba0e",
+    "lastmod": "2026-12-09",
     "navigationSha256": "a5f69f418162d50e497aef7f6fbeba8a9b219c4cd6a1e3f938ffdbb9771455cb",
     "proseLinksSha256": "3b9c441a1dc4759b2a2d2f52e660717c4015c3760e90cb1ba5cadf825d999a27"
   },
   "/adventes-kalendars/": {
-    "sha256": "4bb0d627655ba8b471e41a35112720440346c46d5142fe3c81b64948220cf0da",
-    "lastmod": "2026-11-16",
+    "sha256": "e90c3ef71857afb905c88dcf94b4114c95484a71bea8eecf8a7fd1f74dbd41dc",
+    "lastmod": "2026-12-09",
     "navigationSha256": "c2463854227c3582f02f3d9ac3858f2d8f18cb457108960e0920c9eedc27d06c",
     "proseLinksSha256": "650f94ae4f65f69676906551bc690ae6148d2666e1bfe08e2028e290221ce281"
   },
   "/adventes-kalendars/2026/": {
-    "sha256": "8b58342458cab1429abe20b3a3ad4aaac107851d042097684648b335f93c435d",
-    "lastmod": "2026-11-16",
+    "sha256": "63fbbc1976a75cd15b91b885297a0acba938acd4924b4344bc8227439f14cec8",
+    "lastmod": "2026-12-09",
     "navigationSha256": "a43dcb878f823b4b693ab5ad08cbf478e1a8729e09dd7dd2b275d012c9250b42",
     "proseLinksSha256": "26aabd66f3b830bff99762bf5fdaf3845d114f23e0f3554461afc891f0d1addf"
   },
   "/adventes-kalendars/2027/": {
-    "sha256": "875b40aa8e7370e353d987611284cc62ff0d2fdf67b84a6a2dafaae8e9a931e9",
-    "lastmod": "2026-11-16",
+    "sha256": "1d432bd0c3e350df2bf26e73e3798b2ec343d75d83ab710f5b4067112e33dece",
+    "lastmod": "2026-12-09",
     "navigationSha256": "cd55d4267801acde3314a308c4bed7a1f9945dbfebbcbf40cd1778b6c78a6c3d",
     "proseLinksSha256": "12208f1b831fa00109c39974c81d174abbc46e88c1cba05237bceae412027e8d"
   },
   "/adventes-kalendars/2028/": {
-    "sha256": "79b7a4cabbc19f3a1eafc28766ffaf18997ae8dd6a58a4331c55d9d6a8905a9c",
-    "lastmod": "2026-11-16",
+    "sha256": "4611d3c3122b731b76937ad97ace088804be9ff8a76505e7fa7f0bc2ea9f3ffd",
+    "lastmod": "2026-12-09",
     "navigationSha256": "e0dced4fc8e98c40af21e628eda602cbaa1e98447574977e898490b3174a65e5",
     "proseLinksSha256": "1294812ee9507b68c339bef18d7f554397c82e1759941f232ec39ef91b90fa6d"
   },
   "/adventes-kalendars/2029/": {
-    "sha256": "e62ffc01b42735743e29508e89ccea5a6815699c8d2c40312e9643a25f64e47c",
-    "lastmod": "2026-11-16",
+    "sha256": "2bbc0aae7d69aca8902fa300311e144098f2b72b222a68eca02b9d5a66d4d524",
+    "lastmod": "2026-12-09",
     "navigationSha256": "4e676adc540e34d2b3e8be4766bcac2e768b7b0623892f2a1fb649549a5794d2",
     "proseLinksSha256": "1c494109c1b3d5d7b940818645068a6c8d1facc4d0bed290681287f658efb63b"
   },
   "/adventes-kalendars/2030/": {
-    "sha256": "4738c84b136f2bf98d61ca42ec973ed3046f0c8e28508a3b7fb713ef84d6bdb9",
-    "lastmod": "2026-11-16",
+    "sha256": "6fc23c531cfdb3bd54defb1b5cd8d0b2b9b83258c33b3be2cc5989321af605d1",
+    "lastmod": "2026-12-09",
     "navigationSha256": "6beb636836b3e9678a2b7f91d5786d904122ec94419fd2d55cb436346666a631",
     "proseLinksSha256": "fa439367735990642e808bd1b2d2b7205345b6006e15baeffa7bf8dc60553f43"
   },

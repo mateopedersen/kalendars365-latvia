@@ -132,7 +132,8 @@
           "title": "Google Analytics ar tavu piekrišanu",
           "paragraphs": [
             "Google Analytics 4 izmantojam apmeklējumu un lapu lietojuma statistikai tikai pēc izvēles “Atļaut analītiku”. Pirms piekrišanas Google Analytics netiek ielādēts un analītikas pieprasījumi netiek sūtīti. Pamats ir tava piekrišana; to vari atsaukt ar kājenes pogu “Sīkdatņu iestatījumi”.",
-            "Google saņem apmeklējuma tehnisko informāciju un pārlūka identifikatoru. Lapu adreses nosūtām bez vaicājuma parametriem un fragmentiem. Personīgos plānus, ievadītās summas, dzimšanas datus un meklēšanas frāzes Analytics nesūtām. Reklāmas personalizācija un Google Signals ir izslēgti. Google var apstrādāt datus ārpus EEZ."
+            "Google saņem apmeklējuma tehnisko informāciju un pārlūka identifikatoru. Lapu adreses nosūtām bez vaicājuma parametriem un fragmentiem. Personīgos plānus, ievadītās summas, dzimšanas datus un meklēšanas frāzes Analytics nesūtām. Reklāmas personalizācija un Google Signals ir izslēgti. Google var apstrādāt datus ārpus EEZ.",
+            "Piekrišanu vari atsaukt, kājenē atverot sīkdatņu iestatījumus un izvēloties atteikumu no analītikas. Izmaiņas attiecas uz šo pārlūku. Kamēr kalendāra datus pats neizdzēs, šī izvēle tos neskars."
           ],
           "links": [
             {
@@ -400,6 +401,9 @@
               "url": "/saullekts-saulriets/",
               "label": "Saules laiki un tabulas"
             }
+          ],
+          "paragraphs": [
+            "Ja nelielā ekrānā mēneša tabulā nevar izlasīt pilnu notikuma nosaukumu, atver dienas skatu vai kalendāra sarakstu. Ja uzdevumu nevar pabeigt ar tastatūru, ziņojumā norādi, pie kuras pogas fokuss apstājas un vai darbojas atgriešanās ar Shift un Tab."
           ]
         },
         {

@@ -530,7 +530,24 @@ class PageReadingNotes
   end
   def horoscope_note(profile)
     prompts={'auns'=>'Kuru pirmo soli vari pabeigt, pirms uzņemies nākamo?','versis'=>'Kas šodien jānostiprina, lai ieradums būtu vienkāršāk uzturams?','dvini'=>'Kuru jautājumu vajadzētu precizēt pirms tālākas sarunas?','vezis'=>'Kādu mazu, konkrētu rūpi vari parādīt sev vai tuvam cilvēkam?','lauva'=>'Kuram darbam tu vēlies piešķirt personīgu un pamanāmu kvalitāti?','jaunava'=>'Kura viena detaļa patiešām palīdzēs uzdevumu pabeigt?','svari'=>'Kuras izvēles priekšrocības un trūkumi tev jānosauc skaidri?','skorpions'=>'Kuru pieņēmumu vari pārbaudīt, pirms uz to paļaujies?','strelnieks'=>'Kā plašu ieceri pārvērst vienā šodien izmēģināmā darbībā?','mezazis'=>'Kurš mazais posms palīdzēs turpināt ilgāku plānu?','udensvirs'=>'Kuru jaunu pieeju vari izmēģināt nelielā un pārskatāmā apjomā?','zivis'=>'Kā domu vai izjūtu izteikt vienā saprotamā iecerē?'}
-    name=profile.fetch('name');prompt=prompts.fetch(profile.fetch('slug'))
-    {'heading'=>"#{name}: no simboliskas tēmas līdz savai iecerei",'paragraphs'=>["«#{name}» apraksts pieder populārās Rietumu astroloģijas simbolikai; zīmei šajā tradīcijā norādīts elements «#{profile.dig('element','label')}». Tas nav mērījums par konkrētu cilvēku. Lasījumu vari pārvērst savā pārdomu jautājumā: #{prompt} Atbildē izmanto savu situāciju, nevis pieņem tekstu par nenovēršamu nākotnes notikumu.","Saglabājot piezīmi pie #{profile['genitive']} lasījuma, ieraksti vienu darbību un datumu, kad vēlies to pārskatīt. Dienas tēma un pastāvīgais zīmes apraksts ir atšķirīgs saturs; vispirms nolasi rādīto izdevuma datumu. Šī pašrefleksijas izvēle neaizstāj veselības, finanšu vai juridisku jautājumu profesionālu izvērtējumu."],'icon'=>'zodiac','sources'=>[],'related'=>[link('/zodiaka-zimes/','Zīmju simbolu pārskats'),link('/dienas-planotajs/','Mana dienas iecere')],'basis'=>{'sign'=>profile['slug'],'contentType'=>'symbolic_entertainment'}}
+    examples = {
+      'auns'=>'Pirms sāc nākamo darbu, izvēlies vienu iesāktu uzdevumu un uzraksti, kā izskatīsies tā pabeigtā versija.',
+      'versis'=>'Ja vēlies uzturēt ieradumu, pieraksti mazāko atkārtojamo soli un izvēlies tam vietu esošajā dienas ritmā.',
+      'dvini'=>'Ja sarunā radušies divi skaidrojumi, uzraksti tos un uzdod jautājumu, uz kuru iespējams atbildēt vienā teikumā.',
+      'vezis'=>'Ja sarunā kādam apsoli palīdzēt, vienojieties par vienu konkrētu lietu un laiku, kurā to vari izdarīt.',
+      'lauva'=>'Vienai prezentācijai izvēlies galveno domu, kuru klausītājam vajadzētu atcerēties. Pārbaudi, vai tā dzirdama jau sākumā.',
+      'jaunava'=>'Izvēlies vienu pārbaudāmu kvalitātes kritēriju iesāktam darbam. Ja tas izpildīts, nodod darbu atgriezeniskajai saitei.',
+      'svari'=>'Salīdzini divas reālas izvēles. Pie katras pieraksti vienu ieguvumu un vienu izmaksu, kas ir svarīga tieši tev.',
+      'skorpions'=>'Aizdomai par plāna risku blakus pieraksti vienu faktu, ko vari pārbaudīt, un avotu, kur to meklēt.',
+      'strelnieks'=>'Ja iecere ir apgūt ko jaunu, nosauc vienu vingrinājumu, ko vari izmēģināt 15 minūtēs, un atzīmē, ko no tā uzzināji.',
+      'mezazis'=>'Projektam ar attālu termiņu izvēlies vienu starprezultātu šai nedēļai. Nosauc, ko vari parādīt, līdz tas ir gatavs.',
+      'udensvirs'=>'Pirms pārkārto visas komandas darba kārtību, izmēģini vienu jauno soli ar vienu uzdevumu un salīdzini rezultātu.',
+      'zivis'=>'Pirms raksti garu ziņu, formulē vienā teikumā, ko gribi pateikt. Pēc tam pievieno tikai to, kas palīdz otru cilvēku saprast.'
+    }
+    slug = profile.fetch('slug')
+    name = profile.fetch('name')
+    prompt = prompts.fetch(slug)
+    example = examples.fetch(slug)
+    {'heading'=>"#{name}: no simboliskas tēmas līdz savai iecerei",'paragraphs'=>["«#{name}» apraksts pieder populārās Rietumu astroloģijas simbolikai; zīmei šajā tradīcijā norādīts elements «#{profile.dig('element','label')}». Tas nav mērījums par konkrētu cilvēku. Lasījumu vari pārvērst savā pārdomu jautājumā: #{prompt} Atbildē izmanto savu situāciju, nevis pieņem tekstu par nenovēršamu nākotnes notikumu.","Saglabājot piezīmi pie #{profile['genitive']} lasījuma, ieraksti vienu darbību un datumu, kad vēlies to pārskatīt. Dienas tēma un pastāvīgais zīmes apraksts ir atšķirīgs saturs; vispirms nolasi rādīto izdevuma datumu. #{example}"],'icon'=>'zodiac','sources'=>[],'related'=>[link('/zodiaka-zimes/','Zīmju simbolu pārskats'),link('/dienas-planotajs/','Mana dienas iecere')],'basis'=>{'sign'=>profile['slug'],'contentType'=>'symbolic_entertainment'}}
   end
 end
