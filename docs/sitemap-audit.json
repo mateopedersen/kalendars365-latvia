@@ -16,11 +16,11 @@
   "files": {
     "sitemap.xml": {
       "bytes": 99312,
-      "sha256": "a0ba05167bdd1481c865bb269509f0876c6a64caf732e58b679976390c00a5e3"
+      "sha256": "aa0fe74ad930a2780e41e9902869868121fd74d0c6874ff5ed1610fa9378e508"
     },
     "image-sitemap.xml": {
-      "bytes": 1302870,
-      "sha256": "18288c9afd5cbd30b63136c68228fc8f4f2e6c41274d0bbaecb0e88ca738cd5f"
+      "bytes": 1302844,
+      "sha256": "360cf59e780719e46b2a931bbd14aba8958a3b5744739e2adead55ec0c182309"
     }
   },
   "families": {

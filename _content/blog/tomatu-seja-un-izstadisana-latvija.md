@@ -38,9 +38,9 @@ Ieraksts “izstādīts” nav sezonas beigu punkts. Paredzi laiku augu apskatei
 
 Izmantojot vecākus [dārzkopības materiālus](https://integretaaudzesana.vaad.gov.lv/lv/media/888/download?attachment=), atšķir agronomiskus pamatprincipus no vēsturiskiem norādījumiem par augu aizsardzības līdzekļiem. Produktu atļaujas un lietošanas nosacījumi var mainīties. Šis raksts nesniedz konkrētu līdzekļu devas; aktuālām darbībām pārbaudi spēkā esošo oficiālo informāciju un attiecīgā produkta marķējumu.
 
-## Viena šķirne kā salīdzināšanas piemērs
+## Sējas atskaite no iecerētās izstādīšanas
 
-Izvēlies vienu šķirni un saglabā tās iepakojuma norādes kopā ar savu grafiku. Pēc tam pieraksti faktisko sēju, dīgšanas sākumu un izstādīšanas lēmuma pamatu. Nav nepieciešams uzreiz salīdzināt desmitiem variantu. Viens skaidri izsekojams piemērs palīdz ieraudzīt, kur tavā procesā ir visvairāk neskaidrību un kas būtu jāsagatavo agrāk.
+Ja šķirnes aprakstā dots astoņu nedēļu dēstu periods un plānotā izstādīšana ir 2027. gada 1. jūnijā, astoņas nedēļas iepriekš ir 6. aprīlis. Paskaties, vai šķirnes norādēs nedēļas skaita no sējas vai sadīgšanas. Pārrēķini datumu ar [datumu kalkulatoru](/datumu-kalkulators/), ja izstādīšanu atliek salnu dēļ.
 
 Ja nākamajā sezonā kaut ko maini, pieraksti pašu izmaiņu, nevis tikai gala vērtējumu. Piemēram, atšķirīga audzēšanas vieta vai cits stādu skaits ir konkrēta informācija. Vispārīgs “šogad izdevās labāk” nepasaka, ko atkārtot. Vienlaikus saglabā piesardzību pret secinājumiem: divi dažādi gadi nav pilnīgi vienādi apstākļi. Kalendāra uzdevums ir sakārtot pieredzi, lai nākamais lēmums būtu apzinātāks, nevis izveidot šķietami precīzu formulu, kas sola vienādu rezultātu jebkurā Latvijas dārzā. Arī vienkārša pierakstu lapa var šo uzdevumu izpildīt ļoti labi.
 

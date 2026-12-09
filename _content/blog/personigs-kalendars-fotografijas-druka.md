@@ -38,9 +38,9 @@ Pirms drukāšanas apskati orientāciju, papīra izmēru, malu vietu un lapu ska
 
 Ja makets neatbilst papīram, izmēģini piemērotu mērogošanu un pārskati priekšskatījumu vēlreiz. Kalendāra pēdējā rinda nedrīkst pārnesties uz otru lapu. Pirms drukāt vairākus eksemplārus, izdrukā vienu un apskati arī mugurmalu vai stiprinājuma vietu, ja plāno lapu ielikt mapē vai piekārt.
 
-## Pārbaudi lapu kopā ar lietotāju
+## A3 foto pikseļu pārbaude
 
-Ja kalendāru veido kādam citam, parādi vienu izmēģinājuma lapu paredzētajā izmērā. Palūdz atrast konkrētu datumu un nolasīt mēneša nosaukumu no ierastā attāluma. Pēc tam pajautā, vai pietiek vietas ierakstam. Šāda vienkārša pārbaude dod konkrētāku atbildi nekā jautājums, vai viss kopumā izskatās skaisti.
+A3 izmērs ir 297 × 420 mm. Ja attēls aizņemtu visu lapu, izdrukai ar 300 dpi vajadzētu ap 3508 × 4961 pikseļiem portreta orientācijā. Ja tavs foto aizņem tikai lapas augšējo pusi, vajadzīgais attēla laukums ir mazāks. Vispirms kalendāra veidotājā nogriez attēlu atbilstoši kompozīcijai un novērtē saglabāto laukumu.
 
 Ja vajadzīgs lielāks teksts, vispirms samazini dekoratīvo elementu aizņemto laukumu vai izvēlies citu veidni. Nepietiek vienkārši palielināt vienu virsrakstu, ja tad pazūd pēdējā nedēļas rinda. Pārbaudi arī to, kā izskatās garāks personīgais notikums: vai tas ir salasāms un nepārklājas ar datumu. Ja teksts par garu, saīsini nosaukumu un saglabā detaļas citā vietā. Noslēgumā izmēģini gatavo failu tajā pašā drukas procesā, kuru izmantos saņēmējs, jo ekrāna makets un reāla lapa var atšķirties daudz vairāk, nekā sākumā šķiet.
 

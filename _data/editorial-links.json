@@ -610,106 +610,68 @@
   "families": {
     "calendar_month": [
       {
-        "text": "ISO nedēļas",
-        "url": "/nedelu-numuri/"
-      },
-      {
-        "text": "svētku brīvdienu",
+        "text": "iekrīt svētkos",
         "url": "%{holiday_url}"
       },
       {
-        "text": "pamatdarbadienu skaits",
-        "url": "%{work_url}"
+        "text": "svētku kalendārā",
+        "url": "%{holiday_url}"
       },
       {
         "text": "2028. gada 29. februāris",
-        "url": "/blogs/garais-gads-2028-februaris/",
-        "year": 2028
-      },
-      {
-        "text": "drukas veidni",
-        "url": "%{print_url}"
+        "url": "/blogs/garais-gads-2028-februaris/"
       }
     ],
     "year": [
       {
-        "text": "ISO nedēļu gads",
-        "url": "/blogs/iso-nedelu-numuri-kalendara/"
-      },
-      {
-        "text": "svētku brīvdienu",
-        "url": "%{holiday_url}"
-      },
-      {
-        "text": "darbadienu skaits",
-        "url": "%{work_url}"
+        "text": "garo nedēļas nogaļu plānu",
+        "url": "/garas-brivdienas/%{year}/"
       }
     ],
     "month_index": [
       {
-        "text": "februārī ir 29 dienas",
-        "url": "/blogs/garais-gads-2028-februaris/",
-        "year": 2028
-      },
-      {
-        "text": "drukas veidnēm",
+        "text": "PDF kalendāram",
         "url": "%{print_url}"
       },
       {
-        "text": "nākamā mēneša sākumu",
+        "text": "kalendāru",
         "url": "%{calendar_url}"
       }
     ],
     "iso_week": [
       {
-        "text": "nedēļu numerācijas kārtību",
-        "url": "/blogs/iso-nedelu-numuri-kalendara/"
+        "text": "nedēļas numuram",
+        "url": "/nedelu-numuri/"
       },
       {
-        "text": "svētku brīvdienu",
+        "text": "svētku brīvdienas",
         "url": "%{holiday_url}"
-      },
-      {
-        "text": "maiņās",
-        "url": "/mainu-grafiks/"
       }
     ],
     "week_index": [
       {
-        "text": "nedēļu gadā",
+        "text": "ISO nedēļai",
         "url": "/blogs/iso-nedelu-numuri-kalendara/"
-      },
-      {
-        "text": "mēneša kalendāru",
-        "url": "%{calendar_url}"
       }
     ],
     "print_month": [
       {
-        "text": "PDF un Attēls pogas",
+        "text": "A3 formātā",
         "url": "/blogs/personigs-kalendars-fotografijas-druka/"
       },
       {
-        "text": "datumu izkārtojums",
-        "url": "%{calendar_url}"
-      },
-      {
-        "text": "svētku brīvdienu",
+        "text": "Svētku atzīmes",
         "url": "%{holiday_url}"
       }
     ],
     "print_index": [
       {
-        "text": "PDF un Attēls pogas",
+        "text": "mēneša lapas",
+        "url": "/menesa-kalendars/%{year}/"
+      },
+      {
+        "text": "pilna izmēra WebP attēlu",
         "url": "/blogs/personigs-kalendars-fotografijas-druka/"
-      },
-      {
-        "text": "datumu izkārtojums",
-        "url": "%{calendar_url}"
-      },
-      {
-        "text": "svētku brīvdienu",
-        "url": "%{holiday_url}"
       }
     ],
     "lunar_month": [
@@ -738,59 +700,42 @@
     ],
     "work_month": [
       {
-        "text": "pirmdienas–piektdienas bāze",
+        "text": "saīsinājumu",
         "url": "/blogs/darba-dienas-un-stundas-ka-skaitit/"
       },
       {
-        "text": "maiņu grafiks",
-        "url": "/mainu-grafiks/"
-      },
-      {
-        "text": "svētku brīvdienu",
+        "text": "svētku brīvdienas",
         "url": "%{holiday_url}"
       }
     ],
     "work_year": [
       {
-        "text": "pirmdienas–piektdienas bāze",
+        "text": "saīsinājumu",
         "url": "/blogs/darba-dienas-un-stundas-ka-skaitit/"
       },
       {
-        "text": "maiņu grafiks",
-        "url": "/mainu-grafiks/"
-      },
-      {
-        "text": "svētku brīvdienu",
+        "text": "svētku brīvdienas",
         "url": "%{holiday_url}"
       }
     ],
     "holiday_year": [
       {
-        "text": "svētku datumi",
+        "text": "svētku brīvdienu datumi",
         "url": "/blogs/latvijas-svetku-dienas-2027-planosana/",
         "year": 2027
       },
       {
-        "text": "atvaļinājuma plānam",
-        "url": "/atvalinajuma-planotajs/"
-      },
-      {
-        "text": "darba dienu",
+        "text": "piecu dienu grafikā",
         "url": "%{work_url}"
       }
     ],
     "holiday_month": [
       {
-        "text": "svētku datumi",
-        "url": "/blogs/latvijas-svetku-dienas-2027-planosana/",
-        "year": 2027
+        "text": "garo nedēļas nogaļu pārskatu",
+        "url": "/garas-brivdienas/%{year}/"
       },
       {
-        "text": "atvaļinājuma plānam",
-        "url": "/atvalinajuma-planotajs/"
-      },
-      {
-        "text": "brīvu darba dienu",
+        "text": "piecu dienu grafikā",
         "url": "%{work_url}"
       }
     ],
@@ -806,56 +751,51 @@
     ],
     "long_weekends": [
       {
-        "text": "atvaļinājuma darba dienu skaits",
-        "url": "/blogs/atvalinajums-2027-garas-brivdienas/",
-        "year": 2027
+        "text": "atvaļinājuma dienas",
+        "url": "/blogs/atvalinajums-2027-garas-brivdienas/"
       },
       {
-        "text": "nedēļas modeļa",
+        "text": "rīkā pievieno",
         "url": "/atvalinajuma-planotajs/"
-      },
-      {
-        "text": "svētku brīvdienu",
-        "url": "%{holiday_url}"
       }
     ],
     "sun_city": [
       {
-        "text": "standarta horizontā",
+        "text": "atklātu horizontu",
         "url": "/blogs/saullekts-saulriets-latvijas-pilsetas/"
       },
       {
-        "text": "Dienas garuma salīdzinājuma piemērs",
+        "text": "Dienas garums",
         "url": "/dienas-garums/"
       }
     ],
     "moon_city": [
       {
-        "text": "Diska fāze pati par sevi",
+        "text": "Mēness diska",
         "url": "/blogs/meness-fazes-un-vietejais-laiks/"
       },
       {
-        "text": "Europe/Riga",
+        "text": "Latvijas laika",
         "url": "/pulkstena-pargriesana/"
       }
     ],
     "name_calendar": [
       {
-        "text": "tradicionālais un paplašinātais kalendārs",
+        "text": "VVC sarakstos",
         "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
       },
       {
-        "text": "Dzimšanas dienu",
+        "text": "dzimšanas dienu",
         "url": "/dzimsanas-dienu-kalendars/"
       }
     ],
     "name_day_month": [
       {
-        "text": "tradicionālā saraksta ierakstu",
+        "text": "tradicionālajā kalendārā",
         "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
       },
       {
-        "text": "personīgu atgādinājumu",
+        "text": "Atgādinājumā",
         "url": "/gimenes-kalendars/"
       }
     ],

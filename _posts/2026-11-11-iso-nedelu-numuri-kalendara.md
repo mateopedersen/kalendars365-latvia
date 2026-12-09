@@ -60,10 +60,10 @@ Vienā ISO nedēļā var būt gan svētki, gan pārceltas darba dienas, gan indi
 
 Arī mācību semestra nedēļas numurs ne vienmēr ir ISO numurs. Augstskola var skaitīt pirmo studiju nedēļu no semestra sākuma. Ja dokumentā rakstīts tikai “piektā nedēļa”, pārbaudi dokumenta leģendu un [akadēmisko kalendāru](/studiju-kalendars/). Vienāda vārda lietošana vēl nenozīmē vienādu sākumpunktu.
 
-## Neliels nedēļas numura pārbaudes uzdevums
+## 2027. gada janvāra pirmais piektdienas termiņš
 {: #section-7}
 
-Uzraksti uz atsevišķas lapas divus jautājumus: kāds ir pilnais kalendārais datums un kurai ISO nedēļai tas pieder? Izmanto 2027. gada 1. janvāri un 2030. gada 30. decembri. Atbildes nesavieno vienā gada ailē, jo tieši tā parasti rodas robežgadījuma kļūda. Pārbaudi arī nākamo pirmdienu, lai redzētu, kā turpinās secība.
+2027\. gada 1. janvāris ir piektdiena un ietilpst [2026. gada 53. ISO nedēļā](/?date=2027-01-01&view=week). Nākamā pirmdiena, 4. janvāris, sāk 2027. gada 1. ISO nedēļu. Ja pasūtījumam norādīts tikai «1. nedēļa», pajautā, vai ar to domāta nedēļa, kurā ir Jaungada diena, vai ISO nedēļa.
 
 Ja dalies ar grafiku, palūdz otram cilvēkam pēc ieraksta atrast konkrētu darba dienu. Viņam nav jāmin, vai domāts mēneša rindas numurs, semestra nedēļa vai ISO sistēma. Ja atbilde nav viennozīmīga, papildini virsrakstu un intervālu. Šāda neliela lietošanas pārbaude ir vērtīga arī papīra kalendāram: ailei ar numuru jāatrodas pietiekami atsevišķi no datumiem, un pie gada maiņas jāsaglabā saprotama norāde. Tieši šeit labi izvēlēta leģenda ir svarīgāka par dekoratīvu nedēļas simbolu vai lielu numuru bez paskaidrojuma.
 

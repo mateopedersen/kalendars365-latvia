@@ -60,10 +60,10 @@ Ielūgumā pievieno saprotamu adresi un norādi, kur ērti izkāpt vai novietot 
 
 Pārbaudi izvēlētā sabiedriskā transporta aktuālo kustības sarakstu un svētku izmaiņas pie pārvadātāja. Vietnes kalendārs šādu reisu pieejamību neapstiprina. Ja braucat kopā, vienojieties par izbraukšanas vietu, laiku un vienu kontaktpersonu. Tā izvairīsieties no vairākiem atšķirīgiem plāniem vienā sarakstē.
 
-## Vienkāršs ielūguma paraugs
+## Jāņu nedēļas plāns ar vienu atvaļinājuma dienu
 {: #section-7}
 
-Ielūguma melnrakstā ieraksti piecas lietas: kurā datumā pulcējaties, cikos var ierasties, kur ir tikšanās vieta, kas jāpaņem līdzi un kāds ir nakšņošanas plāns. Nosaukums “Jāņi pie mums” ir draudzīgs, taču pats neatbild uz šiem praktiskajiem jautājumiem. Vienu skaidru ziņu vēlāk ir viegli atvērt arī cilvēkam, kurš nav sekojis visai sarakstei.
+2027\. gadā Līgo diena ir trešdien, 23. jūnijā, un Jāņu diena ir ceturtdien, 24. jūnijā. Ja piecu dienu darba nedēļā paņem brīvu piektdienu, 25. jūniju, izveidojas piecu dienu atpūta līdz svētdienai, 27. jūnijam. Braucienu vari sadalīt divās daļās: sagatavošanās 22. jūnijā un atpakaļceļš 26. vai 27. jūnijā.
 
 Pirms nosūtīšanas pārbaudi, vai adresē nav divdomības un vai viesi zina, kam paziņot par kavēšanos. Ja dalies ar kopīgu sarakstu, neievieto tajā svešus kontaktus bez vajadzības. Palūdz viesiem līdz noteiktai dienai apstiprināt dalību, lai var saplānot galdu un vietas. Atbildes apkopo vienā pārskatā, nevis atstāj vairākās privātās ziņās. Šis mazais organizatoriskais darbs ļauj svētku vakarā mazāk pārjautāt un vairāk laika veltīt kopā būšanai, dziesmām, sarunām vai vienkārši atpūtai.
 

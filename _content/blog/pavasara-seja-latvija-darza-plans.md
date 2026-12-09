@@ -38,9 +38,9 @@ Sezonas plāns var būt sagatavots mēnešiem iepriekš, bet konkrētu darbu pie
 
 Pirms jutīgu augu izstādīšanas pārbaudi attiecīgā auga prasības un aktuālos apstākļus. Ja nepieciešams, pārcel darbu. Kalendārā saglabā iecerēto un faktisko datumu atšķirību, jo tā būs vērtīga pieredze. Pārcelšana pati par sevi nav neveiksme; tā var būt pamatota pielāgošanās konkrētajam pavasarim.
 
-## Pārbaudi vienu dobi pirms visa dārza
+## Pārbaude smagai un vieglai augsnei
 
-Izvēlies vienu nelielu dobi un sagatavo tai atsevišķu plānu ar kultūru, sējas logu un faktiski novēroto augsnes stāvokli. Pieraksti, kas jāizdara pirms sējas un kas būs jāpārbauda pēc tās. Šāda mēroga uzdevumu ir vieglāk pārskatīt nekā vienlaikus izveidot ļoti detalizētu grafiku visai sezonai un visām dobēm.
+Ja abas dobes saņem vienādu sauli, pārbaudi augsni katrā atsevišķi. Paņem sauju no sēšanas dziļuma. Ja tā salīp un neizirst, kad viegli piespied, atliek rakšanu vai sēšanu šajā dobē. Atzīmē datumu, kad augsne atkal kļuvusi drupena. Nākamgad tas palīdzēs salīdzināt abas dobes pēc stāvokļa un novietojuma.
 
 Ja darbs jāpārceļ, saglabā īsu iemeslu, piemēram, pārāk mitra augsne vai vēl nesagatavota vieta. Nākamajā gadā šis konteksts palīdzēs saprast faktiskā datuma izvēli. Neuzskati pašu vēlāko vai agrāko sēju par automātisku kvalitātes rādītāju. Svarīgāk ir, vai augs un apstākļi bija savstarpēji piemēroti un vai turpmākā kopšana bija nodrošināta. Kad viena dobe kļūst pārskatāma, to pašu pieraksta principu var attiecināt uz pārējām, saglabājot katrai kultūrai savu rindu un nenoslēpjot atšķirības zem viena kopīga sējas datuma.
 

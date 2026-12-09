@@ -38,9 +38,9 @@ Pie sienas gaitenī nav jāizvieto detalizēta medicīniska informācija, parole
 
 Pārlūka lokālajā krātuvē saglabāts plāns var pazust, ja izdzēs pārlūka datus vai nomaini ierīci. Regulāri izmanto dublējumu, ja rīks to piedāvā, un pārbaudi, vai failu vari atvērt. Dublējuma esamība vien nav pietiekama, ja nav zināms, kur tas atrodas vai kurai versijai pieder.
 
-## Vienas izmaiņas pārbaude praksē
+## Piemērs ar divām nodarbībām vienā vakarā
 
-Iedomājieties, ka trešdienas nodarbība pārcelta uz ceturtdienu. Izmaiņai jāparādās ne tikai bērna ierakstā, bet arī cilvēka plānā, kurš nodrošina nokļūšanu. Pārbaudiet, vai vecais atgādinājums ir izņemts un jaunais laiks nepārklājas ar citu pienākumu. Šādi var ātri novērtēt, vai kopīgā sistēma tiešām darbojas.
+Ja trešdien pulciņš beidzas plkst. 17.10 un treniņš sākas plkst. 17.45, kalendārā atzīmē arī 20 minūšu ceļu. Ja izbraukšana aizkavējas par desmit minūtēm, vēl paliek piecas minūtes. Pie abiem ierakstiem norādi, kurš ved bērnu. Kopīgo tikai šīs nedēļas plānu, ja pārējā kalendārā ir privāti ieraksti.
 
 Ja kāds ģimenes loceklis kalendāru nelasa, noskaidro iemeslu. Varbūt teksts ir par sīku, nosaukumi pārāk neskaidri vai aktuālā versija nav pieejama viņa izmantotajā ierīcē. Nemēģini problēmu atrisināt tikai ar vēl vairāk ierakstiem. Vienkāršāks skats vai īsa izdruka var palīdzēt vairāk. Pēc labojuma vēlreiz izmēģiniet to pašu pārceltās nodarbības piemēru: vai katrs saprot jauno laiku un savu lomu? Laba ģimenes plāna kvalitāti rāda šāda ikdienišķa situācija, nevis toņu daudzums vai dekorāciju skaits uz lapas.
 

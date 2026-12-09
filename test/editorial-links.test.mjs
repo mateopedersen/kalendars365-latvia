@@ -34,7 +34,7 @@ test('every article has useful body links before its closing section without rep
     if(start>=0){const from=start+'<div class="journal-prose">'.length;const tags=/<\/?div\b[^>]*>/g;tags.lastIndex=from;let tag;while((tag=tags.exec(html))){depth+=tag[0].startsWith('</')?-1:1;if(depth===0){end=tag.index;break;}}}
     const prose=start>=0&&end>=0?html.slice(start,end):null;
     assert(prose,article.slug);
-    for(const m of pairs)assert(prose.includes(`href="${m[2]}"`),article.slug);
+    for(const m of pairs)assert(prose.includes(`href="${m[2].replaceAll('&','&amp;')}"`),article.slug);
     assert(!body.includes('Saistītie ceļveži:'),'Keep related lists outside the article prose.');
   }
 });

@@ -274,7 +274,7 @@
           "title": "Kad piekrišana ir vajadzīga",
           "paragraphs": [
             "Informācijas sabiedrības pakalpojumu likuma 7.¹ pants paredz iepriekšēju informētu piekrišanu glabāšanai vai piekļuvei galiekārtas informācijai, izņemot sakaru nodrošināšanai vai lietotāja pieprasīta pakalpojuma sniegšanai nepieciešamos gadījumus. Atšķirīgs jautājums ir personas datu apstrādes pamats saskaņā ar VDAR.",
-            "Izvēle “Tikai nepieciešamās” analītiku neieslēdz. “Atļaut visas” ļauj ielādēt neobligātos pakalpojumus. Iestatījumos vari mainīt analītikas izvēli. Izvēli glabājam 180 dienas atsevišķā lokālās krātuves ierakstā k365.analytics-consent.v1. Iepriekšējais paziņojuma apstiprinājums nav piekrišana Analytics. Izvēli vari mainīt ar kājenes pogu “Sīkdatņu iestatījumi”."
+            "Izvēle “Neatļaut analītiku” ļauj turpināt bez Google Analytics. “Atļaut analītiku” ieslēdz apmeklējumu statistiku. Iestatījumos vari mainīt analītikas izvēli. Izvēli glabājam 180 dienas atsevišķā lokālās krātuves ierakstā k365.analytics-consent.v1. Iepriekšējais paziņojuma apstiprinājums nav piekrišana Analytics. Izvēli vari mainīt ar kājenes pogu “Sīkdatņu iestatījumi”."
           ]
         },
         {
@@ -507,7 +507,7 @@
           "title": "Kā pārbaudīt svarīgo",
           "paragraphs": [
             "Pirms juridiski vai praktiski svarīga lēmuma atver pirmavotu: aktuālo likumu, skolas paziņojumu vai attiecīgā pakalpojuma noteikumus. Kalendārā atšķiram svētku brīvdienu no atceres dienas; astronomisko aprēķinu no laikapstākļu novērojuma; horoskopu no zinātniskas prognozes.",
-            "Raksti un daļa ilustrāciju veidoti ar mākslīgā intelekta atbalstu. Par publicēto saturu un kļūdu labošanu atbild vietnes uzturētājs. Ja pamani neprecizitāti, nosūti lapas adresi un, ja iespējams, pirmavota saiti."
+            "Rakstos un daļā ilustrāciju izmantota mākslīgā intelekta palīdzība. Kalendāru datumi, skolas ieraksti un aprēķinu piemēri ir sasaistīti ar konkrētiem avotiem un rīku iestatījumiem. Ja pamani neprecizitāti, atsūti lapas saiti un datumu, kuram tā attiecas. Aprēķinam pievieno izmantotos iestatījumus, neiekļaujot personīgos datus."
           ],
           "links": [
             {

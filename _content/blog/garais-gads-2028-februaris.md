@@ -38,9 +38,9 @@ Papildu diena nedrīkst pazust pārāk stingra maketa dēļ. Drukas priekšskat�
 
 Gada pārskatā pārbaudi februāra nosaukumu un kopējo izkārtojumu, bet [mēneša veidnē](/pdf-kalendari/2028/februaris/) arī vietu ierakstiem. Liels dekoratīvs virsraksts nav ieguvums, ja praktiski svarīgajai dienai paliek pārāk maz vietas. Pirmo izmēģinājuma izdruku ir vērts salīdzināt ar ekrāna kalendāru, nevis ar vecā gada lapu.
 
-## Praktiska pārbaude savam plānam
+## Atgādinājums no 28. februāra līdz 1. martam
 
-Izveido vienu testa notikumu 2028. gada 29. februārī un vēl vienu 1. martā. Apskati abus mēneša un gada skatā. Tad pārbaudi, kā izskatās to eksports vai izdruka. Šādi var pamanīt ne tikai nepareizu dienu skaitu, bet arī situāciju, kur pēdējās februāra nedēļas ieraksts vizuāli pārklājas ar nākamā mēneša sākumu.
+Ievadi datumu kalkulatorā 2028. gada 28. februāri un 1. martu. Starp datumiem paiet divas dienas, savukārt ar abām robeždienām intervālā ir trīs datumi. Atkārto to ar 2029. gadu: paiet viena diena, un intervālā ir divi datumi. Atšķirību rada 29. februāris.
 
 Ja veido atkārtotu gada atgādinājumu, iepriekš pieraksti vēlamo uzvedību parastajā gadā un salīdzini ar to, ko rīks patiesībā dara. Nedomā, ka viena sistēma to atrisinās tieši tāpat kā cita. Iestatījumu aprakstu saglabā blakus projektam, lai pēc ierīces maiņas vari atkārtot savu izvēli. Pārbaudot darba plānu, atsevišķi salīdzini arī datumu intervāla robežas: vai papildu otrdiena ir ieskaitīta un vai marta sākums nav nejauši nobīdīts. Mazs pārbaudāms piemērs bieži ir drošāks par garu gada tabulu, kurā kļūdu grūti ieraudzīt.
 

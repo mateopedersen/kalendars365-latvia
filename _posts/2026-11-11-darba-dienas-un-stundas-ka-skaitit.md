@@ -60,10 +60,10 @@ Nosūtot aprēķinu kolēģim, pievieno sākuma un beigu datumus, nedēļas mode
 
 Ja vēlāk pamani atšķirību, vispirms salīdzini ievades, nevis pieņem kļūdu pašā skaitīšanā. Bieži nesakritību rada viena iekļauta robeždiena, cita nedēļas nogales izvēle vai svētku dienas statuss. Pārbaudāms pieraksts ļauj šos iemeslus atšķirt un vajadzības gadījumā precīzi pieteikt īstu problēmu.
 
-## Pārbaudes piemērs bez sarežģītas tabulas
+## Kāpēc 2027. gada martā ir 167 darba stundas?
 {: #section-7}
 
-Uzraksti piecu secīgu darba nedēļas dienu datumus un saskaiti tos ar roku. Pēc tam izvēlies tādu pašu intervālu, kurā viena diena ir svētku brīvdiena. Salīdzini rīka rezultātu un pieraksti, kā mainījās atbilde. Šādi iespējams skaidri pārbaudīt svētku atņemšanu, nesākot ar vesela gada kopsummu.
+Aprēķini [2027. gada martu](/darba-dienu-kalendars/2027/marts/). Mēnesī ir 23 dienas no pirmdienas līdz piektdienai. Pēc Lielās piektdienas un Otro Lieldienu atņemšanas paliek 21 darba diena. Ceturtdiena, 25. marts, šajā astoņu stundu grafikā ir septiņu stundu darba diena. Rezultāts ir 21 × 8 − 1 jeb 167 stundas.
 
 Nākamajā solī nomaini intervāla robežas par vienu dienu. Ja rezultāts mainās negaidīti, pārbaudi, vai ieslēgta sākuma vai beigu dienas ieskaitīšana. Šī izvēle ir īpaši nozīmīga termiņu salīdzinājumā, kur saņēmējs var domāt citādi nekā aprēķina autors. Saglabā pārbaudes piemēru blakus darba lapai un pie rezultāta norādi, ka tas izmanto piecu dienu modeli. Neviena no šīm pārbaudēm pati par sevi neapstiprina faktiskās apmaksājamās stundas; tā tikai parāda, ka izvēlētā kalendāra skaitīšanas darbība ir saprotama, atkārtojama un atbilstoša tavām norādītajām robežām.
 

@@ -119,11 +119,11 @@ def occasion_practical_markup(article)
   slug=OccasionGuide.slug(article);info=OccasionGuide.copy(article)
   <<~HTML
     <section class="occasion-practical" id="praktiska-informacija" data-occasion-practical>
-      <header><span class="eyebrow">PIRMS IEPLĀNO</span><h2>Vieta, dalība un dienas statuss</h2></header>
+      <header><h2>Vieta, dalība un dienas statuss</h2></header>
       <div class="occasion-practical-grid">
-        <section><span class="occasion-detail-number" aria-hidden="true">01</span><h3>Kur Latvijā to atzīmē?</h3><p>#{h(info.fetch('where'))}</p></section>
-        <section><span class="occasion-detail-number" aria-hidden="true">02</span><h3>Kā sagatavoties?</h3><p>#{h(info.fetch('plan'))}</p></section>
-        <section><span class="occasion-detail-number" aria-hidden="true">03</span><h3>Vai tā ir brīvdiena?</h3><p>#{h(OccasionGuide.status_answer(article))}</p></section>
+        <section><h3>Kur Latvijā to atzīmē?</h3><p>#{h(info.fetch('where'))}</p></section>
+        <section><h3>Kā sagatavoties?</h3><p>#{h(info.fetch('plan'))}</p></section>
+        <section><h3>Vai tā ir brīvdiena?</h3><p>#{h(OccasionGuide.status_answer(article))}</p></section>
       </div>
     </section>
   HTML
@@ -131,8 +131,15 @@ end
 
 def occasion_dates_markup(article)
   title=OccasionGuide.title(article)
-  cards=(2026..2030).map do |year|
-    rows=OccasionGuide.dates(article,year,seasons:DATA.fetch('seasons',[]))
+  year_rows = (2026..2030).to_h { |year| [year, OccasionGuide.dates(article, year, seasons: DATA.fetch('seasons', []))] }
+  upcoming = year_rows.values.flatten.select { |row| Date.iso8601(row.fetch('date')) >= Date.today }.min_by { |row| row.fetch('date') }
+  next_date = if upcoming
+    label = OccasionGuide.sentence_date(upcoming)
+    %(<p class="occasion-dates-note">Tuvākais datums šajā pārskatā: <a href="#datums-#{h(upcoming.fetch('date'))}">#{h(label)}</a>. #{h(upcoming.fetch('title'))}</p>)
+  else
+    %(<p class="occasion-dates-note">Šajā pārskatā nav apstiprināta nākamā datuma. Par vietējo norisi skaties rīkotāja paziņojumus.</p>)
+  end
+  cards=year_rows.map do |year, rows|
     entries=rows.map do |row|
       date=Date.parse(row['date']);time=row['time'] ? %(<span class="occasion-date-time">Plkst. #{h(row['time'])} · Latvijas laiks</span>) : ''
       label=%(<time datetime="#{h(row['utc']||row['date'])}">#{date.day}. #{h(MONTHS[date.month-1])}</time>)
@@ -145,8 +152,8 @@ def occasion_dates_markup(article)
   <<~HTML
     <section class="occasion-dates occasion-dates--guide" id="datumi" data-occasion-dates>
       <div class="section-heading"><div><span class="eyebrow">GADU PA GADAM</span><h2>Kad ir #{h(title)}? Datumi 2026.–2030. gadā</h2></div><span>#{h(OccasionGuide.status(article))}</span></div>
+      #{next_date}
       <div class="occasion-year-cards">#{cards}</div>
-      <p class="occasion-dates-note">Kalendāra datums un pasākuma programma nav viens un tas pats. Atsevišķa koncerta, ceremonijas vai skolas pasākuma laiku nosaka tā rīkotājs.</p>
     </section>
   HTML
 end

@@ -61,10 +61,10 @@ Plānā bieži ir tikai sākums: kur braukt un ko apskatīt. Tikpat vērtīgi ir
 
 Pēc atpūtas īsi pieraksti, kas nostrādāja. Vai maršruts bija pārāk blīvs, vai laika rezerve pietika un vai izvēlētais ilgums bija piemērots? Šīs piezīmes palīdzēs nākamajā reizē vairāk nekā tikai atmiņa par kopējo iztērēto atvaļinājuma dienu skaitu.
 
-## Salīdzinājuma lapa divām iecerēm
+## 30. marts vai 4. maijs?
 {: #section-7}
 
-Pirmajam variantam izvēlies tuvāku galamērķi, otrajam tālāku, saglabājot vienādu brīvo dienu intervālu. Atsevišķi ieraksti ceļā pavadīto laiku, vajadzīgo sagatavošanos un atcelšanas iespējas. Šādi kļūst redzams, ka vienāds dienu skaits var dot pavisam atšķirīgu atpūtas ritmu. Vērtē arī to, ko pats šajā reizē gribi iegūt: mieru, satikšanos vai aktīvāku programmu.
+Salīdzini divus braucienus, kuriem vajadzīga viena atvaļinājuma diena. Lieldienās atvaļinājumā jāņem otrdiena, 30. marts, lai kopā būtu brīvs no 26. līdz 30. martam. Maijā atvaļinājumā jāņem pirmdiena, 3. maijs, lai būtu brīvs no sestdienas, 1. maija, līdz otrdienai, 4. maijam. Ja otrajā variantā vajag arī trešdienu, 5. maiju, tās jau ir divas atvaļinājuma dienas. Salīdzini abus periodus rīkā.
 
 Pēc salīdzinājuma atstāj tikai vienu galveno ieceri un vienu vienkāršu rezerves variantu. Vairāki paralēli gandrīz gatavi plāni var sarežģīt saskaņošanu un radīt pretrunīgus ierakstus. Kad izvēle apstiprināta, noņem novecojušās rezervācijas piezīmes un pārsūti vienu kopsavilkumu iesaistītajiem. Tajā jābūt redzamam datumam, vietai un atlikušajiem jautājumiem, nevis visai izvēles vēsturei. Atpūtas plānam jāpalīdz pieņemt lēmumu un pēc tam kļūt vienkāršākam, nevis jāturpina augt līdz pašai izbraukšanas dienai.
 

@@ -3,189 +3,211 @@
     "heading": "Tava diena vienā pārskatā",
     "paragraphs": [
       "Noklikšķini uz datuma kalendārā, lai atvērtu izvēlēto dienu. Pievieno notikumu, pieraksti piezīmi vai atzīmē paveikto uzdevumu. Mēneša, nedēļas un dienas skatu vari mainīt, nezaudējot savus ierakstus.",
-      "Notikumu failu vari eksportēt ICS formātā, bet pilnu kalendāra dublējumu saglabāt atsevišķi. Pirms pārlūka datu dzēšanas vai ierīces maiņas lejupielādē dublējumu. Drukāšanas poga sagatavo tikai izvēlēto kalendāru."
+      "Ja ģimenes brauciens sakrīt ar skolas brīvlaiku, vispirms salīdzini mācību un darba kalendāru. Tad izvēlētā datuma lauciņā pievieno braucienu un saglabā dublējumu, ja vēlāk plānu turpināsi citā pārlūkā."
     ]
   },
   "/kalendars/": {
     "heading": "Kā izvēlēties piemērotu kalendāra pārskatu",
     "paragraphs": [
       "Gada pārskats ir piemērots ilgākiem plāniem: tajā vari salīdzināt svētku novietojumu, nedēļas nogales un vairāku mēnešu robežas. Piedāvājumā ir 2027., 2028., 2029. un 2030. gads. Īpaša uzmanība jāpievērš 2028. gadam, kurā februārī ir 29 dienas; iepriekšējā gada kalendāra izkārtojumu nevar vienkārši izmantot atkārtoti.",
-      "Atverot gadu vai mēnesi, vispirms redzēsi drukas veidnes. Kreisajā mēnešu izvēlnē katra diena ved uz atbilstošo datumu, bet nedēļas numurs atver nedēļas pārskatu. PDF izvēlies drukāšanai, savukārt Attēls ir piemērots saglabāšanai kā attēla fails. Svētku norādes vērtē kopā ar datuma veidu un avotu, ne tikai pēc iekrāsotas rūtiņas."
+      "Atverot gadu vai mēnesi, vispirms redzēsi drukas veidnes. Kreisajā mēnešu izvēlnē katra diena ved uz atbilstošo datumu, bet nedēļas numurs atver nedēļas pārskatu. PDF izvēlies drukāšanai, savukārt Attēls ir piemērots saglabāšanai kā attēla fails. Svētku norādes vērtē kopā ar datuma veidu un avotu, ne tikai pēc iekrāsotas rūtiņas.",
+      "Gada tabula noder, kad salīdzini divus atvaļinājuma vai skolas brīvlaika variantus. Lai saglabātu norunas un termiņus, atver konkrēto mēnesi. Pārbaudot janvāra sākumu, skaties ISO nedēļas gadu pie nedēļas numura."
     ]
   },
   "/menesa-kalendars/": {
     "heading": "Mēnesis kā pārskatāma plānošanas vienība",
     "paragraphs": [
       "Mēneša skats parāda, kā konkrētā gada datumi sadalās pa nedēļām. Viena mēneša nosaukums nenozīmē vienādu izkārtojumu katru gadu: mainās sākuma nedēļas diena, ISO nedēļu numuri un daļa svētku datumu. Izvēlies vispirms gadu un pēc tam mēnesi, lai personīgais plāns un lejupielādētais kalendārs attiektos uz vienu periodu.",
-      "Mēneša sākuma un beigu rindās var būt arī blakus mēnešu datumi. Tie palīdz nepazaudēt pilnu nedēļu un ir atverami atsevišķi; gaišāks tonis norāda uz citu mēnesi. Plānojot vairāku dienu notikumu, pārbaudi abas mēneša robežas, bet pilnam gada kontekstam izmanto saiti uz gada pārskatu."
+      "Mēneša sākuma un beigu rindās var būt arī blakus mēnešu datumi. Tie palīdz nepazaudēt pilnu nedēļu un ir atverami atsevišķi; gaišāks tonis norāda uz citu mēnesi. Plānojot vairāku dienu notikumu, pārbaudi abas mēneša robežas, bet pilnam gada kontekstam izmanto saiti uz gada pārskatu.",
+      "Ja līguma termiņš ir mēneša pēdējā darba dienā, kalendārā pārbaudi, uz kuru nedēļas dienu iekrīt mēneša pēdējais datums. Decembrī pārbaudi arī svētku atzīmes, pirms pieņem, ka 31. decembrī visi strādā."
     ]
   },
   "/nedelas-kalendars/": {
     "heading": "Nedēļas numurs un kalendāra gads",
     "paragraphs": [
       "ISO nedēļa sākas pirmdienā un beidzas svētdienā. Pirmā nedēļa ir tā, kurā atrodas gada pirmā ceturtdiena, tāpēc janvāra sākuma datums var piederēt iepriekšējam nedēļu gadam. Piemēram, 2027. gada 1. janvāris ir 2026. gada 53. ISO nedēļā, lai gan pats datums jau pieder 2027. kalendāra gadam.",
-      "Pirms kopīga darba vai mācību plāna nosūtīšanas salīdzini nedēļas numuru ar tās pirmdienas un svētdienas datumu. Tas novērš pārpratumus gadu mijā un ļauj vienādi lasīt grafiku cilvēkiem, kuri ikdienā izmanto atšķirīgus kalendārus. Mēneša skatu izmanto termiņu apkārtnei, bet nedēļas skatu konkrētu dienu un uzdevumu secībai."
+      "Pirms kopīga darba vai mācību plāna nosūtīšanas salīdzini nedēļas numuru ar tās pirmdienas un svētdienas datumu. Tas novērš pārpratumus gadu mijā un ļauj vienādi lasīt grafiku cilvēkiem, kuri ikdienā izmanto atšķirīgus kalendārus. Mēneša skatu izmanto termiņu apkārtnei, bet nedēļas skatu konkrētu dienu un uzdevumu secībai.",
+      "Nedēļai, kas sākas 2027. gada 29. martā, atzīmē Otrās Lieldienas un mēneša pāreju no marta uz aprīli. Izdrukā visas septiņas dienas uz vienas lapas, lai aprīļa sākuma pienākumi būtu līdzās marta noslēgumam."
     ]
   },
   "/nedelu-numuri/": {
     "heading": "Kad noder ISO nedēļu numerācija",
     "paragraphs": [
       "Nedēļas numurs saīsina atsauci uz septiņu dienu periodu, piemēram, piegāžu, mācību vai maiņu plānā. Tomēr ar numuru vien nepietiek: 1. nedēļa atkārtojas katru gadu. Pieraksts ar nedēļu gadu un pirmdienas datumu ir precīzāks, īpaši decembra pēdējās un janvāra pirmajās dienās.",
-      "Gada pēdējās ISO nedēļas numuru var pārbaudīt pēc 28. decembra, kas vienmēr pieder sava nedēļu gada pēdējai nedēļai. 2027.–2030. gada nedēļu pārskatos iespējams pāriet uz pilnu datumu sarakstu. Ja nedēļa šķērso mēneša vai gada robežu, abi tās gali joprojām ir vienas un tās pašas ISO nedēļas daļa."
+      "Gada pēdējās ISO nedēļas numuru var pārbaudīt pēc 28. decembra, kas vienmēr pieder sava nedēļu gada pēdējai nedēļai. 2027.–2030. gada nedēļu pārskatos iespējams pāriet uz pilnu datumu sarakstu. Ja nedēļa šķērso mēneša vai gada robežu, abi tās gali joprojām ir vienas un tās pašas ISO nedēļas daļa.",
+      "2027. gada 1. janvāris un 4. janvāris pieder atšķirīgām ISO nedēļām, lai gan abi ir vienā mēnesī. Ierakstā, ko nodod kolēģiem, pievieno gan nedēļas numuru ar ISO gadu, gan pirmdienas datumu."
     ]
   },
   "/pdf-kalendari/": {
     "heading": "PDF vai attēls: izvēle pēc lietošanas mērķa",
     "paragraphs": [
       "PDF saglabā lapas fizisko izkārtojumu un ir ērts drukas dialogā. Attēls saglabā kalendāru augstas izšķirtspējas attēla failā, ko vari ievietot dokumentā vai apskatīt attēlu lietotnē. Pie veidnes vispirms pārbaudi gadu, mēnesi, papīra formātu un orientāciju; vienādi nosaukta gada un mēneša veidne nav viens un tas pats fails.",
-      "Gada un parasto mēnešu kolekcijās piedāvātas A3 veidnes, bet Mēness kalendāriem ir atsevišķi drukas izkārtojumi. Drukājot izvēlies failam atbilstošu papīru un vajadzības gadījumā iekļaušanu drukājamajā laukumā. Pārlūka galvenes, kājenes un lapas adrese nav kalendāra daļa; to parādīšanu nosaka drukas dialoga iestatījumi."
+      "Gada un parasto mēnešu kolekcijās piedāvātas A3 veidnes, bet Mēness kalendāriem ir atsevišķi drukas izkārtojumi. Drukājot izvēlies failam atbilstošu papīru un vajadzības gadījumā iekļaušanu drukājamajā laukumā. Pārlūka galvenes, kājenes un lapas adrese nav kalendāra daļa; to parādīšanu nosaka drukas dialoga iestatījumi.",
+      "Pirms lejupielādes izlem, vai pie datumiem rakstīsi daudz. Ja vajag vietu katrai dienai, izvēlies vienu mēnesi. Visam gadam uz vienas A3 lapas der gada veidne ar pārskatāmiem mēnešu blokiem."
     ]
   },
   "/izveidot-kalendaru/": {
     "heading": "No savas fotogrāfijas līdz gatavam kalendāram",
     "paragraphs": [
       "Vispirms izvēlies gadu un veidni, pēc tam pievieno fotogrāfiju un personīgos datumus. Attēla apgriezumu pārbaudi pašā priekšskatījumā: horizontālā un vertikālā lapā viens foto var izskatīties atšķirīgi. Virsrakstam izmanto īsu formulējumu, lai tas nekonkurētu ar datumu režģi; garāku atgādinājumu ievieto pie attiecīgā datuma.",
-      "Pirms lejupielādes pārbaudi periodu un Latvijas svētku atzīmes. Drukai izvēlies PDF, bet ievietošanai citos materiālos der JPG vai PNG ar izšķirtspēju līdz 600 dpi. Word failā kalendāra dizains saglabājas kā kvalitatīvs attēls, un personīgos notikumus un piezīmes vari pievienot rediģējamā pielikumā. Excel failā vari mainīt kalendāra šūnas un notikumu sarakstu; sākotnējais izskats saglabāts atsevišķā lapā “Drukas dizains”. Darbu veidotājā turpini no saglabāta projekta dublējuma."
+      "Pirms lejupielādes pārbaudi periodu un Latvijas svētku atzīmes. Drukai izvēlies PDF, bet ievietošanai citos materiālos der JPG vai PNG ar izšķirtspēju līdz 600 dpi. Word failā kalendāra dizains saglabājas kā kvalitatīvs attēls, un personīgos notikumus un piezīmes vari pievienot rediģējamā pielikumā. Excel failā vari mainīt kalendāra šūnas un notikumu sarakstu; sākotnējais izskats saglabāts atsevišķā lapā “Drukas dizains”. Darbu veidotājā turpini no saglabāta projekta dublējuma.",
+      "Pirms drukā visas 12 lapas, saglabā vienu mēnesi un izdrukā pārbaudei. Paskaties, vai datumi ir salasāmi, atlasītais foto nav nogriezts svarīgā vietā un pie notikumiem paliek vieta rokrakstam."
     ]
   },
   "/tukss-kalendars/": {
     "heading": "Brīva vieta saviem ierakstiem",
     "paragraphs": [
       "Tukšs kalendārs noder tad, ja svarīgākā ir vieta rokraksta piezīmēm, nevis gatavs pasākumu saraksts. Pirms lejupielādes izvēlies periodu un pārbaudi, vai redzami vajadzīgie datumi. Mēneša režģis ir piemērots termiņiem un tikšanās reizēm, bet nedēļas izkārtojums ļauj vairāk vietas atvēlēt katras dienas darbiem.",
-      "Izmanto vienu skaidru atzīmju sistēmu: piemēram, termiņus ieraksti pie datuma, bet papildu skaidrojumu atstāj piezīmju laukumā. Ja uz vienas lapas plāno vairāku cilvēku darbus, pie ieraksta pievieno iniciāļus. Pēc drukāšanas salīdzini pirmās un pēdējās nedēļas datumus, lai samazināts vai apgriezts izdrukas laukums nebūtu paslēpis kādu dienu."
+      "Izmanto vienu skaidru atzīmju sistēmu: piemēram, termiņus ieraksti pie datuma, bet papildu skaidrojumu atstāj piezīmju laukumā. Ja uz vienas lapas plāno vairāku cilvēku darbus, pie ieraksta pievieno iniciāļus. Pēc drukāšanas salīdzini pirmās un pēdējās nedēļas datumus, lai samazināts vai apgriezts izdrukas laukums nebūtu paslēpis kādu dienu.",
+      "Maiņu plānam ar roku ieraksti maiņas sākumu un beigām, bet krāsu izmanto tikai kategorijai. Ja kalendāru drukā melnbalti, pārliecinies, ka pierakstu nozīmi var saprast arī bez krāsām."
     ]
   },
   "/dienas-kalendars/": {
     "heading": "Vienas dienas plāns ar skaidru prioritāti",
     "paragraphs": [
       "Dienas skatā vispirms pārbaudi izvēlēto datumu un pēc tam pievieno konkrētus notikumus. Atšķir tikšanos ar noteiktu sākuma laiku no visas dienas atgādinājuma: dzimšanas dienai nav jāaizņem viens nejauši izvēlēts dienas laiks. Ja pasākums ilgst vairākas dienas, pārbaudi arī tā beigu datumu.",
-      "Dienas piezīme noder īsam kontekstam, savukārt uzdevumu saraksts darbībām, kuras vēlies atzīmēt kā pabeigtas. Tādā veidā viens ieraksts neatkārtojas vairākās vietās un plānu ir vieglāk pārskatīt. Kalendāra dublējums saglabā personīgos ierakstus, bet ICS eksports ir paredzēts notikumu pārnešanai uz citu kalendāra lietotni."
+      "Dienas piezīme noder īsam kontekstam, savukārt uzdevumu saraksts darbībām, kuras vēlies atzīmēt kā pabeigtas. Tādā veidā viens ieraksts neatkārtojas vairākās vietās un plānu ir vieglāk pārskatīt. Kalendāra dublējums saglabā personīgos ierakstus, bet ICS eksports ir paredzēts notikumu pārnešanai uz citu kalendāra lietotni.",
+      "Tajā pašā datumā var būt gan svētku atzīme, gan tava tikšanās. Pārbaudi izvēlēto datumu, tikšanās sākuma laiku un kategoriju. Ja dienas ierakstu importē citā ierīcē, vispirms pārliecinies, ka tajā pašā kalendārā tas jau nav pievienots."
     ]
   },
   "/dienas-planotajs/": {
     "heading": "Kā padarīt dienas sarakstu izpildāmu",
     "paragraphs": [
       "Dienas plānotājs ir pārskatāmāks, ja katram uzdevumam ir skaidra darbība. Ieraksts “nosūtīt pieteikumu” dod konkrētāku nākamo soli nekā plašs temats “pieteikumi”. Tikšanās ievieto notikumos, bet sagatavošanos tai atstāj uzdevumu sarakstā; tā redzēsi gan laika saistību, gan vēl paveicamo darbu.",
-      "Pārskatot dienas beigas, nepabeigtajam darbam piešķir jaunu datumu vai precizē tā apjomu. Dienas piezīmē vari saglabāt lēmumu un iemeslu, kāpēc plāns mainījās. Šie ieraksti paliek konkrētajā pārlūkā, tādēļ kopīgai plānošanai vai ierīces maiņai vispirms sagatavo atbilstošu eksportu vai datu dublējumu."
+      "Pārskatot dienas beigas, nepabeigtajam darbam piešķir jaunu datumu vai precizē tā apjomu. Dienas piezīmē vari saglabāt lēmumu un iemeslu, kāpēc plāns mainījās. Šie ieraksti paliek konkrētajā pārlūkā, tādēļ kopīgai plānošanai vai ierīces maiņai vispirms sagatavo atbilstošu eksportu vai datu dublējumu.",
+      "Ja līdz plkst. 16.00 jānodod darbs, ieraksti gan nodošanas laiku, gan rezervi pārskatīšanai. Atsevišķi atzīmē uzdevumu, kuru pārcelsi, ja ieilgst kāda tikšanās."
     ]
   },
   "/dzimsanas-dienu-kalendars/": {
     "heading": "Dzimšanas diena un vārda diena nav viens datums",
     "paragraphs": [
       "Dzimšanas dienu nosaka paša cilvēka dzimšanas datums, bet vārda dienu meklē atbilstošajā kalendārvārdu sarakstā. Ja plāno abus notikumus, saglabā tos atsevišķi un nosaukumā norādi, par kuru dienu ir runa. Tas ir īpaši noderīgi ģimenes kalendārā, kur vairākiem cilvēkiem var būt viens vārds.",
-      "29. februāra dzimšanas dienai pārbaudi atkārtošanas noteikumu: šāds datums nav katrā gadā. 2028. gada kalendārā tas ir pieejams, bet pārējos piedāvātajos gados aizstājēju nevajadzētu izvēlēties bez paša cilvēka vēlmes. Personiskam apsveikumu kalendāram izmanto tikai tādus vārdus un attēlus, kurus drīksti glabāt un kopīgot."
+      "29. februāra dzimšanas dienai pārbaudi atkārtošanas noteikumu: šāds datums nav katrā gadā. 2028. gada kalendārā tas ir pieejams, bet pārējos piedāvātajos gados aizstājēju nevajadzētu izvēlēties bez paša cilvēka vēlmes. Personiskam apsveikumu kalendāram izmanto tikai tādus vārdus un attēlus, kurus drīksti glabāt un kopīgot.",
+      "Dzimšanas dienai 29. februārī pajautā cilvēkam, kuru datumu viņš atzīmē pārējos gados. Ja kalendārs paredzēts koplietošanai, vari rakstīt tikai vārdu un dienu bez dzimšanas gada."
     ]
   },
   "/kalendars-ar-vardu/": {
     "heading": "Personīgs virsraksts ar pārbaudītu datumu",
     "paragraphs": [
       "Kalendārā ar vārdu personīgais noformējums un vārda dienas datums ir divas atšķirīgas izvēles. Virsrakstu vari pielāgot saņēmējam, bet vārda dienu vispirms pārbaudi Valsts valodas centra tradicionālajā vai paplašinātajā sarakstā. Vienam vārdam var būt vairāki ieraksti; kalendāra atzīmei jāatbilst izvēlētajam sarakstam.",
-      "Pirms drukāšanas pārbaudi diakritiskās zīmes, gadu un izvēlētās atzīmes. Ja vēlies pievienot arī dzimšanas dienu vai kopīgu jubileju, tā ir personīga kalendāra informācija, nevis oficiāla vārda diena. Īss virsraksts palīdz saglabāt skaidru izkārtojumu gan mazā priekšskatījumā, gan uz izdrukātas lapas."
+      "Dāvanai vispirms atrodi vārda dienu pēc precīzas vārda rakstības. Pēc tam izvēlies izdrukas gadu un atzīmē arī dzimšanas dienu vai ģimenes jubileju. Pārliecinies, ka garāks vārds ietilpst virsrakstā."
     ]
   },
   "/datumu-kalkulators/": {
     "heading": "Ko tieši skaita datumu starpība",
     "paragraphs": [
       "Atšķirība starp diviem datumiem nav tas pats, kas abu galējo dienu ieskaitīšana. Piemēram, no 2028. gada 28. februāra līdz 1. martam ir divas dienas, jo starpā ir 29. februāris; ieskaitot arī sākuma dienu, kalendāra datumu ir trīs. Pirms rezultāta izmantošanas pārbaudi sākuma un beigu dienas izvēles.",
-      "Dienu, nedēļu un kalendāra mēnešu aprēķini atbild uz atšķirīgiem jautājumiem. Viens kalendāra mēnesis nav vienmēr 30 dienas, un kalendāra dienu skaits automātiski neizslēdz svētkus. Ja vēlies saskaitīt tikai darba dienas vai atvaļinājumam nepieciešamās dienas, izmanto attiecīgo darba dienu vai atvaļinājuma rīku."
+      "Dienu, nedēļu un kalendāra mēnešu aprēķini atbild uz atšķirīgiem jautājumiem. Viens kalendāra mēnesis nav vienmēr 30 dienas, un kalendāra dienu skaits automātiski neizslēdz svētkus. Ja vēlies saskaitīt tikai darba dienas vai atvaļinājumam nepieciešamās dienas, izmanto attiecīgo darba dienu vai atvaļinājuma rīku.",
+      "Lai pārbaudītu termiņu gada sākumā, ievadi 2027. gada 1. un 4. janvāri. Starp datumiem paiet trīs dienas. Ja jāuzskaita arī sākuma un beigu datums, sarakstā ir četri datumi. Nosūtot rezultātu, pieraksti izmantoto skaitīšanas veidu."
     ]
   },
   "/dienu-skaititajs/": {
     "heading": "Atlikušās dienas un notikuma atgādinājums",
     "paragraphs": [
       "Dienu skaitītājs palīdz salīdzināt šodienu ar konkrētu notikuma datumu, piemēram, ceļojumu, jubileju vai pieteikuma termiņu. Norādi arī gadu: 1. jūnijs bez gada nav viennozīmīgs mērķis. Ja mērķis jau pagājis, rezultātu lasi kā pagājušo laiku, nevis gaidāmu notikumu.",
-      "Visas dienas notikumam pietiek ar datumu, bet pasākumam noteiktā stundā jāņem vērā arī laika josla. Atsevišķi izveidots ICS atgādinājums ļauj notikumu pievienot savai kalendāra lietotnei; paziņojumu laiku pēc importēšanas pārbaudi šīs lietotnes iestatījumos. Atvērta tīmekļa lapa pati par sevi neaizstāj ierīces kalendāra paziņojumu."
+      "Atsevišķi pārbaudi gatavošanās termiņu un pasākumu. Piemēram, 2027. gada Jāņi ir 24. jūnijā, taču telpas vai transports jārezervē agrāk. Iestati atskaiti datumam, līdz kuram patiešām jārīkojas."
     ]
   },
   "/darba-dienu-kalendars/": {
     "heading": "Kalendāra darba dienas un tavs darba režīms",
     "paragraphs": [
       "Darba dienu pārskatā svarīgs ir izvēlētais aprēķina modelis. Piecu dienu nedēļa no pirmdienas līdz piektdienai dod vienu rezultātu, bet sešu dienu nedēļa vai personisks maiņu cikls citu. Latvijas svētku brīvdienas ir nodalītas no atceres dienām; visas atzīmētās dienas nevar vienādi atņemt no darba dienu skaita.",
-      "Pirms mēneša darba laika plāna izmantošanas pārbaudi stundas dienā, pirmssvētku saīsinājumus un konkrētajam gadam apstiprinātās pārceltās darba dienas. Pamatkalendāra skaitlis nav individuāla darba grafika apliecinājums. Maiņu darbam izmanto cikla veidotāju, bet noteikta datumu intervāla salīdzināšanai izvēlies darba dienu aprēķinu ar skaidri norādītām robežām."
+      "Pirms mēneša darba laika plāna izmantošanas pārbaudi stundas dienā, pirmssvētku saīsinājumus un konkrētajam gadam apstiprinātās pārceltās darba dienas. Pamatkalendāra skaitlis nav individuāla darba grafika apliecinājums. Maiņu darbam izmanto cikla veidotāju, bet noteikta datumu intervāla salīdzināšanai izvēlies darba dienu aprēķinu ar skaidri norādītām robežām.",
+      "Ja plāno 2027. gada martu, sāc ar 23 datumiem no pirmdienas līdz piektdienai. Divi no tiem ir svētku brīvdienas: 26. un 29. marts. 25. martā rīka astoņu stundu pamatgrafiks rāda septiņas stundas. Mēneša kopsumma ir 167 stundas."
     ]
   },
   "/darba-laika-kalendars/": {
     "heading": "No darba dienu skaita līdz stundu plānam",
     "paragraphs": [
       "Darba laika aprēķinam nepietiek tikai ar kalendāra mēneša garumu. Vispirms nosaki, kuras nedēļas dienas ir darba dienas, un pēc tam salīdzini tās ar svētku brīvdienām. Piemēram, astoņas stundas piecās darba dienās veido 40 stundu pamatu, taču svētki, saīsinājumi un individuālais režīms var mainīt konkrētā perioda rezultātu.",
-      "Ja aprēķinu izmanto atalgojuma vai darba grafika sagatavošanai, saglabā arī ievades pieņēmumus, ne tikai gala skaitli. Darba devēja apstiprinātais grafiks un piemērojamie noteikumi jāpārbauda atsevišķi. Kalendārs palīdz salīdzināt periodus, bet nepazīst tavas virsstundas, prombūtni vai vienošanās, ja tās nav ievadītas aprēķinā."
+      "Ja aprēķinu izmanto atalgojuma vai darba grafika sagatavošanai, saglabā arī ievades pieņēmumus, ne tikai gala skaitli. Darba devēja apstiprinātais grafiks un piemērojamie noteikumi jāpārbauda atsevišķi. Kalendārs palīdz salīdzināt periodus, bet nepazīst tavas virsstundas, prombūtni vai vienošanās, ja tās nav ievadītas aprēķinā.",
+      "Salīdzini, kā viena darba nedēļa izskatās 8 stundu un 7,5 stundu grafikā. Ja nedēļā ir piecas darba dienas bez saīsinājuma, rezultāti ir 40 un 37,5 stundas. Tad iestati periodu ar pirmssvētku dienu un pārbaudi saīsinājuma ietekmi."
     ]
   },
   "/atvalinajuma-planotajs/": {
     "heading": "Pārvērt atpūtas ieceri pārskatāmā plānā",
     "paragraphs": [
       "Sāc ar darbā pieejamo atvaļinājuma darba dienu skaitu. Ieteikumos vari salīdzināt garāko atpūtu ar periodiem, kam vajadzīgs mazāk dienu no tava budžeta. Ja ceļojuma datumi jau ir zināmi, ievadi tos aprēķinā vai atlasi gada kalendārā. Pievienotā perioda darba dienas uzreiz samazina atlikumu; citu gadu plāni saglabājas atsevišķi.",
-      "Pirms datumu saskaņošanas pārbaudi darba nedēļas izvēli un darba devēja noteiktās izmaiņas grafikā. Papildu darba un brīvās dienas var mainīt aprēķinu. Kalendāra failā vari saglabāt tikai tās dienas, kurās vajadzīgs atvaļinājums, vai visu atpūtas periodu. CSV failā ir rediģējama tabula, bet drukas skatā tava gada plāna pārskats."
+      "Pirms datumu saskaņošanas pārbaudi darba nedēļas izvēli un darba devēja noteiktās izmaiņas grafikā. Papildu darba un brīvās dienas var mainīt aprēķinu. Kalendāra failā vari saglabāt tikai tās dienas, kurās vajadzīgs atvaļinājums, vai visu atpūtas periodu. CSV failā ir rediģējama tabula, bet drukas skatā tava gada plāna pārskats.",
+      "Piemērs piecu dienu darba nedēļai: 2027. gada 26.–29. martā ir četras brīvas dienas pēc kārtas. Pievienojot 30. martu, piecām atpūtas dienām vajadzīga viena atvaļinājuma darba diena. Ievadi abus variantus un salīdzini, ko tie nozīmē tavam grafikam."
     ]
   },
   "/garas-brivdienas/": {
     "heading": "Kad brīvdienas veido vienotu atpūtas posmu",
     "paragraphs": [
       "Garās brīvdienas rodas, ja svētku brīvdiena savienojas ar sestdienu un svētdienu vai ar personīgi izvēlētu atvaļinājumu. Piemēram, piektdienā vai pirmdienā iekrītoša svētku diena ierastā piecu dienu darba nedēļā var dot trīs secīgas brīvas dienas. Šādu secību pārbaudi attiecīgā gada kalendārā, nevis pēc pagājušā gada pieredzes.",
-      "Atšķir jau kalendārā esošu brīvu posmu no varianta, kam vajadzīgas papildu atvaļinājuma dienas. Pārskatā redzamais atpūtas ilgums neņem vērā neievadītu maiņu grafiku vai personiskās darba saistības. Izvēlēto posmu vari salīdzināt atvaļinājuma plānotājā un pēc tam pārrunāt konkrētos datumus savā darbavietā."
+      "Atšķir jau kalendārā esošu brīvu posmu no varianta, kam vajadzīgas papildu atvaļinājuma dienas. Pārskatā redzamais atpūtas ilgums neņem vērā neievadītu maiņu grafiku vai personiskās darba saistības. Izvēlēto posmu vari salīdzināt atvaļinājuma plānotājā un pēc tam pārrunāt konkrētos datumus savā darbavietā.",
+      "2027. gada Jāņi ir trešdien un ceturtdien. Ja pievieno piektdienu, 25. jūniju, var ieplānot piecas atpūtas dienas no 23. līdz 27. jūnijam. Citā gadā tās pašas svētku dienas iekrīt citās nedēļas dienās, tāpēc izmanto attiecīgā gada tabulu."
     ]
   },
   "/mainu-grafiks/": {
     "heading": "Maiņu cikla sākums nosaka visu turpmāko grafiku",
     "paragraphs": [
       "Maiņu grafikā ievadi ne tikai secību, bet arī datumu, kurā sākas tās pirmais posms. Ja cikls ir divas darba dienas un divas brīvas dienas, katrs ceturtais datums noslēdz vienu atkārtojumu. Nepareizs sākuma datums nobīda visu grafiku, pat ja pati darba un atpūtas dienu secība ir ievadīta pareizi.",
-      "Pirms grafika saglabāšanas salīdzini pirmo ciklu ar zināmiem darba datumiem un pārbaudi mēneša robežu. Svētku diena pati nepārraksta maiņu ciklu. Drukai vari izvēlēties mēneša režģi, maiņu tabulu, laika līniju vai dienu kartītes. PDF un attēlā saglabājas atlasītais mēnesis, laiki, pauzes un personīgie labojumi; pilnas piezīmes turpinās pielikumā. Darba laika uzskaitei un atvaļinājuma saskaņošanai izmanto darba devēja apstiprināto grafiku."
+      "Pirms grafika saglabāšanas salīdzini pirmo ciklu ar zināmiem darba datumiem un pārbaudi mēneša robežu. Svētku diena pati nepārraksta maiņu ciklu. Drukai vari izvēlēties mēneša režģi, maiņu tabulu, laika līniju vai dienu kartītes. PDF un attēlā saglabājas atlasītais mēnesis, laiki, pauzes un personīgie labojumi; pilnas piezīmes turpinās pielikumā. Darba laika uzskaitei un atvaļinājuma saskaņošanai izmanto darba devēja apstiprināto grafiku.",
+      "Piemēram, divu dienas maiņu, divu nakts maiņu un četru brīvdienu ciklam ievadi pirmās dienas maiņas datumu. Pārbaudi nākamā cikla sākumu un labo vienreizējas samainītās maiņas atsevišķi no visa cikla."
     ]
   },
   "/gimenes-kalendars/": {
     "heading": "Par ko vienoties pirms nedēļas sākuma",
     "paragraphs": [
       "Pirms nedēļas sākuma salīdziniet tikšanās laikus ar ceļā pavadāmo laiku. Nodarbība vienā pilsētas pusē un darbs otrā var prasīt atsevišķu vienošanos par aizvešanu un sagaidīšanu. Ieraksta nosaukumā lieto konkrētu darbību; ar vārdu «skola» vien nepietiek, lai citi zinātu, kas un kad jāpaveic.",
-      "Atstājiet arī neplānotu laiku. Nedēļas beigās izrunājiet, kurš plāns izdevās un ko vajadzētu pārcelt vai vienkāršot. Paveikta darba atzīme palīdz pārskatīt izdarīto; regulāru ierakstu turpiniet tikai tik ilgi, cik tas atbilst jūsu ikdienai. Ja mainās nodarbības laiks vai pienākumu sadalījums, labojiet sākotnējo ierakstu."
+      "Atstājiet arī neplānotu laiku. Nedēļas beigās izrunājiet, kurš plāns izdevās un ko vajadzētu pārcelt vai vienkāršot. Paveikta darba atzīme palīdz pārskatīt izdarīto; regulāru ierakstu turpiniet tikai tik ilgi, cik tas atbilst jūsu ikdienai. Ja mainās nodarbības laiks vai pienākumu sadalījums, labojiet sākotnējo ierakstu.",
+      "Ģimenes nedēļu sāc ar laikiem, kas ir fiksēti: mācības, maiņas un rezervētās vizītes. Pie bērnu nodarbības ieraksti arī, kurš ved un cik ilgs ir ceļš. Kopīgo tieši šo nedēļu, ja pārējie ieraksti ir privāti."
     ]
   },
   "/stundu-saraksts/": {
     "heading": "Stundu saraksts, kuru var viegli nolasīt",
     "paragraphs": [
       "Mācību stundas un termiņi ir atšķirīgi ieraksti. Stunda atkārtojas izvēlētajā nedēļas dienā norādītajā mācību periodā, savukārt mājasdarbs, pārbaudes darbs vai projekts ir piesaistīts konkrētam datumam. Paveiktu uzdevumu vari atzīmēt, saglabājot to sarakstā. Mainot nedēļu, drukas priekšskatījums atlasa tikai attiecīgos ierakstus.",
-      "Ja mainās nodarbības laiks vai telpa, atver tās labošanu. Iepriekšējo periodu noslēdz ar atbilstošu beigu datumu un jaunajam grafikam pievieno atsevišķu ierakstu. Skolas brīvlaiki un stundu aizvietošana netiek piemēroti automātiski. Pirms svarīgas nodarbības salīdzini savu plānu ar skolas vai augstskolas jaunāko paziņojumu."
+      "Ja mainās nodarbības laiks vai telpa, atver tās labošanu. Iepriekšējo periodu noslēdz ar atbilstošu beigu datumu un jaunajam grafikam pievieno atsevišķu ierakstu. Skolas brīvlaiki un stundu aizvietošana netiek piemēroti automātiski. Pirms svarīgas nodarbības salīdzini savu plānu ar skolas vai augstskolas jaunāko paziņojumu.",
+      "Ja nedēļas A un B atšķiras, izveido divus atsevišķus sarakstus. Blakus priekšmetam atzīmē telpu, ja tā mainās. Pirms izdrukas salīdzini, vai piektdienas pēdējā stunda ir ielikta pareizajā nedēļā."
     ]
   },
   "/skolas-brivlaiki/": {
     "heading": "Mācību gads nav tas pats, kas kalendāra gads",
     "paragraphs": [
       "Skolas gads aptver divus kalendāra gadus, tāpēc ziemas brīvdienu sākums un beigas var atrasties dažādos gados. Lasot brīvlaika ierakstu, pārbaudi mācību gadu, klašu grupu un abas perioda robežas. Oficiālie skolu brīvlaiku datumi nav automātiski universitāšu ziemas vai vasaras pārtraukuma datumi.",
-      "Šajā pārskatā publicētie termiņi ir nodalīti no vēl neizziņotiem nākamo gadu grafikiem. Ja nākamais mācību gads nav apstiprināts, iepriekšējā gada datumus nepārceļ uz priekšu kā faktu. Universitāšu sadaļā atver konkrētās augstskolas avotu un programmu; sesija, prakse un patstāvīgais darbs var aizpildīt laiku, kurā nenotiek lekcijas."
+      "2027. gada 8.–12. marta skolas brīvlaiks ar abām nedēļas nogalēm dod deviņas dienas bez ierastajām mācībām. Izvēlies klasi, jo 9. un 12. klašu vasaras plāniem jāņem vērā atšķirīgie eksāmenu un mācību beigu datumi."
     ]
   },
   "/skolas-kalendars/": {
     "heading": "Vienā plānā salīdzini mācības un brīvlaikus",
     "paragraphs": [
       "Skolas kalendārā ir svarīgi kopā nolasīt semestra sākumu, mācību beigas un brīvlaiku periodus. Atšķirīgs termiņš konkrētai klasei nav kļūda, ja tas ir norādīts oficiālajā regulējumā. Veidojot personīgo plānu, pievieno arī savas skolas paziņotās norises, kuras nav valsts kopējā kalendārā.",
-      "Eksāmens vai konsultācija var notikt ārpus ierastā stundu saraksta. Tāpēc ceļojuma vai nometnes plānu salīdzini gan ar brīvlaiku, gan pārbaudes darbu grafiku. Šeit norādītais mācību gads un pirmavots nosaka datu tvērumu; nepublicētu nākamā gada termiņu nevar secināt tikai pēc līdzīga iepriekšējā gada izkārtojuma."
+      "Eksāmens vai konsultācija var notikt ārpus ierastā stundu saraksta. Tāpēc ceļojuma vai nometnes plānu salīdzini gan ar brīvlaiku, gan pārbaudes darbu grafiku. Šeit norādītais mācību gads un pirmavots nosaka datu tvērumu; nepublicētu nākamā gada termiņu nevar secināt tikai pēc līdzīga iepriekšējā gada izkārtojuma.",
+      "8. klases un 12. klases skolēnam vasaras sākumu plāno atsevišķi. 2026./2027. mācību gadā 12. klasei mācību gada beigas ir 18. jūnijā. Par konkrētu eksāmenu pārbaudi valsts grafiku un skolas norādījumus."
     ]
   },
   "/studiju-kalendars/": {
     "heading": "Studiju pārtraukumu pārbaudi savā programmā",
     "paragraphs": [
       "Augstskolas akadēmiskajā kalendārā lekciju periods, eksāmenu sesija un brīvlaiks ir dažādi posmi. Kalendārs var atšķirties pamatstudijām, doktorantūrai vai atsevišķai programmai. Vispirms izvēlies augstskolu, tad pārbaudi avotā norādīto studiju gadu un to studentu grupu, uz kuru attiecas publicētie datumi.",
-      "Brīva nedēļa no lekcijām var būt paredzēta praksei, pārbaudījumiem vai patstāvīgajam darbam. Plānojot darbu vai prombūtni, atver augstskolas oriģinālo dokumentu un salīdzini to ar savas fakultātes paziņojumiem. Semestru, sesiju un brīvlaiku datumus meklē pie attiecīgās augstskolas norādītajā akadēmiskajā kalendārā."
+      "Ja piedalies praksē vai studē citā programmā nekā kursabiedri, vispirms atlasi savas iestādes periodu. Atsevišķā piezīmē saglabā programmas paziņojumu, kurā norādīta sesija, prakse vai reģistrācijas termiņš."
     ]
   },
   "/valsts-parbaudes-darbi/": {
     "heading": "Pārbaudes darba datums un tā norises nosacījumi",
     "paragraphs": [
       "Valsts pārbaudes darbu sarakstā pārbaudi klasi, mācību priekšmetu un mācību gadu. Pamatnorises datums, papildu termiņš un atsevišķa darba daļa var būt dažādi ieraksti. Vienam eksāmenam atvēlēts vairāku dienu logs nenozīmē, ka katrs skolēns ierodas visās šajās dienās; savu norisi precizē skolā.",
-      "Sagatavošanās plānā saglabā arī oficiālās programmas saiti un skolas norādīto ierašanās laiku. Vietnes pārskats palīdz sakārtot datumus, bet neaizstāj uzaicinājumu vai konkrēto organizēšanas kārtību. Ja nākamā mācību gada grafiks vēl nav publicēts, šī gada eksāmenu datumus neizmanto kā apstiprinātu nākotnes plānu."
+      "Sagatavošanās plānā saglabā arī oficiālās programmas saiti un skolas norādīto ierašanās laiku. Vietnes pārskats palīdz sakārtot datumus, bet neaizstāj uzaicinājumu vai konkrēto organizēšanas kārtību. Ja nākamā mācību gada grafiks vēl nav publicēts, šī gada eksāmenu datumus neizmanto kā apstiprinātu nākotnes plānu.",
+      "Filtrē pēc klases un priekšmeta. Ja ierakstā ir vairāku dienu periods, pārbaudi, kurā dienā skolēnam jāierodas. Datumu un eksāmena precīzo sākuma laiku pieraksti atsevišķi."
     ]
   },
   "/svetku-dienas/": {
     "heading": "Svētku statuss un atpūtas diena",
     "paragraphs": [
       "Latvijas kalendārā līdzās pastāv svētku brīvdienas, atceres dienas un citas atzīmējamās dienas. Atšķirība ir praktiska: vārds “diena” nosaukumā nenosaka, vai ierastā darba nedēļā tā būs brīva. Pārskatā izvēlies gadu un nolasi datuma veidu kopā ar nedēļas dienu, pirms izmanto to atvaļinājuma vai darba laika plānā.",
-      "Daļa svētku ir fiksētā datumā, bet Lieldienu cikla datumi katru gadu mainās. Arī aizstājoša brīvdiena un darba dienas pārcelšana ir atšķirīgi mehānismi, ko nevar pieņemt visiem svētkiem vienādi. Konkrētā gada sarakstu salīdzini ar pirmavotu un savas darbavietas grafiku; kalendāra aprēķins neizveido individuālu darba devēja rīkojumu."
+      "Daļa svētku ir fiksētā datumā, bet Lieldienu cikla datumi katru gadu mainās. Arī aizstājoša brīvdiena un darba dienas pārcelšana ir atšķirīgi mehānismi, ko nevar pieņemt visiem svētkiem vienādi. Konkrētā gada sarakstu salīdzini ar pirmavotu un savas darbavietas grafiku; kalendāra aprēķins neizveido individuālu darba devēja rīkojumu.",
+      "Ap 4. maiju un 18. novembri vispirms pārbaudi nedēļas dienu. Ja datums ir sestdienā vai svētdienā, likums paredz brīvdienu nākamajā darba dienā. Pārskatā tā ir iezīmēta kā atsevišķs ieraksts."
     ]
   },
   "/atceres-dienas/": {
     "heading": "Piemiņas datumu lasīšana kalendārā",
     "paragraphs": [
       "Atceres dienas kalendārā palīdz laikus pamanīt Latvijas vēsturei un sabiedrībai nozīmīgus datumus. Tās jāatšķir no svētku brīvdienām: piemiņas dienas ieraksts pats par sevi nemaina parastu darba vai mācību dienu. Izvēloties mēnesi vai gadu, salīdzini pilno nosaukumu, jo līdzīgi piemiņas temati var attiekties uz dažādiem notikumiem.",
-      "Ja plāno piedalīties piemiņas pasākumā, kalendāra datumu papildini ar rīkotāja paziņoto norises vietu un laiku. Valsts kalendāra datums nav pasākumu programma. Vēstures aprakstos izmantotie pirmavoti palīdz nošķirt notikuma nozīmi no mūsdienu vietējām norisēm, kuras ik gadu var mainīties."
+      "Ja plāno piedalīties piemiņas pasākumā, kalendāra datumu papildini ar rīkotāja paziņoto norises vietu un laiku. Valsts kalendāra datums nav pasākumu programma. Vēstures aprakstos izmantotie pirmavoti palīdz nošķirt notikuma nozīmi no mūsdienu vietējām norisēm, kuras ik gadu var mainīties.",
+      "Ja klase 20. janvārī pievēršas barikāžu vēsturei, atver pašas atceres dienas aprakstu un izmanto muzeja pirmavotu. Piemiņas pasākumu plāno pēc rīkotāja norādītā laika un vietas."
     ]
   },
   "/nozimigas-dienas/": {
@@ -199,126 +221,142 @@
     "heading": "Tradīciju kalendārs ar dažādiem datumu pamatiem",
     "paragraphs": [
       "Vienā svētku pārskatā satiekas valsts kalendārs, latviešu gadskārtu tradīcijas, reliģiski svētki un starptautiskas atzīmējamās dienas. Šiem datumiem nav vienāda izcelsme vai juridiskais statuss. Atsevišķajos aprakstos skaidrots, vai datums ir fiksēts, atkarīgs no Lieldienām, astronomiski aprēķināts vai saistīts ar konkrētu tradīciju.",
-      "Piemēram, rudens ekvinokcija un Miķeļi nav viens notikums, lai gan abi palīdz runāt par rudens laiku. Līdzīgi gada kalendārā norādīts svētku datums neaizstāj muzeja, draudzes vai pašvaldības pasākumu grafiku. Plānojot dalību, salīdzini vēsturisko vai kalendāro pamatu ar attiecīgā gada rīkotāja paziņojumu."
+      "Piemēram, rudens ekvinokcija un Miķeļi nav viens notikums, lai gan abi palīdz runāt par rudens laiku. Līdzīgi gada kalendārā norādīts svētku datums neaizstāj muzeja, draudzes vai pašvaldības pasākumu grafiku. Plānojot dalību, salīdzini vēsturisko vai kalendāro pamatu ar attiecīgā gada rīkotāja paziņojumu.",
+      "Svētkiem ar vienu kalendāra datumu atver konkrētā gada ierakstu. Tradīcijai ar atšķirīgām norisēm izvēlies vietu vai konfesiju un pārbaudi rīkotāju. Piemēram, saulgriežu brīdis un Jāņu svinību datums jāmeklē atsevišķi."
     ]
   },
   "/varda-dienas/": {
     "heading": "Tradicionālais un paplašinātais vārdu saraksts",
     "paragraphs": [
       "Meklējot vārda dienu, vispirms pārbaudi vārda precīzo rakstību un saraksta veidu. Tradicionālais kalendārvārdu saraksts un paplašinātais saraksts ir atšķirīgi avoti; papildu ieraksts nav automātiski tas pats, ko redzēsi katrā drukātā kalendārā. Rezultātā nolasāms datums un norāde uz izmantoto Valsts valodas centra sarakstu.",
-      "Ja vārdam ir vairāk nekā viens ieraksts, izvēli saglabā apzināti, nevis pieņem pirmo atrasto datumu par vienīgo iespējamo. Vārda diena nav dzimšanas dienas vai valsts svētku aizstājējs. Personīgā apsveikumu plānā vari pierakstīt saņēmēja izvēlēto datumu un izmantoto sarakstu, lai nākamajā gadā to nevajadzētu minēt no jauna."
+      "Ja vārdam ir vairāk nekā viens ieraksts, izvēli saglabā apzināti, nevis pieņem pirmo atrasto datumu par vienīgo iespējamo. Vārda diena nav dzimšanas dienas vai valsts svētku aizstājējs. Personīgā apsveikumu plānā vari pierakstīt saņēmēja izvēlēto datumu un izmantoto sarakstu, lai nākamajā gadā to nevajadzētu minēt no jauna.",
+      "Ieraksti precīzu vārdu ar garumzīmēm un apskati, kurā sarakstā tas atrasts. Ja atrodi vairākus ierakstus, izrunā datumu ar pašu gaviļnieku pirms ikgadēja atgādinājuma saglabāšanas."
     ]
   },
   "/meness-kalendars/": {
     "heading": "Mēness fāzes, apgaismojums un vietējais skats",
     "paragraphs": [
       "Galvenās Mēness fāzes ir astronomiski brīži: jaunmēness, pirmais ceturksnis, pilnmēness un pēdējais ceturksnis. Tie visā pasaulē notiek vienā brīdī, bet vietējais pulksteņa laiks un reizēm kalendāra datums atšķiras. Šeit fāžu laiki parādīti pēc Latvijas laika, savukārt dienu attēli ļauj salīdzināt diska apgaismojumu mēneša gaitā.",
-      "Mēness lēkts, riets un diska pagrieziens ir saistīti arī ar novērotāja vietu. Tāpēc pilsētas maiņa var mainīt vietējos rādījumus, nemainot pašu pilnmēness astronomisko brīdi. Atver konkrēto mēnesi, izvēlies dienu un nolasi laiku, kuram attēls aprēķināts. Drukas veidne ir fiksēts pārskats, nevis nepārtraukti atjaunināms debesu novērojums."
+      "Mēness lēkts, riets un diska pagrieziens ir saistīti arī ar novērotāja vietu. Tāpēc pilsētas maiņa var mainīt vietējos rādījumus, nemainot pašu pilnmēness astronomisko brīdi. Atver konkrēto mēnesi, izvēlies dienu un nolasi laiku, kuram attēls aprēķināts. Drukas veidne ir fiksēts pārskats, nevis nepārtraukti atjaunināms debesu novērojums.",
+      "Salīdzini, kā Mēness attēls mainās vairāku dienu laikā ap pilnmēnesi. Pēc tam atver konkrēto datumu, lai pārbaudītu izskatu dienas vidū, un izvēlies pilsētu, ja vajag lēkta vai rieta laiku."
     ]
   },
   "/meness-fazes/": {
     "heading": "Kāpēc fāzes brīdis atšķiras no dienas attēla",
     "paragraphs": [
       "Fāžu sarakstā norādītais laiks apzīmē konkrētu astronomisko brīdi, savukārt dienas attēls rāda Mēnesi izvēlētajā atskaites laikā. Tāpēc pilnmēness dienas attēlā var būt redzams nedaudz mazāks par pilnīgi apgaismotu disku. Precīzajam brīdim izmanto fāžu tabulu, bet ikdienas formas salīdzināšanai dienu kalendāru.",
-      "Parasti vienā mēnesī redzami četri galvenie fāžu notikumi, tomēr kalendāra mēnesis nav vienāda garuma ar Mēness fāžu ciklu. Dažos mēnešos galveno notikumu ir pieci. Salīdzinot gadus, nolasi arī Rīgas laika norādi, jo UTC datums pie diennakts robežas var atšķirties no Latvijā pierakstītā datuma."
+      "Ja tabulā meklē 2028. gada 10. februāri, pilnmēness brīdis ir plkst. 17.04 pēc Latvijas laika. Ikdienas Mēness attēls ir aprēķins citam brīdim. Novērošanai izvēlies arī pilsētu un pārbaudi lēkta laiku."
     ]
   },
   "/pilnmeness/": {
     "heading": "Pilnmēness datums nav visa nakts novērojuma plāns",
     "paragraphs": [
       "Pilnmēness ir viens aprēķināts brīdis, nevis vienādi definēta vesela diennakts. Kalendārā to piesaista vietējam datumam, bet gandrīz pilns disks ir redzams arī pirms un pēc šā brīža. Ja laiks norādīts dienā, tas nenozīmē, ka tieši tajā stundā Mēness no tavas atrašanās vietas būs virs horizonta.",
-      "Fotografēšanai vai pastaigai salīdzini pilnmēness brīdi ar izvēlētās pilsētas Mēness lēktu, rietu un Saules laikiem. Mākoņu sega, apbūve un reljefs nav ietverti fāzes datumā. Vairāku mēnešu salīdzināšanai izmanto gada fāžu sarakstu, bet vienas dienas vietējai situācijai pilsētas astronomijas rīku."
+      "Fotografēšanai vai pastaigai salīdzini pilnmēness brīdi ar izvēlētās pilsētas Mēness lēktu, rietu un Saules laikiem. Mākoņu sega, apbūve un reljefs nav ietverti fāzes datumā. Vairāku mēnešu salīdzināšanai izmanto gada fāžu sarakstu, bet vienas dienas vietējai situācijai pilsētas astronomijas rīku.",
+      "Ja pilnmēness brīdis iekrīt dienā, ieplāno vērošanu tuvākajā skaidrajā vakarā, kad Mēness ir virs horizonta. Precīzo brīdi rāda fāzes tabula, bet vietējo lēktu pārbaudi savai pilsētai."
     ]
   },
   "/jaunmeness/": {
     "heading": "Jaunmēness un vakara debesu novērošana",
     "paragraphs": [
       "Jaunmēness brīdis raksturo Saules un Mēness ģeometrisko stāvokli. Tas nav solījums konkrētajā vakarā ieraudzīt plānu Mēness sirpi: sirpja redzamība ir atkarīga arī no laika pēc jaunmēness, horizonta un novērošanas apstākļiem. Tādēļ precīzo fāzes laiku un redzamā diska attēlu lasi kā atšķirīgus rādītājus.",
-      "Tumšāku debesu plānam salīdzini jaunmēness apkārtni ar Mēness lēkta un rieta laikiem, kā arī Saules radītās krēslas periodu. Latvijas vasaras gaišās naktis nepazūd tikai tāpēc, ka kalendārā ir jaunmēness. Konkrētas nakts izvēlē joprojām nepieciešama vietējā laika prognoze un piemērota novērošanas vieta."
+      "Tumšāku debesu plānam salīdzini jaunmēness apkārtni ar Mēness lēkta un rieta laikiem, kā arī Saules radītās krēslas periodu. Latvijas vasaras gaišās naktis nepazūd tikai tāpēc, ka kalendārā ir jaunmēness. Konkrētas nakts izvēlē joprojām nepieciešama vietējā laika prognoze un piemērota novērošanas vieta.",
+      "Ja ieplāno zvaigžņu vērošanu ap jaunmēnesi, salīdzini vairākus vakarus. Pārbaudi Mēness rietu un civilās krēslas beigas galamērķī. Viena un tā paša jaunmēness apkārtnē piemērotāko nakti ietekmē arī mākoņi un apkārtnes apgaismojums."
     ]
   },
   "/meness-lekts-un-riets/": {
     "heading": "Kāpēc Mēness grafiks katrā pilsētā ir citāds",
     "paragraphs": [
       "Mēness lēkta un rieta aprēķinam ir vajadzīgs gan datums, gan novērotāja koordinātas. Latvijas pilsētās pulksteņa josla ir viena, tomēr austrumu un rietumu, kā arī ziemeļu un dienvidu izvietojums maina notikumu laikus. Izvēlies savu pilsētu, nevis pārņem Rīgas laiku tikai tāpēc, ka datums ir vienāds.",
-      "Atsevišķā vietējā diennaktī var nebūt Mēness lēkta vai rieta notikuma. Tas nav obligāti trūkstošs mērījums: notikums var atrasties iepriekšējā vai nākamajā datumā. Pārbaudi blakus dienas un atšķir šo situāciju no lietotnes kļūdas vai nepieejama avota. Attēla apgaismojuma procents pats par sevi nenorāda, vai Mēness šobrīd atrodas virs horizonta."
+      "Atsevišķā vietējā diennaktī var nebūt Mēness lēkta vai rieta notikuma. Tas nav obligāti trūkstošs mērījums: notikums var atrasties iepriekšējā vai nākamajā datumā. Pārbaudi blakus dienas un atšķir šo situāciju no lietotnes kļūdas vai nepieejama avota. Attēla apgaismojuma procents pats par sevi nenorāda, vai Mēness šobrīd atrodas virs horizonta.",
+      "Izvēlies pilsētu un tās vietējo nakts datumu. Ja skaties pēc pusnakts, pārbaudi nākamo kalendāra dienu. Tabulā var būt rieta laiks bez lēkta, ja Mēness ir uzlēcis jau vakarā."
     ]
   },
   "/saullekts-saulriets/": {
     "heading": "Pilsētas laiks un Saules laiks",
     "paragraphs": [
       "Saullēkta un saulrieta tabulā izvēlies pilsētu un datumu. Rīgā, Liepājā un Daugavpilī pulkstenis rāda vienas laika joslas laiku, bet Saule pie horizonta parādās dažādos brīžos. Atšķirību izraisa vietas koordinātas; pilsētas izvēle nav atsevišķas Latvijas pulksteņa joslas izvēle.",
-      "Dienas garums šajā rīkā ir laiks starp aprēķināto saullēktu un saulrietu, nevis visu redzamās gaismas stundu skaits. Pirms saullēkta un pēc saulrieta vēl var būt krēsla. Fotografējot vai plānojot iziešanu dabā, salīdzini arī krēslas un zeltainās stundas rādījumus, bet reālo horizontu un mākoņus novērtē atsevišķi."
+      "Dienas garums šajā rīkā ir laiks starp aprēķināto saullēktu un saulrietu, nevis visu redzamās gaismas stundu skaits. Pirms saullēkta un pēc saulrieta vēl var būt krēsla. Fotografējot vai plānojot iziešanu dabā, salīdzini arī krēslas un zeltainās stundas rādījumus, bet reālo horizontu un mākoņus novērtē atsevišķi.",
+      "Divu pilsētu salīdzināšanai ievadi vienu un to pašu datumu un atsevišķi apskati lēktu, rietu un dienas garumu. Ja plāno izbraukt no Rīgas uz Liepāju, pastaigas beigu laiku rēķini pēc galamērķa datiem."
     ]
   },
   "/dienas-garums/": {
     "heading": "Dienas garuma salīdzinājums vienā vietā",
     "paragraphs": [
       "Dienas garumu salīdzini vienai un tai pašai pilsētai dažādos datumos, ja vēlies redzēt sezonas maiņu. Salīdzinot divas pilsētas vienā datumā, redzēsi vietas ģeogrāfijas ietekmi. Abi salīdzinājumi ir noderīgi, taču tie atbild uz atšķirīgiem jautājumiem un tos nevajadzētu sajaukt vienā secinājumā.",
-      "Pulksteņa pāreja uz vasaras vai ziemas laiku maina saullēkta un saulrieta pulksteņa pierakstu, nevis pati pagarina Saules atrašanos virs horizonta. Pastaigu plānam papildus dienas garumam skaties krēslu. Ēkas, mežs vai paugurs var aizsegt Sauli agrāk par modelī izmantoto atklāto horizontu."
+      "Pulksteņa pāreja uz vasaras vai ziemas laiku maina saullēkta un saulrieta pulksteņa pierakstu, nevis pati pagarina Saules atrašanos virs horizonta. Pastaigu plānam papildus dienas garumam skaties krēslu. Ēkas, mežs vai paugurs var aizsegt Sauli agrāk par modelī izmantoto atklāto horizontu.",
+      "Salīdzinot divus izbraukuma datumus, atzīmē dienas garumu un saulrieta laiku atsevišķi. Dienas gaitas plānam ir svarīgi, cik gaiša ir pēcpusdiena tieši galamērķī, ne tikai kopējais gaišo stundu skaits."
     ]
   },
   "/gadalaiki/": {
     "heading": "Astronomiskais sākums un gadalaiks dabā",
     "paragraphs": [
       "Astronomiskos gadalaikus nodala ekvinokciju un saulgriežu brīži, kuru pulksteņa laiku Latvijai pārrēķina vietējā laika joslā. Tie nav katru gadu viena datuma un stundas notikumi. Meteoroloģisks mēnešu dalījums vai dabā novērota pavasara iestāšanās izmanto citu principu, tāpēc atšķirīgi gadalaiku sākumi nav savstarpēja pretruna.",
-      "Salīdzinot gadus, pārbaudi gan notikuma nosaukumu, gan laiku: perihēlijs nav pavasara ekvinokcija un nenosaka Latvijas vasaras sākumu. Dārza darbus saisti ar augsnes un laikapstākļu novērtējumu, nevis tikai astronomisko robežu. Kultūras gadskārtu svinībām izmanto atsevišķos tradīciju aprakstus un rīkotāju programmas."
+      "Salīdzinot gadus, pārbaudi gan notikuma nosaukumu, gan laiku: perihēlijs nav pavasara ekvinokcija un nenosaka Latvijas vasaras sākumu. Dārza darbus saisti ar augsnes un laikapstākļu novērtējumu, nevis tikai astronomisko robežu. Kultūras gadskārtu svinībām izmanto atsevišķos tradīciju aprakstus un rīkotāju programmas.",
+      "Pavasara darbu plānam salīdzini 1. martu meteoroloģiskajā kalendārā un pavasara ekvinokciju astronomiskajā kalendārā. Sēšanas laiku izvēlies pēc augsnes, auga un vietējiem apstākļiem. Abi gadalaiku atskaites punkti palīdz orientēties gada ritmā."
     ]
   },
   "/astronomiskais-kalendars/": {
     "heading": "No astronomiska notikuma līdz vietējam novērojumam",
     "paragraphs": [
       "Astronomiskais kalendārs palīdz salīdzināt Mēness fāzes, Saules gada ciklu un citus debesu notikumus. Globāli aprēķināts notikums un tā redzamība Latvijā nav viens rādītājs. Novērojumam nepieciešams konkrēts datums, vieta, notikuma augstums virs horizonta un pietiekami labvēlīgi apstākļi.",
-      "Sāc ar precīzo notikuma brīdi un pārbaudi tā laika joslu, pēc tam pārej uz savas pilsētas Saules un Mēness laikiem. Meteorplūsmas sezonas nosaukums nav garantēts redzamo meteoru skaits, bet aptumsuma katalogs viens pats neapstiprina redzamību no Latvijas. Atsevišķajos rīkos aprēķini un novērojuma ierobežojumi ir nodalīti."
+      "Sāc ar precīzo notikuma brīdi un pārbaudi tā laika joslu, pēc tam pārej uz savas pilsētas Saules un Mēness laikiem. Meteorplūsmas sezonas nosaukums nav garantēts redzamo meteoru skaits, bet aptumsuma katalogs viens pats neapstiprina redzamību no Latvijas. Atsevišķajos rīkos aprēķini un novērojuma ierobežojumi ir nodalīti.",
+      "Plānojot vienu novērošanas vakaru, sāc ar notikuma datumu. Izvēlētajai pilsētai pārbaudi krēslas beigas un Mēness lēktu. Fāzes brīdis palīdz izvēlēties vakaru, bet lēkta tabula pasaka, vai Mēness tajā laikā būs virs horizonta."
     ]
   },
   "/meness-aptumsums/": {
     "heading": "Globāls aptumsums un Latvijas vietējais laiks",
     "paragraphs": [
       "Mēness aptumsuma kataloga datums jālasa kopā ar izmantoto laika skalu un notikuma maksimumu. Brīdis ap UTC pusnakti Latvijā var attiekties jau uz nākamo kalendāra dienu. Pirms notikuma saglabāšanas plānā pārbaudi vietējo datumu un to, vai Mēness vajadzīgajā laikā ir virs tavas pilsētas horizonta.",
-      "Pusēnas, daļējs un pilns aptumsums atšķiras ar to, kā Mēness šķērso Zemes ēnu. Notikuma piederība katalogam neapsola vienādu skatu no visām vietām; daļa fāžu var norisināties pirms Mēness lēkta vai pēc rieta. Vietējo fāžu pārskats ir noderīgāks novērojuma plānam nekā tikai viens globālais datums."
+      "Pusēnas, daļējs un pilns aptumsums atšķiras ar to, kā Mēness šķērso Zemes ēnu. Notikuma piederība katalogam neapsola vienādu skatu no visām vietām; daļa fāžu var norisināties pirms Mēness lēkta vai pēc rieta. Vietējo fāžu pārskats ir noderīgāks novērojuma plānam nekā tikai viens globālais datums.",
+      "Vispirms pārbaudi aptumsuma kopējo laiku, pēc tam iestati savu pilsētu. Ja Mēness uzlec jau pēc aptumsuma sākuma, no šīs vietas var redzēt tikai daļu norises. Pilsētas tabulā izlasi tieši redzamo posmu."
     ]
   },
   "/saules-aptumsums/": {
     "heading": "Aptumsuma josla un izvēlētā novērotāja vieta",
     "paragraphs": [
       "Saules aptumsumu sarakstā globālais tips neapraksta visu Latvijas novērotāju pieredzi. Pilna vai gredzenveida aptumsuma centrālā josla var atrasties citā pasaules daļā, bet konkrētā Latvijas pilsētā notikums var būt daļējs vai nebūt redzams. Tāpēc redzamības apgalvojumam vajadzīgs vietējo apstākļu aprēķins, nevis tikai kataloga ieraksts.",
-      "Izvēloties pilsētu, salīdzini sākumu, maksimumu, beigas un Saules stāvokli virs horizonta. Kalendāra datums jāsaista ar Latvijā lietoto pulksteņa laiku. Aprēķinātais notikums neietver mākoņus vai novērošanas vietas aizsegumus; pasākumu programmas un īpašas novērošanas instrukcijas pārbaudi pie atbildīgajiem rīkotājiem."
+      "Atver izvēlētās pilsētas laikus un pārbaudi, kurā brīdī Saule atrodas virs horizonta. Ja vēlies vērot, ievēro lapā norādītos drošas skatīšanās noteikumus un sagatavo atbilstošu acu aizsardzību."
     ]
   },
   "/perseidas/": {
     "heading": "Perseīdu nakts izvēle Latvijā",
     "paragraphs": [
       "Perseīdas ir ar komētu 109P/Swift–Tuttle saistīta meteoru plūsma, kuras vērošanu parasti plāno augustā. Vienas iepriekšējās sezonas maksimuma datumu un stundu nevar automātiski pārnest uz 2027.–2030. gadu. Katram gadam vajadzīgs atbilstošs avots, un tā laiks vēl jāpārrēķina Latvijas datumā.",
-      "Praktiski salīdzini vairākas piemērotas naktis, izvēlētās pilsētas Mēness laikus un mākoņu prognozi. Tumša vieta ar plašu debesu pārredzamību dod citu pieredzi nekā izgaismots pagalms, taču pat labvēlīgi apstākļi negarantē noteiktu meteoru skaitu stundā. Šeit nodalīti sezonas orientieri un konkrētam gadam pārbaudītas ziņas."
+      "Praktiski salīdzini vairākas piemērotas naktis, izvēlētās pilsētas Mēness laikus un mākoņu prognozi. Tumša vieta ar plašu debesu pārredzamību dod citu pieredzi nekā izgaismots pagalms, taču pat labvēlīgi apstākļi negarantē noteiktu meteoru skaitu stundā. Šeit nodalīti sezonas orientieri un konkrētam gadam pārbaudītas ziņas.",
+      "Izvēlies tumšu vietu ar atvērtu skatu un pārbaudi vismaz divus vakarus ap plānoto maksimumu. Ja dodies pēc pusnakts, Mēness un krēslas tabulā atver jau nākamo datumu."
     ]
   },
   "/sejas-kalendars/": {
     "heading": "Latvijas dārza plāns sākas ar apstākļiem",
     "paragraphs": [
       "Sējas kalendārā vispirms izvēlies mēnesi un kultūraugu, tad nolasi, uz kādu audzēšanas vietu attiecas orientieris. Lauks, neapkurināta siltumnīca un apkurināta siltumnīca nav savstarpēji aizstājami apstākļi. Sēklu paciņas šķirnes apraksts, augsnes gatavība un vietējā prognoze palīdz izlemt, vai konkrētais darbs tavā dārzā jau ir aktuāls. Pavasara sējas plānā nodali dēstu audzēšanu no sējas tieši dobē.",
-      "Veido savu pierakstu ar šķirni, sējas vai stādīšanas dienu un novēroto augsnes stāvokli. Ražas atgādinājumu izmanto kā gatavības pārbaudi, nevis garantētu novākšanas datumu. Piekraste ne vienmēr nozīmē agrāku pavasara sēju; Latvijas dārzu mikroklimats atšķiras, tādēļ kalendāra mēnesis nevar aizstāt salnu un faktiskā siltuma pārbaudi. Tomātu sēju un izstādīšanu plāno atsevišķi atbilstoši audzēšanas vietai."
+      "Veido savu pierakstu ar šķirni, sējas vai stādīšanas dienu un novēroto augsnes stāvokli. Ražas atgādinājumu izmanto kā gatavības pārbaudi, nevis garantētu novākšanas datumu. Piekraste ne vienmēr nozīmē agrāku pavasara sēju; Latvijas dārzu mikroklimats atšķiras, tādēļ kalendāra mēnesis nevar aizstāt salnu un faktiskā siltuma pārbaudi. Tomātu sēju un izstādīšanu plāno atsevišķi atbilstoši audzēšanas vietai.",
+      "Sāc ar kultūraugu un vietu: atklāta dobe, siltumnīca vai dēsti telpās. Viena mēneša tabulā vienam augam var būt sējas un izstādīšanas logi. Izvēlies atbilstošo darbu un atzīmē, kad to tiešām paveici."
     ]
   },
   "/gada-diena/": {
     "heading": "Datuma kārtas numurs gada ietvaros",
     "paragraphs": [
       "Gada diena ir datuma kārtas numurs, sākot skaitīt ar 1. janvāri kā pirmo dienu. Tā nav ISO nedēļa vai atlikušais laiks līdz gada beigām. Piemēram, 2027. gada 1. marts ir gada 60. diena, bet 2028. gada 1. marts ir 61. diena, jo garajā gadā pirms marta ir arī 29. februāris.",
-      "Izvēlētās dienas numura un pēc tās atlikušo dienu skaita summai jāveido 365 vai 366. Izvēlēto datumu atlikušajās dienās otrreiz neieskaita. Šāds pārskats ir noderīgs gada progresam un datu salīdzināšanai, bet notikuma termiņam starp diviem konkrētiem datumiem ērtāks ir datumu kalkulators."
+      "Izvēlētās dienas numura un pēc tās atlikušo dienu skaita summai jāveido 365 vai 366. Izvēlēto datumu atlikušajās dienās otrreiz neieskaita. Šāds pārskats ir noderīgs gada progresam un datu salīdzināšanai, bet notikuma termiņam starp diviem konkrētiem datumiem ērtāks ir datumu kalkulators.",
+      "2028. gada 1. marts ir gada 61. diena, savukārt 2027. gada 1. marts ir 60. diena. Kārtojot žurnālu pēc gada dienas numura, vienmēr saglabā arī gadu un pilnu datumu."
     ]
   },
   "/garais-gads/": {
     "heading": "29. februāris un atkārtojošies datumi",
     "paragraphs": [
       "Gregora kalendārā gads parasti ir garais, ja tas dalās ar četri, taču gadsimtu gadiem ir izņēmums: tiem jādalās arī ar 400. Tāpēc 2000. gads bija garais, bet 2100. gads tāds nebūs. Piedāvātajā 2027.–2030. gada periodā vienīgais garais gads ir 2028., kurā februārim ir 29 dienas un visam gadam 366 dienas.",
-      "Papildu diena ietekmē datumu starpības, gada dienu numurus un notikumu atkārtošanu. Ja jubileja ir 29. februārī, parastā gadā derīgs identisks datums nepastāv; personisku svinību aizstājēju izvēlas pats lietotājs. Kalendāra aprēķinā nederīgu 29. februāri nevajadzētu nemanāmi pasniegt kā īstu šā gada datumu."
+      "Papildu diena ietekmē datumu starpības, gada dienu numurus un notikumu atkārtošanu. Ja jubileja ir 29. februārī, parastā gadā derīgs identisks datums nepastāv; personisku svinību aizstājēju izvēlas pats lietotājs. Kalendāra aprēķinā nederīgu 29. februāri nevajadzētu nemanāmi pasniegt kā īstu šā gada datumu.",
+      "2028. gadā ir 29. februāris, 2030. gadā šā datuma nav. Pārnesot dzimšanas dienas atgādinājumu, izvēlies 28. februāri vai 1. martu pēc paša gaviļnieka vēlmes."
     ]
   },
   "/pulkstena-pargriesana/": {
     "heading": "Pulksteņa pāreja un datuma aprēķini",
     "paragraphs": [
       "Latvijas vietējā laika pierakstam izmantota Europe/Riga laika josla, kurā piemēro datumam atbilstošo nobīdi. Pārejas diena var būt īsāka vai garāka par parastu 24 stundu diennakti. Tādēļ divu blakus kalendāra datumu atšķirību un starp tiem pagājušās stundas ne vienmēr var aizstāt vienu ar otru.",
-      "Plānojot starptautisku tikšanos, saglabā laika joslu kopā ar pulksteņa laiku, jo citā valstī pāreja var notikt citā datumā. Saullēkta pulksteņa laika lēciens pārejas nedēļā pats par sevi nenozīmē strauju astronomiskā dienas garuma izmaiņu. Nākotnes noteikumu izmaiņu gadījumā priekšroka dodama oficiālajam paziņojumam un atjauninātai laika joslu datu kopai."
+      "Plānojot starptautisku tikšanos, saglabā laika joslu kopā ar pulksteņa laiku, jo citā valstī pāreja var notikt citā datumā. Saullēkta pulksteņa laika lēciens pārejas nedēļā pats par sevi nenozīmē strauju astronomiskā dienas garuma izmaiņu. Nākotnes noteikumu izmaiņu gadījumā priekšroka dodama oficiālajam paziņojumam un atjauninātai laika joslu datu kopai.",
+      "2027. gada 28. martā Latvijā pēc plkst. 03.00 pulkstenis rāda 04.00. Ja ieplāno agru braucienu vai maiņu, pieraksti vietējo sākuma laiku un pārliecinies, ka kalendāra ierīce lieto Latvijas laika joslu."
     ]
   },
   "/pensiju-izmaksas/": {
@@ -339,35 +377,38 @@
     "heading": "Simbolisks lasījums pārdomām, nevis pierādīta prognoze",
     "paragraphs": [
       "Horoskopu sadaļā piedāvātas Rietumu astroloģijas zīmju simboliskās tēmas un dienas pārdomu teksts. Šis saturs nav astronomisko notikumu aprēķins un nepierāda, kāds būs konkrēta cilvēka raksturs vai nākotne. Ja meklē Mēness fāzi vai saullēkta laiku, izmanto astronomijas kalendāru, nevis zodiaka interpretāciju.",
-      "Lasot dienas tēmu, izvēlies vienu īstenojamu domu, kuru vari pārbaudīt savā rīcībā: sarunas jautājumu, nelielu uzdevumu vai laiku atelpai. Saglabāta piezīme ļauj vēlāk salīdzināt savu pieredzi ar ieceri. Veselības, naudas vai citiem nozīmīgiem lēmumiem horoskopa tekstu neizmanto kā profesionālu pamatojumu."
+      "Lasot dienas tēmu, izvēlies vienu īstenojamu domu, kuru vari pārbaudīt savā rīcībā: sarunas jautājumu, nelielu uzdevumu vai laiku atelpai. Saglabāta piezīme ļauj vēlāk salīdzināt savu pieredzi ar ieceri. Veselības, naudas vai citiem nozīmīgiem lēmumiem horoskopa tekstu neizmanto kā profesionālu pamatojumu.",
+      "Atver savu zīmi un pārbaudi, kura datuma ierakstu lasi. Dienas jautājumu vari izmantot personīgai piezīmei. Ja gribi uzzināt Mēness fāzi vai lēktu konkrētā vietā, atver astronomisko kalendāru."
     ]
   },
   "/zodiaka-zimes/": {
     "heading": "Zīmju nosaukumi un simbolu nozīme",
     "paragraphs": [
       "Divpadsmit zodiaka zīmju pārskats palīdz atrast zīmes latvisko nosaukumu, simbolu un populārās Rietumu astroloģijas aprakstu. Zīmes simbolika nav tas pats, kas astronomiska zvaigznāja precīzās robežas debesīs. Kalendāra zīmju iedalījumu un redzamos zvaigznājus nevajadzētu pasniegt kā vienu un to pašu aprēķinu.",
-      "Salīdzinot zīmju aprakstus, pievērs uzmanību tematam, nevis uztver tekstu kā pierādītu personības vērtējumu. Dzimšanas datuma kalkulators sniedz tradicionālā iedalījuma rezultātu, bet individuālais apraksts ir izklaides lasāmviela. Praktiskai dienas plānošanai blakus simboliskajai tēmai vari saglabāt savu, konkrēti izpildāmu ieceri."
+      "Salīdzinot zīmju aprakstus, pievērs uzmanību tematam, nevis uztver tekstu kā pierādītu personības vērtējumu. Dzimšanas datuma kalkulators sniedz tradicionālā iedalījuma rezultātu, bet individuālais apraksts ir izklaides lasāmviela. Praktiskai dienas plānošanai blakus simboliskajai tēmai vari saglabāt savu, konkrēti izpildāmu ieceri.",
+      "Ja dzimšanas diena ir pie zīmju robežas, tabulā pārbaudi, kādu sistēmu lieto aprēķins. Dzimšanas laiks un vieta ir īpaši svarīgi ascendenta aprēķinā. Dienas horoskopa lasījumam vari atvērt izvēlētās zīmes lapu."
     ]
   },
   "/horoskopa-zimes-kalkulators/": {
     "heading": "Ko nosaka dzimšanas datuma kalkulators",
     "paragraphs": [
       "Saules zīmes kalkulators sasaista dzimšanas mēnesi un dienu ar tradicionālā Rietumu zodiaka datumu intervālu. Atsevišķais ascendenta aprēķins izmanto arī dzimšanas vietu, precīzu vietējo laiku un attiecīgā datuma laika joslu. Tie ir divi dažādi aprēķini: Saules zīmi nedrīkst uzskatīt par ascendentu. Dzimšanas laiku ievadi tā, kā tas pierakstīts avotā, un pārbaudi izvēlēto vietu.",
-      "Ascendenta nozīmi aplūko kopā ar zodiaka zīmju simboliku, nevis kā pierādītu personības vai nākotnes vērtējumu. Ja vietējais laiks nav viennozīmīgs pulksteņa pārejas dēļ, pārbaudi kalkulatora piedāvāto precizējumu. Rezultāts šeit kalpo izklaidei un pašrefleksijai; veselības, darba vai naudas lēmumiem tas nav profesionāls pamatojums."
+      "Ascendenta nozīmi aplūko kopā ar zodiaka zīmju simboliku, nevis kā pierādītu personības vai nākotnes vērtējumu. Ja vietējais laiks nav viennozīmīgs pulksteņa pārejas dēļ, pārbaudi kalkulatora piedāvāto precizējumu. Rezultāts šeit kalpo izklaidei un pašrefleksijai; veselības, darba vai naudas lēmumiem tas nav profesionāls pamatojums.",
+      "Ja dzimšanas laiks ir aptuvens, ievadi abus iespējamos laikus. Ja rezultāti atšķiras, saglabā abas iespējas. Kalkulatora rezultāts seko astroloģijas noteikumiem un ievadītajai vietai un laikam."
     ]
   },
   "/visi-riki/": {
     "heading": "Izvēlies rīku savam uzdevumam",
     "paragraphs": [
       "Ja vēlies pārskatīt datumus vai sagatavot izdruku, atver gada, mēneša vai nedēļas kalendāru. Savu noformējumu vari izveidot kalendāra veidotājā. Dienu starpību un nākamo datumu aprēķina datumu kalkulators, savukārt darba dienu kalendārs ņem vērā izvēlēto darba grafiku un Latvijas svētku brīvdienas.",
-      "Ikdienas plāniem izvēlies ģimenes kalendāru, stundu sarakstu vai maiņu grafiku. Pirms kopīgas atpūtas salīdzini atvaļinājuma plānu ar skolu brīvlaikiem. Ja interesē daba, atrodi savas pilsētas Saules laikus, Mēness fāzes vai sējas ieteikumus. Saglabātie rīki palīdzēs nākamreiz atgriezties pie biežāk izmantotajām iespējām."
+      "Ja jāatrod darba dienas starp diviem datumiem, izvēlies datumu kalkulatoru. Ja jāplāno stundu norma pa mēnešiem, atver darba laika kalendāru. Savam atkārtotajam ciklam izvēlies maiņu grafiku."
     ]
   },
   "/meklesana/": {
     "heading": "Kā formulēt meklējumu, kas aizved uz vajadzīgo lapu",
     "paragraphs": [
       "Sāc ar konkrētu nosaukumu vai vajadzību: mēnesi un gadu, svētku nosaukumu, cilvēka vārdu vai plānošanas rīku. Piemēram, “februāris 2028” nošķir mēneša kalendāru no citu gadu lapām, bet pilsētas nosaukums kopā ar “saullēkts” sašaurina astronomijas rezultātus. Galvenes meklētājā ieteikumi parādās turpat pie ievades.",
-      "Ja rezultāts ir pārāk plašs, pievieno gadu vai tēmu; ja nekas nav atrasts, izmēģini īsāku nosaukuma daļu un pārbaudi rakstību. Vārda dienu rezultātā nolasi arī saraksta veidu un datumu. Ja esi nonācis nepareizā saitē, meklēšana un kategoriju pārskati palīdz atrast aktuālo lapu, neminot jaunas adreses."
+      "Meklē konkrētu jautājumu, piemēram, “2028 februāris PDF”, “Liepāja saulriets” vai “Ziemassvētku brīvdienas 2027”. Datumiem pievieno gadu. Pilsētu laikus vari atrast pēc vietas nosaukuma un vajadzīgās parādības."
     ]
   },
   "/par-projektu/": {
@@ -381,14 +422,14 @@
     "heading": "Kā pārbaudīt rezultāta izcelsmi",
     "paragraphs": [
       "Pārbaudē sāc ar to, kāds ir datu veids. Svētku statuss jāmeklē attiecīgajā tiesību aktā, skolas brīvlaiks konkrētā mācību gada noteikumos, bet galvenais Mēness fāzes brīdis astronomiskajā avotā. Viena avota esamība sarakstā nenozīmē, ka tas apstiprina visas vietnes tēmas vai nākamā gada vēl nepublicētus datumus.",
-      "Aprēķiniem nozīmīga ir arī metode: nedēļas sākums, dienu ieskaitīšana, laika josla un novērotāja koordinātas. Ja salīdzinājums ar citu kalendāru atšķiras, vispirms salīdzini šos pieņēmumus un avota redakciju. Kļūdas ziņojumā norādi tieši salīdzinātos datumus un izmantoto avotu, lai varētu atšķirt datu kļūdu no atšķirīga aprēķina modeļa."
+      "Lai atkārtotu darba stundu aprēķinu, atver 2027. gada martu un izvēlies astoņas stundas dienā, darba dienas no pirmdienas līdz piektdienai un svētku dienu atskaitīšanu. Ar pirmssvētku stundas samazinājumu jāiegūst 167 stundas. Ziņojot par atšķirību, pievieno izmantotos iestatījumus."
     ]
   },
   "/redakcijas-politika/": {
     "heading": "Aprēķināms fakts, avota ziņa un interpretācija",
     "paragraphs": [
       "Kalendāra datumi, ārēja avota publicēti termiņi un simboliski horoskopa teksti nav vienāda veida saturs. Datuma izkārtojumu var pārbaudīt ar kalendāra aprēķinu, nākamo skolas brīvlaiku apstiprina attiecīgais pirmavots, bet astroloģiskā interpretācija nav zinātniska prognoze. Šo robežu uzturam arī tad, ja tēmas saskarnē parādās līdzās.",
-      "Satura un programmatūras sagatavošanā izmantota automatizācija un mākslīgā intelekta palīdzība. Tas pats par sevi nav neatkarīga speciālista vai dzimtās valodas redaktora pārbaudes apliecinājums. Labojot kļūdu, būtiska ir pārbaudāma atsauce un atjaunināts saturs; nepamatotu kompetenci, sertifikāciju vai apstiprinājumu nepiedēvējam ne autoram, ne vietnei."
+      "Ja avotos ir jauns datums, salīdzini datumam pievienoto gadu, vietu un publicēšanas statusu. Nosūtot labojumu, pievieno konkrētās lapas saiti un pirmavota publikāciju, kurā redzama atšķirība."
     ]
   },
   "/kontakti/": {

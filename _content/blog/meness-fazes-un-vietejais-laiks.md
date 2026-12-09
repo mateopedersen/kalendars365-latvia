@@ -38,9 +38,9 @@ PDF vai attēla lapā pārbaudi mēneša nosaukumu, gadu, laika joslu un atskait
 
 Mēness virsmas fotogrāfija veidnē ir ilustratīvs materiāls ar savu avotu. Tā nav nākotnē uzņemta konkrētā vakara fotogrāfija un nav individuāla laikapstākļu prognoze. Avota un attēlojuma apraksts palīdz saprast, kur izmantota īsta virsmas informācija un kur aprēķināts apgaismojuma modelis.
 
-## Pārbaudi vienu dienu dažādos skatos
+## Pilnmēness un ikdienas attēls februārī
 
-Atver mēnesi un izvēlies datumu, kurā sarakstā norādīta galvenā fāze. Salīdzini tās precīzo laiku ar dienas rūtiņas atskaites stundu. Ja brīži atšķiras, arī apgaismojuma procents drīkst nedaudz atšķirties. Šis ir labs piemērs tam, kā pareiza informācija dažādos skatos var izskatīties citādi, nezaudējot savstarpēju saskaņu.
+Atver [2028. gada februāra Mēness kalendāru](/meness-kalendars/2028/februaris/). Pilnmēness ir 10. februārī plkst. 17.04 pēc Latvijas laika. Tās pašas dienas attēls aprēķināts plkst. 12.00. Ja gribi novērot Mēnesi, pārbaudi, vai plkst. 17.04 tas tavā pilsētā ir virs horizonta.
 
 Pēc tam apskati iepriekšējo un nākamo dienu. Secībai jābūt pakāpeniskai, un jaunā mēneša sākumā cikls nedrīkst mākslīgi sākties no jauna. Saglabājot PDF, pārbaudi, vai ir redzams tieši izvēlētais gads un mēnesis, nevis agrāk atvērta lapa. Ja veido savu novērojumu žurnālu, pieraksti faktisko skatīšanās laiku, nevis automātiski pārņem kalendāra pusdienlaiku. Tikai tad vēlāk varēsi godīgi salīdzināt aprēķināto attēlu ar to, ko redzēji pats. Šī nelielā precizitāte palīdz izvairīties no šķietamām nesakritībām, kas patiesībā rodas no atšķirīga atskaites brīža.
 

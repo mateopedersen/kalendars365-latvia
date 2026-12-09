@@ -38,9 +38,9 @@ Gada kalendārs palīdz redzēt attālumus starp notikumiem, bet mēneša lapa i
 
 Pirms vairāku eksemplāru drukāšanas pārbaudi vienu lapu. Pārliecinies, ka redzamas visas septiņas dienu ailes, virsraksts un pēdējā nedēļa. PDF drukā izvēlies paredzēto papīra izmēru un apskati priekšskatījumu; pārlūka galvenes nav personīgā kalendāra daļa.
 
-## Darba lapa vienam mēnesim
+## Maija sākuma atpūtas plāns
 
-Izvēlies, piemēram, [maiju](/kalendars/2027/maijs/), un izveido trīs slejas: apstiprinātais datums, personīgā iecere un vēl pārbaudāmais. Pie 4. maija pirmajā slejā būs svētku diena. Pie 3. maija otrajā var būt vēlamais atvaļinājums, bet trešajā atzīme par saskaņošanu. Šāds sadalījums novērš situāciju, kur visi iekrāsotie datumi kļūdaini izskatās vienādi droši un pieejami.
+Latvijā 2027. gada 1. maijs ir sestdiena un 4. maijs ir otrdiena. Par sestdienu, 1. maiju, atsevišķa brīvdiena nepienākas. Ja tava darba vieta 3. maiju nav pārcēlusi, četrām brīvām dienām no 1. līdz 4. maijam vajag vienu atvaļinājuma dienu. [Atver maija darba kalendāru](/darba-dienu-kalendars/2027/maijs/), lai redzētu darba nedēļas izkārtojumu.
 
 Pēc tam pievieno vienu parastu nedēļu bez svētkiem. Salīdzini, kā tajā ietilpst pienākumi un atpūta. Ja svētku nedēļā mēģini izdarīt tieši tikpat daudz darba īsākā laikā, paredzētais atvieglojums var pazust. Daļu uzdevumu var sagatavot agrāk vai pārcelt vēlāk, taču to vajag apzināti ierakstīt. Noslēgumā apskati, vai kopīgais plāns saprotams cilvēkam, kurš nav piedalījies tā veidošanā: vai viņš redz gadu, atšķir apstiprināto no iecerētā un zina, pie kā jautāt par izmaiņām? Šī nelielā pārbaude bieži atklāj neskaidrus saīsinājumus vēl pirms tie rada īstu pārpratumu.
 

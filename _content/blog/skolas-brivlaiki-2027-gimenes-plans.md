@@ -38,9 +38,9 @@ Pārtraukumam no skolas nav obligāti jākļūst par [citu pilnu stundu sarakstu
 
 [Ģimenes kalendārā](/gimenes-kalendars/) izmanto dažus saprotamus apzīmējumus, nevis daudz līdzīgu krāsu. Pie pārmaiņām atjauno vienu kopīgo versiju un paziņo iesaistītajiem. Ja vecvecākiem ērtāka ir izdruka, sagatavo īsu lapu ar datumiem, adresēm un kontaktu. Privātas sarakstes detaļas un lieki personas dati nav nepieciešami.
 
-## Izveido brīvlaika pārbaudes kartīti
+## Pavasara brīvlaika deviņas dienas
 
-Vienam izvēlētam brīvlaikam uzraksti mācību gadu, klasi, oficiālo intervālu un skolas paziņojuma pārbaudes datumu. Atsevišķi pievieno ģimenes ieceres un vēl nesaskaņotos jautājumus. Šādu kartīti ir viegli salīdzināt ar avotu un nodot cilvēkam, kurš palīdzēs bērnu pieskatīt. Tajā nav nepieciešams viss semestra stundu saraksts.
+MK noteikumos [2027. gada pārskatā](/skolas-brivlaiki/2027/) pavasara brīvlaiks ir no 8. līdz 12. martam. Ja pieskaiti abas nedēļas nogales, no 6. līdz 14. martam ir deviņas kalendāra dienas bez ierastajām mācībām. Darba dienu pieskatīšana jāplāno no pirmdienas līdz piektdienai. Rudens semestris pieder citam mācību gadam.
 
 Pirms sākas pārtraukums, noskaidro arī interešu nodarbību kārtību. Skolas brīvlaiks ne vienmēr automātiski atceļ katru pulciņu vai sporta nodarbību. Pārbaudi pie konkrētā organizatora, kuras tikšanās notiks un vai mainīsies to laiks. Ja kaut kas atcelts, izņem to no kopīgās lapas, nevis tikai pasaki vienam ģimenes loceklim. Pārskata pēdējā versija palīdz izvairīties no lieka brauciena un atbrīvo vietu citai iecerei. Atceries, ka apstiprināts valsts intervāls un individuāla nodarbību organizēšana ir divi savstarpēji papildinoši informācijas avoti.
 

@@ -38,9 +38,9 @@ Personīgā [novērojumu lapā](/tukss-kalendars/) norādi vietu, sākuma un bei
 
 Neuzdod personīgu neformālu skaitīšanu par standartizētu zinātnisku mērījumu. Ja vēlies piedalīties organizētā novērošanā, iepazīsties ar attiecīgās astronomu organizācijas metodiku. Ikdienas vērojumam pietiek būt precīzam par redzēto un nesajaukt iespējamu prognozi, kameras attēlu un paša faktisko pieredzi.
 
-## Sagatavo nelielu novērojuma lapu
+## Naktī no 12. uz 13. augustu
 
-Uz vienas lapas atstāj vietu datumam, vietai, sākuma un beigu laikam, mākoņainībai un brīvām piezīmēm. Ja vēro kopā ar citiem, katrs var saglabāt savu pierakstu un pēc tam tos salīdzināt. Nav jācenšas panākt identisku rezultātu, jo cilvēki var skatīties dažādos virzienos un pamanīt atšķirīgas parādības.
+Plānu raksti ar diviem kalendāra datumiem: 12. augustā sagatavo vietu un 13. augusta agrumā ieplāno otru novērošanas logu. Mēness lēkta un rieta tabulā pārbaudi abus datumus. Ja pēc pusnakts Mēness vēl ir virs horizonta, izvērtē, vai ēna un atklāta debess daļa ļauj vērot, vai arī labāk noder cita nakts.
 
 Norādi arī pārtraukumus, kad debesis nevēroji. Pretējā gadījumā kopējais vakara ilgums var kļūdaini izskatīties kā nepārtraukts novērojums. Ja uzņēmi foto, saglabā tā ekspozīcijas informāciju un nejauc attēlā apvienoto gaismu ar vienā brīdī redzēto. Pēc atgriešanās izvērtē galvenokārt vietas un organizēšanas piemērotību: vai bija ērts skats, pietika apģērba un bija saprotams atgriešanās plāns. Šīs lietas vari uzlabot nākamajā reizē neatkarīgi no tā, cik iespaidīga plūsma konkrētajā vakarā izrādījās. Labs novērojumu ieradums balstās godīgā pierakstā un reālistiskās gaidās.
 

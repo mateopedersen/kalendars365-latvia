@@ -126,3 +126,9 @@
 @media (prefers-reduced-motion:reduce) {
   .home-page #city-card .weather-rays,.home-page #city-card .weather-art-sun>circle,.home-page #city-card .weather-art-cloud,.home-page #city-card .weather-art-rain .rain-drop,.home-page #city-card .weather-art-snow .snow-flake,.home-page #city-card .weather-art-bolt { animation:none!important; }
 }
+
+.home-planning-examples .home-tools-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.home-planning-examples .home-example{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:10px;border:1px solid #e2d4cd;border-radius:16px;background:#fffdf9;padding:18px}
+.home-planning-examples .home-example h3,.home-planning-examples .home-example p{margin:0}
+.home-planning-examples .home-example>a{margin-top:auto;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+@media(max-width:780px){.home-planning-examples .home-tools-grid{grid-template-columns:1fr}}

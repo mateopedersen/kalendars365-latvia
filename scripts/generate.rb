@@ -450,7 +450,7 @@ end
 reading_sky_json, reading_sky_error, reading_sky_status = Open3.capture3(ENV.fetch('NODE', 'node'), 'scripts/render_reading_sky.mjs')
 abort "Reading-note astronomy examples failed: #{reading_sky_error}" unless reading_sky_status.success?
 sky_examples = JSON.parse(reading_sky_json)
-READING_NOTES = PageReadingNotes.new(data:DATA,cities:CITIES,sky:sky_examples,cultural_dates:method(:cultural_calendar_dates),garden_actions:method(:garden_calendar_actions))
+READING_NOTES = PageReadingNotes.new(data:DATA,cities:CITIES,sky:sky_examples,cultural_dates:method(:cultural_calendar_dates),garden_actions:method(:garden_calendar_actions),work_calendar:WORK_CALENDAR_SNAPSHOTS)
 SEARCH_SNIPPETS = CalendarSearchSnippets.new(data:DATA, cities:CITIES, sky:sky_examples, notes:READING_NOTES)
 manifest=[]
 ROUTES.each do |r|
@@ -515,11 +515,13 @@ ROUTES.each do |r|
    calendar_collection(y,nil,f,lunar_print_gallery(y),lunar_year_markup(y))
   end
  elsif %w[school_academic school_year_calendar].include?(f)
-  school_years = {'2027-28'=>'2027./2028.','2028-29'=>'2028./2029.','2029-30'=>'2029./2030.','2030-31'=>'2030./2031.'}
   reason='school_dates_pending'
-  academic_slug = f == 'school_academic' ? slug : "#{y}-#{(y+1).to_s[-2,2]}"
-  academic_label = school_years[academic_slug] || "#{y}./#{y+1}."
-  body="<section class=\"content-card school-pending\"><p class=\"eyebrow\">#{h(academic_label)} mācību gads</p><h2>Oficiālais brīvlaiku grafiks vēl nav publicēts</h2><p>Šajā lapā nav apstiprinātu datumu. Iepriekšējā mācību gada brīvlaikus nepārceļam uz nākamo gadu. Tiklīdz grafiku publicēs Izglītības un zinātnes ministrija, šeit būs norādīta datumu kopa un tās pirmavots.</p></section>"+card('Izvēlies mācību gadu','<div class="link-grid">'+school_years.map{|year,label|a("/skolas-brivlaiki/#{year}/","#{label} mācību gads",'link-card')}.join+'</div>')+verified_sources_panel(['school-2027'],'Skolas datumi attiecas tikai uz attiecīgo oficiāli publicēto mācību gadu; nākamo gadu termiņi netiek prognozēti.')
+  academic = f == 'school_academic'
+  if !academic && y == 2027
+   reason='school_dates_partial'
+   desc='Oficiālie skolas brīvlaiki 2027. gada pirmajā daļā: ziemas brīvlaika beigas, pavasara un vasaras brīvlaiks, kā arī 9. un 12. klašu datumi.'
+  end
+  body=school_period_markup(y, academic, DATA.fetch('school'))
  elsif %w[name_calendar name_day_month].include?(f)
   names=DATA.fetch('names',[]);matching=f=='name_calendar' ? names.select{|n|n['name']==r['Latvian title/topic']} : names.select{|n|n['month'].to_i==m}
   noindex=matching.empty? || !DATA.fetch('assumptions',{}).fetch('namesComplete',false);reason='name_source_pending' if noindex
@@ -700,7 +702,7 @@ ROUTES.each do |r|
  if f=='occasion' && slug=='staro-riga'
   title='Staro Rīga 2026 programma un gaismas karte'
   heading='Staro Rīga 2026'
-  desc='Staro Rīga 2026 notiek 15.–18. novembrī no plkst. 17.00 līdz 23.00. Oficiālā programma, gaismas objektu karte un vakara pastaigas plānošana Rīgā.'
+  desc='Staro Rīga 2026 norises arhīvs. Gaismas festivāla vakari no 15. līdz 18. novembrim, programma, gaismas objektu karte un pastaigu maršruti Rīgā.'
  end
  CalendarIndexingPolicy.validate!(p,noindex)
  front={'layout'=>'default','title'=>title,'description'=>desc,'permalink'=>p,'family'=>f,'city_id'=>(%w[sun_city moon_city].include?(f) ? slug : nil),'year'=>(r['Year'].empty? ? nil : y),'month'=>m,'week'=>week,'calendar_name'=>(f=='name_calendar' ? r['Latvian title/topic'] : nil),'view'=>(f=='iso_week' ? 'week' : f=='year' ? 'year' : nil),'noindex'=>noindex}

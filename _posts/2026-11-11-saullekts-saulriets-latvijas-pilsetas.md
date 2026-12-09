@@ -60,10 +60,10 @@ Saules aprēķins nerāda mākoņu segumu, nokrišņus vai redzamību. Šim nol�
 
 Ja maini pilsētu vietnē, pārliecinies, ka pārlūkā redzams jaunais nosaukums un jaunie dati ir ielādēti. Saglabāta personīgā izvēle var būt svarīgāka par aptuvenu automātisku atrašanās vietas noteikšanu. Ceļojuma plānošanai izvēlies galamērķi, nevis pieņem, ka sistēmas noteiktā pašreizējā pilsēta vienmēr ir vajadzīgā.
 
-## Salīdzināšanas uzdevums divām pilsētām
+## Liepāja un Daugavpils vienā ekrānā
 {: #section-7}
 
-Izvēlies vienu jūnija un vienu decembra datumu. Katram atver Rīgu un Liepāju, saglabājot vienādu vietējā laika attēlojumu. Pieraksti lēktu, rietu un dienas garumu. Salīdzinot abus gadalaikus, būs vieglāk pamanīt, ka pilsētu atšķirība nav tikai viena visam gadam derīga pulksteņa korekcija.
+Atver Liepājas un [Daugavpils](/saullekts-saulriets/daugavpils/) Saules laiku tabulu. Abās uzstādi 2027. gada 21. decembri. Salīdzini lēktu, rietu un dienas garumu atsevišķi. Vēlāks saulriets pats par sevi vēl nenozīmē garāku dienu, ja Saule lec vēlāk.
 
 Ja rezultātus pārnes savā tabulā, augšā norādi gadu un koordinātu izvēli. Neaizmirsti, ka minūtes ir noapaļotas, bet reāls redzamais horizonts var būt aizsegts. Pirms izmanto salīdzinājumu konkrēta pasākuma organizēšanai, pievieno atsevišķu rindu par vietas apstākļiem. Tajā var būt vienkārša piezīme, ka rietumu virzienā atrodas mežs vai ēkas. Tā nav astronomiskā aprēķina labošana, bet praktiskā konteksta papildināšana. Ar šādu skaidru pierakstu rezultāts būs saprotams arī vēlāk, kad vairs neatcerēsies, kāpēc izvēlējies tieši šo vietu un datumu.
 

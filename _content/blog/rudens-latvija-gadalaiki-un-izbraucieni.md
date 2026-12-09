@@ -38,9 +38,9 @@ Ilgi iepriekš var izvēlēties nedēļas nogali, bet precīzākus laikapstākļ
 
 Ja apstākļi neatbilst iecerei, pārplāno. Tas nenozīmē, ka kalendārs nav noderējis. Tieši pārskatāms plāns ļauj ātri redzēt, ko mainīt un kam paziņot. Saglabā vajadzīgos rezervāciju nosacījumus un neatliec atcelšanas pārbaudi līdz brīdim, kad vairs nav iespējams izvēlēties citu variantu.
 
-## Vienas dienas maršruta darba lapa
+## Atpakaļceļš pirms krēslas
 
-Uzraksti izbraukšanas laiku, paredzamo ierašanos, galveno pastaigas posmu un vēlamo atgriešanos. Blakus norādi saulrietu izvēlētajā vietā. Ja secība izskatās pārāk saspringta, saīsini maršrutu vēl pirms brauciena, nevis ceri, ka visi posmi notiks ātrāk. Īpaši pārbaudi, cik laika vajag no stāvvietas līdz pašam izvēlētajam skatpunktam.
+Ja pastaigai vajadzīgas divas stundas un lietotnē galamērķa saulriets ir plkst. 17.45, laika rezervi plāno no galamērķa, nevis no mājām. Atvēlot vēl pusstundu neparedzētām pieturām, maršrutu sāc līdz plkst. 15.15. Ja mainās datums vai galamērķis, [pārrēķini saulrieta laiku](/saullekts-saulriets/).
 
 Pēc tam pievieno vienu vietu pauzei un vienu variantu, ja laiks pasliktinās. Tas var būt arī lēmums agrāk atgriezties mājās; rezerves plānam nav obligāti jārada papildu izdevumi vai jauns tāls galamērķis. Ja brauc vairāki cilvēki, nosūti viņiem vienu īsu kopsavilkumu ar aktuālajiem datumiem un laikiem. Noņem vecās versijas vai skaidri pasaki, kura ir pēdējā. Skaidrs dienas ritms palīdz izbaudīt rudens ainavu arī tad, ja tā atšķiras no sākotnēji izvēlētās ilustrācijas un nav iespējams īstenot visas iecerētās pieturas.
 
@@ -48,4 +48,4 @@ Pēc tam pievieno vienu vietu pauzei un vienu variantu, ja laiks pasliktinās. T
 
 Pēc brauciena atzīmē datumu, maršrutu, faktisko ilgumu un vienu praktisku atziņu. Piemēram, kura ieeja bija ērta vai cik laika prasīja ceļš. Šāda pieredze vēlāk noder vairāk nekā tikai foto bez vietas un datuma. Vienlaikus saglabā piesardzību: nākamā gada apstākļi var būt citādi.
 
-Gadalaiku lapā apskati astronomiskos notikumus un atsevišķi [Miķeļu datumu](/svetki-un-tradicijas/mikeli/), [saullēkta un saulrieta rīkā](/saullekts-saulriets/) pārbaudi izvēlēto dienu, bet [ģimenes kalendārā](/gimenes-kalendars/) saskaņo kopīgo laiku. Labs rudens izbrauciens sākas ar reālu dienas garumu un saprotamu maršrutu, saglabājot vietu tam, kāda daba būs tieši šoreiz.
+Gadalaiku lapā apskati astronomiskos notikumus un atsevišķi [Miķeļu datumu](/svetki-un-tradicijas/mikeli/), saullēkta un saulrieta rīkā pārbaudi izvēlēto dienu, bet [ģimenes kalendārā](/gimenes-kalendars/) saskaņo kopīgo laiku. Labs rudens izbrauciens sākas ar reālu dienas garumu un saprotamu maršrutu, saglabājot vietu tam, kāda daba būs tieši šoreiz.

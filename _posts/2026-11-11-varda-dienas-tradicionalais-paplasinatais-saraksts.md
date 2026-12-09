@@ -61,10 +61,10 @@ Ja rezultāts šķiet kļūdains, pieraksti precīzu vārdu, redzamo datumu un s
 
 Atšķir arī datu kļūdu no meklēšanas problēmas. Iespējams, ieraksts ir pareizs, bet vaicājums ar nepareizu burtu to neatrod. Iespējams, redzams tikai tradicionālais saraksts. Ja pēc pārbaudes problēma paliek, nosūti publiskās lapas adresi un konkrēto piemēru vietnes uzturētājam; citu cilvēku privāti dati tam nav nepieciešami.
 
-## Ko saglabāt pie atrastā vārda
+## Līga un Jānis ir atšķirīgos datumos
 {: #section-7}
 
-Izveido mazu pārbaudītu ierakstu ar vārdu tā pamatformā, datumu un avota saraksta norādi. Ja meklēji bez garumzīmēm, gala ierakstā atjauno rezultātā redzamo rakstību. Pievieno sev saprotamu piezīmi, ja cilvēks svin citā personīgi izvēlētā dienā; avota datumu un personisko vienošanos nevajag sapludināt tā, it kā tie būtu viens oficiāls ieraksts.
+Pārbaudi [jūnija vārda dienu kalendāru](/varda-dienas/junijs/). Līgu tradicionālajā kalendārā sveic 23. jūnijā, Jāni 24. jūnijā. Ja abi ir vienā ģimenes čatā, izveido divus atgādinājumus. Kalendārā blakus svētkiem var parādīties vairāki vārdi, tāpēc pārbaudi vārda pareizrakstību.
 
 Pirms apsveikumu sarakstu pārkopē nākamajam gadam, apskati tā aktualitāti. Varbūt kādu atgādinājumu vairs neizmanto, bet citam vajadzīga agrāka sagatavošanās. Saraksts nav jāpaplašina tikai tāpēc, ka pieejams daudz datu. Mazākam pārskatam bieži vieglāk uzturēt pareizrakstību un izvairīties no dubultiem paziņojumiem. Ja veido kopīgu darba vietas lapu, vienojieties, ko tajā iekļaut un kā labot kļūdu. Skaidra atbildība par vienu aktuālu versiju ir praktiskāka nekā vairāki savstarpēji atšķirīgi saraksti pie dažādiem galdiem.
 

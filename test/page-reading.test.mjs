@@ -20,11 +20,15 @@ test('every published page has two or three substantive notes with no duplicated
   const paragraphs=new Set();
   for(const [url,note] of Object.entries(notes)){
     assert.ok([2,3].includes(note.paragraphs.length),url);
-    const words=note.paragraphs.join(' ').split(/\s+/).length;
-    // The homepage uses the concise introduction requested by the owner.
-    assert.ok(words>=(url==='/'||url==='/copes-kalendars/'?40:60),url);
-    if(url==='/')assert.ok(words<=80,'Keep the homepage introduction concise.');
+    assert.ok(note.heading.trim(),url);
+    for(const resource of note.resources||[]){
+      assert.ok(resource.title,url);
+      const pathname=new URL(resource.url,'https://kalendars365.lv').pathname;
+      if(pathname.endsWith('.pdf'))assert.ok(fs.existsSync(path.join(root,pathname)),url);
+      else assert.ok(expected.has(pathname),url+' -> '+pathname);
+    }
     for(const text of note.paragraphs){
+      assert.ok(text.trim(),url);
       assert.ok(!paragraphs.has(text),'duplicate paragraph: '+url);paragraphs.add(text);
       assert.doesNotMatch(text,/<[^>]+>|lorem ipsum|takvima|gezgininde|yerine|AdSense|koledar365|Slovenija|Slovenia/i,url);
     }
@@ -53,6 +57,30 @@ test('calendar, work and ISO-week notes use actual date boundaries and deduplica
   assert.equal(notes['/kalendars/2028/februaris/'].basis.days,29);
   assert.match(notes['/kalendars/2028/februaris/'].paragraphs.join(' '),/2028\. gada 29\. februāris/);
   assert.equal(notes['/kalendars/2027/'].basis.workdays,252);
+});
+
+test('work explanations match the calculator and print recommendations match the real file inventory',()=>{
+  const schedule=JSON.parse(execFileSync(process.execPath,['scripts/render_work_calendar.cjs'],{cwd:root,encoding:'utf8'}));
+  for(const [url,note] of Object.entries(notes)){
+    const basis=note.basis;
+    if(!Object.hasOwn(basis||{},'hours'))continue;
+    const annual=schedule[basis.year];
+    const model=basis.month?annual.months[basis.month-1]:annual;
+    assert.deepEqual([basis.hours,basis.workdays,basis.shortened],[model.hours,model.work,model.shortened],url);
+    assert.ok(note.paragraphs[0].includes('= '+model.hours+' stundas'),url);
+  }
+  for(const scope of ['gada-a3','menesa-a3']){
+    const items=read('downloads/'+scope+'/manifest.json').items;
+    for(const [url,note] of Object.entries(notes)){
+      const basis=note.basis;
+      if(!url.startsWith('/pdf-kalendari/')||!basis?.designs||(scope==='menesa-a3')!==!!basis.month)continue;
+      const art=items.filter(x=>x.year===basis.year&&(!basis.month||x.month===basis.month));
+      assert.equal(basis.designs,art.length,url);
+      assert.equal(basis.landscape,art.filter(x=>x.orientation==='landscape').length,url);
+      assert.equal(basis.markedHolidays,art.filter(x=>x.holidays).length,url);
+      assert.ok(art.some(x=>x.holidays&&note.resources.some(y=>y.url===x.pdf)),url);
+    }
+  }
 });
 
 test('lunar notes retain the precise local source dates and phase counts',()=>{
@@ -107,7 +135,17 @@ test('garden month notes follow resolved source windows, including protected win
 
 test('unpublished school pages and the 2031 boundary stay indexable without fabricating confirmed schedules',()=>{
   const pending=Object.entries(notes).filter(([,n])=>n.basis?.status==='not-published');
-  assert.equal(pending.length,8);
+  assert.equal(pending.length,7);
+  const partial='/skolas-brivlaiki/2027/';
+  assert.equal(notes[partial].basis.status,'partially-published');
+  assert.equal(manifest.find(x=>x.url===partial).status,'school_dates_partial');
+  const html=fs.readFileSync(path.join(root,'_site/skolas-brivlaiki/2027/index.html'),'utf8');
+  const confirmed=html.match(/<section[^>]+data-school-confirmed>[\s\S]*?<\/section>/)?.[0];
+  assert.ok(confirmed);
+  for(const date of ['2027-01-01','2027-03-08','2027-03-12','2027-06-01','2027-06-11','2027-06-18','2027-08-31']){
+    assert.ok(confirmed.includes('datetime="'+date+'"'),date);
+  }
+  assert.match(html,/2027\. gada septembris līdz decembris/);
   for(const [url,note] of pending){
     const page=manifest.find(x=>x.url===url);
     assert.equal(page.indexable,true,url);

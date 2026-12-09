@@ -1,0 +1,34 @@
+{
+  "gimenes-valsts-pabalsts": {
+    "title": "Ja mainījies bērnu skaits lēmumā",
+    "text": "Salīdzini VSAA lēmuma periodu ar mēnesi, par kuru saņemta izmaksa. Ja pabalstu par vienu no bērniem sāk vai beidz saņemt konkrēta mēneša laikā, pārbaudi, kuri bērni uzskaitīti jaunākajā lēmumā. Ar ieskaitījuma datumu vien nepietiek, lai pārbaudītu aprēķinu."
+  },
+  "berna-kopsanas-pabalsts": {
+    "title": "Ja bērns sasniedz pusotra gada vecumu",
+    "text": "Pieraksti bērna vecumu un dienu, līdz kurai pabalsts piešķirts tavā lēmumā. Ja summa mainās uz vecuma robežas, salīdzini periodu un attiecīgajam gadam spēkā esošos nosacījumus. Vecāku pabalstam ir atsevišķs lēmums."
+  },
+  "berna-piedzimsanas-pabalsts": {
+    "title": "Ja gaidi gan valsts, gan pašvaldības maksājumu",
+    "text": "Pieraksti, kura iestāde saņēmusi katru iesniegumu. Valsts pabalsta lietu pārbaudi VSAA, bet pašvaldības pabalsta lietu savā pašvaldībā. Maksājums no vienas iestādes pats par sevi nesniedz ziņas par otras iesnieguma izskatīšanu."
+  },
+  "vecaku-pabalsts": {
+    "title": "Ja mainījies darba grafiks",
+    "text": "Salīdzini datumu, kad faktiski atsāc darbu, ar VSAA lēmuma izmaksas periodu. Pirms plāno ģimenes budžetu, noskaidro, kā nodarbinātības maiņa ietekmē tieši tavu piešķīrumu. Saziņai sagatavo lēmuma datumu un nodarbinātības izmaiņu datumu."
+  },
+  "bezdarbnieka-pabalsts": {
+    "title": "Ja darba attiecības beidzas mēneša vidū",
+    "text": "Atsevišķi pieraksti darba attiecību beigu datumu, bezdarbnieka statusa datumu un VSAA norādīto pabalsta periodu. Pārbaudot pirmo izmaksu, skaties, par kurām kalendāra dienām tā veikta."
+  },
+  "slimibas-pabalsts": {
+    "title": "Ja darbnespēja sākas vienā mēnesī un beidzas citā",
+    "text": "Pārbaudi darbnespējas lapas veidu, slēgšanas datumu un VSAA lēmumā norādīto periodu. Darba devēja aprēķins un VSAA maksājums var attiekties uz atšķirīgiem periodiem. Ja ir vairākas lapas, salīdzini katru atsevišķi."
+  },
+  "majokla-pabalsts": {
+    "title": "Ja palielinājies apkures rēķins",
+    "text": "Pirms saziņas ar pašvaldības sociālo dienestu savāc rēķinus par periodu, kuru tas prasa. Pārbaudi, ka redzams maksājuma periods un adrese. Sazinoties noskaidro, kurus izdevumus un mājsaimniecības datus ņems vērā lēmumā."
+  },
+  "gmi-pabalsts": {
+    "title": "Ja vienam mājsaimniecības loceklim mainījušies ienākumi",
+    "text": "Sagatavo izmaiņu datumu un ienākumu apliecinošus dokumentus par prasīto periodu. Sociālajā dienestā noskaidro, kuri mēneši jāiesniedz, ja saņemta alga, pabalsts vai vienreizējs maksājums."
+  }
+}

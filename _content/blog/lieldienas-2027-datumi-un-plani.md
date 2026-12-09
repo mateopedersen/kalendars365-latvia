@@ -38,9 +38,9 @@ Svētku dienās veikalu, muzeju, ēdināšanas vietu un pārvadātāju darba lai
 
 Saglabā nepieciešamo rezervācijas apstiprinājumu un kontaktu vienā vietā. Ja ceļo vairākas ģimenes, norīko vienu cilvēku, kurš precizē kopīgo informāciju un paziņo pārējiem. Tas ir ērtāk nekā vairāki nepārbaudīti ekrānuzņēmumi, kuros nav redzams ne gads, ne informācijas pēdējās maiņas datums.
 
-## Pārbaudi vienu konkrētu svētku dienu
+## Kurā dienā sagādāt visu svētkiem?
 
-Izvēlies, piemēram, svētdienas kopīgās pusdienas un apskati visu dienas secību. Kad saimnieks sāks gatavot, kad ieradīsies viesi un cik ilgi jāatstāj ceļam? Ja šie laiki savstarpēji nesader, samazini ieceru skaitu, nevis mēģini katru darbu padarīt arvien īsāku. Svētku rītam nav obligāti jābūt blīvākam par parastu darba dienu.
+2027. gada Lielā piektdiena ir 26. martā, Pirmās Lieldienas ir 28. martā un Otrās Lieldienas 29. martā. Ja pasūtījumu var izņemt tikai darba dienās, vispirms apskati ceturtdienu, 25. martu, un zvani pakalpojuma sniedzējam, lai pārbaudītu saīsināto darba laiku. Visus trīs datumus atradīsi marta svētku lapā.
 
 Ja vairākas ģimenes dzīvo tālu cita no citas, iepriekš vienojieties, kas notiks kavēšanās gadījumā. Vai sāksiet bez daļas viesu, pārcelsiet pastaigu vai atstāsiet galdu ilgāk? Šāds vienkāršs lēmums novērš nevajadzīgu steigu. Pieraksti arī, kurš pēc pasākuma paņem līdzi traukus vai citas atvestās lietas. Noslēguma darbi bieži paliek ārpus kalendāra, lai gan tie nosaka, cik mierīgi svētki beidzas. Kad šīs detaļas skaidras, pārējo dienu drīkst atstāt brīvāku un pielāgot cilvēku noskaņojumam.
 

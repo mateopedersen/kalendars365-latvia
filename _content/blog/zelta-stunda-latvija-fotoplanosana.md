@@ -38,9 +38,9 @@ Pēc Saules pazušanas zem horizonta turpinās krēsla, un gaismas raksturs main
 
 Atgriešanās ceļu ieplāno atsevišķi, īpaši nepazīstamā vietā. Zināms maršruts un piemērots aprīkojums palīdz nepārvērst vakara fotografēšanu steidzīgā nokļūšanā mājās. Ja kopā ir citi cilvēki, paziņo, kad paredzēta izbraukšana, un saskaņo izmaiņas, nevis pieņem, ka visi gaidīs neierobežoti ilgi.
 
-## Vienas vietas izmēģinājuma vakars
+## Darba plāns portretam pie ūdens
 
-Pirms nozīmīgas fotografēšanas ieplāno īsu izmēģinājuma apmeklējumu, ja tas ir praktiski iespējams. Nav jāuzņem gatava sērija; pietiek pārbaudīt piekļuvi, skata virzienu un to, kurā brīdī gaismu aizsedz apkārtne. Pieraksti faktiskos novērojumus ar datumu, lai vēlāk nesajauktu šo pieredzi ar citas sezonas apstākļiem.
+Apskati, kur pret izvēlēto krastu atradīsies Saule. Ja riet pie kokiem, atbrauc agrāk un fiksē brīdi, kad gaismu aizsedz koku galotnes. Tajā pašā vakarā salīdzini kadru pirms un pēc šī brīža. Nākamreiz no kalendāra saulrieta atņem vietā novēroto starpību, izvēloties līdzīgu datumu.
 
 Ja izmēģinājums nav iespējams, saglabā plašāku rezervi un mazāku iecerēto kadru skaitu. Prioritāti piešķir vienai kompozīcijai, kuru visvairāk vēlies iegūt, un pārējās atstāj kā iespēju. Pārbaudi arī to, vai līdzi atnākušie cilvēki saprot gaidīšanas ilgumu un plānoto pārvietošanos. Fotografēšanas grafiks ir kopīga vienošanās, ja tas skar vairākus dalībniekus. Pēc sesijas nosūti viņiem skaidru informāciju par turpmāko attēlu atlasi, nevis atstāj nenoteiktu solījumu. Šādi tehniskais gaismas plāns pārtop par mierīgu, saprotamu pieredzi visiem iesaistītajiem.
 

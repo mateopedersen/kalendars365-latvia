@@ -38,9 +38,9 @@ Pirms brauciena pārbaudi, vai nav palikusi konsultācija, atkārtots pārbaudī
 
 Atstāj iespēju neplānotai dienai. Pēc intensīva posma var būt noderīgs mierīgs laiks bez jauna izpildes mērķa. Kalendārs nav sacensība par aizpildītāko lapu. Tā uzdevums ir parādīt pieejamo laiku un palīdzēt izvēlēties, ko tajā patiešām vēlies darīt.
 
-## Vienas kursa nedēļas piemērs
+## Izmēģinājums pirms pirmā eksāmena
 
-Izvēlies vienu kursu un sadali tā tuvāko uzdevumu trīs posmos: sagatavošana, izpilde un pārbaude. Katram ieraksti konkrētu darbību, piemēram, atlasīt avotus vai pārskatīt atsauces, nevis visās dienās vienādu vārdu “mācīties”. Tā kļūst redzams, kur darbu iespējams pārcelt un kurš posms atkarīgs no iepriekšējā rezultāta.
+Ja eksāmens ir pirmdien, sev pārbaudes darbu ieplāno ceturtdien. Piektdien atzīmē tēmas, kurās kļūdījies, sestdien tās atkārto un svētdien atstāj laiku ceļam. Ja kursa noslēgums iekrīt citā nedēļā nekā fakultātes kopīgā sesija, pieraksti kursa apstiprināto datumu un norises vietu.
 
 Pēc nedēļas salīdzini plānoto ar faktisko. Ja viena darbība aizņēma ilgāk, ņem to vērā, veidojot nākamo plānu, nevis vienkārši pievieno vēl vienu neskaidru kavējuma atzīmi. Pārbaudi, vai pietika laika konsultācijai un vai bija zināms iesniegšanas formāts. Šāda neliela regulāra pielāgošana ir vērtīgāka par perfekti izskatīgu semestra tabulu, kuru neviens vairs neatver. Ja darbs ir grupā, nosauc vienu cilvēku, kas apkopo gala versiju, un saglabā kopīgo iesniegšanas termiņu redzamu visiem dalībniekiem, nevis tikai savā personīgajā kalendārā.
 

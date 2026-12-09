@@ -60,10 +60,10 @@ Pēc saulrieta nav vienas universālas minūtes, kurā visur iestājas vienāda 
 
 [Fotografēšanai](/blogs/zelta-stunda-latvija-fotoplanosana/) var noderēt arī laiks ap saulrietu, taču atgriešanās plāns jāveido neatkarīgi no vēlmes iegūt vēl vienu kadru. Iepriekš vienojies par beigu laiku, ja dodies kopā ar citiem. Atstāta rezerve ļauj mierīgāk reaģēt, ja maršruta vai apstākļu dēļ ceļā jāpavada vairāk laika, nekā sākumā domāts.
 
-## Salīdzini vienu maršrutu dažādos datumos
+## Pusotras stundas pastaiga ziemas pēcpusdienā
 {: #section-7}
 
-Izvēlies sev pazīstamu pastaigu un apskati tās vēlamo sākuma laiku divos ziemas datumos ar vairāku nedēļu starpību. Pie katra pieraksti saulrietu un vajadzīgo atgriešanās rezervi. Tas palīdzēs saprast, kad pietiek pārcelt sākumu un kad labāk izvēlēties īsāku variantu, nevis katru reizi pieņemt lēmumu steigā.
+Izvēlies [savu pilsētu Saules laiku tabulā](/saullekts-saulriets/). Ja saulriets ir plkst. 15.45 un pastaiga aizņem 90 minūtes, dodoties ceļā plkst. 14.00, līdz saulrietam paliek 15 minūtes rezervei. Mežā vai zem mākoņiem var satumst agrāk, tāpēc apgriešanās laiku izvēlies pēc vietas, kur atrodies.
 
 Ja plāns ir kopīgs, pārbaudi arī citu dalībnieku faktisko pieejamību. Gaišākais dienas logs nav automātiski brīvs darba vai mācību grafikā. Varbūt piemērotāks ir īsāks iznāciens citā dienā, nevis sarežģīta pienākumu pārcelšana vienas pastaigas dēļ. Saglabā izvēli elastīgu un atjauno to, kad mainās apstākļi. Pēc dažām reizēm nelielais pieraksts kļūs par praktisku palīdzību, jo parādīs ne tikai astronomisko gaismu, bet arī to, kurā ritmā tavā ikdienā šo laiku patiešām izdodas izmantot. Tas ir vērtīgāk par ideālu grafiku, kurš paliek tikai uz ekrāna.
 
@@ -72,4 +72,4 @@ Ja plāns ir kopīgs, pārbaudi arī citu dalībnieku faktisko pieejamību. Gai�
 
 Dienasgaismas maiņa ir pakāpeniska. Atzīmē dažus datumus ar vienādu salīdzināšanas principu un apskati tendenci. Nav nepieciešams katru dienu pārrakstīt visu tabulu. Pietiek ar nelielu pārskatu, kas parāda, kad ierastajam maršrutam atkal kļūst pieejams ērtāks laika logs vai kad to vajag saīsināt.
 
-[Saullēkta un saulrieta lapā](/saullekts-saulriets/) izvēlies pilsētu, bet [gadalaiku pārskatā](/gadalaiki/) apskati astronomisko atskaites punktu. Tad ievieto sev piemērotu intervālu [ģimenes kalendārā](/gimenes-kalendars/). Reālistisks ziemas plāns balstās uz konkrētu dienu, vietu un rezervi, atstājot vietu arī vienkāršai, nesteidzīgai atpūtai.
+Saullēkta un saulrieta lapā izvēlies pilsētu, bet [gadalaiku pārskatā](/gadalaiki/) apskati astronomisko atskaites punktu. Tad ievieto sev piemērotu intervālu [ģimenes kalendārā](/gimenes-kalendars/). Reālistisks ziemas plāns balstās uz konkrētu dienu, vietu un rezervi, atstājot vietu arī vienkāršai, nesteidzīgai atpūtai.

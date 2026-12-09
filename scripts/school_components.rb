@@ -39,6 +39,39 @@ def university_explorer_markup
   %(<section class="school-universities" id="augstskolas" data-university-explorer aria-labelledby="school-uni-title"><div class="school-section-heading"><div><span class="hub-kicker">STUDENTIEM · 2026 / 27</span><h2 id="school-uni-title">Augstskolas. Katram savs grafiks.</h2><p>11 valsts augstskolas no IZM saraksta. Semestri, sesijas un brīvlaiki ir norādīti atsevišķi; katras programmas grafiks var atšķirties.</p></div><a href="/studiju-kalendars/">Studiju kalendāra pārskats ↗</a></div><div class="school-uni-toolbar"><label>Augstskola<select data-uni-choice><option value="all">Visas augstskolas</option>#{data['stateUniversities'].map { |item| %(<option value="#{item['id']}">#{h(item['name'])}</option>) }.join}</select></label><label>Meklēt augstskolu vai pilsētu<input type="search" data-uni-search-input placeholder="Piemēram, Jelgava vai LU"></label><label>Perioda veids<select data-uni-kind><option value="all">Visi periodi</option><option value="holiday">Brīvlaiki un brīvdienas</option><option value="study">Studiju periodi</option><option value="exam">Sesijas un pārbaudījumi</option><option value="registration">Reģistrācija</option></select></label><label class="school-uni-check"><input type="checkbox" data-uni-verified-only> Tikai ar publicētu grafiku</label></div><p class="school-uni-result" data-uni-result role="status">Parādītas 11 augstskolas</p><div class="school-uni-grid">#{cards}</div><p class="school-empty" data-uni-empty hidden>Neviena augstskola neatbilst meklējumam. Maini nosaukumu vai filtrus.</p><aside class="school-uni-note"><strong>Sesija ir studiju pienākumu laiks.</strong><p>Eksāmenu periodu nedrīkst uzskatīt par brīvlaiku. Ja avots nenosaka vienotu brīvlaika termiņu, datumus neizsecinām. LU doktorantūrai ir atsevišķs grafiks. Privātās augstskolas, koledžas un aktuālais iestāžu statuss: <a href="#{h(data['directorySource']['registerUrl'])}" target="_blank" rel="noopener">AIKA reģistrs ↗</a>.</p><p><a href="#{h(data['directorySource']['url'])}" target="_blank" rel="noopener">IZM valsts augstskolu saraksts ↗</a></p></aside><script type="application/json" data-university-data>#{payload}</script></section>)
 end
 
+def school_period_markup(year, academic, breaks)
+  label = academic ? "#{year}./#{year + 1}. mācību gads" : "#{year}. kalendāra gads"
+  start = Date.new(year, academic ? 9 : 1, 1).iso8601
+  finish = Date.new(academic ? year + 1 : year, academic ? 8 : 12, 31).iso8601
+  confirmed = breaks.select { |item| item['status'] == 'verified' && item['start'] <= finish && item['end'] >= start }
+  school = LATVIA_VERIFIED.fetch('education').fetch('school')
+  date_markup = ->(iso) { %(<time datetime="#{h(iso)}">#{Date.iso8601(iso).strftime('%d.%m.%Y.')}</time>) }
+  confirmed_markup = ''
+  if confirmed.any?
+    cards = confirmed.map do |item|
+      first = [item.fetch('start'), start].max
+      last = [item.fetch('end'), finish].min
+      dates = first == last ? date_markup.call(first) : "#{date_markup.call(first)} līdz #{date_markup.call(last)}"
+      continuation = first != item['start'] ? '<small>Brīvlaiks sākās iepriekšējā kalendāra gadā.</small>' : ''
+      %(<article class="holiday-card"><strong>#{h(item.fetch('title'))}</strong><div>#{dates}</div><small>#{h(item.fetch('grades'))}</small>#{continuation}</article>)
+    end.join
+    confirmed_markup = %(<section class="content-card" data-school-confirmed><h2>Apstiprinātie datumi #{year}. gadā</h2><div class="link-grid">#{cards}</div><p>9. klasei mācību gads beidzas #{date_markup.call(school.fetch('endByGrade').fetch('9'))}, bet 12. klasei #{date_markup.call(school.fetch('endByGrade').fetch('12'))}. Šo klašu pārbaudījumu datumus skati <a href="/valsts-parbaudes-darbi/">valsts pārbaudes darbu kalendārā</a>.</p></section>)
+  end
+  pending = academic ? label : "#{year}. gada septembris līdz decembris"
+  pending = "#{year}. kalendāra gada abi mācību posmi" if !academic && confirmed.empty?
+  timing = academic ? "Šis pārskats seko vienam mācību gadam no #{year}. gada rudens līdz #{year + 1}. gada vasarai." : "#{year}. gada janvāris līdz vasaras beigām un rudens semestris pieder diviem dažādiem mācību gadiem."
+  years = (2027..2030).reject { |other| other == year }.map do |other|
+    path = academic ? "#{other}-#{(other + 1).to_s[-2, 2]}" : other.to_s
+    link_label = academic ? "#{other}./#{other + 1}." : "#{other}."
+    a("/skolas-brivlaiki/#{path}/", link_label, 'link-card')
+  end.join
+  other_path = academic ? year.to_s : "#{year}-#{(year + 1).to_s[-2, 2]}"
+  other_label = academic ? "Skatīt #{year}. kalendāra gadu" : "Skatīt #{year}./#{year + 1}. mācību gadu"
+  sources = confirmed.any? ? verified_sources_panel(['school-2027'], 'Publicētie datumi attiecas uz 2026./2027. mācību gadu.') : ''
+  confirmed_markup + %(<section class="content-card school-pending"><p class="eyebrow">#{h(label)}</p><h2>Oficiālais brīvlaiku grafiks vēl nav publicēts</h2><p>Vēl jāprecizē: #{h(pending)}. #{h(timing)} Pārbaudi <a href="https://www.izm.gov.lv/lv">Izglītības un zinātnes ministrijas</a> publicēto grafiku un skolas paziņojumus pirms biļešu iegādes.</p><p>#{a("/skolas-brivlaiki/#{other_path}/", other_label)} · <a href="/skolas-brivlaiki/#skolenu-brivlaiki">Atvērt publicētos brīvlaikus</a></p><nav class="link-grid" aria-label="Citi skolas kalendāri">#{years}</nav></section>) +
+    sources
+end
+
 def school_hub_markup
   school = LATVIA_VERIFIED.fetch('education').fetch('school').merge('end'=>'2027-08-31')
   source = LATVIA_VERIFIED['sources'].find { |item| item['id'] == school['sourceId'] }
