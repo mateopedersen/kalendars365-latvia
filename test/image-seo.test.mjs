@@ -23,6 +23,7 @@ const reviewedCreators=new Map([
  ['L.C. Nøttaasen',{'@type':'Person',name:'L.C. Nøttaasen'}],
  ['Nicolas G. Mertens',{'@type':'Person',name:'Nicolas G. Mertens'}],
  ['Raul Cortez999',{'@type':'Person',name:'Raul Cortez999'}],
+ ['WikedKentaur',{'@type':'Person',name:'WikedKentaur'}],
  ['Savannah Rivka',{'@type':'Person',name:'Savannah Rivka'}],
  ['Spekozols',{'@type':'Person',name:'Spekozols'}],
  ['Susan Slater',{'@type':'Person',name:'Susan Slater'}],

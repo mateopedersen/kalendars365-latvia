@@ -37,6 +37,7 @@ module CalendarSeoContract
     'Susan Slater'=>['Person', 'Susan Slater'],
     'Treisijs'=>['Person', 'Treisijs'],
     'Uldis Osis'=>['Person', 'Uldis Osis'],
+    'WikedKentaur'=>['Person', 'WikedKentaur'],
     'Ymblanter'=>['Person', 'Ymblanter'],
     'Diego Delso'=>['Person', 'Diego Delso'],
     'Igors Jefimovs'=>['Person', 'Igors Jefimovs'],
