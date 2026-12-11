@@ -176,3 +176,9 @@ body[data-family="iso_week"] :is(#calendar-app,#fieldbook-title,#page-reading-ti
   .home-page .home-hero>.hero-create .icon:first-child{width:46px;height:46px}
   .home-page .home-hero>.hero-create strong{font-size:19px}
 }
+
+/* Keep the bypass link out of the layout even with enlarged browser text. */
+@media screen{
+  .skip-link:not(:focus){clip-path:inset(50%);pointer-events:none}
+  .skip-link:focus{max-width:calc(100vw - 20px);overflow-wrap:anywhere}
+}

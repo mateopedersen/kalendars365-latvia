@@ -53,7 +53,7 @@ module AdventCalendar
       first_week = if first_sunday < door_start
         "Pirmā Adventes svētdiena ir #{first_label}. Ja gatavo vainagu vai ģimenes tikšanos, atzīmē šo novembra datumu. Pirmo decembra lodziņu vari atvērt vēlāk."
       else
-        "Pirmā Advente šogad ir #{first_label}. Svētdienai izvēlies vienu no jau pieejamām decembra idejām."
+        "#{year}. gadā pirmā Adventes svētdiena ir #{first_label}. Svētdienai izvēlies vienu no jau pieejamām decembra idejām."
       end
       final_week = if fourth_sunday.day == 24
         'Ceturtā Advente un Ziemassvētku vakars ir vienā datumā. Pēdējās svētdienas sagatavošanos vari pārcelt uz sestdienu.'

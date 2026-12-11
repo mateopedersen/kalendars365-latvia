@@ -311,3 +311,14 @@ test('planning companions match the page, official days off and local ISO week b
     }else if(plan.kind==='check')assert(plan.items.length>=2,url);
   }
 });
+
+test('planning ahead never claims a future period is the current day, week or year',()=>{
+  for(const name of fs.readdirSync(path.join(root,'scripts/fieldnotes'))){
+    if(!/^(?:periods|weeks)-\d{4}\.psv$/.test(name))continue;
+    const notes=fs.readFileSync(path.join(root,'scripts/fieldnotes',name),'utf8');
+    for(const line of notes.trim().split('\n')){
+      assert.doesNotMatch(line,/(?:^|[^\p{L}])(?:šodien|šonedēļ|šomēnes|šogad|nākamnedēļ|pērn)(?!\p{L})/iu,name+' '+line.slice(0,2));
+    }
+  }
+  assert.ok(notes['/nedelas-kalendars/2031/01/'].paragraphs.some(p=>p.includes('2030')&&p.includes('2031')));
+});
