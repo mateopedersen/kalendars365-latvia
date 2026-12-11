@@ -33,12 +33,13 @@ test('confirmed festival data retains the four 2026 evenings and distinguishes t
 
 test('the published festival page has a single current-event heading, specific metadata and its stable canonical route',()=>{
  const headings=[...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/g)].map(match=>plain(match[1]));
- assert.equal(headings.length,1);assert.match(headings[0],/Staro Rīga/);assert.match(headings[0],/\b2026\b/);
+ assert.equal(headings.length,1);assert.match(headings[0],/Staro Rīga/);assert.match(headings[0],/\b2027\b/);
  const title=plain(html.match(/<title>([\s\S]*?)<\/title>/)?.[1]||'');
- assert.match(title,/Staro Rīga.*2026/);assert.match(title,/\| Kalendārs365$/);
+ assert.match(title,/Staro Rīga.*2027/);assert.match(title,/\| Kalendārs365$/);
  const description=meta('description');assert.match(description,/Staro Rīga/);assert.match(description,/\b2026\b/);
- assert.doesNotMatch(title,/\b2027\b/,'An unconfirmed future schedule must not replace the current event title');
- assert.doesNotMatch(description,/\b2027\b/,'The current festival snippet should describe verified 2026 information');
+ assert.match(description,/\b2027\b/);
+ assert(anchors.some(a=>a.href===festival.nextEdition.programmeUrl));
+ assert(anchors.some(a=>a.href==='/kalendari/staro-riga-2027.ics'));
  const canonical=(html.match(/<link\b[^>]*>/g)||[]).find(tag=>tag.includes('rel="canonical"'));
  assert(canonical?.includes('href="https://kalendars365.lv'+route+'"'));
  assert(!meta('robots').includes('noindex'));
@@ -96,4 +97,15 @@ test('the downloaded ICS contains exactly four non-recurring six-hour UTC events
   assert.match(event,/SUMMARY:.*Staro Rīga.*2026/);
   const uid=event.match(/(?:^|\r\n)UID:([^\r\n]+)/)?.[1];assert(uid,'Each evening has an event identity');assert(!uids.has(uid),'Event identities are distinct');uids.add(uid);
  });
+});
+
+
+test('2027 download contains only the four published festival evenings', () => {
+ const archive = fs.readFileSync('_site/kalendari/staro-riga-2027.ics','utf8');
+ assert.equal((archive.match(/BEGIN:VEVENT/g)||[]).length,4);
+ for (const day of [18,19,20,21]) {
+  assert(archive.includes('DTSTART:202711'+day+'T150000Z'));
+  assert(archive.includes('DTEND:202711'+day+'T210000Z'));
+ }
+ assert.doesNotMatch(archive,/RRULE/);
 });

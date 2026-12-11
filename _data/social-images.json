@@ -82203,44 +82203,44 @@
     },
     "/svetki-un-tradicijas/staro-riga/": {
       "url": "/svetki-un-tradicijas/staro-riga/",
-      "title": "Staro Rīga 2026 programma un gaismas karte",
+      "title": "Staro Rīga 2027 festivāla datumi un programma",
       "family": "occasion",
-      "src": "/assets/social-cards/v2/8fc39a6b8baadc45-6b7dd74cb982.jpg",
+      "src": "/assets/social-cards/v2/8fc39a6b8baadc45-0835bd7963e6.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "alt": "Staro Rīga 2026 programma un gaismas karte | Kalendārs365 Latvijai",
+      "alt": "Staro Rīga 2027 festivāla datumi un programma | Kalendārs365 Latvijai",
       "design": "occasion",
       "kicker": "SVĒTKI UN TRADĪCIJAS",
       "subtitle": "Svētku stāsts un svarīgākie datumi",
       "year": 2027,
       "month": null,
       "titleLayout": {
-        "text": "Staro Rīga 2026 programma un gaismas karte",
+        "text": "Staro Rīga 2027 festivāla datumi un programma",
         "size": 55,
         "lines": [
-          "Staro Rīga 2026",
-          "programma un",
-          "gaismas karte"
+          "Staro Rīga 2027",
+          "festivāla datumi",
+          "un programma"
         ],
         "bounds": [
           [
             60.0,
             184.0,
-            482.5,
+            477.0,
             236.5
           ],
           [
             60.0,
             248.0,
-            456.5,
-            289.5
+            496.5,
+            289.0
           ],
           [
             60.0,
             311.5,
-            438.5,
-            365.0
+            456.5,
+            353.0
           ]
         ],
         "region": [
@@ -82288,10 +82288,10 @@
         "/assets/fonts/DM-Sans-Regular.ttf": "2b54817aa66ccbb25aad65c70d1462ff3ddf7f93ecd93cf3a61c819ef33aff93",
         "/assets/tradition-covers/occasion-staro-riga-a8c45df226cc-1280.webp": "a8c45df226cc17077e9b2cf18e57e3877cbd9fec62b25526837acb9fa98a32d7"
       },
-      "panelSha256": "f22e0db0aa544474ea7ededf801eb12c00dd6cb9b2522aa97549244f5d0d93b9",
-      "pixelSha256": "6b7dd74cb98212bfa776120b3d64f7abbe36c2b6f77e829cd506603a7589b6a6",
-      "sha256": "a1106793d0480531822207c540409bb43e6bcf54d3e86c2e6acee691b188c6f3",
-      "bytes": 169039,
+      "panelSha256": "e9bcaaa25da920aaaf6d63270e827eb8865e1c464bc28a49b54beac975519a0b",
+      "pixelSha256": "0835bd7963e6e625f579ae7ef775e3292bf4e64fd5bc6ed848530d8c060b746f",
+      "sha256": "925590ab97c5656049c5dab3814705bd39faf6ac76895300bb10adf2e82b53d5",
+      "bytes": 170802,
       "semanticFacts": {}
     },
     "/pasakumi/ziemassvetku-tirdzins-riga/": {
@@ -82395,25 +82395,25 @@
     },
     "/pasakumi/18-novembris-riga/": {
       "url": "/pasakumi/18-novembris-riga/",
-      "title": "18. novembra pasākumi Rīgā 2026",
+      "title": "18. novembra pasākumi Rīgā 2027",
       "family": "event_guide",
-      "src": "/assets/social-cards/v2/a23c566624a66437-3e0baabd6627.jpg",
+      "src": "/assets/social-cards/v2/a23c566624a66437-5589ac713e5a.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "alt": "18. novembra pasākumi Rīgā 2026 | Kalendārs365 Latvijai",
+      "alt": "18. novembra pasākumi Rīgā 2027 | Kalendārs365 Latvijai",
       "design": "occasion",
       "kicker": "PASĀKUMU CEĻVEDIS",
       "subtitle": "18.11.2026.",
       "year": 2027,
       "month": null,
       "titleLayout": {
-        "text": "18. novembra pasākumi Rīgā 2026",
+        "text": "18. novembra pasākumi Rīgā 2027",
         "size": 55,
         "lines": [
           "18. novembra",
           "pasākumi Rīgā",
-          "2026"
+          "2027"
         ],
         "bounds": [
           [
@@ -82431,7 +82431,7 @@
           [
             60.0,
             311.5,
-            196.0,
+            190.5,
             351.5
           ]
         ],
@@ -82479,10 +82479,10 @@
         "/assets/fonts/DM-Sans-Regular.ttf": "2b54817aa66ccbb25aad65c70d1462ff3ddf7f93ecd93cf3a61c819ef33aff93",
         "/assets/occasions/independence-960.webp": "90ce1ff9f127f0028bace2788b489a2d394d3b3e6e5704c795f17f14df3a190b"
       },
-      "panelSha256": "b2709fa3e0251c1bf48da33b0bcefaed106d86c3aeaf16c51e3d6e18d2b97fe3",
-      "pixelSha256": "3e0baabd6627c5bb8a9efa40ed360bccf8a2b9eb37b0f3fe401db5d678d18fc2",
-      "sha256": "5b76d84625708cd6fb52e7ab02c1345d0c50feff594f394d1fc79dffe391a555",
-      "bytes": 136097,
+      "panelSha256": "79e864bbc64b18b5a7b708fea36f941171aa5e8870d2e55efe00f5f874fa800c",
+      "pixelSha256": "5589ac713e5afe9d1717b162e13d4aa4b6006bf33e7c3321fc29269e4da50702",
+      "sha256": "53a947c857bfa132bb56b71ef3bee25ac5e68bd93387f6e666e8abde9b5a8e26",
+      "bytes": 135439,
       "semanticFacts": {}
     },
     "/pasakumi/liepaja-2027-atklasana/": {
@@ -83000,24 +83000,24 @@
     },
     "/pasakumi/muzeju-nakts/": {
       "url": "/pasakumi/muzeju-nakts/",
-      "title": "Muzeju nakts Latvijā",
+      "title": "Muzeju nakts Latvijā 2027",
       "family": "event_guide",
-      "src": "/assets/social-cards/v2/b8c20008637b17a0-ff064cee1ba4.jpg",
+      "src": "/assets/social-cards/v2/b8c20008637b17a0-c63291cf541f.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "alt": "Muzeju nakts Latvijā | Kalendārs365 Latvijai",
+      "alt": "Muzeju nakts Latvijā 2027 | Kalendārs365 Latvijai",
       "design": "occasion",
       "kicker": "PASĀKUMU CEĻVEDIS",
       "subtitle": "2027. gada datums vēl jāizziņo",
       "year": 2027,
       "month": null,
       "titleLayout": {
-        "text": "Muzeju nakts Latvijā",
+        "text": "Muzeju nakts Latvijā 2027",
         "size": 55,
         "lines": [
           "Muzeju nakts",
-          "Latvijā"
+          "Latvijā 2027"
         ],
         "bounds": [
           [
@@ -83029,7 +83029,7 @@
           [
             60.0,
             248.0,
-            240.5,
+            384.0,
             300.5
           ]
         ],
@@ -83077,10 +83077,10 @@
         "/assets/fonts/DM-Sans-Regular.ttf": "2b54817aa66ccbb25aad65c70d1462ff3ddf7f93ecd93cf3a61c819ef33aff93",
         "/assets/occasions/language-960.webp": "d3cb620ed472cc5e7cba8e8e76a9c3607fc01c86e03c97ae38dafa3a8e51af56"
       },
-      "panelSha256": "f65d3c1c01b7b1848f7b8cc6049a1eb44c751a6d59e93f7e6d1a59c3d102cb20",
-      "pixelSha256": "ff064cee1ba4504794f7e7d31c40313136399752e077dbc0dcad32b22f7561b6",
-      "sha256": "5d1a8154e155c13831ee7455f5f430cdcb9d484410e95daa3342457bbd4eaabd",
-      "bytes": 133230,
+      "panelSha256": "b2aac343bd2bf939a176ec944eee022bd87793be23065274047c97382b73df5e",
+      "pixelSha256": "c63291cf541f214bf8ca28da894dc14ee974e345be198bc8a85b9935ffb5faae",
+      "sha256": "d11c4a727d9e8c050b22874582c3494689b068a90fabd080ad00839cb57082d5",
+      "bytes": 138557,
       "semanticFacts": {}
     },
     "/pasakumi/rigas-operas-festivals/": {
@@ -83425,24 +83425,24 @@
     },
     "/pasakumi/senas-uguns-nakts/": {
       "url": "/pasakumi/senas-uguns-nakts/",
-      "title": "Senās uguns nakts Latvijas piekrastē",
+      "title": "Senās uguns nakts Latvijā 2027",
       "family": "event_guide",
-      "src": "/assets/social-cards/v2/ea26b1025447532f-ce0a5c4258e2.jpg",
+      "src": "/assets/social-cards/v2/ea26b1025447532f-66c7fdef085c.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "alt": "Senās uguns nakts Latvijas piekrastē | Kalendārs365 Latvijai",
+      "alt": "Senās uguns nakts Latvijā 2027 | Kalendārs365 Latvijai",
       "design": "occasion",
       "kicker": "PASĀKUMU CEĻVEDIS",
       "subtitle": "2027. gada vietējās norises vēl jāizziņo",
       "year": 2027,
       "month": null,
       "titleLayout": {
-        "text": "Senās uguns nakts Latvijas piekrastē",
+        "text": "Senās uguns nakts Latvijā 2027",
         "size": 55,
         "lines": [
           "Senās uguns nakts",
-          "Latvijas piekrastē"
+          "Latvijā 2027"
         ],
         "bounds": [
           [
@@ -83454,7 +83454,7 @@
           [
             60.0,
             248.0,
-            538.5,
+            384.0,
             300.5
           ]
         ],
@@ -83502,10 +83502,10 @@
         "/assets/fonts/DM-Sans-Bold.ttf": "6193c6c4a9aeb329610cd1991a7c93c1d0d93100fc9901cd43b83ccbdda9cca7",
         "/assets/fonts/DM-Sans-Regular.ttf": "2b54817aa66ccbb25aad65c70d1462ff3ddf7f93ecd93cf3a61c819ef33aff93"
       },
-      "panelSha256": "607c969e6f8488c28a5db84b4e157efe3d20a0c667d2ad116e2f99b9d8ae6e51",
-      "pixelSha256": "ce0a5c4258e20983a23d8da8031816bbd56125f84bbbab797b89a6a03fa41201",
-      "sha256": "1ee09bdd8b2640de9405babf13ac0c5f9cf97f8e05009d8ef800bb09daff7764",
-      "bytes": 184516,
+      "panelSha256": "4a97ee4c154557839c457a627ce74a4810a11ec8d97c26300b31f27caf2780ea",
+      "pixelSha256": "66c7fdef085c9e0593f77eb3dd212ae7e85f8a3059fa7dc4514808ac6f11680e",
+      "sha256": "dd89d091309a4465c268f3ecf98c77cb6057892e1a57f3992611db31b22ab11e",
+      "bytes": 179636,
       "semanticFacts": {}
     },
     "/pasakumi/balta-nakts/": {
@@ -83595,24 +83595,24 @@
     },
     "/pasakumi/zinatnieku-nakts/": {
       "url": "/pasakumi/zinatnieku-nakts/",
-      "title": "Zinātnieku nakts Latvijā",
+      "title": "Zinātnieku nakts Latvijā 2027",
       "family": "event_guide",
-      "src": "/assets/social-cards/v2/ddaf57bb709f1a53-e392beab2798.jpg",
+      "src": "/assets/social-cards/v2/ddaf57bb709f1a53-3a18272c0839.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "alt": "Zinātnieku nakts Latvijā | Kalendārs365 Latvijai",
+      "alt": "Zinātnieku nakts Latvijā 2027 | Kalendārs365 Latvijai",
       "design": "occasion",
       "kicker": "PASĀKUMU CEĻVEDIS",
       "subtitle": "2027. gada programma vēl jāizziņo",
       "year": 2027,
       "month": null,
       "titleLayout": {
-        "text": "Zinātnieku nakts Latvijā",
+        "text": "Zinātnieku nakts Latvijā 2027",
         "size": 55,
         "lines": [
           "Zinātnieku nakts",
-          "Latvijā"
+          "Latvijā 2027"
         ],
         "bounds": [
           [
@@ -83624,7 +83624,7 @@
           [
             60.0,
             248.0,
-            240.5,
+            384.0,
             300.5
           ]
         ],
@@ -83672,33 +83672,33 @@
         "/assets/fonts/DM-Sans-Regular.ttf": "2b54817aa66ccbb25aad65c70d1462ff3ddf7f93ecd93cf3a61c819ef33aff93",
         "/assets/universities/rtu.jpg": "a05585e3fd8d171c2d35e5fc298218479c320d365294f30541a1ec49c98eda11"
       },
-      "panelSha256": "1598d103fe6e14d652b8f10a5a2441a509ceb04ab8be48e607beac5d28f38e28",
-      "pixelSha256": "e392beab2798847b46b68421b7224ed48e00f35e5462b70eeea31632f01c71ae",
-      "sha256": "a10d91ef651a100bfb256e23d8b51ddaeabc226237de22c841f12004ecff6ed1",
-      "bytes": 142968,
+      "panelSha256": "3844da9487de8a40319f67892675aa861ac632c2f373c3e965ae9024730d3695",
+      "pixelSha256": "3a18272c0839e8620c26c395636407e086ab4ab1d06ce6bd92f8c07015ad3984",
+      "sha256": "76c917b6396e7cb42522392dd08d1d4085607c59a12b2ab0b88826494454316e",
+      "bytes": 147558,
       "semanticFacts": {}
     },
     "/pasakumi/legendu-nakts/": {
       "url": "/pasakumi/legendu-nakts/",
-      "title": "Leģendu nakts Latvijas pilīs un muižās",
+      "title": "Leģendu nakts Latvijas pilīs un muižās 2027",
       "family": "event_guide",
-      "src": "/assets/social-cards/v2/6180b3610fb5414e-4bd254bdf0e0.jpg",
+      "src": "/assets/social-cards/v2/6180b3610fb5414e-b4318aa526b7.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "alt": "Leģendu nakts Latvijas pilīs un muižās | Kalendārs365 Latvijai",
+      "alt": "Leģendu nakts Latvijas pilīs un muižās 2027 | Kalendārs365 Latvijai",
       "design": "occasion",
       "kicker": "PASĀKUMU CEĻVEDIS",
       "subtitle": "2027. gada programma vēl jāizziņo",
       "year": 2027,
       "month": null,
       "titleLayout": {
-        "text": "Leģendu nakts Latvijas pilīs un muižās",
+        "text": "Leģendu nakts Latvijas pilīs un muižās 2027",
         "size": 55,
         "lines": [
           "Leģendu nakts",
           "Latvijas pilīs un",
-          "muižās"
+          "muižās 2027"
         ],
         "bounds": [
           [
@@ -83716,7 +83716,7 @@
           [
             60.0,
             311.5,
-            249.5,
+            393.0,
             353.0
           ]
         ],
@@ -83764,10 +83764,10 @@
         "/assets/fonts/DM-Sans-Bold.ttf": "6193c6c4a9aeb329610cd1991a7c93c1d0d93100fc9901cd43b83ccbdda9cca7",
         "/assets/fonts/DM-Sans-Regular.ttf": "2b54817aa66ccbb25aad65c70d1462ff3ddf7f93ecd93cf3a61c819ef33aff93"
       },
-      "panelSha256": "72073b3ce91d8ee0eabd20e88e221b657df5fceef8f45b9d0e207818715a7ce3",
-      "pixelSha256": "4bd254bdf0e045834e4ec385b598fb5e74f0a1a44c2ded6781f97543dc3f2ec3",
-      "sha256": "5dba36a53c2079368e285f127ab1b73e1c0a4d4209778dfaa631468b9ae84e35",
-      "bytes": 140660,
+      "panelSha256": "40a3d4b3b4cd160acc2d7f5101e9921668a153a8a2abbb7c720747e77b85f7b8",
+      "pixelSha256": "b4318aa526b70990b4e4ab2212d428cc76bfade8a67490488aee13f03b63ebcc",
+      "sha256": "3f7d3d0698adfd8b0727cbca6d3f4e0a1b3116a164e005872a23cd55acf5220b",
+      "bytes": 145601,
       "semanticFacts": {}
     },
     "/pasakumi/bluka-vakars/": {
@@ -83864,24 +83864,24 @@
     },
     "/pasakumi/melna-piektdiena/": {
       "url": "/pasakumi/melna-piektdiena/",
-      "title": "Melnā piektdiena 2026 Latvijā",
+      "title": "Melnā piektdiena 2027 Latvijā",
       "family": "event_guide",
-      "src": "/assets/social-cards/v2/3d311317c741b873-4c6ee32539c5.jpg",
+      "src": "/assets/social-cards/v2/3d311317c741b873-382e5c487a49.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "alt": "Melnā piektdiena 2026 Latvijā | Kalendārs365 Latvijai",
+      "alt": "Melnā piektdiena 2027 Latvijā | Kalendārs365 Latvijai",
       "design": "occasion",
       "kicker": "PASĀKUMU CEĻVEDIS",
       "subtitle": "27.11.2026.",
       "year": 2027,
       "month": null,
       "titleLayout": {
-        "text": "Melnā piektdiena 2026 Latvijā",
+        "text": "Melnā piektdiena 2027 Latvijā",
         "size": 55,
         "lines": [
           "Melnā piektdiena",
-          "2026 Latvijā"
+          "2027 Latvijā"
         ],
         "bounds": [
           [
@@ -83893,7 +83893,7 @@
           [
             60.0,
             248.0,
-            389.5,
+            384.0,
             300.5
           ]
         ],
@@ -83941,32 +83941,32 @@
         "/assets/fonts/DM-Sans-Bold.ttf": "6193c6c4a9aeb329610cd1991a7c93c1d0d93100fc9901cd43b83ccbdda9cca7",
         "/assets/fonts/DM-Sans-Regular.ttf": "2b54817aa66ccbb25aad65c70d1462ff3ddf7f93ecd93cf3a61c819ef33aff93"
       },
-      "panelSha256": "433ec357833941e74c565960372d7a005fae5eaf13ea8334c4f582ed771cd959",
-      "pixelSha256": "4c6ee32539c50ba52eb94e7de281b15b070d95ee6ba95843607913af958eaccf",
-      "sha256": "a7ff73fc378eab3c809fc925bc77b6bcd7a9be2be1f7d7699725cbe19d26df0c",
-      "bytes": 164226,
+      "panelSha256": "9b9079c6490458d80d40227463987af7331b4f5739fd58132e7135c1f98e402c",
+      "pixelSha256": "382e5c487a49ba3b1ede3dca18906a4c8715c4a8dd8488f11c19fab795f2722b",
+      "sha256": "0d78d6caed15784c7a70c2112be7154de62bdea949cd1a33b25115a65a050f0b",
+      "bytes": 163593,
       "semanticFacts": {}
     },
     "/pasakumi/kiberpirmdiena/": {
       "url": "/pasakumi/kiberpirmdiena/",
-      "title": "Kiberpirmdiena 2026 Latvijā",
+      "title": "Kiberpirmdiena 2027 Latvijā",
       "family": "event_guide",
-      "src": "/assets/social-cards/v2/8bb31e18dda5359f-6dce2c599282.jpg",
+      "src": "/assets/social-cards/v2/8bb31e18dda5359f-727511180b86.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "alt": "Kiberpirmdiena 2026 Latvijā | Kalendārs365 Latvijai",
+      "alt": "Kiberpirmdiena 2027 Latvijā | Kalendārs365 Latvijai",
       "design": "occasion",
       "kicker": "PASĀKUMU CEĻVEDIS",
       "subtitle": "30.11.2026.",
       "year": 2027,
       "month": null,
       "titleLayout": {
-        "text": "Kiberpirmdiena 2026 Latvijā",
+        "text": "Kiberpirmdiena 2027 Latvijā",
         "size": 55,
         "lines": [
           "Kiberpirmdiena",
-          "2026 Latvijā"
+          "2027 Latvijā"
         ],
         "bounds": [
           [
@@ -83978,7 +83978,7 @@
           [
             60.0,
             248.0,
-            389.5,
+            384.0,
             300.5
           ]
         ],
@@ -84026,10 +84026,10 @@
         "/assets/fonts/DM-Sans-Bold.ttf": "6193c6c4a9aeb329610cd1991a7c93c1d0d93100fc9901cd43b83ccbdda9cca7",
         "/assets/fonts/DM-Sans-Regular.ttf": "2b54817aa66ccbb25aad65c70d1462ff3ddf7f93ecd93cf3a61c819ef33aff93"
       },
-      "panelSha256": "31583dc49db53c257bd8db835523d6a1c0adb28fe679b651597fc0135eaa045e",
-      "pixelSha256": "6dce2c599282ef96bd7dcaa24da0223c95ba677b8caa1204dc82226356559378",
-      "sha256": "18b29dbbb2a651a2d5f82da15d184547c8416f4d09d8e77b43bdf8a66f5dc4de",
-      "bytes": 162557,
+      "panelSha256": "6557320ef915964bf3470411c15c64dffd72cabbcc0ae4fd2142c7b7fe490270",
+      "pixelSha256": "727511180b86a181a3a1be0fb26a089808cbdcdd6217f9e0dc3fd048dc0286b8",
+      "sha256": "5debc051f38fac6eea9bc254ec7ab824b50a902b1d0ec62911b58c694e2aa8a3",
+      "bytes": 161942,
       "semanticFacts": {}
     },
     "/pabalstu-izmaksas/gimenes-valsts-pabalsts/": {

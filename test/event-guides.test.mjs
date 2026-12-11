@@ -16,7 +16,12 @@ test('guides are discovered from the existing important-days page, with one cano
 test('unannounced editions do not expose invented future dates or downloadable recurring events',()=>{
  for(const guide of guides){const page=html(guide.url);assert(guide.sections.length>=4);assert(guide.sources.length);assert.equal(new Set(guide.sections.map(s=>s.text)).size,guide.sections.length);assert(page.includes('Nākamā norise vēl jāizziņo')===guide.pending);
   const filename=`_site/kalendari/pasakumi/${guide.slug}.ics`;
-  if(guide.pending){assert(!page.includes(`href="/kalendari/pasakumi/${guide.slug}.ics"`));assert(!fs.existsSync(filename));assert(page.includes(guide.start));}
+  if(guide.pending){assert(!page.includes(`href="/kalendari/pasakumi/${guide.slug}.ics"`));if (guide.slug === '18-novembris-riga') {
+   const archive = fs.readFileSync(filename, 'utf8');
+   assert(archive.includes('DTSTART;VALUE=DATE:20261118'));
+   assert(!archive.includes('DTSTART;VALUE=DATE:20271118'));
+  } else assert(!fs.existsSync(filename));
+  assert(page.includes(guide.start));}
   else {const raw=fs.readFileSync(filename,'utf8');assert(raw.startsWith('BEGIN:VCALENDAR\r\n'));assert(raw.endsWith('END:VCALENDAR\r\n'));assert(!raw.replaceAll('\r\n','').includes('\n'));assert(!raw.includes('RRULE'));for(const line of raw.split('\r\n'))assert(Buffer.byteLength(line)<=75);assert.equal((raw.match(/BEGIN:VEVENT/g)||[]).length,1);
    if(guide.startsAt){assert(raw.includes('DTSTART:'+guide.startsAt));assert(raw.includes('DTEND:'+guide.endsAt));}
    else {const d=new Date((guide.end||guide.start)+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+1);assert(raw.includes('DTEND;VALUE=DATE:'+d.toISOString().slice(0,10).replaceAll('-','')));assert(page.includes('Visas dienas ieraksts'));}

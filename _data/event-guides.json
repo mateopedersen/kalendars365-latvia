@@ -154,7 +154,7 @@
     {
       "slug": "18-novembris-riga",
       "url": "/pasakumi/18-novembris-riga/",
-      "title": "18. novembra pasākumi Rīgā 2026",
+      "title": "18. novembra pasākumi Rīgā 2027",
       "category": "Valsts svētki",
       "city": "Rīga",
       "dateLabel": "18.11.2026.",
@@ -165,6 +165,12 @@
       "admission": "Pašvaldības programmā bez maksas, ja nav norādīts citādi. Dažviet vajadzīgi ielūgumi.",
       "photo": "occasion:neatkaribas-atjaunosanas-diena",
       "sources": [
+        {
+          "title": "Latvijas svētku dienu likums",
+          "url": "https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam",
+          "purpose": "18. novembra valsts svētku datums.",
+          "kind": "Pamatavots"
+        },
         {
           "title": "Pašvaldības 18. novembra programma",
           "url": "https://www.riga.lv/lv/notikums/svetku-pasakumi-18-novembri?date=0",
@@ -178,7 +184,7 @@
           "kind": "Noteikumi un skaidrojumi"
         }
       ],
-      "intro": "18. novembrī Rīgā var apvienot valsts svētku norises un vakara gaismas pastaigu. Ērtāk ir izvēlēties vienu dienas pieturu un vienu vakara mērķi. Zemāk apkopoti pašvaldības publicētie 2026. gada orientieri; katrai norisei ir sava vieta un sākums.",
+      "intro": "2027. gadā Latvijas Republikas proklamēšanas diena ir ceturtdiena, 18. novembris. Pašvaldības detalizētā svētku programma vēl nav publicēta. Zemāk arhīvā var apskatīt 2026. gada norises.",
       "sections": [
         {
           "title": "Parāde un dienas norises",
@@ -210,9 +216,9 @@
         "staro",
         "ziemassvetku-tirdzins-riga"
       ],
-      "pending": false,
+      "pending": true,
       "checkedAt": "2026-11-15",
-      "description": "Kad notiek 18. novembra pasākumi Rīgā? Kur notiek 18. novembra pasākumi Rīgā? 18.11.2026. Vieta, programma un pārbaudītais datumu pārskats līdz 2030. gadam.",
+      "description": "2027. gadā Latvijas Republikas proklamēšanas diena ir ceturtdiena, 18. novembris. Pašvaldības detalizētā svētku programma vēl nav publicēta. Zemāk arhīvā var apskatīt 2026. gada norises.",
       "mapQuery": "Brīvības laukums, Rīga, Latvia",
       "checklist": [
         "Izvēlies parādi, muzeju vai koncertu pēc konkrētā sākuma.",
@@ -261,12 +267,12 @@
         {
           "year": 2026,
           "date": "18.11.2026.",
-          "status": "Šajā ceļvedī apkopota pašvaldības publicētā programma."
+          "status": "Iepriekšējā norise. Programmas arhīvs."
         },
         {
           "year": 2027,
           "date": "18.11.2027.",
-          "status": "Valsts svētku datums; konkrētā gada pasākumu programma jāprecizē."
+          "status": "Valsts svētku diena. Pašvaldības programma vēl nav publicēta."
         },
         {
           "year": 2028,
@@ -287,11 +293,11 @@
       "quickAnswers": [
         {
           "question": "Kad notiek 18. novembra pasākumi Rīgā?",
-          "answer": "Publicētais datums ir 18.11.2026. Atsevišķas norises 10.00–23.00."
+          "answer": "Valsts svētki ir 18.11.2027. Atsevišķu pasākumu laiku un vietu pašvaldība paziņos vēlāk."
         },
         {
           "question": "Kur notiek 18. novembra pasākumi Rīgā?",
-          "answer": "Brīvības laukums, 11. novembra krastmala un citas Rīgas vietas. Pirms brauciena pārbaudi izvēlētās norises adresi un ieejas nosacījumus."
+          "answer": "Brīvības laukums un 11. novembra krastmala bija 2026. gada norises vietas. 2027. gadā pirms brauciena pārbaudi Rīgas pašvaldības programmu."
         }
       ]
     },
@@ -1181,7 +1187,7 @@
     {
       "slug": "muzeju-nakts",
       "url": "/pasakumi/muzeju-nakts/",
-      "title": "Muzeju nakts Latvijā",
+      "title": "Muzeju nakts Latvijā 2027",
       "category": "Kultūra naktī",
       "city": "Latvija",
       "dateLabel": "2027. gada datums vēl jāizziņo",
@@ -1205,7 +1211,7 @@
           "kind": "Arhīvs / nākamie paziņojumi"
         }
       ],
-      "intro": "Muzeju nakts pārvērš muzeju apmeklējumu kopīgā vakara maršrutā. Latvijas 2026. gada norise notika 23. maijā, naktī uz 24. maiju. 2027. gada Latvijas datums pārbaudītajos avotos vēl nav izziņots; citas valsts kalendārs to neapstiprina.",
+      "intro": "Latvijas Muzeju nakts 2027. gada datumu un dalībnieku programmu pārbaudi Kultūras ministrijas lapā. Zemāk saglabāts 2026. gada piemērs.",
       "sections": [
         {
           "title": "Divas vai trīs pieturas",
@@ -1239,7 +1245,7 @@
       ],
       "pending": true,
       "checkedAt": "2026-11-15",
-      "description": "Kad notiek Muzeju nakts? Kur notiek Muzeju nakts? 2027. gada datums vēl jāizziņo Vieta, programma un pārbaudītais datumu pārskats līdz 2030. gadam.",
+      "description": "Latvijas Muzeju nakts 2027. gada datumu un dalībnieku programmu pārbaudi Kultūras ministrijas lapā. Zemāk saglabāts 2026. gada piemērs.",
       "checklist": [
         "Attiecīgā gada dalībmuzeju saraksts.",
         "Atsevišķas ekskursijas rezervācija un dalībnieku skaits.",
@@ -1286,8 +1292,8 @@
       "editionDates": [
         {
           "year": 2026,
-          "date": "2027. gada datums vēl jāizziņo",
-          "status": "Arhīva norise; nav nākamās sezonas apstiprinājums."
+          "date": "23.05.2026.",
+          "status": "Iepriekšējā norise. Programmas arhīvs."
         },
         {
           "year": 2027,
@@ -1909,7 +1915,7 @@
     {
       "slug": "senas-uguns-nakts",
       "url": "/pasakumi/senas-uguns-nakts/",
-      "title": "Senās uguns nakts Latvijas piekrastē",
+      "title": "Senās uguns nakts Latvijā 2027",
       "category": "Piekrastes tradīcijas",
       "city": "Latvijas piekraste",
       "dateLabel": "2027. gada vietējās norises vēl jāizziņo",
@@ -1927,7 +1933,7 @@
           "kind": "Arhīvs / nākamie paziņojumi"
         }
       ],
-      "intro": "Senās uguns nakts saista piekrastes vietas vakara ugunīs. Pārbaudītā Staldzenes norise 2026. gadā bija 29. augustā 20.00–22.00. Katrai vietai ir savs rīkotājs un programma; 2027. gada konkrētās norises vēl jāpārbauda.",
+      "intro": "Senās uguns nakts norises 2027. gadā izziņos piekrastes pašvaldības un vietējie rīkotāji. 2026. gada Staldzenes norise zemāk palīdz saprast pasākuma veidu.",
       "sections": [
         {
           "title": "Izvēlies konkrētu vietu",
@@ -1961,7 +1967,7 @@
       ],
       "pending": true,
       "checkedAt": "2026-11-15",
-      "description": "Kad notiek Senās uguns nakts? Kur notiek Senās uguns nakts? 2027. gada vietējās norises vēl jāizziņo Vieta, programma un pārbaudītais datumu pārskats līdz 2030. gadam.",
+      "description": "Senās uguns nakts norises 2027. gadā izziņos piekrastes pašvaldības un vietējie rīkotāji. 2026. gada Staldzenes norise zemāk palīdz saprast pasākuma veidu.",
       "checklist": [
         "Oficiāli izziņota pulcēšanās vieta piekrastē.",
         "Vējš un rīkotāja norādes par uguns drošību.",
@@ -2008,8 +2014,8 @@
       "editionDates": [
         {
           "year": 2026,
-          "date": "2027. gada vietējās norises vēl jāizziņo",
-          "status": "Arhīva norise; nav nākamās sezonas apstiprinājums."
+          "date": "29.08.2026.",
+          "status": "Iepriekšējā norise. Programmas arhīvs."
         },
         {
           "year": 2027,
@@ -2193,7 +2199,7 @@
     {
       "slug": "zinatnieku-nakts",
       "url": "/pasakumi/zinatnieku-nakts/",
-      "title": "Zinātnieku nakts Latvijā",
+      "title": "Zinātnieku nakts Latvijā 2027",
       "category": "Zinātne",
       "city": "Latvija",
       "dateLabel": "2027. gada programma vēl jāizziņo",
@@ -2217,7 +2223,7 @@
           "kind": "Arhīvs / nākamie paziņojumi"
         }
       ],
-      "intro": "Zinātnieku nakts ļauj ielūkoties vietās, kur pētniecība notiek ikdienā. IZM apstiprinātā 2026. gada norise Latvijā notika 25. septembrī. 2027. gada datums, dalībvietas un reģistrācijas termiņi jāpārbauda jaunajā programmā.",
+      "intro": "Latvijas 2027. gada laboratoriju, eksperimentu un darbnīcu programma vēl jāprecizē pie vietējiem rīkotājiem. Zemāk ir 2026. gada norises arhīvs.",
       "sections": [
         {
           "title": "Izvēlies aktivitāti",
@@ -2251,7 +2257,7 @@
       ],
       "pending": true,
       "checkedAt": "2026-11-15",
-      "description": "Kad notiek Zinātnieku nakts? Kur notiek Zinātnieku nakts? 2027. gada programma vēl jāizziņo Vieta, programma un pārbaudītais datumu pārskats līdz 2030. gadam.",
+      "description": "Latvijas 2027. gada laboratoriju, eksperimentu un darbnīcu programma vēl jāprecizē pie vietējiem rīkotājiem. Zemāk ir 2026. gada norises arhīvs.",
       "checklist": [
         "Dalībvietas ēka un precīza ieeja.",
         "Aktivitātes vecuma, valodas un drošības prasības.",
@@ -2298,8 +2304,8 @@
       "editionDates": [
         {
           "year": 2026,
-          "date": "2027. gada programma vēl jāizziņo",
-          "status": "Arhīva norise; nav nākamās sezonas apstiprinājums."
+          "date": "25.09.2026.",
+          "status": "Iepriekšējā norise. Programmas arhīvs."
         },
         {
           "year": 2027,
@@ -2336,7 +2342,7 @@
     {
       "slug": "legendu-nakts",
       "url": "/pasakumi/legendu-nakts/",
-      "title": "Leģendu nakts Latvijas pilīs un muižās",
+      "title": "Leģendu nakts Latvijas pilīs un muižās 2027",
       "category": "Kultūra naktī",
       "city": "Latvija",
       "dateLabel": "2027. gada programma vēl jāizziņo",
@@ -2360,7 +2366,7 @@
           "kind": "Arhīvs / nākamie paziņojumi"
         }
       ],
-      "intro": "Leģendu naktī pilis un muižas atveras vakara stāstiem, ekskursijām un īpašām norisēm. Pārbaudītā 2026. gada akcija notika 31. oktobrī. Katras dalībvietas programma un ieejas nosacījumi jālasa atsevišķi.",
+      "intro": "2027. gada datumu un dalībnieku sarakstu pārbaudi Latvijas Piļu un muižu asociācijā. Šeit saglabāts arī iepriekšējās sezonas piemērs.",
       "sections": [
         {
           "title": "Viena muiža vai neliels loks",
@@ -2394,7 +2400,7 @@
       ],
       "pending": true,
       "checkedAt": "2026-11-15",
-      "description": "Kad notiek Leģendu nakts? Kur notiek Leģendu nakts? 2027. gada programma vēl jāizziņo Vieta, programma un pārbaudītais datumu pārskats līdz 2030. gadam.",
+      "description": "2027. gada datumu un dalībnieku sarakstu pārbaudi Latvijas Piļu un muižu asociācijā. Šeit saglabāts arī iepriekšējās sezonas piemērs.",
       "checklist": [
         "Tieši šīs sezonas dalībmuiža un izvēlētā norise.",
         "Ekskursijas vai vakariņu rezervācija.",
@@ -2441,8 +2447,8 @@
       "editionDates": [
         {
           "year": 2026,
-          "date": "2027. gada programma vēl jāizziņo",
-          "status": "Arhīva norise; nav nākamās sezonas apstiprinājums."
+          "date": "31.10.2026.",
+          "status": "Iepriekšējā norise. Programmas arhīvs."
         },
         {
           "year": 2027,
@@ -2637,13 +2643,13 @@
       "shopping": true,
       "slug": "melna-piektdiena",
       "url": "/pasakumi/melna-piektdiena/",
-      "title": "Melnā piektdiena 2026 Latvijā",
-      "description": "Kad ir Melnā piektdiena? Kur notiek Melnā piektdiena? Datumi 2026.–2030. gadam, veikalu piedāvājumi un cenu salīdzināšana Latvijā.",
+      "title": "Melnā piektdiena 2027 Latvijā",
+      "description": "Melnā piektdiena 2027. gadā ir 26. novembrī. Pirms pirkuma pārbaudi preces modeli un kopējo cenu ar piegādi. Iepriekšējo gadu kampaņas šeit saglabātas salīdzināšanai.",
       "dateLabel": "27.11.2026.",
-      "start": "2026-11-27",
+      "start": "2027-11-26",
       "time": "Piektdiena; katram tirgotājam savs akcijas termiņš",
       "place": "Latvijas e-veikali un klātienes veikali",
-      "intro": "Melnā piektdiena 2026. gadā Latvijā ir 27. novembrī. Pirms dāvanu sezonas noder viens konkrēts pirkumu saraksts un saglabāta cena: tā var pamanīt īstu samazinājumu arī tad, ja reklāma ir skaļāka par ietaupījumu. Šajā ceļvedī atdalām izziņoto 2026. gada informāciju no agrāko kampaņu piemēriem.",
+      "intro": "Melnā piektdiena 2027. gadā ir 26. novembrī. Pirms pirkuma pārbaudi preces modeli un kopējo cenu ar piegādi. Iepriekšējo gadu kampaņas šeit saglabātas salīdzināšanai.",
       "sources": [
         {
           "title": "Euronics 2026. gada kampaņas datumi",
@@ -2760,7 +2766,7 @@
         },
         {
           "question": "Vai 2025. gada 40% akcija atkārtosies?",
-          "answer": "Vēsturiskā akcija ir arhīva piemērs, ne 2026. gada garantija."
+          "answer": "Vēsturiskā akcija ir arhīva piemērs. 2027. gada piedāvājumus noteiks tirgotāji."
         }
       ],
       "confirmed": [
@@ -2806,7 +2812,7 @@
       "quickAnswers": [
         {
           "question": "Kad ir Melnā piektdiena?",
-          "answer": "Kalendāra datums 2026. gadā ir 27.11.2026. Veikalu akcijas var sākties agrāk vai beigties vēlāk; to noteikumus pārbaudi atsevišķi."
+          "answer": "Kalendāra datums ir 26.11.2027. Veikalu kampaņu termiņus pārbaudi pie katra tirgotāja."
         },
         {
           "question": "Kur notiek Melnā piektdiena?",
@@ -2825,13 +2831,13 @@
       "shopping": true,
       "slug": "kiberpirmdiena",
       "url": "/pasakumi/kiberpirmdiena/",
-      "title": "Kiberpirmdiena 2026 Latvijā",
-      "description": "Kad ir Kiberpirmdiena? Kur notiek Kiberpirmdiena? Datumi 2026.–2030. gadam, veikalu piedāvājumi un cenu salīdzināšana Latvijā.",
+      "title": "Kiberpirmdiena 2027 Latvijā",
+      "description": "Kiberpirmdiena 2027. gadā ir 29. novembrī. Pirms pirkuma pārbaudi preces modeli un kopējo cenu ar piegādi. Iepriekšējo gadu kampaņas šeit saglabātas salīdzināšanai.",
       "dateLabel": "30.11.2026.",
-      "start": "2026-11-30",
+      "start": "2027-11-29",
       "time": "Pirmdiena; piedāvājuma beigas pārbaudi pie tirgotāja",
       "place": "Latvijas interneta veikali un pārdevēji, kas piegādā Latvijā",
-      "intro": "Kiberpirmdiena 2026. gadā ir 30. novembrī pirmdien pēc Melnās piektdienas. Latvijā tā bieži ir daļa no viena ilgāka iepirkšanās perioda. Šajā dienā vērtīgākais salīdzinājums ir ar paša saglabāto piektdienas piedāvājumu: tas pats modelis, tas pats pārdevējs un pilna summa līdz saņemšanai.",
+      "intro": "Kiberpirmdiena 2027. gadā ir 29. novembrī. Pirms pirkuma pārbaudi preces modeli un kopējo cenu ar piegādi. Iepriekšējo gadu kampaņas šeit saglabātas salīdzināšanai.",
       "sources": [
         {
           "title": "220.lv par Kiberpirmdienu 2026",
@@ -2994,7 +3000,7 @@
       "quickAnswers": [
         {
           "question": "Kad ir Kiberpirmdiena?",
-          "answer": "Kalendāra datums 2026. gadā ir 30.11.2026. Veikalu akcijas var sākties agrāk vai beigties vēlāk; to noteikumus pārbaudi atsevišķi."
+          "answer": "Kalendāra datums ir 29.11.2027. Veikalu kampaņu termiņus pārbaudi pie katra tirgotāja."
         },
         {
           "question": "Kur notiek Kiberpirmdiena?",

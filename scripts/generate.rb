@@ -700,9 +700,9 @@ ROUTES.each do |r|
  desc="#{title}. #{m ? "#{Date.new(y,m,-1).day} #{Date.new(y,m,-1).day == 31 ? 'diena' : 'dienas'}, ISO nedēļas un izvēlētā mēneša plānošana." : 'Pārskatāmi datumi, plānošanas rīki un saites uz avotiem.'} Kalendārs365 Latvijai." if desc.empty?
  desc=SEARCH_SNIPPETS.description(f, year:y, month:m, slug:slug, fallback:desc)
  if f=='occasion' && slug=='staro-riga'
-  title='Staro Rīga 2026 programma un gaismas karte'
-  heading='Staro Rīga 2026'
-  desc='Staro Rīga 2026 norises arhīvs. Gaismas festivāla vakari no 15. līdz 18. novembrim, programma, gaismas objektu karte un pastaigu maršruti Rīgā.'
+  title='Staro Rīga 2027 festivāla datumi un programma'
+  heading='Staro Rīga 2027'
+  desc='Staro Rīga 2027 notiks 18.–21. novembrī no 17.00 līdz 23.00. Skati LiveRiga apstiprinātos datumus, saglabā vakarus kalendārā un apskati 2026. gada kartes arhīvu.'
  end
  CalendarIndexingPolicy.validate!(p,noindex)
  front={'layout'=>'default','title'=>title,'description'=>desc,'permalink'=>p,'family'=>f,'city_id'=>(%w[sun_city moon_city].include?(f) ? slug : nil),'year'=>(r['Year'].empty? ? nil : y),'month'=>m,'week'=>week,'calendar_name'=>(f=='name_calendar' ? r['Latvian title/topic'] : nil),'view'=>(f=='iso_week' ? 'week' : f=='year' ? 'year' : nil),'noindex'=>noindex}

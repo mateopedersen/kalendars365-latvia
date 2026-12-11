@@ -4,11 +4,11 @@ PRODID:-//Kalendars365.lv//Events//LV
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:melna-piektdiena-2026-11-27@kalendars365.lv
+UID:melna-piektdiena-2027-11-26@kalendars365.lv
 DTSTAMP:20261115T180000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Melnā piektdiena 2026 Latvijā
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Melnā piektdiena 2027 Latvijā
 LOCATION:Latvijas e-veikali un klātienes veikali
 DESCRIPTION:Piektdiena\; katram tirgotājam savs akcijas termiņš. https:/
  /www.euronics.lv/blackfriday

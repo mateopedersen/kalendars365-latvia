@@ -2256,20 +2256,20 @@
     "proseLinksSha256": "64dc863fbcd98b844f0cb39dd8e9f793f41b3d066477b4454e03845e1ee9c439"
   },
   "/nedelas-kalendars/2027/46/": {
-    "sha256": "07ec1ec36ff99ac540c8dc9c0a51f884b0d5c7874099400c8481ce7f37c27523",
-    "lastmod": "2026-12-09",
+    "sha256": "8e68e2b9466c97f85056742b184386e03263c553d6b8dbc5bd8e481e2566fd90",
+    "lastmod": "2026-12-11",
     "navigationSha256": "35e9776cecd881539213c08a7a433377c36b94eb585336937fc122536d7ab240",
     "proseLinksSha256": "638d0744d87eb0703f2220a3aa7d6c0523ee1f0dc977d2c8321ae745f744345d"
   },
   "/nedelas-kalendars/2027/47/": {
-    "sha256": "268037caf78065adaf0b867f3aca189b9dae426514055cbb1489e2ec02fb506a",
-    "lastmod": "2026-12-09",
+    "sha256": "7129d973fbd5634a65b35299ca3d41f544990429574dd20219a08bfa099d3845",
+    "lastmod": "2026-12-11",
     "navigationSha256": "54baaa9333bfbf22e4bdb59cccc048af985c788a69b4278645aec8ec7b58731f",
     "proseLinksSha256": "90feb257fa3c1ca08b86c19a5df43a0be8dfdd1366b8289c0de1590bc8dbc273"
   },
   "/nedelas-kalendars/2027/48/": {
-    "sha256": "e41727abd17b4dce662bae0300189c7c9b3b6c9e1c88db74ac0237f96874bde4",
-    "lastmod": "2026-12-09",
+    "sha256": "f52f673a2b5f5f8c1aae70961392548d36f085f7d4b962e932ff42ee145b5444",
+    "lastmod": "2026-12-11",
     "navigationSha256": "e2c9fb8085f7b9f6c30d83197b816bab365a005ed0956636f1e625d40d56ee70",
     "proseLinksSha256": "2f0e8a616191b484f3ea9d34d303df3b2eb530900d42dcda912d80f2137bf608"
   },
@@ -3258,9 +3258,9 @@
     "proseLinksSha256": "fa4de334032f3fc71e72d4fa21e3a6f3fb075b8b419b5e7d9304033738a3db2d"
   },
   "/nozimigas-dienas/": {
-    "sha256": "dc29a37ba3f3cb2589784903235bbe8810e3e6300243ad9b4ccbff02e2a0ed8a",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "25e5ba8af221e2f8304dc9fd438e4612a84ded6518483e9748a673543ca667a2",
+    "sha256": "6645ee3591e0b9edcf93715683fdf628d1e7d811c1f079736ffd84c14064b7a7",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "5f21947ae463b76e240f96499fd12baa3e5d2bd02c9d0b70772097670b832879",
     "proseLinksSha256": "12e2d514667752f3704a4fed243d6fe0db4283a7a5a02f8e40db1bab2da8d7c8"
   },
   "/pabalstu-izmaksas/": {
@@ -4392,15 +4392,15 @@
     "proseLinksSha256": "52d124844aa766aaa8aaeae45ffa161b6ed39d8e3f2f0a995eacfe97bd4a4f88"
   },
   "/svetki-un-tradicijas/": {
-    "sha256": "1cb47e6e03108f1fb4e363d7081bab4f42d5e8211dfc2fbfdd118cb808a22283",
-    "lastmod": "2026-12-09",
+    "sha256": "48b77dbe342ebaa0e7c37773d1ec0d8178bef204e9f5149a691e51f2e710b349",
+    "lastmod": "2026-12-11",
     "navigationSha256": "beaba90d8fc0e698df9c5578edf323233dce8280be910972561c61e3fff4a3ce",
     "proseLinksSha256": "6a33ba94cf80b6ea30f62d64f71295815fea352cbe8302285d5f1d7d7932b873"
   },
   "/svetki-un-tradicijas/advente/": {
     "sha256": "8481ec7f18dafbbb410a5ab689b690101e1c84fa5559694faf6a28dbf162b3c9",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "6332715d28514d2e7f621660821baa8d692af6764cbb95545b307682d9372da5",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "476aaacc772f42a157f50e25d4ff6befe014faadc04077a9cb8e675f36a90ee3",
     "proseLinksSha256": "e7b887d3ccfe5a3aca32fa0b81e12b597fb424bf07bac6929651454b32be9343"
   },
   "/svetki-un-tradicijas/baltu-vienibas-diena/": {
@@ -4489,8 +4489,8 @@
   },
   "/svetki-un-tradicijas/juras-svetku-diena/": {
     "sha256": "731528b026f4e3d5dd4e7cec65786bc0e8b4a3910bd557f20daccdf54aaa22fa",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "96db58f5182218a561d9686a13bf8653247a0cb8e90b22bc4467b278b9419ac0",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "efa2840e7dbe4301197bc05a91ea7850050af8ddaca163a78331c1a7b262ef59",
     "proseLinksSha256": "212de1c19ec68f0aff3323f04e7c97bcfef6fb34d50e3516b63cbcec82d8ef39"
   },
   "/svetki-un-tradicijas/komunistiska-genocida-upuru-pieminas-diena/": {
@@ -4537,8 +4537,8 @@
   },
   "/svetki-un-tradicijas/latvijas-republikas-proklamesanas-diena/": {
     "sha256": "fd54ee13f4506f60a5e0d8674619d5edfc90d6104622a598d79ac70ff8712a15",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "ff492d9230c7e825dbb482702edf68c3ba9c04d99bbde0ebb7569e11a41b8ea8",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "69106f1335d538d799cecdda20e01d87c377c9a261af189ab8487663fee1909d",
     "proseLinksSha256": "573a50af564828f02af1424e3d6c7e285507cc9f262ec4fb1111f61814fbd519"
   },
   "/svetki-un-tradicijas/liela-piektdiena/": {
@@ -5160,8 +5160,8 @@
     "proseLinksSha256": "9e9568f23780d5f51c5323776440d2c7c71c84b0e3370ea92b0b202853fd63da"
   },
   "/valsts-parbaudes-darbi/": {
-    "sha256": "829246d739bd12a8ce30983d9d13284194806d7492d389dba0a36e847e815f86",
-    "lastmod": "2026-12-09",
+    "sha256": "70d1beb49fdabfa8af511b5fc93841fabc46490c5c669eaf7c0ad40a45fd6836",
+    "lastmod": "2026-12-11",
     "navigationSha256": "831f6be54842ab0dc74a3e7a6e222f938861e22a1a2210660ce41e6d4be66c0f",
     "proseLinksSha256": "525a2d84379ba0fc3097ee96e2fb959635b1c67bd2bf582308e8c050e2b9c52f"
   },
@@ -5256,22 +5256,22 @@
     "proseLinksSha256": "c3a7a36cecb7456025fdcbdfae5a7c25d0ad5de30c15c04ab58f8fc779a78e6f"
   },
   "/svetki-un-tradicijas/staro-riga/": {
-    "sha256": "b776d4719fa77b7d26600f6e79206500df1aec8b4e504b98e5359af4d80019b0",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "8d97ee003ac7030aff1672c1f6c383752c0db67231aff47843fdf3b3463478fb",
+    "sha256": "e5c839eee702981fe51dcebce0177d86a3bc259ca46f1b348702e8052db4f41a",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "0fc0f9eb634831bd381561e6b4b728e11f3ac2fd58d73c8b4d1fde58abe29d06",
     "proseLinksSha256": "79945d036bce0c0552c0bfae4f24eb58b74c66bf8ce66b6bbb6dc933eb1cc62f"
   },
   "/pasakumi/ziemassvetku-tirdzins-riga/": {
     "sha256": "d86116875d8398810147246a4d42b8399557cf38d63ee2487c85ddee9f5cc0da",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "d19b8fd6cddff34b715a1c909b6d4150934d5e020391131390ac35b68fecf4c4",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "7003a67f2a7262269d161176c26d6391102ebeae2c329bb773d3ca5b081d0c45",
     "proseLinksSha256": "f80fbc54a7658285c78f160589015cc99b46c9dfea73a070e425c46e6bca18b9"
   },
   "/pasakumi/18-novembris-riga/": {
-    "sha256": "f437ebce55df8886c07ff87e0185340a7aebfe1c6443671b177339a99428d4e0",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "82c2d21498e728853dc6f392ca1debf0d393452a2e49b4e9a91eb5931c23fa86",
-    "proseLinksSha256": "383c1ad6a587dec47549b3145e8a47d43fcc4081a155d5cc4f89e0684294e6f5"
+    "sha256": "5bc9bd10d4e106d36116c9d894b46d38568c86cfc8f9e3b6754f374f47ff21c0",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "d0b9a4512c213ca1b83c3caa785895c059d21ee97299175910ced90f610943bd",
+    "proseLinksSha256": "8fdb923caec0c60d2e23971663c405c9bbe9d630ffa8c8d4108002c77546fb53"
   },
   "/pasakumi/liepaja-2027-atklasana/": {
     "sha256": "9da59747ca559304687c53b3ab49a02efcb7a87ec469c7e4db8d20db35502800",
@@ -5281,8 +5281,8 @@
   },
   "/pasakumi/ledus-skulpturu-festivals-jelgava/": {
     "sha256": "798a4facbcd0ece458a07901e0b82339c2837f38b8e98304fd0322d78b1eee4c",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "22727785b4e795a4410eb35c507663991472582b677c9978d6b9de3ed4c5a0bb",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "c42c960c932d27083137cbf96c6211d7245bff623a0de2cad2140d802e5510f1",
     "proseLinksSha256": "075eba98c1aca3563da88c2c539e32bc17f777f89cc7c1eb3c40fa0d027b95ed"
   },
   "/pasakumi/zemes-stunda/": {
@@ -5292,39 +5292,39 @@
     "proseLinksSha256": "c0b7e29bfa4c67b86703ad262289dceeaed63746296d943f61b1871b4202132b"
   },
   "/pasakumi/enu-diena/": {
-    "sha256": "1ba9f3536bceb50cc4e1c7b6dde7a1a7b803b46d76fd010f8e66d0772c488e49",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "5b6b750f83d1f4cc5ce46fbbb604539d8f07e30141848978d8c6bbd2c27fe61d",
+    "sha256": "5c898a63786bbb99edc5a70046dbb08743bb69e433f19103b4c41f2e3d76322b",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "34eaf92e3891e259003df13e4a1fc5fac1a01f149bd14f8b2fecc51dd1b88274",
     "proseLinksSha256": "b78a5a22ded283a216159ffdf085377bf278c16fb1b19589523cf299e2ec8a4e"
   },
   "/pasakumi/liela-talka/": {
-    "sha256": "fbc1d0df9218392bc2ac8ec906ef171cdbfe8288a04e2e956714d694caeb6b68",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "439fb19b0a3f6be7cab31a21efb222dd0b7095ca5a810b908030409dab9f4f62",
+    "sha256": "2530f4ead3c8cef517687b3462ca9aad8a19ab234fc457303a54d6298e52981a",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "be002f8998427f44ea4bace6cb117890a7885e4b184738012ff216a785fb06c7",
     "proseLinksSha256": "47a825b6f1813f486e0fe04c0c9ccb4192a1a84af686ed866982de03c62731dd"
   },
   "/pasakumi/rigas-maratons/": {
-    "sha256": "da1e5f7e0a95301ea5e2afeaa5db0dfed1b482f2d6b5a55acb871ae6ec21ae65",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "a564941f21090ca9b15c9a184e56c38ce1204fbf778f77afa522ad504ad3b542",
+    "sha256": "94e9d6f32ee6664533bb7bf98b41b6d644ae5877575ca96f22a85e260092fce4",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "409ad26cdb96d8e47ebfa34404cb69288f3587455359f9f4e47899a781a4de63",
     "proseLinksSha256": "d9b32b9ad5cad72bc763dcdf15134cc86be3eb4decb8bd5ea24eda37a7ade867"
   },
   "/pasakumi/muzeju-nakts/": {
-    "sha256": "b7c22d17b269f10d3213aed8ed8277e7199d470396abfd77683cef595bb964a6",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "78db564aa51dfdbd915d9188a06d1b95749256e3b5383f9e28c359afa0b82748",
-    "proseLinksSha256": "8bfa1eb45aeaa30ae6fe52c76ddd46f9578d3b8e11ebfccea216c8529af604d8"
+    "sha256": "7b7679d5a38d25a84269d9039efd4d1d3f5776209316a8bc0449f3f10f2c2dce",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "2811863f40b65ebc4dadaaccbaa04ea5788a4b4030d9560ea03120579db48757",
+    "proseLinksSha256": "02115ff289bea502f5dd3276ca0a06d697e674092845149863c82f18f3e25d11"
   },
   "/pasakumi/rigas-operas-festivals/": {
-    "sha256": "808d6c5659eef59acc7ac4d6a2dfadb7bf592fccf10999f8e3f05eb8a1b27ecf",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "a12886e2af66ec00a2ec769a86148dd9c7cb571ce88e2f24c619ef1620cfb7d0",
+    "sha256": "dd6fbd85ed5543b07c4032e5cf26ac6c3164b5e924abb2a743358cad9b27d6e3",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "e9e635e832249de668e9680b03fe9941ed7fbd6e59db894fc7e125de56505457",
     "proseLinksSha256": "fea05037e295f639330b9dec6ac2d851985be9fc13708f9b76f8cdb84535665c"
   },
   "/pasakumi/sarunu-festivals-lampa/": {
-    "sha256": "e2178a285358e878ae08d6720dac81c5dec03178eb0495605b64dce4ddd0c754",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "7ba039ca5c1fa6795f2538dad65f3845e74d0488285e333d2d295307e12a65ce",
+    "sha256": "600fee45f4b762481b1074ff222add67c68c7d5c82a5b0204257c1b36e7aaaab",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "44dfee108c17a8d8adbc0054e827a4cb5be748ec6bea9fa3b5ae603388e7a3cb",
     "proseLinksSha256": "6f8cd554839c6e768abcb6a02d64b13cde1575734a481ec8aeeedf429f569852"
   },
   "/pasakumi/summer-sound/": {
@@ -5335,33 +5335,33 @@
   },
   "/pasakumi/rigas-dzimsanas-diena/": {
     "sha256": "daf9af49d8c4477ea2d6a491ea84b2c8ebc56499e871606c953cafd5ebafcb5f",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "8df85d62246b1e8b2eb953c1c63e677cb91b8c69085517d6196def848c523320",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "da3780b486d76a86282c5494d66da032166f9aae194ab7e4d093f0ea5e84e6e1",
     "proseLinksSha256": "28e12c0b4329fea85fc58337c08903de56bfb49fab796c01dfd76d48224c99be"
   },
   "/pasakumi/senas-uguns-nakts/": {
-    "sha256": "818f7ecaaa140856fbdaccf131f88a9f4806dbeb594b02d5672c2d3099c12744",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "e8f533235d2a721bbf653afaa67ecc12b202edb13120de504473428817c999f7",
-    "proseLinksSha256": "068bf6166db685ca4c71a23dd26e8f4de077ea532162ef8306689e61990284d9"
+    "sha256": "1cf39b7b6a6ed9f341b6d0a8ba02b884a5182e9c9043fc6ce349e78103ae87d5",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "3df5990b88e820a99d7c9feca20168a836a3c40766e65b6ec961c60f8c97c9e9",
+    "proseLinksSha256": "7123a39ebf9d9aa5b2ab3cd3b56022688b3a5c7cccaa76ba1111b6d58ef02917"
   },
   "/pasakumi/balta-nakts/": {
-    "sha256": "9a6a1227ad89687d094c1b08436932f3661813205d40cf2aa030c390613d8efd",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "cbb8a83962439d87a6420e41367020b5561927f26e8c1573bc688e76b866a5be",
+    "sha256": "95902fe9dca1dd124e207c57ae97817944a182325e96ab77b8310c3b4e267218",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "014809037c2e468fd5b707d7cc827dbad495df414af9ff1969cf0d4d30ba11b8",
     "proseLinksSha256": "230fb23d197c9f1d74e76071c935ae8d0b4d8e7365f356e0cc71b82480e4e4f8"
   },
   "/pasakumi/zinatnieku-nakts/": {
-    "sha256": "e89e4e97a033ca2b6933641c752f0a9043f6f25358f95c403e9562a45e3f487f",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "506a554ca5b438fcf28e4615fa966503b6d1e68bae55b7dae46fb70f48ab9196",
-    "proseLinksSha256": "758438d96d8040cd12bffdb919a7631d1df30dc9543a337bda50fba5cceef392"
+    "sha256": "13903871c49f030f6b755b51048c07635528cb7efee3384ab8931fb0679dfd79",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "c317233bebdc17dd22698aea71589305059c868f10b8e618d5678175677fcb91",
+    "proseLinksSha256": "23514cdfea78c0d76284d377f6e9557d2e2973861642a373d9fc961b1faf21af"
   },
   "/pasakumi/legendu-nakts/": {
-    "sha256": "8d94be14265949525bd1453089c82ae18933e6c5f98df1dc299e49c9982d29c2",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "1a2e9de2d508f888cecd97ab5136102fd6f578f00ef91dbe914b407a62541db6",
-    "proseLinksSha256": "398fa4a485b289a29ce98b398de1519e41c1c8eb8d69cc2f04502febc3f74500"
+    "sha256": "11611112de0a2c37477c3fa9f5431ffba3908ebba1453d7405e4aa165c8542c9",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "31ef08e2585d5b6fe111f048a726d9b06a3896f290ef96a3ca3492fbf456b51a",
+    "proseLinksSha256": "24b61c37cb614e7977a9988d56bd07cf07654a10c03ec7c778726fcdf606c149"
   },
   "/pasakumi/bluka-vakars/": {
     "sha256": "4542759df9450284fde49f7bb7914b9ee9eb2dcdd41ef5062649c011205876c8",
@@ -5370,16 +5370,16 @@
     "proseLinksSha256": "07555d354fefb37f7882f90b2f18c48f368e106aebd779437ada86daedf28f59"
   },
   "/pasakumi/melna-piektdiena/": {
-    "sha256": "92eae698e4915c1623a805b7576baff6920a60b5a9fc2d44fa9d7ae3eb503c2c",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "a3668a269e52a99ae797398e778294b760df37513b44a438197aee2e09d7e317",
-    "proseLinksSha256": "2b792c4c1f1879fad848e6aa0f47190bef9f32511377f5d752d2345bb8211c8b"
+    "sha256": "72842a45de3df9415c5c3f7896d7ba30614913b0ebdec056358669e006785c07",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "091ec9c7c68b59cb7fc061fa8b532bc60f738f930f878568c304e5fb09912351",
+    "proseLinksSha256": "eb64b260ebbce2b422ab54afdd94a950f6dd93477c502792002f812afe6713e1"
   },
   "/pasakumi/kiberpirmdiena/": {
-    "sha256": "3a2cd044faefd0c94c831eb69aad5252e81bfa0ed654a9726fd81294f3dca51c",
-    "lastmod": "2026-12-09",
-    "navigationSha256": "3e136f9988f54d1bcaa8a51c96b9c5478fa96ea1d7d9d6d440727d85b45e0654",
-    "proseLinksSha256": "8945f3cc832e487fafa542ff7f2d70fceadc9a2ffecbc6182a2a73a367deb535"
+    "sha256": "1c56bcae5abfb1ee6d8321750169216cdd12c6f1bf8e0335160800bc9e81346e",
+    "lastmod": "2026-12-11",
+    "navigationSha256": "817132deae28eebdf97958270f5d18b58d10febc491926e241934689a50a6838",
+    "proseLinksSha256": "01ec969fc8dd5ff096ae17cbb814cab3e7058e05ed0152e8ea7fb5d61a879df4"
   },
   "/pabalstu-izmaksas/gimenes-valsts-pabalsts/": {
     "sha256": "6d0f066b7f12de10075a9f4a474e3fbd7d83a028d7d46c8f4896398a1cf7c747",
@@ -5478,9 +5478,9 @@
     "proseLinksSha256": "fa439367735990642e808bd1b2d2b7205345b6006e15baeffa7bf8dc60553f43"
   },
   "/pilsetas-un-fotografijas/": {
-    "sha256": "2efdfb1b5c0d39d684af964d80c31b6fd01b1e328ba55fbf6bd97cb1f54fdbd2",
-    "contentSha256": "2efdfb1b5c0d39d684af964d80c31b6fd01b1e328ba55fbf6bd97cb1f54fdbd2",
-    "lastmod": "2026-11-16",
+    "sha256": "2cf5fab00a223dd7237b0762ec8a9821a823e94c54966904663a314f5266c3fd",
+    "contentSha256": "2cf5fab00a223dd7237b0762ec8a9821a823e94c54966904663a314f5266c3fd",
+    "lastmod": "2026-12-11",
     "navigationSha256": "0f969128a2453de12473c537482fa3caab3d097206cba04b15527bcffb87d364",
     "proseLinksSha256": "e8247796388faac49cbedd721030c5d6d5c33da4cd3b4d37043f1a48cd3b4e75"
   },

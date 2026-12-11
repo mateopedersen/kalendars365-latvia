@@ -1,0 +1,64 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kalendars365.lv//Staro Riga//LV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Staro Rīga 2027
+X-WR-TIMEZONE:Europe/Riga
+BEGIN:VEVENT
+UID:staro-riga-2027-11-18@kalendars365.lv
+DTSTAMP:20261211T000000Z
+DTSTART:20271118T150000Z
+DTEND:20271118T210000Z
+SUMMARY:Staro Rīga 2027
+LOCATION:Rīga
+DESCRIPTION:Gaismas festivāls Rīgā. Plkst. 17.00–23.00 pēc Latvijas l
+ aika. Bezmaksas ieeja. Pirms došanās pārbaudi oficiālo programmu: http
+ s://www.liveriga.com/lv/apmekle/pasakumi/festivali-un-svetki/gaismas-festi
+ vals-staro-riga-1
+URL:https://kalendars365.lv/svetki-un-tradicijas/staro-riga/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:staro-riga-2027-11-19@kalendars365.lv
+DTSTAMP:20261211T000000Z
+DTSTART:20271119T150000Z
+DTEND:20271119T210000Z
+SUMMARY:Staro Rīga 2027
+LOCATION:Rīga
+DESCRIPTION:Gaismas festivāls Rīgā. Plkst. 17.00–23.00 pēc Latvijas l
+ aika. Bezmaksas ieeja. Pirms došanās pārbaudi oficiālo programmu: http
+ s://www.liveriga.com/lv/apmekle/pasakumi/festivali-un-svetki/gaismas-festi
+ vals-staro-riga-1
+URL:https://kalendars365.lv/svetki-un-tradicijas/staro-riga/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:staro-riga-2027-11-20@kalendars365.lv
+DTSTAMP:20261211T000000Z
+DTSTART:20271120T150000Z
+DTEND:20271120T210000Z
+SUMMARY:Staro Rīga 2027
+LOCATION:Rīga
+DESCRIPTION:Gaismas festivāls Rīgā. Plkst. 17.00–23.00 pēc Latvijas l
+ aika. Bezmaksas ieeja. Pirms došanās pārbaudi oficiālo programmu: http
+ s://www.liveriga.com/lv/apmekle/pasakumi/festivali-un-svetki/gaismas-festi
+ vals-staro-riga-1
+URL:https://kalendars365.lv/svetki-un-tradicijas/staro-riga/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:staro-riga-2027-11-21@kalendars365.lv
+DTSTAMP:20261211T000000Z
+DTSTART:20271121T150000Z
+DTEND:20271121T210000Z
+SUMMARY:Staro Rīga 2027
+LOCATION:Rīga
+DESCRIPTION:Gaismas festivāls Rīgā. Plkst. 17.00–23.00 pēc Latvijas l
+ aika. Bezmaksas ieeja. Pirms došanās pārbaudi oficiālo programmu: http
+ s://www.liveriga.com/lv/apmekle/pasakumi/festivali-un-svetki/gaismas-festi
+ vals-staro-riga-1
+URL:https://kalendars365.lv/svetki-un-tradicijas/staro-riga/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

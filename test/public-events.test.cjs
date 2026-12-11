@@ -3,9 +3,9 @@ const {publicEventsForDate,publicEventMarkup}=require('../assets/app.js');
 const source=JSON.parse(fs.readFileSync('_data/event-guides.json')).guides;
 const records=source.filter(g=>!g.pending).map(g=>({id:'public-'+g.slug,title:g.title,date:g.start,end:g.end||g.start,url:g.url,place:g.place,schedule:g.time}));
 test('confirmed festival dates appear from first through final day without changing holiday status',()=>{
- const first=publicEventsForDate(records,'2026-11-27');assert(first.some(e=>e.url.includes('melna-piektdiena')));assert(first.some(e=>e.url.includes('ziemassvetku-tirdzins')));assert(first.every(e=>e.publicEvent&&e.readonly&&e.dayOff===false));
+ const first=publicEventsForDate(records,'2026-11-27');assert(publicEventsForDate(records,'2027-11-26').some(e=>e.url.includes('melna-piektdiena')));assert(first.some(e=>e.url.includes('ziemassvetku-tirdzins')));assert(first.every(e=>e.publicEvent&&e.readonly&&e.dayOff===false));
  const last=publicEventsForDate(records,'2027-01-03');assert(last.some(e=>e.url.includes('ziemassvetku-tirdzins')&&e.continuation));assert(!publicEventsForDate(records,'2027-01-04').some(e=>e.url.includes('ziemassvetku-tirdzins')));
- assert(publicEventsForDate(records,'2026-11-30').some(e=>e.url.includes('kiberpirmdiena')));
+ assert(publicEventsForDate(records,'2027-11-29').some(e=>e.url.includes('kiberpirmdiena')));
  assert(!records.some(e=>/muzeju-nakts|zinatnieku-nakts|legendu-nakts|senas-uguns-nakts/.test(e.url)));
 });
 test('public event cards link to the guide and safely show the full date range',()=>{
@@ -16,7 +16,7 @@ test('public event cards link to the guide and safely show the full date range',
 });
 test('published runtime and server rendering use the same confirmed event collection',()=>{
  const data=JSON.parse(fs.readFileSync('assets/calendar-summary.json'));
- assert.equal(data.publicEvents.length,records.length+1);assert(data.publicEvents.some(e=>e.id==='public-staro-riga'));for(const g of records)assert(data.publicEvents.some(e=>e.id===g.id&&e.date===g.date&&e.end===g.end));
+ assert.equal(data.publicEvents.length,records.length+2);assert(data.publicEvents.some(e=>e.id==='public-staro-riga'));for(const g of records)assert(data.publicEvents.some(e=>e.id===g.id&&e.date===g.date&&e.end===g.end));
  const snapshots=JSON.parse(fs.readFileSync('_data/calendar-ssr.json')).pages;
  assert(snapshots['/kalendars/2027/janvaris/'].dayMarkup.includes('/pasakumi/ziemassvetku-tirdzins-riga/'));
 });
@@ -45,7 +45,7 @@ test('homepage selects ongoing events first and advances automatically using Rig
 
 test('event calendar is read-only, separately filterable and never offered as a personal category',()=>{
  const app=fs.readFileSync('assets/app.js','utf8');assert(app.includes("event:{label:'Pasākumi'"));assert(app.includes("!['holiday','event'].includes(k)"));assert(app.includes("!e.publicEvent&&e.time"));
- const upcoming=JSON.parse(fs.readFileSync('assets/upcoming-events.json'));assert.equal(upcoming.timeZone,'Europe/Riga');assert.equal(upcoming.events.length,17);assert(upcoming.events.some(e=>e.id==='staro-riga'));
+ const upcoming=JSON.parse(fs.readFileSync('assets/upcoming-events.json'));assert.equal(upcoming.timeZone,'Europe/Riga');assert.equal(upcoming.events.length,records.length+2);assert(upcoming.events.some(e=>e.id==='staro-riga'));assert(upcoming.events.some(e=>e.id==='staro-riga-2027'&&e.start==='2027-11-18'&&e.end==='2027-11-21'));
 });
 
 test('homepage preview is linked to the registered confirmed guide catalog',()=>{
