@@ -109,7 +109,72 @@ document.querySelectorAll('[data-payment-reminder]').forEach(root => {
 
 document.querySelectorAll('[data-clock-change]').forEach(root=>{const select=$(root,'select[name="year"]'),output=$(root,'.clock-change-result');let rows=[];try{rows=JSON.parse(root.dataset.transitions||'[]');}catch{}if(!rows.length){rows=[...$$ (root,'[data-dst-row]')].map(row=>({...row.dataset}));}const clockRows=rows.map(row=>({year:Number(row.year),startDate:row.startDate,startBefore:row.startBefore,startAfter:row.startAfter,endDate:row.endDate,endBefore:row.endBefore,endAfter:row.endAfter,status:row.status}));const eventsFor=year=>{const row=clockRows.find(item=>item.year===Number(year));if(!row)return[];return[{id:`dst-start-${row.year}`,start:row.startDate,title:'Pāreja uz vasaras laiku',description:`Plkst. ${row.startBefore} Europe/Riga laiks tiek pārcelts uz ${row.startAfter}.`},{id:`dst-end-${row.year}`,start:row.endDate,title:'Pāreja uz ziemas laiku',description:`Plkst. ${row.endBefore} Europe/Riga laiks tiek pārcelts uz ${row.endAfter}.`}];};const instant=(date,clock,offset)=>{const [year,month,day]=date.split('-').map(Number),[hour,minute]=clock.split(':').map(Number);return new Date(Date.UTC(year,month-1,day,hour-offset,minute));};const formatClock=utc=>new Intl.DateTimeFormat('lv-LV',{timeZone:'Europe/Riga',dateStyle:'long',timeStyle:'short'}).format(utc);const render=()=>{const row=clockRows.find(item=>item.year===Number(select.value));if(!row){output.textContent='Šī gada pārejas datums nav pieejams.';return;}const events=[{name:'Vasaras laiks sākas',utc:instant(row.startDate,row.startBefore,2),label:`${row.startDate} ${row.startBefore} → ${row.startAfter}`},{name:'Ziemas laiks sākas',utc:instant(row.endDate,row.endBefore,3),label:`${row.endDate} ${row.endBefore} → ${row.endAfter}`}];const now=Date.now(),next=events.find(event=>event.utc.getTime()>now);output.innerHTML=`<div class="dst-event-grid">${events.map(event=>`<article class="holiday-card"><span class="eyebrow">${escapeHtml(event.name)}</span><strong>${escapeHtml(formatClock(event.utc))}</strong><small>${escapeHtml(event.label)} · Europe/Riga</small></article>`).join('')}</div><p>${next?`Nākamā pāreja: ${escapeHtml(next.name.toLowerCase())} pēc <strong>${Math.ceil((next.utc.getTime()-now)/86400000)} dienām</strong>.`:'Šī gada abas pārejas ir notikušas.'} <span class="muted">${escapeHtml(row.status)}</span></p>`;};select.addEventListener('change',render);$(root,'[data-clock-export]').addEventListener('click',()=>download(calendar(eventsFor(select.value),`${select.value}. gada pulksteņa maiņa`),`kalendars365-pulkstena-pargriesana-${select.value}.ics`,'text/calendar;charset=utf-8'));render();setInterval(render,60000);});
 
-document.querySelectorAll('[data-exam-table]').forEach(root=>{const rows=$$(root,'[data-exam-row]'),search=$(root,'[data-exam-search]'),grade=$(root,'[data-exam-grade]'),kind=$(root,'[data-exam-kind]'),session=$(root,'[data-exam-session]'),count=$(root,'[data-exam-count]');const filter=()=>{const query=search.value.trim().toLocaleLowerCase('lv-LV'),shown=rows.filter(row=>{const visible=(!query||row.dataset.search.includes(query))&&(!grade.value||row.dataset.grade===grade.value)&&(!kind.value||row.dataset.kind===kind.value)&&(!session.value||row.dataset.session===session.value);row.hidden=!visible;return visible;});count.textContent=`Parādīti ${shown.length} no ${rows.length} datumu un norises ierakstiem.`;};[search,grade,kind,session].forEach(input=>input.addEventListener(input===search?'input':'change',filter));$(root,'[data-exam-select-all]').addEventListener('click',()=>{rows.filter(row=>!row.hidden).forEach(row=>$(row,'[data-exam-select]').checked=true);count.textContent='Atlasīti visi redzamie datumi. Izmanto eksportu, lai izveidotu ICS failu.';});$(root,'[data-exam-export]').addEventListener('click',()=>{const selected=rows.filter(row=>!row.hidden&&$(row,'[data-exam-select]').checked);if(!selected.length){count.textContent='Atzīmē vismaz vienu eksāmenu vai norises periodu.';return;}const events=selected.map(row=>({id:row.dataset.id,start:row.dataset.start,end:row.dataset.end,title:`${row.querySelector('td:nth-child(4)').textContent} ${row.dataset.grade}. klase`,description:`${row.dataset.kind}; ${row.dataset.session}. Latvija.`}));download(calendar(events,'Latvijas pārbaudes darbu kalendārs 2026./2027.'),'kalendars365-parbaudes-darbi-2026-2027.ics','text/calendar;charset=utf-8');count.textContent=`Eksportēti ${selected.length} atlasīti ieraksti.`;});filter();});
+document.querySelectorAll('[data-exam-table]').forEach(root => {
+  const search = $(root,'[data-exam-search]');
+  const grade = $(root,'[data-exam-grade]');
+  const kind = $(root,'[data-exam-kind]');
+  const session = $(root,'[data-exam-session]');
+  const count = $(root,'[data-exam-count]');
+  const status = $(root,'[data-exam-selected]');
+  const foldText = text => text.toLocaleLowerCase('lv-LV').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const entries = $$(root,'[data-exam-row]').map(row => ({
+    row, box: $(row,'[data-exam-select]'), fields: row.dataset, text: foldText(row.dataset.search)
+  }));
+  const checked = () => entries.filter(({box}) => box.checked);
+  function updateSelection() {
+    const selected = checked();
+    const hidden = selected.filter(({row}) => row.hidden).length;
+    status.textContent = `Atlasīti ieraksti: ${selected.length}. No tiem filtrs paslēpis: ${hidden}. Failā iekļaus visus atzīmētos ierakstus.`;
+  }
+  function filter() {
+    const words = foldText(search.value.trim()).split(/\s+/);
+    let shown = 0;
+    for (const {row,fields,text} of entries) {
+      row.hidden = !(words.every(word => text.includes(word)) &&
+        (!grade.value || fields.grade === grade.value) &&
+        (!kind.value || fields.kind === kind.value) &&
+        (!session.value || fields.session === session.value));
+      if (!row.hidden) shown++;
+    }
+    count.textContent = shown ? `Redzamie ieraksti: ${shown} no ${entries.length}.` : 'Nav atbilstošu datumu. Saīsini meklējumu vai izvēlies citu programmu.';
+    updateSelection();
+  }
+  for (const input of [search,grade,kind,session]) input.addEventListener(input===search?'input':'change', filter);
+  for (const entry of entries) {
+    entry.box.addEventListener('change', () => {
+      if (entry.fields.choice && entry.box.checked) {
+        for (const other of entries) {
+          if (entry !== other && other.fields.choice === entry.fields.choice) other.box.checked = false;
+        }
+      }
+      updateSelection();
+    });
+  }
+  $(root,'[data-exam-select-all]').addEventListener('click', () => {
+    for (const {row,fields,box} of entries) if (!row.hidden && !fields.choice) box.checked = true;
+    updateSelection();
+    if (entries.some(({row,fields}) => !row.hidden && fields.choice)) status.textContent += ' Alternatīvo datumu atzīmē atsevišķi.';
+  });
+  $(root,'[data-exam-clear]').addEventListener('click', () => {
+    for (const {box} of entries) box.checked = false;
+    updateSelection();
+  });
+  $(root,'[data-exam-export]').addEventListener('click', () => {
+    const selected = checked();
+    if (!selected.length) {
+      status.textContent = 'Atzīmē vismaz vienu pārbaudes darbu vai norises periodu.';
+      return;
+    }
+    const events = selected.map(({row,fields}) => ({
+      id: fields.id, start: fields.start, end: fields.end,
+      title: [row.cells[3].textContent, row.cells[2].textContent].join(' · '),
+      description: [fields.kind, fields.session, fields.start === fields.end ? '' : 'Norises periods. Savu laiku precizē skolā.', 'https://kalendars365.lv/valsts-parbaudes-darbi/'].filter(Boolean).join('\n')
+    }));
+    download(calendar(events,'Latvijas pārbaudes darbu kalendārs 2026./2027.'),'kalendars365-parbaudes-darbi-2026-2027.ics','text/calendar;charset=utf-8');
+    status.textContent = `Failā saglabāti ieraksti: ${selected.length}.`;
+  });
+  filter();
+});
 
 document.querySelectorAll('[data-observance-search]').forEach(search=>search.addEventListener('input',()=>{const root=search.closest('.content-card'),query=search.value.trim().toLocaleLowerCase('lv-LV');$$(root,'[data-observance-grid] .observance-card').forEach(card=>{card.hidden=query&&!card.textContent.toLocaleLowerCase('lv-LV').includes(query);});}));
 

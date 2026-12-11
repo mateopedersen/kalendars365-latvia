@@ -70,15 +70,55 @@ def exam_calendar_markup
   records = exams.flat_map do |exam|
     one_off = exam.fetch('dates', []).map { |date| { 'start' => date, 'end' => date, 'range' => false } }
     range = exam['start'] ? [{ 'start' => exam['start'], 'end' => exam['end'] || exam['start'], 'range' => true }] : []
-    (one_off + range).map do |date|
+    choices = exam.fetch('dateOptions', []).map do |date|
+      { 'start' => date, 'end' => date, 'range' => false, 'choice' => Digest::SHA256.hexdigest(JSON.generate(exam))[0, 16] }
+    end
+    raise "Pārbaudes darbam nav datuma: #{exam.inspect}" if (one_off + range + choices).empty?
+    (one_off + range + choices).map do |date|
       exam.merge(date).merge('id' => Digest::SHA1.hexdigest(JSON.generate([exam, date]))[0, 14])
     end
-  end.sort_by { |item| [item['start'], item['grade'].to_i, item['subject'].to_s] }
+  end.sort_by { |item| [item['start'], item['end'], item['grade'].to_i, item['subject'], item['level'].to_s, item['session'], item['part'].to_s, item['id']] }
   rows = records.map do |item|
     date_label = item['range'] ? "#{Date.parse(item['start']).strftime('%d.%m.%Y.')}–#{Date.parse(item['end']).strftime('%d.%m.%Y.')}" : Date.parse(item['start']).strftime('%d.%m.%Y.')
-    %(<tr data-exam-row data-id="#{item['id']}" data-start="#{item['start']}" data-end="#{item['end']}" data-grade="#{item['grade']}" data-kind="#{h(item['kind'])}" data-session="#{h(item['session'])}" data-search="#{h([item['scope'], item['grade'], item['subject'], item['kind'], item['session'], item['level'], item['component']].compact.join(' ').downcase)}"><td><input aria-label="Iekļaut #{h(item['subject'])} kalendāra failā" type="checkbox" data-exam-select></td><td><time datetime="#{item['start']}">#{date_label}</time></td><td>#{item['grade']}.</td><td>#{h(item['subject'])}#{item['level'] ? " · #{h(item['level'])}" : ''}#{item['component'] ? " · #{h(item['component'])}" : ''}</td><td>#{h(item['kind'])}</td><td>#{h(item['session'])}</td></tr>)
+    scope = item['grade'] ? "#{item['grade']}. klase" : (item['scope'].start_with?('Profesionālā') ? 'Profesionālā vidējā izglītība' : 'Vidējā izglītība')
+    grade = item['grade'] || (scope.start_with?('Profesionālā') ? 'professional' : 'secondary')
+    title = [item['subject'], (item['level'] && "#{item['level'].downcase} līmenis"), item['part'], item['component']].compact.join(' · ')
+    alternative = item['dateOptions']&.find { |date| date != item['start'] }
+    note = alternative ? %(<small>Alternatīva: #{Date.parse(alternative).strftime('%d.%m.%Y.')} Izvēlies vienu.</small>) : ''
+    label = [title, scope, item['session'], date_label].join(', ')
+    %(<tr data-exam-row data-id="#{item['id']}" data-start="#{item['start']}" data-end="#{item['end']}" data-grade="#{grade}" data-kind="#{h(item['kind'])}" data-session="#{h(item['session'])}" data-choice="#{item['choice']}" data-search="#{h([item['scope'], scope, title, item['kind'], item['session'], date_label].join(' '))}"><td><input aria-label="Iekļaut kalendārā: #{h(label)}" type="checkbox" data-exam-select></td><td><time datetime="#{item['start']}">#{date_label}</time>#{note}</td><td>#{h(scope)}</td><td>#{h(title)}</td><td>#{h(item['kind'])}</td><td>#{h(item['session'])}</td></tr>)
   end.join
-  %(<section class="content-card extra-tool" data-exam-table><p class="lead">2026./2027. mācību gada oficiālajā grafikā ir monitoringa darbi, 9. klases pārbaudes darbi un vidējās izglītības centralizētie eksāmeni. Atsevišķi norādīti pamatlaiki un attaisnotas kavēšanas norises periodi.</p><div class="exam-filter-grid"><label>Meklēt priekšmetu<input type="search" data-exam-search placeholder="Piemēram, matemātika"></label><label>Klase<select data-exam-grade><option value="">Visas klases</option>#{(2..12).map { |grade| "<option value=\"#{grade}\">#{grade}. klase</option>" }.join}</select></label><label>Darba veids<select data-exam-kind><option value="">Visi veidi</option>#{records.map { |item| item['kind'] }.uniq.sort.map { |kind| "<option>#{h(kind)}</option>" }.join}</select></label><label>Norise<select data-exam-session><option value="">Visi periodi</option>#{records.map { |item| item['session'] }.uniq.sort.map { |session| "<option>#{h(session)}</option>" }.join}</select></label></div><p data-exam-count role="status">Parādīti #{records.length} ieraksti.</p><div class="table-scroll"><table class="data-table exam-table"><thead><tr><th>Iekļaut</th><th>Datums vai periods</th><th>Klase</th><th>Priekšmets</th><th>Darba veids</th><th>Norise</th></tr></thead><tbody>#{rows}</tbody></table></div><div class="actions"><button type="button" data-exam-export>Eksportēt atlasītos ierakstus (.ics)</button><button type="button" data-exam-select-all>Atlasīt redzamos</button></div><p class="print-hint">Kalendāra fails satur tikai atlasītos oficiālos ierakstus. Ārkārtas papildu sesijām un sertifikātu izsniegšanas datumam nav pievienoti neizziņoti termiņi.</p></section>)+verified_sources_panel(['exam-2027','exam-programs'],'Mācību gada grafikā atsevišķi saglabātas darba daļas, līmeņi un attaisnotas kavēšanas norises periodi. Tie nav 88 dažādi eksāmeni.')
+  grades = exams.filter_map { |exam| exam['grade'] }.uniq.sort.map { |grade| %(<option value="#{grade}">#{grade}. klase</option>) }.join
+  kinds = records.map { |item| item['kind'] }.uniq.sort.map { |kind| "<option>#{h(kind)}</option>" }.join
+  sessions = records.map { |item| item['session'] }.uniq.sort.map { |period| "<option>#{h(period)}</option>" }.join
+  <<~HTML
+    <section class="content-card extra-tool" data-exam-table>
+      <h2>Atrodi savu pārbaudes darbu un tā daļu</h2>
+      <p class="lead">Piemēram, 9. klases franču valodas monitoringa darba rakstu daļa ir 2027. gada 6. aprīlī. Mutvārdu daļai paredzēts laiks no 6. līdz 30. aprīlim. Savu dienu un ierašanās laiku noskaidro skolā.</p>
+      <p>Vidusskolas programmās izvēlies apguves līmeni pēc priekšmeta. Profesionālajā vidējā izglītībā optimālā un augstākā līmeņa pārbaudījumu laiki sakrīt ar vispārējās vidējās izglītības grafiku. Šos ierakstus meklē pie vidējās izglītības.</p>
+      <div class="exam-filter-grid">
+        <label>Meklēt priekšmetu vai daļu<input type="search" data-exam-search placeholder="Piemēram, mutvārdu"></label>
+        <label>Klase vai programma<select data-exam-grade><option value="">Visas klases un programmas</option>#{grades}<option value="secondary">Vidējā izglītība</option><option value="professional">Profesionālā, vispārīgais līmenis</option></select></label>
+        <label>Darba veids<select data-exam-kind><option value="">Visi veidi</option>#{kinds}</select></label>
+        <label>Norise<select data-exam-session><option value="">Visi periodi</option>#{sessions}</select></label>
+      </div>
+      <p data-exam-count role="status">Parādīti #{records.length} ieraksti.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Pārbaudes darbu datumi">
+        <table class="data-table exam-table">
+          <thead><tr><th scope="col">Iekļaut</th><th scope="col">Datums vai periods</th><th scope="col">Klase vai programma</th><th scope="col">Priekšmets un daļa</th><th scope="col">Darba veids</th><th scope="col">Norise</th></tr></thead>
+          <tbody>#{rows}</tbody>
+        </table>
+      </div>
+      <p>Attaisnota kavējuma gadījumā vācu un franču valodas centralizētajiem eksāmeniem vidējā izglītībā norādīts 17. jūnijs vai 6. jūlijs. Atzīmē tikai skolā apstiprināto datumu. Ja mainīsi izvēli, iepriekšējā atzīme šim pārbaudījumam tiks noņemta.</p>
+      <div class="actions">
+        <button type="button" data-exam-export>Eksportēt atlasītos ierakstus (.ics)</button>
+        <button type="button" data-exam-select-all>Atlasīt redzamos bez alternatīvām</button>
+        <button type="button" data-exam-clear>Noņemt visas atzīmes</button>
+      </div>
+      <p class="print-hint" data-exam-selected role="status">Failā iekļaus arī iepriekš atzīmētās rindas, kuras pašlaik slēpj filtrs.</p>
+    </section>
+    #{verified_sources_panel(['exam-2027','exam-programs'],'Dažiem pārbaudījumiem ir vairākas daļas vai iespējamās norises dienas. Dienu intervāls kalendārā atspoguļo visu oficiālo norises periodu. Konkrēto stundu nosaka skola.')}
+  HTML
 end
 
 def study_calendar_markup

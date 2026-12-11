@@ -2,3 +2,35 @@
 @media(max-width:860px){.observance-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.exam-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.astronomy-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.astronomy-controls button{grid-column:1/-1}.editorial-policy-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.extra-tool-form{display:grid;grid-template-columns:1fr}.extra-tool-form label,.extra-tool-form button{width:100%}.observance-grid{grid-template-columns:1fr}.observance-card img{height:210px}.exam-filter-grid,.astronomy-controls{grid-template-columns:1fr}.astronomy-controls button{grid-column:auto}.personal-reminder{align-items:flex-start}.holiday-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .holiday-card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:.75rem;margin:1rem 0}.holiday-card-grid>.holiday-card{display:grid;align-content:start;gap:.45rem;min-width:0;padding:1rem;border:1px solid #eadbd3;border-radius:14px;background:linear-gradient(145deg,#fffefa,#f7eee8);box-shadow:0 8px 20px #3420340c}.holiday-card-grid>.holiday-card time{display:block;font-size:1rem;font-weight:750;line-height:1.45;font-variant-numeric:tabular-nums;color:#74233a;overflow-wrap:anywhere}.holiday-card-grid>.holiday-card small{display:block;color:#756971;line-height:1.45}.holiday-card-grid>.holiday-card strong{line-height:1.4}
+
+/* Filtering can remove the browser’s previous anchor row between pointerdown and click. */
+[data-exam-table]{overflow-anchor:none}
+[data-exam-table] h2{font-size:clamp(1.2rem,1rem + .6vw,1.65rem);line-height:1.25;font-weight:800}
+[data-exam-table] p.lead{font-size:1.02rem;line-height:1.6;margin:.8rem 0}
+[data-exam-table] .table-scroll+p{margin-block:1rem}
+[data-exam-table] .exam-filter-grid>*,
+[data-exam-table] .exam-filter-grid input,
+[data-exam-table] .exam-filter-grid select{min-width:0;width:100%}
+[data-exam-table] .table-scroll{max-height:min(65vh,44rem);overflow:auto;scroll-padding-top:4rem}
+[data-exam-table] .exam-table{width:100%;min-width:48rem}
+[data-exam-table] .exam-table th{position:sticky;z-index:1;top:0;background:#f7f2f2;color:#43203b}
+[data-exam-table] .exam-table td:first-child{position:sticky;left:0;background:#fffaf9}
+[data-exam-table] .exam-table th:first-child{left:0;z-index:2}
+[data-exam-table] .exam-table input{width:1.35rem;height:1.35rem;accent-color:#891e3b}
+[data-exam-table] .exam-table tr:has(input:checked) td{background:#fff2cc}
+[data-exam-table] .exam-table small{display:block;margin-top:.25rem;color:#694150;max-width:22ch}
+[data-exam-table] .actions button{min-height:44px;height:auto;white-space:normal;overflow-wrap:anywhere}
+[data-exam-table] [data-exam-selected]{color:#572d42;font-weight:650}
+@media(max-width:46rem){
+ [data-exam-table] .actions{display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem}
+ [data-exam-table] .table-scroll{max-height:68svh;scroll-padding-top:.5rem}
+ [data-exam-table] .exam-table{display:block;min-width:0}
+ [data-exam-table] .exam-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ [data-exam-table] .exam-table tbody{display:grid;gap:.55rem}
+ [data-exam-table] .exam-table tr:not([hidden]){display:grid;grid-template-columns:2.6rem minmax(0,1fr);padding:.4rem;border:1px solid #d7c9cc;border-radius:.65rem}
+ [data-exam-table] .exam-table td{display:block;grid-column:2;padding:.2rem .25rem;font-size:.93rem;line-height:1.4;overflow-wrap:anywhere;border:0;white-space:normal}
+ [data-exam-table] .exam-table td:first-child{grid-column:1;grid-row:1/6;position:static;width:auto;padding:.1rem}
+ [data-exam-table] .exam-table td:is(:nth-child(2),:nth-child(4)){font-weight:700}
+ [data-exam-table] .exam-table small{font-size:.84rem}
+ [data-exam-table] .exam-table input{margin:.4rem auto;width:1.65rem;height:1.65rem}
+}

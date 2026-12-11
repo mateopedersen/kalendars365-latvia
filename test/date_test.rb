@@ -95,3 +95,34 @@ class CalendarDateTest < Minitest::Test
     assert dec.find { |d| d[:date]=='2031-01-01' }[:holiday].any? { |r| r[:title]=='Jaungada diena' }
   end
 end
+
+# The official schedule separates parts, ranges and alternative exam dates.
+# Render every source record, even when no grade (only a level) is specified.
+require 'digest'
+require 'cgi'
+require_relative '../scripts/latvia_components'
+
+LATVIA_VERIFIED = JSON.parse(File.read(File.expand_path('../_data/latvia-verified-data.json', __dir__))) unless defined?(LATVIA_VERIFIED)
+
+class ExamDatesTest < Minitest::Test
+  def h(s) = CGI.escapeHTML(s.to_s)
+
+  def test_all_exam_parts_and_alternative_dates
+    markup = exam_calendar_markup
+    rows = markup.scan(/<tr data-exam-row.*?<\/tr>/)
+    assert_equal 100, rows.size
+    assert_equal rows.length, rows.map { |row| row[/data-id="([^"]+)"/, 1] }.uniq.size
+    refute_match(/<td>\.<\/td>|data-grade=""/, markup)
+    choices = rows.group_by { |row| row[/data-choice="([^"]+)"/, 1] }.reject { |key, _| key.nil? }
+    assert_equal 4, choices.length
+    choices.each_value do |pair|
+      assert_equal %w[2027-06-17 2027-07-06], pair.map { |row| row[/data-start="([^"]+)"/, 1] }
+      assert pair.all? { |row| row.include?('Rakstu un mutvārdu daļa') && row.include?('Alternatīva') }
+    end
+    french = rows.select { |row| row.include?('data-start="2027-04-06"') && row.include?('data-session="Pamatlaiks"') && row.include?('Franču valoda') }
+    assert_equal 2, french.length
+    assert_includes french.first, 'Rakstu daļa'
+    assert_includes french.last, 'Mutvārdu daļa'
+    assert_includes french.last, 'data-end="2027-04-30"'
+  end
+end
