@@ -80,7 +80,7 @@ module TrustPages
       source=DATA.fetch('sources').fetch(id)
       %(<li><a href="#{trust_h(source.fetch('url'))}" target="_blank" rel="noopener noreferrer">#{trust_h(source.fetch('title'))} <span aria-hidden="true">↗</span></a><span>#{trust_h(source.fetch('note'))}</span></li>)
     end.join
-    %(<section class="trust-section trust-sources" id="avoti"><h2>Avoti un redakcijas datums</h2><p>Informācija pārskatīta #{trust_h(DATA.fetch('reviewedLabel').sub('novembris','novembrī'))}. Norādītas izmantotās pirmavotu publikācijas; tās neaizstāj konkrētās situācijas juridisku izvērtējumu.</p><ul>#{rows}</ul></section>)
+    %(<section class="trust-section trust-sources" id="avoti"><h2>Avoti un redakcijas datums</h2><p>Informācija pārskatīta #{trust_h(DATA.fetch('reviewedLabel').sub('novembris','novembrī').delete_suffix('.'))}. Norādītas izmantotās pirmavotu publikācijas; tās neaizstāj konkrētās situācijas juridisku izvērtējumu.</p><ul>#{rows}</ul></section>)
   end
 
   def trust_page_markup(url)

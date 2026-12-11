@@ -55,7 +55,7 @@ def school_period_markup(year, academic, breaks)
       continuation = first != item['start'] ? '<small>Brīvlaiks sākās iepriekšējā kalendāra gadā.</small>' : ''
       %(<article class="holiday-card"><strong>#{h(item.fetch('title'))}</strong><div>#{dates}</div><small>#{h(item.fetch('grades'))}</small>#{continuation}</article>)
     end.join
-    confirmed_markup = %(<section class="content-card" data-school-confirmed><h2>Apstiprinātie datumi #{year}. gadā</h2><div class="link-grid">#{cards}</div><p>9. klasei mācību gads beidzas #{date_markup.call(school.fetch('endByGrade').fetch('9'))}, bet 12. klasei #{date_markup.call(school.fetch('endByGrade').fetch('12'))}. Šo klašu pārbaudījumu datumus skati <a href="/valsts-parbaudes-darbi/">valsts pārbaudes darbu kalendārā</a>.</p></section>)
+    confirmed_markup = %(<section class="content-card" data-school-confirmed><h2>Apstiprinātie datumi #{year}. gadā</h2><div class="link-grid">#{cards}</div><p>9. klasei mācību gads beidzas #{date_markup.call(school.fetch('endByGrade').fetch('9'))}, bet 12. klasei #{date_markup.call(school.fetch('endByGrade').fetch('12'))} Šo klašu pārbaudījumu datumus skati <a href="/valsts-parbaudes-darbi/">valsts pārbaudes darbu kalendārā</a>.</p></section>)
   end
   pending = academic ? label : "#{year}. gada septembris līdz decembris"
   pending = "#{year}. kalendāra gada abi mācību posmi" if !academic && confirmed.empty?
