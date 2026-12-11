@@ -73,10 +73,12 @@
 {% if page.url == "/pensiju-izmaksas/" %}<style>{{ "pension-guide.css" | inline_styles }}</style><script defer src="/assets/pension-guide.js?v={{ site.data.build.asset_version }}"></script>{% endif %}
 {% if page.url == "/" %}<style>{{ "home-calendar.css" | inline_styles }}</style><style>{{ "upcoming-events.css" | inline_styles }}</style><script defer src="/assets/upcoming-events.js?v={{ site.data.build.asset_version }}"></script>{% endif %}
 <style>{{ "brand-consistency.css" | inline_styles }}</style>
+<style>{{ "practical.css" | inline_styles }}</style>
+{% if site.data.practical[page.url] %}<script defer src="/assets/practical.js?v={{ site.data.build.asset_version }}"></script>{% endif %}
 </head>
 <body id="page-top" class="{% if page.url == '/' %}home-page{% else %}site-page{% endif %}" data-family="{{ page.family }}" data-category="{{ page.category }}" data-year="{{ page.year }}" data-month="{{ page.month }}" data-week="{{ page.week }}" data-name="{{ page.calendar_name | escape }}" data-view="{{ page.view }}">
 {% include header.html %}
-<main id="main">{{ content }}{% if page.reading_notes != false %}{% include page-guide.html %}{% endif %}{% include internal-navigation.html %}</main>
+<main id="main">{{ content }}{% unless page.url == '/' or page.family == 'iso_week' %}{% include practical.html %}{% endunless %}{% if page.reading_notes != false and page.family != 'iso_week' %}{% include page-guide.html %}{% endif %}{% include internal-navigation.html %}</main>
 {% include footer.html %}
 {% include sharing.html %}
 </body></html>

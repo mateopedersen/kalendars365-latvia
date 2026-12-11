@@ -1,9 +1,16 @@
 {% assign calendar_snapshot = site.data['calendar-ssr'].pages[page.url] %}
 {% if page.url == '/' %}
 <section class="home-hero">
-  <div><h1>Latvijas kalendārs taviem plāniem.</h1><p>Svētki, personīgie notikumi un rīki katrai dienai.</p></div>
-  <a class="hero-create" href="/izveidot-kalendaru/"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span><strong>Izveido savu kalendāru</strong><small>Tavas krāsas. Tavi notikumi. Tavs stils.</small></span><svg class="icon hero-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <div><h1>Latvijas kalendārs</h1><p>Atver datumu, lai apskatītu svētkus un vārda dienas vai pievienotu savu notikumu.</p></div>
+  <a class="hero-create" href="/izveidot-kalendaru/"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span><strong>Izveido savu kalendāru</strong><small>Izvēlies fotogrāfiju un sagatavo lapu drukai.</small></span><svg class="icon hero-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
 </section>
+{% endif %}
+{% if page.family == 'iso_week' %}
+<nav class="week-contents" aria-label="Šajā nedēļā">
+  <a href="#calendar-app">Dienu plāns</a>
+  <a href="#fieldbook-title">Darba stundas</a>
+  <a href="#page-reading-title">Nedēļas padoms</a>
+</nav>
 {% endif %}
 <div class="dashboard" id="calendar-app">
   <aside class="left-column" aria-label="Pilsēta, laiks un laikapstākļi">
@@ -17,7 +24,9 @@
       <div class="calendar-heading-tools"><div class="calendar-arrows" role="group" aria-label="Pārvietoties kalendārā"><button data-action="prev" aria-label="Iepriekšējais periods">‹</button><button class="calendar-today" data-action="today">Šodien</button><button data-action="next" aria-label="Nākamais periods">›</button></div><div class="calendar-heading-actions"><button class="primary add-event" data-action="add-event" aria-label="Pievienot notikumu"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span class="event-label-long">Pievienot notikumu</span><span class="event-label-short">Pievienot</span></button></div></div>
     </div>
     {% else %}<div class="calendar-heading"><div class="calendar-arrows"><button data-action="prev" aria-label="Iepriekšējais periods">‹</button><button data-action="next" aria-label="Nākamais periods">›</button></div><h2 id="calendar-title">{{ calendar_snapshot.title }}</h2><div class="calendar-heading-actions"><button data-action="today"><svg class="icon"><use href="#i-calendar"/></svg>Šodien</button><button class="primary add-event" data-action="add-event" aria-label="Pievienot notikumu"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>Pievienot notikumu</span></button></div></div>{% endif %}
-    <div class="calendar-controls"><div class="view-tabs" role="group" aria-label="Kalendāra skats"><button data-view="month" aria-pressed="{% if calendar_snapshot.view == 'month' %}true{% else %}false{% endif %}">Mēnesis</button><button data-view="week" aria-pressed="{% if calendar_snapshot.view == 'week' %}true{% else %}false{% endif %}">Nedēļa</button><button data-view="day" aria-pressed="{% if calendar_snapshot.view == 'day' %}true{% else %}false{% endif %}">Diena</button><button data-view="list" aria-pressed="{% if calendar_snapshot.view == 'list' %}true{% else %}false{% endif %}">Saraksts</button><button data-view="year" aria-pressed="{% if calendar_snapshot.view == 'year' %}true{% else %}false{% endif %}">Gads</button></div><label class="event-search"><svg class="icon"><use href="#i-search"/></svg><input id="event-filter" type="search" placeholder="Meklēt notikumu" aria-label="Meklēt kalendāra notikumu"></label><select id="calendar-month" aria-label="Mēnesis">{{ calendar_snapshot.monthOptions }}</select><select id="calendar-year" aria-label="Gads">{{ calendar_snapshot.yearOptions }}</select></div>
+    <div class="calendar-controls"><div class="view-tabs" role="group" aria-label="Kalendāra skats"><button data-view="month" aria-pressed="{% if calendar_snapshot.view == 'month' %}true{% else %}false{% endif %}">Mēnesis</button><button data-view="week" aria-pressed="{% if calendar_snapshot.view == 'week' %}true{% else %}false{% endif %}">Nedēļa</button><button data-view="day" aria-pressed="{% if calendar_snapshot.view == 'day' %}true{% else %}false{% endif %}">Diena</button><button data-view="list" aria-pressed="{% if calendar_snapshot.view == 'list' %}true{% else %}false{% endif %}">Saraksts</button><button data-view="year" aria-pressed="{% if calendar_snapshot.view == 'year' %}true{% else %}false{% endif %}">Gads</button></div>
+      <details class="calendar-options"><summary aria-controls="calendar-month calendar-year event-filter category-filters">Mēnesis, gads un notikumu filtri<span>Filtrs ieslēgts</span></summary></details>
+      <label class="event-search"><svg class="icon"><use href="#i-search"/></svg><input id="event-filter" type="search" placeholder="Meklēt notikumu" aria-label="Meklēt kalendāra notikumu"></label><select id="calendar-month" aria-label="Mēnesis">{{ calendar_snapshot.monthOptions }}</select><select id="calendar-year" aria-label="Gads">{{ calendar_snapshot.yearOptions }}</select></div>
     <div id="category-filters" class="category-filters" role="group" aria-label="Notikumu kategorija"></div>
     <div id="calendar-view" aria-live="polite" data-ssg-source="{{ site.data['calendar-ssr'].sourceVersion }}">{{ calendar_snapshot.markup }}</div><noscript><p class="muted">Datumi un Latvijas svētku dienas ir pieejami arī bez JavaScript. Lai mainītu skatu un saglabātu personīgos plānus, ieslēdz JavaScript.</p></noscript>
     <div class="calendar-footer"><div class="calendar-legend"><span><i class="dot"></i>Šodien</span><span><i class="dot pale"></i>Svētki</span></div><div class="actions">{% include share-button.html %}<button data-action="print"><svg class="icon"><use href="#i-print"/></svg>Drukāt</button><button data-action="export-ics"><svg class="icon"><use href="#i-download"/></svg>Eksportēt ICS</button></div></div></div>
@@ -31,4 +40,6 @@
     <section class="card layers-card"><div class="card-heading"><h2><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Mani kalendāri</h2><button class="icon-button" data-action="settings" aria-label="Kalendāra iestatījumi"><svg class="icon"><use href="#i-settings"/></svg></button></div><div id="calendar-layers" class="layer-grid"></div></section>
   </aside>
 </div>
+{% if page.url == '/' or page.family == 'iso_week' %}{% include practical.html %}{% endif %}
+{% if page.family == 'iso_week' and page.reading_notes != false %}{% include page-guide.html %}{% endif %}
 {% if page.url == "/" %}{% include upcoming-events.html %}{% include home-sections.html %}{% endif %}

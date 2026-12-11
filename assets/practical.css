@@ -1,0 +1,73 @@
+/* Examples adjacent to the tool. Keep the panel useful in print and without JS. */
+.fieldbook{max-width:1388px;margin:0 auto 28px;padding:0 clamp(14px,2.1vw,28px);color:#302633;line-height:1.55;font-size:16px;overflow-wrap:anywhere;container-type:inline-size}
+.page-shell .fieldbook{margin-top:24px;padding-inline:0}
+.fieldbook [hidden]{display:none!important}
+.fieldbook .fieldbook-layout{display:grid;align-items:start;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:clamp(20px,3vw,46px);border-top:3px solid var(--brand,#821b30);padding:clamp(16px,2vw,30px) 0 14px}
+.fieldbook .fieldbook-topic{display:block;color:#801d33;font-weight:700;font-size:14px;line-height:1.45}
+.fieldbook h2{margin:.35em 0 .65em;font-size:clamp(23px,2.1vw,32px);line-height:1.18;letter-spacing:-.015em;text-wrap:pretty}
+.fieldbook-intro p{font-size:16px;color:#423642;line-height:1.65;margin:0 0 12px;max-width:66ch}
+.fieldbook-intro p.fieldbook-help,.fieldbook-hint{font-size:14px;color:#665963;display:block;line-height:1.55}
+.fieldbook-controls,.fieldbook-check>div{display:grid;align-items:center;grid-template-columns:minmax(0,1fr);gap:8px;margin:16px 0 0}
+.fieldbook-controls{max-width:390px}
+.fieldbook label{font-size:15px;color:#432f3b;line-height:1.5;font-weight:600}
+.fieldbook :is(select,input[type=time],textarea){display:block;box-sizing:border-box;background:#fff;color:#302531;border:1px solid #a398a0;border-radius:8px;min-width:0;width:100%;max-width:100%;min-height:46px;font-size:16px;line-height:1.35;padding:9px 12px;margin:0 0 4px;box-shadow:none}
+.fieldbook textarea{resize:vertical;min-height:76px}
+.fieldbook input:is([type=checkbox],[type=radio]){flex:none;accent-color:var(--brand);width:20px;height:20px;min-height:0;align-self:start;margin:2px 0 0}
+.fieldbook output{display:block;line-height:1.55;background:#eaf4ef;color:#174633;padding:13px 16px;border-left:3px solid #397755;font-weight:700;border-radius:0 8px 8px 0}
+.fieldbook button.fieldbook-save,.fieldbook-print a{display:inline-flex;justify-content:center;align-items:center;justify-self:start;min-height:44px;max-width:100%;padding:10px 15px;line-height:1.35;font-size:15px;font-weight:700;text-align:center;white-space:normal;background:#fff;border:1px solid #b98b96;color:#77142b;box-shadow:none;border-radius:8px;text-decoration:none}
+.fieldbook .fieldbook-save:hover:not(:disabled),.fieldbook .fieldbook-print a:is(:hover,:focus-visible){background:#73182b;color:#fff;border-color:#73182b}
+.fieldbook .fieldbook-save:disabled{color:#675e60;border-color:#b3aaae;cursor:not-allowed}
+.fieldbook :is(button,a,select,textarea,input):focus-visible{outline:3px solid #155fa5;outline-offset:3px}
+.fieldbook-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;min-width:0;background:#fff;padding:0 18px;border:1px solid #e2dadd;border-radius:12px;overflow:visible}
+.fieldbook-list>[data-pp-row]{display:grid;position:relative;min-width:0;border-bottom:1px solid #ece4e5}
+.fieldbook-list>[data-pp-row]:last-of-type{border-color:transparent}
+.fieldbook-list .fieldbook-row{display:flex;flex-direction:column;gap:3px;align-items:flex-start;justify-content:flex-start;min-width:0;position:relative;line-height:1.4;font-size:15px;font-weight:400;color:#423746;padding:13px 0;text-decoration:none}
+.fieldbook-list .fieldbook-row-label{color:#76616c;font-size:14px;font-weight:600}
+.fieldbook-row strong{font-variant-numeric:tabular-nums;font-size:17px;line-height:1.4;color:#362332;text-wrap:pretty}
+.fieldbook-detail{font-size:14px;line-height:1.5}
+.fieldbook-list label.fieldbook-row:has(input:not([hidden])){padding-left:32px;cursor:pointer}
+.fieldbook-row input{position:absolute;left:0;top:13px}
+.fieldbook [data-pp-row]:has(:checked) strong,.fieldbook-list a strong{color:#77142b}
+.fieldbook-list label:hover strong,.fieldbook-list a strong,.fieldbook-links a{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+.fieldbook-list a:hover strong,.fieldbook-links a:hover{color:#5f0d1e;text-decoration-thickness:2px}
+.fieldbook-light{color:#824320;font-size:14px;font-weight:600}
+.fieldbook-hit .fieldbook-light{color:#14623f}
+.fieldbook-check{padding:clamp(16px,2vw,24px);border:1px solid #e3dadd;border-radius:12px;background:#fff}
+.fieldbook-check>label{display:flex;align-items:flex-start;gap:14px;font-size:16px;font-weight:500;line-height:1.55;cursor:pointer;min-height:44px;margin:0;padding:4px 0 10px}
+.fieldbook-check>label+label{padding-top:13px;border-top:1px solid #eee7e8}
+.fieldbook-check>label:has(:checked){color:#135835}
+.fieldbook-check>div{margin-top:5px}
+.fieldbook-prints{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fieldbook-print{display:flex;flex-direction:column;gap:8px;padding:14px;border:1px solid #e2dadd;border-radius:12px;background:white}
+.fieldbook-print img{width:100%;height:clamp(155px,15vw,240px);object-fit:contain;object-position:center}
+.fieldbook-print h3{font-size:18px;line-height:1.3;margin:4px 0 0}
+.fieldbook-print>span{font-size:14px}
+.fieldbook-print>div{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fieldbook-print a{padding:9px;min-width:0;width:100%}
+.fieldbook-links{display:flex;gap:4px 24px;flex-wrap:wrap;padding-top:6px}
+.fieldbook-links a{display:inline-flex;align-items:center;min-height:44px;color:#761b31;line-height:1.45;font-size:15px;font-weight:600;padding-block:6px}
+.fieldbook-list [data-pp-empty]{grid-column:1/-1;margin:0;padding:22px 0;line-height:1.6}
+@container (max-width:910px){
+ .fieldbook .fieldbook-layout{grid-template-columns:minmax(0,1fr);gap:12px}
+ .fieldbook .fieldbook-controls{max-width:100%;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .fieldbook-controls output,.fieldbook-controls button{grid-column:1/-1}
+ .fieldbook .fieldbook-check{margin:0}
+ .fieldbook-intro>p{max-width:75ch}
+}
+@container (max-width:565px){
+ .fieldbook .fieldbook-controls,.fieldbook-list,.fieldbook-prints{grid-template-columns:minmax(0,1fr)}
+ .fieldbook .fieldbook-controls{margin-top:12px;gap:6px}
+ .fieldbook button.fieldbook-save{width:100%}
+ .fieldbook-links{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+ .fieldbook-list{padding-inline:13px}
+ .fieldbook-print img{height:200px}
+ .fieldbook-list .fieldbook-row{padding-block:11px}
+ .fieldbook-list label.fieldbook-row:has(input:not([hidden])){padding-left:29px}
+ .fieldbook-row input{top:10px}
+ .fieldbook .fieldbook-intro p{font-size:15px}
+ .fieldbook .fieldbook-intro .fieldbook-help{font-size:14px}
+}
+@media print{
+ .fieldbook-controls button,.fieldbook-check>div,.fieldbook-links{display:none!important}
+ .fieldbook-list>[data-pp-row]{break-inside:avoid}
+}

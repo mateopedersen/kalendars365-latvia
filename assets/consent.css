@@ -81,3 +81,19 @@ dialog.consent-dialog{max-width:590px;width:calc(100% - 32px);padding:28px;borde
 }
 @media(prefers-reduced-motion:reduce){.consent-banner button{transition:none;transform:none!important}}
 @media print{.consent-banner{display:none!important}body.consent-open{padding-bottom:0!important}}
+
+@media screen and (max-width:900px){
+ .consent-banner{inset:auto max(8px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left));grid-template-columns:minmax(0,1fr);gap:9px;padding:14px;border-radius:16px;max-height:min(52dvh,390px)}
+ .consent-copy{display:block;grid-column:1;grid-row:1}
+ .consent-mark,.consent-kicker,.consent-banner .consent-controls button svg{display:none}
+ .consent-banner .consent-heading{display:block;margin-bottom:5px}
+ .consent-banner h2{font-size:18px;line-height:1.23;margin:0}
+ .consent-banner p{font-size:14px;line-height:1.42;max-width:none}
+ .consent-controls{grid-column:1;grid-row:2;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;border:0;padding:0}
+ .consent-banner .consent-controls button{min-height:44px;line-height:1.25;white-space:normal;padding:6px 4px;font-size:14px}
+ .consent-banner .consent-controls [data-action="consent"]{grid-column:1/-1;text-decoration:underline;text-underline-offset:3px;min-height:40px;background:transparent;box-shadow:none;border:0}
+}
+@media screen and (min-width:560px) and (max-width:900px){
+ .consent-controls{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .consent-banner .consent-controls [data-action="consent"]{grid-column:auto}
+}

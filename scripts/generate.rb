@@ -39,6 +39,7 @@ require_relative 'calendar_collection_components'
 require_relative 'print_library_components'
 require_relative 'name_day_sources'
 require_relative 'page_reading_notes'
+require_relative 'practical_plans'
 require_relative 'blog_components'
 require_relative 'internal_navigation'
 require_relative 'indexing_policy'
@@ -450,6 +451,33 @@ end
 reading_sky_json, reading_sky_error, reading_sky_status = Open3.capture3(ENV.fetch('NODE', 'node'), 'scripts/render_reading_sky.mjs')
 abort "Reading-note astronomy examples failed: #{reading_sky_error}" unless reading_sky_status.success?
 sky_examples = JSON.parse(reading_sky_json)
+SUBJECT_PLANS = LatviaFieldnotes.rows('subjects', 4)
+def day_description(path, title, dates)
+  case path.split('/').last
+  when 'advente'
+    'Advente 2027. gadā sākas 28. novembrī. Nākamās trīs sveces iededz 5., 12. un 19. decembrī. Salīdzini adventes svētdienas līdz 2030. gadam.'
+  when 'lieldienas'
+    '2027. gadā Pirmās Lieldienas ir 28. martā un Otrās Lieldienas 29. martā. Kopā ar Lielo piektdienu un sestdienu tās dod četras brīvas dienas pēc kārtas.'
+  when 'ziemassvetki'
+    'Ziemassvētki Latvijā 2027. gadā ir no piektdienas, 24. decembra, līdz svētdienai, 26. decembrim. Pārbaudi darba laiku pirms svētkiem un nākamo gadu datumus.'
+  when 'dziesmu-un-deju-svetki'
+    'Dziesmu un deju svētki Rīgā notiks no 2028. gada 30. jūnija līdz 9. jūlijam. Kāpēc pirmdiena, 10. jūlijs, kalendārā arī ir brīva?'
+  when 'komunistiska-genocida-upuru-pieminas-diena'
+    '2027. gada 25. martā piemin 1949. gadā deportētos, bet 14. jūnijā atceras 1941. gada deportācijas. Divi datumi un to nozīme Latvijas vēsturē.'
+  when 'valentindiena'
+    'Valentīndiena 2027. gadā ir svētdien, 14. februārī. Kā ieplānot kopīgu vakaru un kurā nedēļas dienā tā būs 2028., 2029. un 2030. gadā?'
+  when 'martindiena'
+    'Mārtiņus 2027. gadā atzīmē trešdien, 10. novembrī. Ko latviešu gadskārtu tradīcijā nozīmē Mārtiņdiena un kā tā atšķiras no svētku brīvdienas?'
+  when 'zvaigznes-diena'
+    'Zvaigznes diena 2027. gadā ir trešdien, 6. janvārī. Kā šis datums saistīts ar Ziemassvētku laika noslēgumu, un vai Latvijā tā ir brīvdiena?'
+  else
+    return if dates.empty?
+    date_list = dates.map { |row| Date.iso8601(row.fetch('date')) }.uniq.map do |d|
+      "#{d.day}. #{MONTHS_LOCATIVE[d.month-1]} (#{WEEKDAYS_LOCATIVE[d.cwday-1]})"
+    end.join(' un ')
+    "#{title} 2027. gadā ir #{date_list}. #{SUBJECT_PLANS.fetch(path).first}"
+  end
+end
 READING_NOTES = PageReadingNotes.new(data:DATA,cities:CITIES,sky:sky_examples,cultural_dates:method(:cultural_calendar_dates),garden_actions:method(:garden_calendar_actions),work_calendar:WORK_CALENDAR_SNAPSHOTS)
 SEARCH_SNIPPETS = CalendarSearchSnippets.new(data:DATA, cities:CITIES, sky:sky_examples, notes:READING_NOTES)
 manifest=[]
@@ -658,15 +686,7 @@ ROUTES.each do |r|
  desc=editorial.fetch('description',desc)
  if f=='occasion' && (article=OCCASIONS.find{|item|item['slug']==slug})
   dates_2027=article.fetch('dates',[]).select{|item|item['date'].start_with?('2027-')}.uniq{|item|item['date']}
-  if dates_2027.any?
-   answer=dates_2027.map do |row|
-    date=Date.parse(row['date']);weekday=WEEKDAYS_LOCATIVE[date.cwday-1]
-    "#{date.day}. #{MONTHS_LOCATIVE[date.month-1]} (#{weekday})"
-   end.join('; ')
-   desc="#{article['title']} 2027. gadā: kad? #{answer}. Apskati visus datumus 2027.–2030. gadā, dienas nozīmi un statusu Latvijā."
-  else
-   desc="#{article['title']} 2027.–2030. gadā: kad? Skati publicētos datumus un svētku statusu Latvijā. Vēl neapstiprināti norises datumi ir norādīti atsevišķi."
-  end
+  desc=day_description(p,article.fetch('title'),dates_2027) || desc
  end
  if p.start_with?('/darba-dienu-kalendars/')
   month_locative=%w[janvārī februārī martā aprīlī maijā jūnijā jūlijā augustā septembrī oktobrī novembrī decembrī]
@@ -677,13 +697,7 @@ ROUTES.each do |r|
  end
  if f=='latvia_cultural' && (article=LATVIA_EXTRA_PAGES[p])
   dates=cultural_calendar_dates(article,2027)
-  if dates.any?
-   answer=dates.uniq{|item|item['date']}.map do |row|
-    date=Date.parse(row.fetch('date'));weekday=WEEKDAYS_LOCATIVE[date.cwday-1]
-    "#{date.day}. #{MONTHS_LOCATIVE[date.month-1]} (#{weekday})"
-   end.join('; ')
-   desc="#{article['h1']} 2027. gadā: kad? #{answer}. Salīdzini 2027.–2030. gada datumus, kalendāra noteikumus un dienas nozīmi."
-  end
+  desc=day_description(p,article.fetch('h1'),dates) || desc
  end
  if f=='horoscope' && (profile=HOROSCOPE_PROFILES.find{|item|item['slug']==slug})
   title=profile.fetch('seo').fetch('title');heading="#{profile.fetch('genitive')} dienas horoskops";desc=profile.fetch('seo').fetch('description')
@@ -795,6 +809,8 @@ end
 File.write('_data/page-guides.json',JSON.pretty_generate({schemaVersion:1,locale:'lv-LV',editorial:{aiAssisted:true,nativeEditorReviewed:false},pages:READING_NOTES.pages})+"\n")
 manifest.concat(BlogComponents.generate(ROOT) { |url| social_cover_frontmatter(url) })
 manifest.map!{|record|CalendarSeoContract.enrich(record).transform_keys(&:to_sym)}
+practical_plans=PracticalPlans.new(data:DATA,work:WORK_CALENDAR_SNAPSHOTS,cities:CITIES,notes:READING_NOTES.pages).build(manifest)
+File.write('_data/practical.json',JSON.pretty_generate(practical_plans)+"\n")
 navigation_records=manifest+[
  {url:'/404.html',title:'Lapa nav atrasta',family:'not_found',indexable:false},
  {url:'/500.html',title:'Īslaicīga kļūda',family:'temporary_error',indexable:false}
@@ -817,10 +833,12 @@ manifest.each do |record|
  prose=READING_NOTES.pages.dig(url,'linkedParagraphs')
  prose_hash=Digest::SHA256.hexdigest(JSON.generate(prose))
  previous_prose_hash=prior['proseLinksSha256'] || Digest::SHA256.hexdigest(JSON.generate(previous_prose.dig(url,'linkedParagraphs')))
- record[:lastmod]=revision_date if prior['navigationSha256']!=navigation_hash || prose_hash!=previous_prose_hash
+ practical_hash=Digest::SHA256.hexdigest(JSON.generate(practical_plans.fetch(url)))
+ record[:lastmod]=revision_date if prior['navigationSha256']!=navigation_hash || prose_hash!=previous_prose_hash || prior['practicalSha256']!=practical_hash
  page_revisions[url]||={sha256:Digest::SHA256.hexdigest(JSON.generate(record)),lastmod:record[:lastmod]}
  page_revisions[url][:navigationSha256]=navigation_hash
  page_revisions[url][:proseLinksSha256]=prose_hash
+ page_revisions[url][:practicalSha256]=practical_hash
  page_revisions[url][:contentSha256]=record[:contentSha256] if record[:contentSha256]
  page_revisions[url][:lastmod]=record[:lastmod]
  record[:significantModifiedAt]=record[:lastmod]

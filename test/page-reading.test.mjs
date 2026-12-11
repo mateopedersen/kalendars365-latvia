@@ -240,3 +240,74 @@ test('built HTML contains the notes as visible, escaped main content without dis
     if(url.startsWith('/kalendars/202')||url.startsWith('/pdf-kalendari/202'))assert.ok(html.indexOf('a3-year-gallery')<start,url);
   }
 });
+
+test('planning companions match the page, official days off and local ISO week boundaries',()=>{
+  const plans=read('_data/practical.json');
+  const calendar=read('_data/calendar.json');
+  const holidays=new Set(calendar.holidays.filter(x=>x.type==='holiday').map(x=>x.date));
+  const rest=new Set(calendar.holidays.filter(x=>x.dayOff).map(x=>x.date));
+  const shift=(date,n)=>new Date(Date.parse(date+'T12:00:00Z')+n*86400000).toISOString().slice(0,10);
+  const basicHours=d=>rest.has(d)||!isWeekday(d)?0:holidays.has(shift(d,1))?7:8;
+  const calendarDate=d=>d.slice(-2)+'.'+d.slice(5,7)+'.';
+  const seen=new Set();
+  assert.deepEqual(Object.keys(plans).sort(),manifest.map(row=>row.url).sort());
+  for(const {url} of manifest){
+    const plan=plans[url];
+    assert.ok(plan.title&&plan.lead&&plan.kind,url);
+    const fingerprint=JSON.stringify(plan);
+    assert(!seen.has(fingerprint),url+' unintended identical result');
+    seen.add(fingerprint);
+    const file=path.join(root,'_site',url,'index.html');
+    if(fs.existsSync(file)){
+      const html=fs.readFileSync(file,'utf8');
+      assert.equal((html.match(/<section class="fieldbook" data-practical="/g)||[]).length,1,url);
+      assert(html.includes('data-practical="'+plan.kind+'"'),url);
+      assert(html.includes('id="fieldbook-title"'),url);
+      if(plan.kind==='week')assert(html.includes('href="#page-reading-title"')&&html.includes('id="page-reading-title"'),url);
+    }
+    const year=Number(url.split('/')[2]);
+    if(plan.kind==='week'){
+      const fourth=year+'-01-04';
+      const start=shift(fourth,(Number(url.split('/')[3])-1)*7+1-(new Date(fourth+'T12:00:00Z').getUTCDay()||7));
+      assert.equal(plan.rows.length,7,url);
+      plan.rows.forEach((row,i)=>{
+        const day=shift(start,i);
+        assert(row.label.endsWith(calendarDate(day)),url+' '+day);
+        assert.equal(row.amount,day<'2031-01-01'?basicHours(day):null,url+' '+day);
+        const event=calendar.moon.find(r=>r.date===day);
+        if(event)assert(row.detail.includes(event.time)&&row.detail.includes(event.phase),url+' '+day);
+      });
+    }else if(['work','course'].includes(plan.kind)){
+      const month=['janvaris','februaris','marts','aprilis','maijs','junijs','julijs','augusts','septembris','oktobris','novembris','decembris'].indexOf(url.split('/')[3])+1;
+      assert.equal(Boolean(month),url.split('/').length===5,url);
+      const selected=dates(year+'-01-01',year+'-12-31').filter(d=>!month||Number(d.slice(5,7))===month);
+      assert.equal(plan.total,selected.reduce((sum,d)=>sum+basicHours(d),0),url);
+      assert.equal(plan.rows.length,plan.kind==='work'?5:7,url);
+      plan.rows.forEach((row,i)=>{
+        const weekday=selected.filter(day=>(new Date(day+'T12:00:00Z').getUTCDay()||7)===i+1);
+        assert.equal(row.amount,weekday.filter(d=>!rest.has(d)).length,url+' weekday '+(i+1));
+        if(plan.kind==='work')assert.equal(parseInt(row.main),weekday.reduce((sum,d)=>sum+basicHours(d),0),url);
+      });
+    }else if(plan.kind==='templates'){
+      assert.equal(new Set(plan.cards.map(c=>c.pdf)).size,2,url);
+      for(const card of plan.cards)for(const key of ['preview','pdf','image']){
+        const file=path.join(root,card[key]);
+        assert(fs.existsSync(file)&&fs.statSync(file).size>0,file);
+      }
+    }else if(plan.kind==='light'){
+      assert.equal(plan.rows.length,12,url);
+      for(const r of plan.rows)assert(r.start<r.amount && r.amount<1440,url);
+    }else if(plan.kind==='view'){
+      for(const r of plan.rows){
+        if(r.amount===0){
+          assert.equal(r.main,'Nav atbilstoša posma',url);
+          assert(r.detail,url);
+          continue;
+        }
+        const [start,end]=r.main.split(' līdz ').map(time=>time.split(':').map(Number).reduce((h,m)=>h*60+m));
+        assert(r.amount>=5&&r.amount%5===0&&end<=1440,url);
+        assert.equal(end-start,r.amount,url);
+      }
+    }else if(plan.kind==='check')assert(plan.items.length>=2,url);
+  }
+});

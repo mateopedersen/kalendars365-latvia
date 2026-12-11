@@ -1,0 +1,89 @@
+{% assign field = site.data.practical[page.url] %}
+{% if field %}
+<section class="fieldbook" data-practical="{{ field.kind | escape }}" aria-labelledby="fieldbook-title">
+  <div class="fieldbook-layout">
+    <div class="fieldbook-intro">
+      <span class="fieldbook-topic">{{ field.kicker | escape }}</span>
+      <h2 id="fieldbook-title">{{ field.title | escape }}</h2>
+      <p>{{ field.lead | escape }}</p>
+      {% if field.help %}<p class="fieldbook-help">{{ field.help | escape }}</p>{% endif %}
+      {% if field.kind != 'check' and field.kind != 'templates' %}
+      <div class="fieldbook-controls" data-pp-enhance hidden>
+        {% case field.kind %}
+        {% when "week" or "work" or "course" %}
+          <label for="fieldbook-duration">{% if field.kind == 'course' %}Nodarbības ilgums{% elsif field.kind == 'week' %}Sapulces katrā izvēlētajā dienā{% else %}Vienas sapulces ilgums{% endif %}</label>
+          <select id="fieldbook-duration" data-pp-min>
+            {% if field.kind == "week" %}<option value="0">Bez sapulcēm</option>{% endif %}
+            {% assign intervals = '15,30,45,60,75,90,120,180' | split: ',' %}{% for duration in intervals %}
+            <option value="{{ duration }}"{% if field.kind == 'work' and duration == '30' %} selected{% elsif field.kind == 'course' and duration == '60' %} selected{% endif %}>{{ duration }} min</option>{% endfor %}
+          </select>
+        {% when "light" %}
+          <label for="fieldbook-from">Iziešanas laiks Latvijā</label>
+          <input type="time" id="fieldbook-from" data-pp-from value="17:30" step="60">
+          <label for="fieldbook-duration">Pastaiga ar atpakaļceļu</label>
+          <select id="fieldbook-duration" data-pp-min>
+            {% assign intervals = '15,30,45,60,90,120,150,180' | split: ',' %}{% for duration in intervals %}
+            <option value="{{ duration }}"{% if duration == '60' %} selected{% endif %}>{{ duration }} min</option>{% endfor %}
+          </select>
+        {% when "view" %}
+          <label for="fieldbook-duration">Laiks novērojumiem</label>
+          <select id="fieldbook-duration" data-pp-min>
+            <option value="0">Visi aprēķini</option>
+            {% assign intervals = '15,30,45,60,90,120,180,240' | split: ',' %}{% for duration in intervals %}
+            <option value="{{ duration }}">Vismaz {{ duration }} min</option>{% endfor %}
+          </select>
+        {% when "breaks" %}
+          <label for="fieldbook-budget">Papildu brīvās darba dienas</label>
+          <select id="fieldbook-budget" data-pp-budget><option value="3">Rādīt visus variantus</option>
+            <option value="0">Neviena</option>
+            {% if field.rows.size == 4 %}<option value="1">Ne vairāk par vienu</option><option value="2">Ne vairāk par divām</option>{% endif %}
+          </select>
+        {% endcase %}
+        <output data-pp-result data-total="{{ field.total | escape }}" aria-live="polite" aria-atomic="true"></output>
+        <button type="button" class="fieldbook-save" data-pp-save>Lejupielādēt izlasi (.txt)</button>
+      </div>
+      {% endif %}
+    </div>
+    {% if field.rows %}
+    <div class="fieldbook-list" {% if field.kind == 'work' or field.kind == 'course' %}role="group" aria-label="Izvēlies nedēļas dienu"{% endif %}>
+      {% for row in field.rows %}
+      <div data-pp-row{% if row.amount %} data-amount="{{ row.amount }}"{% endif %}{% if row.start %} data-start="{{ row.start }}"{% endif %}>
+        {% if row.url %}<a href="{{ row.url | escape }}" class="fieldbook-row">
+        {% elsif field.kind == 'work' or field.kind == 'course' %}<label class="fieldbook-row">
+          <input type="radio" hidden data-pp-enhance data-pp-choice name="fieldbook-day" value="{{ forloop.index }}" {% if forloop.first %}checked{% endif %}>
+        {% elsif field.kind == "week" and row.amount > 0 %}<label class="fieldbook-row">
+          <input type="checkbox" hidden data-pp-enhance data-pp-choice checked>
+        {% else %}<div class="fieldbook-row">{% endif %}
+          <span class="fieldbook-row-label">{{ row.label | escape }}</span>
+          <strong>{{ row.main | escape }}</strong>
+          <span class="fieldbook-detail">{{ row.detail | escape }}</span>
+          {% if field.kind == 'light' %}<span class="fieldbook-light" data-light-result></span>{% endif %}
+        {% if row.url %}</a>{% elsif field.kind == 'work' or field.kind == 'course' %}</label>{% elsif field.kind == 'week' and row.amount > 0 %}</label>{% else %}</div>{% endif %}
+      </div>
+      {% endfor %}
+      {% if field.kind == 'view' or field.kind == 'breaks' %}<p data-pp-empty hidden>Šai izvēlei nav piemērotu datumu. Maini nosacījumus, lai atkal redzētu visus piemērus.</p>{% endif %}
+    </div>
+    {% elsif field.cards %}
+    <div class="fieldbook-prints">
+      {% for card in field.cards %}<div class="fieldbook-print">
+        <img src="{{ card.preview | escape }}" alt="{{ card.title | escape }}, {{ card.label | downcase }}, {{ card.marks | downcase }}" loading="lazy" decoding="async" width="{{ card.width }}" height="{{ card.height }}">
+        <h3>{{ card.title | escape }}</h3><span>{{ card.label }} · {{ card.marks | downcase }}</span>
+        <div><a href="{{ card.pdf | escape }}" download aria-label="{{ card.title | escape }} PDF">PDF</a>
+          <a href="{{ card.image | escape }}" download aria-label="{{ card.title | escape }} WebP attēls">Attēls</a></div>
+      </div>{% endfor %}
+    </div>
+    {% elsif field.items %}
+    <div class="fieldbook-check">
+      {% for item in field.items %}<label><input type="checkbox" data-pp-task><span>{{ item | escape }}</span></label>{% endfor %}
+      <div data-pp-enhance hidden>
+        <label for="fieldbook-note">Mana piezīme</label>
+        <textarea id="fieldbook-note" data-pp-note rows="2" maxlength="900" autocomplete="off"></textarea>
+        <span class="fieldbook-hint">Piezīme paliek šajā lapā līdz tās aizvēršanai vai pārlādei.</span>
+        <button type="button" class="fieldbook-save" data-pp-save>Lejupielādēt ar piezīmi (.txt)</button>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+  {% if field.links.size > 0 %}<div class="fieldbook-links">{% for link in field.links %}<a href="{{ link.url | escape }}">{{ link.label | escape }}</a>{% endfor %}</div>{% endif %}
+</section>
+{% endif %}

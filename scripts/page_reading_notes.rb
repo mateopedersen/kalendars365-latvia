@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 require 'json'
 require 'date'
+require_relative 'fieldnotes'
 require 'set'
 require 'uri'
 require_relative 'event_guides'
@@ -86,20 +87,20 @@ class PageReadingNotes
     longest = blocks.max_by(&:size)
     if month
       heading = "Ko ieplānot #{year}. gada #{LOC[month - 1]}"
-      recurring = (first..last).select { |date| date.cwday == first.cwday }
-      dates = recurring.map { |date| date.day }.join(', ')
-      span = "Ja ieplāno iknedēļas tikšanos, #{year}. gada #{LOC[month-1]} nedēļas diena «#{weekday(first)}» atkārtojas šajos datumos: #{dates}. Atzīmējot tās kalendārā, pārbaudi, vai kāds datums iekrīt svētkos."
-      span += " 2028. gada 29. februāris ir otrdiena. Pārceļot ikgadēju atgādinājumu uz parastu gadu, izvēlies atsevišķi 28. februāri vai 1. martu." if month == 2 && last.day == 29
-      practical = if longest
-        "Piecu dienu darba nedēļā no #{date_label(longest.first, :genitive)} līdz #{date_label(longest.last, :dative)} ir #{longest.size} brīvas dienas pēc kārtas. Salīdzini pārējos datumus svētku kalendārā, ja vēlies pašam pievienot atvaļinājuma dienas."
+      span = LatviaFieldnotes.period(year, month).fetch(:calendar)
+      work = @work_calendar.fetch(year.to_s).fetch('months').fetch(month-1).fetch('rows').select { |r| r['work'] }
+      monday = Date.commercial(first.cwyear,first.cweek)
+      last_sunday = Date.commercial(last.cwyear,last.cweek,7)
+      practical = "Mēneša plāns aizņem #{(last_sunday-monday+1).to_i/7} nedēļu rindas. Pirmā darba diena ir #{short_date(work.first.fetch('date'))}, pēdējā ir #{short_date(work.last.fetch('date'))}. "
+      practical += if longest
+        "Garākais pārtraukums svētku kalendārā šā mēneša robežās ir no #{date_label(longest.first, :genitive)} līdz #{date_label(longest.last, :dative)}."
       else
-        "#{year}. gada #{LOC[month-1]} svētki kopā ar nedēļas nogalēm neveido trīs vai vairāk secīgu brīvdienu vienā mēnesī. Plānam mēneša sākumā vai beigās atver arī kaimiņu mēnesi, jo viena nedēļas nogale var būt sadalīta divos skatos."
+        "Ja meklē trīs brīvas dienas pēc kārtas, salīdzini #{year}. gada #{GEN[month-1]} malas ar blakus mēnešiem svētku kalendārā."
       end
       related = [link("/svetku-dienas/#{year}/#{SLUGS[month-1]}/", 'Šā mēneša svētku datumi'), link("/pdf-kalendari/#{year}/#{SLUGS[month-1]}/", 'Šā mēneša izdrukas')]
     else
       heading = "#{year}. gada plāns no janvāra līdz decembrim"
-      february = Date.new(year, 2, -1)
-      span = "Plānojot līgumu, abonementu vai regulārus atgādinājumus, pārbaudi gada sākuma un beigu nedēļu. #{year}. gada 1. janvāris ir #{weekday(first)} un pieder ISO #{first.cwyear}. gada #{first.cweek}. nedēļai. Februārim šajā gadā ir #{february.day} dienas."
+      span = LatviaFieldnotes.period(year, nil).fetch(:calendar)
       practical = "Garākais brīvais posms standarta darba nedēļā šā gada robežās ir no #{date_label(longest.first, :genitive)} līdz #{date_label(longest.last, :dative)}. Tās ir #{longest.size} brīvas dienas pēc kārtas. Atver garo nedēļas nogaļu plānu, lai salīdzinātu citus variantus un redzētu, kur vajadzīgs atvaļinājums."
       related = [link("/garas-brivdienas/#{year}/", 'Garās nedēļas nogales'), link("/pdf-kalendari/#{year}/", 'Gada kalendārs drukai')]
     end
@@ -113,12 +114,10 @@ class PageReadingNotes
     marked = art.count { |row| row.fetch('holidays') }
     example = art.find { |row| row.fetch('holidays') }
     calendar = month ? "/kalendars/#{year}/#{SLUGS[month-1]}/" : "/kalendars/#{year}/"
-    choice = "#{name} kolekcijā ir #{art.size} A3 veidnes. No tām #{landscape} ir ainavas formātā, #{art.size - landscape} portreta formātā. Svētku atzīmes ir #{marked} veidnēs. Izvēloties izdruku koplietošanai, vispirms izlem, vai saņēmējam šīs atzīmes ir vajadzīgas."
-    use = if month
-      "#{name} kalendāru izvēlies, ja pie galda vajag vietu viena mēneša pierakstiem. Drukā PDF failu A3 formātā faktiskajā izmērā. Ja pieejams tikai A4 printeris, ieslēdz pielāgošanu lapai un pārbaudi, vai datumi priekšskatījumā vēl ir salasāmi."
-    else
-      "#{name} sienas kalendārā uz vienas lapas redzami visi divpadsmit mēneši. Ja pie datumiem regulāri rakstīsi, izdrukā atsevišķas mēneša lapas. Drukai ieteicams PDF, savukārt pilna izmēra WebP attēlu vari ievietot savā dokumentā."
-    end
+    choice = "#{name} kolekcijā ir #{art.size} veidnes A3 formātā, #{landscape} horizontālās un #{art.size-landscape} vertikālās. Svētku atzīmes ir #{marked} veidnēs. PDF der drukai. Lai kalendāru ievietotu prezentācijā, lejupielādē pilna izmēra WebP attēlu."
+    note = LatviaFieldnotes.period(year,month)
+    pick = art.find { |row| row['design'] == note[:design].to_i } || raise("No print design #{year}/#{month}")
+    use = "Veidne «#{pick['title']}». #{note.fetch(:printing)}"
     {'heading'=>"Kuru #{name} izdruku izvēlēties?",'paragraphs'=>[choice,use],'icon'=>'print','sources'=>source(['holidays']),'related'=>[link(calendar,'Kalendārs un datumu pārskats'),link('/izveidot-kalendaru/','Pielāgot savu kalendāru')],'resources'=>example ? [link(example.fetch('pdf'),"PDF paraugs ar svētkiem · #{example.fetch('title')}")] : [],'basis'=>{'designs'=>art.size,'landscape'=>landscape,'markedHolidays'=>marked,'year'=>year,'month'=>month}}
   end
 
@@ -126,26 +125,15 @@ class PageReadingNotes
     first = Date.commercial(year, week, 1)
     last = first + 6
     counts = stats(first, last)
-    holidays = counts.fetch('rows').select { |record| record['dayOff'] }
-    milestones = if holidays.any?
-      names = holidays.group_by { |record| record['date'] }.map { |date, entries| "#{short_date(date)} (#{holiday_names(entries)})" }
-      "#{year}. gada #{week}. nedēļas svētku brīvdienas: #{names.join(', ')}. Pirmdienas līdz piektdienas grafikā atliek #{counts['workdays']} darba dienas."
-    elsif first.month != last.month
-      "#{year}. gada #{week}. nedēļa sākas #{LOC[first.month - 1]} un beidzas #{LOC[last.month - 1]}. Ja plāno mēneša noslēgumu, atver nedēļas skatu un ieraksti arī darbus jaunā mēneša pirmajās dienās."
-    else
-      "Šīs nedēļas piektdiena ir #{date_label(first + 4)}. Pirmdienas līdz piektdienas grafikā visas piecas dienas ir darba dienas. Kopīgojot darbu grafiku, blakus nedēļas numuram ieraksti arī datumu intervālu."
-    end
-    if last.year > 2030
-      milestones = "No šīs nedēļas pilnajā svētku datu kopā ietilpst tikai #{first.day}., #{first.day + 1}. un 31. decembris. Par 2031. gada janvāra dienām skaties attiecīgā gada oficiālo grafiku."
-      counts['workdays'] = nil
-    end
-    summary = "ISO #{year}. gada #{week}. nedēļa ilgst no pirmdienas, #{date_label(first, :genitive)}, līdz svētdienai, #{date_label(last, :dative)}. Eksportā vari iekļaut šīs nedēļas notikumus un savas piezīmes."
+    counts['workdays'] = nil if last.year > 2030
+    milestones = LatviaFieldnotes.week(year, week)
+    summary = "ISO nedēļas numuram #{week} #{year}. gadā atbilst laiks no pirmdienas, #{date_label(first, :genitive)}, līdz svētdienai, #{date_label(last, :dative)}."
     related = [first, last].uniq { |date| [date.year, date.month] }.filter_map do |date|
       next unless date.year.between?(2027, 2030)
       link("/kalendars/#{date.year}/#{SLUGS[date.month-1]}/","#{MONTHS[date.month-1].capitalize} #{date.year}")
     end
     related << link('/mainu-grafiks/','Maiņu grafiks')
-    {'heading'=>"#{year}. gada #{week}. nedēļas plāns un datumi",'paragraphs'=>[summary,milestones],'icon'=>'week','sources'=>source(['holidays']) + [link('https://committee.iso.org/standard/70907.html','ISO 8601')],'related'=>related,'basis'=>{'first'=>first.iso8601,'last'=>last.iso8601,'isoYear'=>year,'week'=>week,'workdays'=>counts['workdays']}}
+    {'heading'=>"#{year}. gada #{week}. nedēļas plāns un datumi",'paragraphs'=>[milestones,summary],'icon'=>'week','sources'=>source(['holidays']) + [link('https://committee.iso.org/standard/70907.html','ISO 8601')],'related'=>related,'basis'=>{'first'=>first.iso8601,'last'=>last.iso8601,'isoYear'=>year,'week'=>week,'workdays'=>counts['workdays']}}
   end
   def lunar_note(year,month)
     first,last=period(year,month)
@@ -160,18 +148,8 @@ class PageReadingNotes
     else
       "#{year}. gada pārskats aptver #{(last-first).to_i+1} dienas. Fāžu cikls nav vienāda garuma ar kalendāra mēnesi, tāpēc galveno brīžu skaits mēnešos nav vienmēr četri. Atver atsevišķo mēnesi, lai fāzes salīdzinātu ar ikdienas attēliem, nevis pieņemtu, ka viena gada shēma atkārtojas nākamajā gadā."
     end
-    observation = if month && full.any?
-      full_date = Date.iso8601(full.first.fetch('date'))
-      "#{year}. gada #{LOC[month - 1]} salīdzini #{short_date(full_date - 1)} un #{short_date(full_date + 1)} attēlu ar pilnmēnesi #{date_label(full_date, :locative)}. Ja gribi skatīties vakarā, tajā pašā datumā pārbaudi Mēness lēktu un rietu savā pilsētā."
-    elsif month
-      "#{year}. gada #{LOC[month - 1]} kalendārā pārbaudi pāreju uz blakus mēnesi, lai atrastu tuvāko pilnmēnesi. Ar vienu mēneša lapu dažreiz nepietiek visam Mēness ciklam."
-    else
-      first_full = Date.iso8601(full.first.fetch('date'))
-      last_full = Date.iso8601(full.last.fetch('date'))
-      "#{year}. gadā pilnmēness datumi sniedzas no #{short_date(first_full)} līdz #{date_label(last_full, :locative)}. Atzīmē izvēlēto vakaru atsevišķi no precīzā fāzes brīža un pārbaudi lēktu savā pilsētā."
-    end
-    p3="#{observation} Četri drukas izkārtojumi ļauj salīdzināt fāzes arī uz papīra. PDF saglabā lapas noformējumu, bet Attēls ir pilnas izšķirtspējas attēla fails. Šie materiāli palīdz salīdzināt fāzes; mākoņi, vietējā apbūve un konkrētās nakts redzamība tajos nav attēlota kā novērojums vai prognoze."
-    {'heading'=>"#{year}#{month ? '. gada '+GEN[month-1] : '. gada'} Mēness cikla skaidrojums",'paragraphs'=>[p1,p2,p3],'icon'=>'moon','sources'=>[link("https://aa.usno.navy.mil/api/moon/phases/year?year=#{year}",'USNO galveno Mēness fāžu dati')],'related'=>[link('/meness-lekts-un-riets/','Mēness laiki manā pilsētā'),link('/meness-fazes/','Fāžu brīžu pārskats')],'basis'=>{'phaseCount'=>phases.length,'fullMoonCount'=>full.length,'newMoonCount'=>new_moon.length,'year'=>year,'month'=>month}}
+    p3 = LatviaFieldnotes.period(year, month).fetch(:moon)
+    {'heading'=>"#{year}#{month ? '. gada '+GEN[month-1] : '. gada'} Mēness cikla skaidrojums",'paragraphs'=>[p1,p3,p2],'icon'=>'moon','sources'=>[link("https://aa.usno.navy.mil/api/moon/phases/year?year=#{year}",'USNO galveno Mēness fāžu dati')],'related'=>[link('/meness-lekts-un-riets/','Mēness laiki manā pilsētā'),link('/meness-fazes/','Fāžu brīžu pārskats')],'basis'=>{'phaseCount'=>phases.length,'fullMoonCount'=>full.length,'newMoonCount'=>new_moon.length,'year'=>year,'month'=>month}}
   end
   def city_note(city, family)
     lat = format('%.4f', city.fetch('lat')).tr('.', ',')
@@ -268,12 +246,14 @@ class PageReadingNotes
     explanation = "Kā iegūst #{hours} darba stundas #{month ? "#{year}. gada #{LOC[month - 1]}" : "#{year}. gadā"}? Piecu dienu grafikā vispirms saskaita #{scheduled} datumus no pirmdienas līdz piektdienai un no tiem atņem #{holidays} svētku brīvdienas. Paliek #{workdays} darba diena#{workdays % 10 == 1 && workdays % 100 != 11 ? "" : "s"}. Aprēķins ir #{workdays} × #{daily_hours} − #{shortened} = #{hours} stundas."
     dates = result.fetch('rows').select { |row| row['shortened'] }.map { |row| date_label(row.fetch('date')) }
     changes = if dates.empty?
-      "#{name.capitalize} aprēķinā pirms svētku dienas nav nevienas saīsinātas maiņas. Ja rīkā maini darba dienas vai darba ilgumu, pārbaudi arī šo iestatījumu, jo saīsinājums skar konkrēto darba dienu."
+      first_shift = result['rows'].find { |r| r['work'] }
+      last_shift = result['rows'].reverse.find { |r| r['work'] }
+      "Pamatgrafikā #{year}. gada #{LOC[month - 1]} nav nevienas saīsinātas darba dienas. Pirmā pilnā maiņa ir #{date_label(first_shift['date'], :locative)}, pēdējā ir #{date_label(last_shift['date'], :locative)}."
     else
       "Datumi, kuros rīka pamatgrafikā atņemta viena stunda: #{dates.join(', ')}. Darba likuma 135. pants paredz saīsinājumu pirms svētku dienas, ja darba līgumā, koplīgumā vai darba kārtības noteikumos jau nav noteikts īsāks darba laiks."
     end
     holiday_path = "/svetku-dienas/#{year}/#{month ? SLUGS[month-1]+'/' : ''}"
-    {'heading'=>"#{name.capitalize}: kā saskaitītas darba stundas",'paragraphs'=>[explanation,changes],'icon'=>'work','sources'=>source(['holidays','labor']),'related'=>[link(holiday_path,'Svētku datumi aprēķina periodā'), link('/mainu-grafiks/','Sastādīt savu maiņu grafiku')],'basis'=>{'year'=>year,'month'=>month,'workdays'=>workdays,'hours'=>hours,'shortened'=>shortened,'first'=>result.fetch('from'),'last'=>result.fetch('to')}}
+    {'heading'=>"#{name.capitalize}: kā saskaitītas darba stundas",'paragraphs'=>[explanation,LatviaFieldnotes.period(year,month).fetch(:work),changes],'icon'=>'work','sources'=>source(['holidays','labor']),'related'=>[link(holiday_path,'Svētku datumi aprēķina periodā'), link('/mainu-grafiks/','Sastādīt savu maiņu grafiku')],'basis'=>{'year'=>year,'month'=>month,'workdays'=>workdays,'hours'=>hours,'shortened'=>shortened,'first'=>result.fetch('from'),'last'=>result.fetch('to')}}
   end
 
   def holiday_note(year, month, memorial=false)
@@ -285,27 +265,23 @@ class PageReadingNotes
     prefix = month ? "#{year}. gada #{LOC[month-1]}" : "#{year}. gadā"
     if memorial
       first_item = relevant.first
-      opening = "#{name.capitalize} pārskatā iekļautas #{relevant.size} atceres un atzīmējamās dienas."
+      opening = "Atceres un atzīmējamo dienu skaits #{prefix} ir #{relevant.size}."
       opening += " Pirmais ieraksts ir #{short_date(first_item.fetch('date'))}: #{first_item.fetch('title')}." if first_item
       practice = "Ja meklē piemiņas pasākumu #{prefix}, pārbaudi tā laiku un norises vietu pie rīkotāja. Likumā atzīmējamais datums ir visai Latvijai, bet koncerts, piemiņas brīdis vai gājiens var notikt citā dienā."
     elsif relevant.empty?
       opening = "#{prefix.capitalize} Latvijā likumā noteiktu svētku brīvdienu nav."
       opening += " Kalendārā gan ir atzīmes, piemēram, «#{other.first.fetch('title')}» (#{short_date(other.first.fetch('date'))}). Šādi datumi darba dienu skaitu nemaina." if other.any?
-      practice = "Ja #{prefix} plāno garāku nedēļas nogali, šo mēnesi salīdzini ar gada garo nedēļas nogaļu pārskatu. Pārbaudot iestādes darba laiku, skaties tās paziņojumu par konkrēto datumu."
     else
       weekday = relevant.select { |record| Date.iso8601(record.fetch('date')).cwday < 6 }
       dates = weekday.map { |record| record.fetch('date') }.uniq
       labels = weekday.first(3).map { |record| "#{short_date(record.fetch('date'))} (#{record.fetch('title')})" }
-      opening = "#{prefix.capitalize} standarta piecu dienu grafikā darba laiku samazina #{dates.size} svētku brīvdienu datumi."
+      opening = "#{prefix.capitalize} piecu dienu grafikā svētku brīvdienu datumi samazina darba dienu skaitu par #{dates.size}."
+      opening = "#{prefix.capitalize} svētki iekrīt nedēļas nogalē un darba dienu skaits nemainās." if dates.empty?
       opening += " #{labels.join(', ').sub(/\A./, &:upcase)}#{dates.size > labels.size ? ' ir piemēri no gada saraksta' : ''}." if labels.any?
-      practice = if relevant.any? { |record| record.fetch('type') == 'substitute' }
-        "#{month ? "Mēneša" : "Gada"} sarakstā papildu brīvdiena iekrīt #{relevant.select { |r| r['type'] == 'substitute' }.map { |r| date_label(r.fetch('date'), :locative) }.join(', ')}. Likums to paredz nākamajā darba dienā, ja 4. maijs, 18. novembris vai Vispārējo latviešu Dziesmu un deju svētku noslēguma diena iekrīt sestdienā vai svētdienā."
-      else
-        "Salīdzinot #{prefix} svētku un darba dienas, sestdienu un svētdienu vari atstāt pie nedēļas nogales. Pārcelta brīvdiena tabulā būtu norādīta atsevišķi. Ja strādā maiņās, svētku dienas atalgojumu pārbaudi pēc sava darba grafika."
-      end
     end
     scope = month ? "#{SLUGS[month-1]}/" : ''
     heading = memorial ? "#{name.capitalize}: atceres un atzīmējamās dienas" : "#{name.capitalize}: kuri datumi maina darba nedēļu?"
+    practice = LatviaFieldnotes.period(year,month).fetch(:holiday) unless memorial
     {'heading'=>heading,'paragraphs'=>[opening,practice],'icon'=>memorial ? 'memorial' : 'holiday','sources'=>source(['holidays']),'related'=>[link('/svetki-un-tradicijas/','Svētku un piemiņas apraksti'), link("/darba-dienu-kalendars/#{year}/#{scope}",'Atbilstošais darba dienu kalendārs')],'basis'=>{'year'=>year,'month'=>month,'recordCount'=>relevant.length}}
   end
 
