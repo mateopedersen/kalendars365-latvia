@@ -7,7 +7,7 @@
   ],
   "distinctPixelImages": 938,
   "distinctSubjectPanels": 938,
-  "totalBytes": 104224087,
+  "totalBytes": 104226698,
   "checks": [
     "new route cards rendered with unchanged source-bound renderer",
     "retained image and all source-input checksums verified",
@@ -82406,14 +82406,14 @@
       "url": "/pasakumi/18-novembris-riga/",
       "title": "18. novembra pasākumi Rīgā 2027",
       "family": "event_guide",
-      "src": "/assets/social-cards/v2/a23c566624a66437-5589ac713e5a.jpg",
+      "src": "/assets/social-cards/v2/a23c566624a66437-af0f443a6e09.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
       "alt": "18. novembra pasākumi Rīgā 2027 | Kalendārs365 Latvijai",
       "design": "occasion",
       "kicker": "PASĀKUMU CEĻVEDIS",
-      "subtitle": "18.11.2026.",
+      "subtitle": "18.11.2027. · Valsts svētku diena",
       "year": 2027,
       "month": null,
       "titleLayout": {
@@ -82452,17 +82452,17 @@
         ]
       },
       "subtitleLayout": {
-        "text": "18.11.2026.",
+        "text": "18.11.2027. · Valsts svētku diena",
         "size": 20,
         "lines": [
-          "18.11.2026."
+          "18.11.2027. · Valsts svētku diena"
         ],
         "bounds": [
           [
             62.0,
             466.0,
-            156.0,
-            480.0
+            350.0,
+            480.5
           ]
         ],
         "region": [
@@ -82489,9 +82489,9 @@
         "/assets/occasions/independence-960.webp": "90ce1ff9f127f0028bace2788b489a2d394d3b3e6e5704c795f17f14df3a190b"
       },
       "panelSha256": "79e864bbc64b18b5a7b708fea36f941171aa5e8870d2e55efe00f5f874fa800c",
-      "pixelSha256": "5589ac713e5afe9d1717b162e13d4aa4b6006bf33e7c3321fc29269e4da50702",
-      "sha256": "53a947c857bfa132bb56b71ef3bee25ac5e68bd93387f6e666e8abde9b5a8e26",
-      "bytes": 135439,
+      "pixelSha256": "af0f443a6e09b79786a6486e715c486031e8628dd85175a6876482f028a730b5",
+      "sha256": "c05cbbb9c78b087b683c4c455a9e38b68148dd1fabdf92aac1d9ffa0c2c7a281",
+      "bytes": 138066,
       "semanticFacts": {}
     },
     {
@@ -83875,14 +83875,14 @@
       "url": "/pasakumi/melna-piektdiena/",
       "title": "Melnā piektdiena 2027 Latvijā",
       "family": "event_guide",
-      "src": "/assets/social-cards/v2/3d311317c741b873-382e5c487a49.jpg",
+      "src": "/assets/social-cards/v2/3d311317c741b873-67784c06833a.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
       "alt": "Melnā piektdiena 2027 Latvijā | Kalendārs365 Latvijai",
       "design": "occasion",
       "kicker": "PASĀKUMU CEĻVEDIS",
-      "subtitle": "27.11.2026.",
+      "subtitle": "26.11.2027.",
       "year": 2027,
       "month": null,
       "titleLayout": {
@@ -83914,10 +83914,10 @@
         ]
       },
       "subtitleLayout": {
-        "text": "27.11.2026.",
+        "text": "26.11.2027.",
         "size": 20,
         "lines": [
-          "27.11.2026."
+          "26.11.2027."
         ],
         "bounds": [
           [
@@ -83951,23 +83951,23 @@
         "/assets/fonts/DM-Sans-Regular.ttf": "2b54817aa66ccbb25aad65c70d1462ff3ddf7f93ecd93cf3a61c819ef33aff93"
       },
       "panelSha256": "9b9079c6490458d80d40227463987af7331b4f5739fd58132e7135c1f98e402c",
-      "pixelSha256": "382e5c487a49ba3b1ede3dca18906a4c8715c4a8dd8488f11c19fab795f2722b",
-      "sha256": "0d78d6caed15784c7a70c2112be7154de62bdea949cd1a33b25115a65a050f0b",
-      "bytes": 163593,
+      "pixelSha256": "67784c06833a974421bc6bfa420158b8c2a60b6dd6d68a54af89811c0b502727",
+      "sha256": "b5ff42d7beb2657215230abe358b641ffb618014c552efb9d2c7316a8f26889a",
+      "bytes": 163607,
       "semanticFacts": {}
     },
     {
       "url": "/pasakumi/kiberpirmdiena/",
       "title": "Kiberpirmdiena 2027 Latvijā",
       "family": "event_guide",
-      "src": "/assets/social-cards/v2/8bb31e18dda5359f-727511180b86.jpg",
+      "src": "/assets/social-cards/v2/8bb31e18dda5359f-59d2d53a6b9d.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
       "alt": "Kiberpirmdiena 2027 Latvijā | Kalendārs365 Latvijai",
       "design": "occasion",
       "kicker": "PASĀKUMU CEĻVEDIS",
-      "subtitle": "30.11.2026.",
+      "subtitle": "29.11.2027.",
       "year": 2027,
       "month": null,
       "titleLayout": {
@@ -83999,16 +83999,16 @@
         ]
       },
       "subtitleLayout": {
-        "text": "30.11.2026.",
+        "text": "29.11.2027.",
         "size": 20,
         "lines": [
-          "30.11.2026."
+          "29.11.2027."
         ],
         "bounds": [
           [
             62.0,
             466.0,
-            163.0,
+            160.5,
             480.0
           ]
         ],
@@ -84036,9 +84036,9 @@
         "/assets/fonts/DM-Sans-Regular.ttf": "2b54817aa66ccbb25aad65c70d1462ff3ddf7f93ecd93cf3a61c819ef33aff93"
       },
       "panelSha256": "6557320ef915964bf3470411c15c64dffd72cabbcc0ae4fd2142c7b7fe490270",
-      "pixelSha256": "727511180b86a181a3a1be0fb26a089808cbdcdd6217f9e0dc3fd048dc0286b8",
-      "sha256": "5debc051f38fac6eea9bc254ec7ab824b50a902b1d0ec62911b58c694e2aa8a3",
-      "bytes": 161942,
+      "pixelSha256": "59d2d53a6b9dea435015d2df45dc4813e2bfb842b4512b194e44d40c16730134",
+      "sha256": "7f215e1b20ddee017695492b46bfe0fd321daa3be2d3bbc96fff64f610f343e4",
+      "bytes": 161912,
       "semanticFacts": {}
     },
     {
