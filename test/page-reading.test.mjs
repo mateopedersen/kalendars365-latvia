@@ -322,3 +322,44 @@ test('planning ahead never claims a future period is the current day, week or ye
   }
   assert.ok(notes['/nedelas-kalendars/2031/01/'].paragraphs.some(p=>p.includes('2030')&&p.includes('2031')));
 });
+
+test('local observation notes resolve to the displayed ephemeris minute in all 82 cities', async () => {
+  const {chartPosition,citySky,dateKey,formatTime} = await import('../assets/sky-core.mjs')
+  const entries=read('_data/practical.json')
+  const prose=new Set(),localSources=new Set()
+  const cities=read('_data/cities.json').cities
+  for (const c of cities) {
+    for (const body of ['moon','sun']) {
+      const prefix=body==='moon'?'meness-lekts-un-riets':'saullekts-saulriets'
+      const path=`/${prefix}/${c.id}/`,plan=entries[path],slot=plan.sight
+      const url=new URL(slot.jump,'https://kalendars365.lv')
+      assert.equal(url.pathname,path)
+      assert.equal(url.hash,'#sky-plot')
+      assert.equal(slot.date,url.searchParams.get('date'))
+      assert.equal(new URL(slot.source).protocol,'https:')
+      assert(slot.place&&slot.direction&&slot.text&&slot.moment,path)
+      assert(!prose.has(slot.text),path)
+      prose.add(slot.text)
+      localSources.add(slot.source)
+      const at=new Date(url.searchParams.get('time'))
+      assert.equal(dateKey(at),slot.date,path)
+      assert(slot.clock.endsWith(formatTime(at)),path)
+      const pos=chartPosition(at,c,body)
+      assert.equal(Math.round(pos.azimuth)%360,slot.az,path)
+      assert.equal(Math.round(pos.altitude),slot.alt,path)
+      if(body==='moon'){
+        assert(pos.altitude>=10,path)
+        assert(at>=citySky(slot.date,c).sun.dusk,path)
+        const month=+slot.date.slice(5,7)
+        assert(plan.rows[month-1].amount>0,path)
+        assert(slot.moment.includes(plan.rows[month-1].main),path)
+      }else{
+        const sun=citySky(slot.date,c).sun
+        assert([sun.sunrise,sun.sunset].some(t=>Math.abs(Math.round(+t/60000) - +at/60000)===25),path)
+        assert(at>sun.sunrise&&at<sun.sunset,path)
+      }
+    }
+  }
+  assert.equal(prose.size,164)
+  assert.equal(localSources.size,82)
+})

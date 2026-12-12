@@ -17,6 +17,16 @@ module LatviaFieldnotes
     notes.freeze
   end
 
+  # Each entry is tied to a public local reference. Keep the city centre as
+  # the ephemeris origin; these are ideas for framing, not surveyed sightlines.
+  SIGHTS = rows('sightlines', 7).transform_values do |parts|
+    place, month, light, morning_or_evening, night, moon, url = parts
+    raise "Check reference for #{place}" unless url.start_with?('https://') && %w[early late].include?(light)
+    raise "Check months for #{place}" unless [month, night].all? { |m| (1..12).include?(Integer(m)) }
+    {place:place, month:Integer(month), light:light, sun:morning_or_evening,
+      night:Integer(night), moon:moon, url:url}.freeze
+  end.freeze
+
   WEEKS = (2027..2031).to_h do |year|
     list = rows("weeks-#{year}", 1)
     count = year == 2031 ? 1 : Date.new(year, 12, 28).cweek

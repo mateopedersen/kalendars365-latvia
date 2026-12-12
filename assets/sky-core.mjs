@@ -85,3 +85,53 @@ export function monthSky(year, month, city) {
   return Array.from({length:new Date(Date.UTC(year,month,0)).getUTCDate()},(_,i)=>citySky(`${year}-${pad(month)}-${pad(i+1)}`,city));
 }
 export {SunCalc};
+
+// Keep the marker and plotted curve on the same body and same local time axis.
+// These are apparent centres. Rise/set calculations refer to the upper limb.
+export function chartPosition(instant, city, body) {
+  if (body === 'moon') return SunCalc.getMoonPosition(instant, city.lat, city.lon);
+  if (body === 'sun') return sunPosition(instant, city);
+  throw new RangeError('Nezināms debess ķermenis.');
+}
+export function chartHeight(degrees) {
+  // Both solstices and lunar extremes in Latvia fit in ±72 degrees.
+  return 220 - Math.max(-72, Math.min(72, degrees)) * 2.5;
+}
+
+export function sortedPhases(items) {
+  return items.map(([utc, phase]) => ({date: new Date(utc), phase}))
+    .filter(item => Number.isFinite(+item.date)).sort((a,b) => a.date - b.date);
+}
+export function nextMainPhase(items, instant) {
+  if (!items.length || !Number.isFinite(+instant)) return null;
+  const year = dateKey(instant).slice(0,4);
+  if (year < dateKey(items[0].date).slice(0,4) || year > dateKey(items.at(-1).date).slice(0,4)) return null;
+  return items.find(item => item.date >= instant) || null;
+}
+
+// "00:00" at the end would put a late setting Moon at the start of the same date.
+// At the autumn clock change give repeated local hours their UTC offsets.
+export function horizonClock(instant, sky) {
+  const rounded = new Date(Math.round(+instant / 60000) * 60000);
+  if (+rounded === +sky.end) return '24:00';
+  const time = formatTime(rounded, sky.timeZone);
+  if (sky.end - sky.start > DAY &&
+      [-3600000, 3600000].some(delta => formatTime(+rounded + delta, sky.timeZone) === time)) {
+    const offset = new Intl.DateTimeFormat('en-GB',{timeZone:sky.timeZone, timeZoneName:'shortOffset'})
+      .formatToParts(rounded).find(part => part.type === 'timeZoneName');
+    return time + ' ' + offset.value.replace('GMT','UTC');
+  }
+  return time;
+}
+export function horizonEvents(sky, body) {
+  const moon = body === 'moon';
+  const rises = moon ? sky.moon.rises : [sky.sun.sunrise].filter(Boolean);
+  const sets = moon ? sky.moon.sets : [sky.sun.sunset].filter(Boolean);
+  const rows = [
+    ...rises.map(time => ({time,label:moon?'Mēness lēkts':'Saullēkts'})),
+    ...sets.map(time => ({time,label:moon?'Mēness riets':'Saulriets'}))
+  ].sort((a,b) => a.time-b.time);
+  if (!rises.length) rows.push({time:null,label:moon?'Mēness lēkts':'Saullēkts'});
+  if (!sets.length) rows.push({time:null,label:moon?'Mēness riets':'Saulriets'});
+  return rows;
+}

@@ -171,9 +171,14 @@ class PageReadingNotes
       prefix = 'saullekts-saulriets'
       dates = ['2027-06-21', '2027-12-21']
       summer, winter = samples.values_at(*dates)
-      intro = "#{name}: Saules laiki aprēķināti pilsētas centram (#{lat}° Z, #{lon}° A). Pirms dodies vērot saullēktu, izvēlies vietu ar atklātu horizontu. Aiz ēkām vai meža Sauli var ieraudzīt vēlāk par tabulā norādīto brīdi."
-      example = "2027. gada 21. jūnijā #{where} Saule lec plkst. #{summer['sunrise']} un riet plkst. #{summer['sunset']}. Dienas garums ir #{duration(summer['daylightMinutes'])}. 21. decembrī lēkts ir plkst. #{winter['sunrise']}, riets plkst. #{winter['sunset']}, bet dienas garums #{duration(winter['daylightMinutes'])}."
-      comparison = "Salīdzinot ar saulrietu #{where}, 21. decembrī #{there} aprēķinātais saulriets ir plkst. #{nearby.fetch(dates.last).fetch('sunset')}. Izvēlies datumu un galamērķi savam maršrutam. Pastaigai pēc saulrieta apskati arī civilās krēslas beigas."
+      intro = "#{name} (#{lat}° Z, #{lon}° A). Salīdzinot 21. jūniju ar 21. decembri, vasarā pastaigai vai braucienam ar velosipēdu dienas gaismā ir par #{duration(summer['daylightMinutes']-winter['daylightMinutes'])} vairāk laika. Ja salīdzini ar saviem novērojumiem, izvēlies vietu ar atklātu horizontu."
+      example = "2027. gada 21. jūnijā #{where} Saule lec plkst. #{summer['sunrise']} un riet plkst. #{summer['sunset']}. Dienas garums ir #{duration(summer['daylightMinutes'])}. 21. decembrī saullēkts ir plkst. #{winter['sunrise']}, riets plkst. #{winter['sunset']}, bet dienas garums #{duration(winter['daylightMinutes'])}."
+      winter_end = nearby.fetch(dates.last).fetch('sunset')
+      local_end = DateTime.iso8601("#{dates.last}T#{winter.fetch('sunset')}")
+      leave_by = (local_end - Rational(90,1440)).strftime('%H:%M')
+      delta = DateTime.iso8601("#{dates.last}T#{winter_end}") - local_end
+      shift = delta.zero? ? 'vienā un tajā pašā minūtē' : "ar #{(delta.abs * 1440).to_i} min starpību"
+      comparison = "21. decembrī #{there} Saule riet plkst. #{winter_end}. Abās pilsētās Saule riet #{shift}. Lai #{where} pagūtu atgriezties no pusotru stundu ilgas pastaigas līdz saulrietam, dodies ceļā ne vēlāk kā plkst. #{leave_by}."
       sibling = link("/meness-lekts-un-riets/#{id}/", "Mēness lēkts un riets #{where}")
     else
       heading = "Kad Mēness ir virs horizonta #{where}?"
@@ -181,9 +186,13 @@ class PageReadingNotes
       dates = ['2027-01-15']
       sample = samples.fetch(dates.first)
       other = nearby.fetch(dates.first)
-      intro = "#{name}: Mēness laiki tabulā rēķināti pilsētas centram (#{lat}° Z, #{lon}° A) pēc Latvijas laika. Vērošanai vajadzīgs gan skaidrs skats uz horizontu, gan laiks, kad Mēness ir virs tā."
+      intro = "#{name} (#{lat}° Z, #{lon}° A). Kāpēc tabulā vispirms var būt riets? Datums mainās pusnaktī pēc Latvijas laika, kad iepriekšējā dienā uzlēkušais Mēness vēl var būt virs horizonta."
       example = "2027. gada 15. janvārī #{where} #{moon_events(sample)}. Pusdienlaikā apgaismoti aptuveni #{sample.fetch('illumination').to_s.tr('.', ',')} % Mēness diska."
-      comparison = "Salīdzinājumam ar laikiem #{where}: 2027. gada 15. janvārī #{there} #{moon_events(other)}. Ja kādā diennaktī lēkta vai rieta kolonna ir tukša, skaties arī blakus datumu. Mēness var būt virs horizonta jau diennakts sākumā."
+      first_set = DateTime.iso8601("#{dates.first}T#{sample.fetch('moonset').first}")
+      next_rise = DateTime.iso8601("#{dates.first}T#{sample.fetch('moonrise').first}")
+      below = (next_rise - first_set) * 1440
+      raise "Check January lunar event order for #{id}" unless below.positive?
+      comparison = "Starp rietu un nākamo lēktu #{where} Mēness ir zem horizonta #{duration(below.to_i)}. Tajā pašā datumā #{there} #{moon_events(other)}. Abās vietās laiki aprēķināti atklātam horizontam."
       sibling = link("/saullekts-saulriets/#{id}/", "Saullēkts un saulriets #{where}")
     end
     related = [link("/#{prefix}/#{neighbor.fetch('id')}/","Salīdzināt laikus #{there}"), sibling]
@@ -191,11 +200,9 @@ class PageReadingNotes
   end
 
   def moon_events(sample)
-    rise = sample.fetch('moonrise')
-    set = sample.fetch('moonset')
-    rise_text = rise.empty? ? 'Mēness lēkta nav' : "Mēness lec plkst. #{rise.join(' un ')}"
-    set_text = set.empty? ? 'rieta nav' : "riet plkst. #{set.join(' un ')}"
-    "#{rise_text}, bet #{set_text}"
+    events = sample.fetch('moonrise').map { |time| [time,'lec'] } + sample.fetch('moonset').map { |time| [time,'riet'] }
+    return 'Mēness nelec un neriet' if events.empty?
+    'Mēness ' + events.sort.map { |time,verb| "#{verb} plkst. #{time}" }.join(', pēc tam ')
   end
 
   def duration(minutes); "#{minutes/60} h #{minutes%60} min"; end

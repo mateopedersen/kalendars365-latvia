@@ -71,3 +71,21 @@
  .fieldbook-controls button,.fieldbook-check>div,.fieldbook-links{display:none!important}
  .fieldbook-list>[data-pp-row]{break-inside:avoid}
 }
+
+/* A real ephemeris reading, not a route or a claim of unobstructed visibility. */
+.fieldbook .sight-card{margin-block:12px 20px;border:1px solid #ded3cf;border-inline-start:4px solid #8b1533;border-radius:0 12px 12px 0;padding:clamp(12px,1.3vw,20px);background:#fffcf7;min-width:0;container-type:inline-size}
+.fieldbook[data-practical="view"] .sight-card{background:#f5f7fc;border-color:#ccd5e5;border-inline-start-color:#405574}
+.fieldbook .sight-card h3{font-size:1.18rem;line-height:1.28;color:#332534;text-wrap:balance;margin:0 0 .5em}
+.fieldbook .sight-card p{line-height:1.54;margin:0}
+.sight-position{display:flex;align-items:center;gap:12px;padding-block:12px;color:#332534;font-variant-numeric:tabular-nums}
+.sight-position svg{width:80px;height:auto;flex:none;display:block}
+.sight-position div{display:grid;gap:4px;font-size:14px;line-height:1.4;min-width:0}
+.sight-position strong{font-size:15px}
+.sight-card small{display:block;font-size:14px;color:#574d57;line-height:1.4}
+.sight-actions{margin-top:10px;display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap}
+.fieldbook .sight-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;line-height:1.25;color:#76192c;font-weight:700;text-underline-offset:4px}
+.fieldbook .sight-actions .sight-jump{background:#781b33;color:white;padding:8px 14px;border-radius:9px;text-decoration:none}
+.fieldbook .sight-actions .sight-jump:hover,.fieldbook .sight-actions .sight-jump:focus-visible{background:#491121;color:#fff;text-decoration:underline}
+.fieldbook .sight-actions a:focus-visible{outline-offset:3px;outline:3px solid #005a99}
+@container (max-width:271px){.sight-position{flex-direction:column;gap:6px;text-align:center}.sight-actions{justify-content:center}.sight-actions a{flex:1 0 100%}}
+@media print{.sight-actions{display:none}.sight-card{break-inside:avoid}}

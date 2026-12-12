@@ -5,6 +5,28 @@
     <div class="fieldbook-intro">
       <span class="fieldbook-topic">{{ field.kicker | escape }}</span>
       <h2 id="fieldbook-title">{{ field.title | escape }}</h2>
+      {% if field.sight %}{% assign point = field.sight %}
+      <div class="sight-card" data-sighting="{{ point.date | escape }}">
+        <h3>{{ point.place | escape }}</h3>
+        <p>{{ point.text | escape }}</p>
+        <div class="sight-position">
+          <svg viewBox="0 0 92 92" aria-hidden="true" focusable="false">
+            <circle cx="46" cy="46" r="33" fill="#fff" stroke="#bca6a8" stroke-width="1.5"/>
+            <path d="M46 14v6m26 26h6M46 72v6M14 46h6" stroke="#80606a" stroke-width="2"/>
+            <g transform="rotate({{ point.az }} 46 46)"><path fill="#8b1533" d="M46 16 55 46 46 42 37 46Z"/><path fill="#687989" d="M46 76 37 46 46 49 55 46Z"/></g>
+            <circle cx="46" cy="46" r="3.5" fill="#332534" stroke="white"/>
+            <g font-size="11" font-weight="700" fill="currentColor" text-anchor="middle"><text x="46" y="10">Z</text><text x="86" y="50">A</text><text x="46" y="90">D</text><text x="6" y="50">R</text></g>
+          </svg>
+          <div>
+            <strong>{{ point.body }} {{ point.clock | escape }}</strong>
+            <span>{{ point.moment | escape }}</span>
+            <span>Azimuts {{ point.az }}° ({{ point.direction | escape }}), augstums {{ point.alt }}°</span>
+          </div>
+        </div>
+        <small>Aprēķins pilsētas centram. Koki un ēkas var aizsegt skatu.</small>
+        <div class="sight-actions"><a class="sight-jump" data-pp-enhance hidden href="{{ point.jump | escape }}">Rādīt grafikā</a><a href="{{ point.source | escape }}" aria-label="Par vietu ({{ point.place | escape }})">Par vietu</a></div>
+      </div>
+      {% endif %}
       <p>{{ field.lead | escape }}</p>
       {% if field.help %}<p class="fieldbook-help">{{ field.help | escape }}</p>{% endif %}
       {% if field.kind != 'check' and field.kind != 'templates' %}

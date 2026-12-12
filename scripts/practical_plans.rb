@@ -36,6 +36,7 @@ class PracticalPlans
     @names_by_person = data.fetch('names').group_by { |r| r['name'] }
     @cities = cities.to_h { |c| [c['id'],c] }
     @notes = notes
+    raise 'Incomplete coverage of city field notes' unless @cities.keys.sort == LatviaFieldnotes::SIGHTS.keys.sort
     @sky = sky.fetch('registry')
     @riga = sky.fetch('riga')
     @templates = %w[gada-a3 menesa-a3].flat_map { |dir| JSON.parse(File.read("downloads/#{dir}/manifest.json")).fetch('items') }
@@ -263,10 +264,29 @@ class PracticalPlans
   def viewing_help
     'SunCalc aprēķins ik pēc 5 minūtēm no civilās krēslas beigām līdz pusnaktij pēc Latvijas laika. Izvēlēti posmi, kuros Mēness centrs ir vismaz 10° virs matemātiskā horizonta. Gaišā daļa aprēķināta posma vidū. Mākoņi, ēkas un reljefs var aizsegt skatu.'
   end
+  # The table and the linked plot use the same Riga civil day and UTC instant.
+  def compass(id, guide, row, sun)
+    reading = row.fetch(sun ? guide[:light] : 'preview')
+    route = sun ? 'saullekts-saulriets' : 'meness-lekts-un-riets'
+    compass_points = %w[ziemeļi ziemeļaustrumi austrumi dienvidaustrumi dienvidi dienvidrietumi rietumi ziemeļrietumi]
+    sector = (reading.fetch('az') / 22.5).round % 16
+    direction = sector.even? ? compass_points[sector/2] : [compass_points[sector/2], compass_points[(sector/2+1)%8]].join(' / ')
+    moment = if sun
+      guide[:light] == 'early' ? "25 min pēc saullēkta (#{row.fetch('rise')})" : "25 min pirms saulrieta (#{row.fetch('set')})"
+    else
+      "No #{row.fetch('from')} līdz #{row.fetch('until')} · apgaismoti ap #{row.fetch('lit')} % diska"
+    end
+    {place:guide[:place], source:guide[:url], text:guide[sun ? :sun : :moon], direction:direction, moment:moment,
+      az:reading.fetch('az'), alt:reading.fetch('alt'), date:row.fetch('date'),
+      body:sun ? 'Saule' : 'Mēness', clock:"#{on_date(row.fetch('date'))} plkst. #{reading.fetch('time')}",
+      jump:"/#{route}/#{id}/?date=#{row.fetch('date')}&time=#{reading.fetch('utc')}#sky-plot"}
+  end
+
   def city(id,sun)
     city = @cities.fetch(id)
     place = city.fetch('locative')
     values = @sky.fetch(id)
+    guide = LatviaFieldnotes::SIGHTS.fetch(id)
     if sun
       days=values.fetch('days')
       rows=days.map do |r|
@@ -276,15 +296,17 @@ class PracticalPlans
           start:start_min[0]*60+start_min[1], amount:end_min[0]*60+end_min[1])
       end
       earliest,latest=days.minmax_by { |d| d['set'] }
-      return {kind:'light',kicker:"#{city['name']} · 2027",title:"Vai #{place} pietiks dienasgaismas pēc darba?",
-        lead:"Salīdzinot katra mēneša 15. datumu, #{place} agrākais saulriets ir #{on_date(earliest['date'])} (#{earliest['set']}), vēlākais ir #{on_date(latest['date'])} (#{latest['set']}). Izvēlies iziešanas laiku un pastaigas ilgumu.",
-        rows:rows,help:"Šie ir divpadsmit atsevišķi piemēri pilsētas centram, nevis mēnešu vidējie laiki. Pastaigai jāiekļaujas starp saullēktu un saulrietu. Laiki noapaļoti līdz minūtei. Saule aiz apkārtējām ēkām var pazust agrāk.",
+      selected = days.fetch(guide.fetch(:month)-1)
+      return {kind:'light',sight:compass(id,guide,selected,true),kicker:"#{city['name']} · 2027",title:"Kad #{place} doties pastaigā pa gaismu?",
+        lead:"#{place} #{on_date(earliest['date'])} Saule riet plkst. #{earliest['set']}, bet #{on_date(latest['date'])} tikai plkst. #{latest['set']}. Ievadi pastaigas sākumu un ilgumu, lai pārbaudītu katra mēneša 15. datumu.",
+        rows:rows,help:"Pastaigai jābeidzas līdz saulrietam. Aprēķins pilsētas centram ar brīvu horizontu, laiki noapaļoti līdz minūtei.",
         links:[link("/meness-lekts-un-riets/#{id}/","Mēness vērošana #{place}"),link(ASTRONOMY,'Kā nosaka saulrietu un krēslu (USNO)')]}
     end
     nights=values.fetch('nights')
     best=nights.compact.max_by { |v| [v['minutes'],v['peak']] }
-    {kind:'view',kicker:"#{city['name']} · 2027",title:"Kuros vakaros #{place} Mēness sasniedz vismaz 10° augstumu?",
-     lead:"Katram mēnesim izvēlēts ilgākais vakara posms pēc civilās krēslas. #{place} šajā salīdzinājumā visvairāk laika dod #{date_text(best['date'])}, kad līdz pusnaktij novērojumiem der #{hours(best['minutes'])}.",
+    selected = nights.fetch(guide.fetch(:night)-1) || raise("No evening for #{id}, month #{guide[:night]}")
+    {kind:'view',sight:compass(id,guide,selected,false),kicker:"#{city['name']} · 2027",title:"Kuros vakaros #{place} Mēness sasniedz vismaz 10° augstumu?",
+     lead:"#{place} visilgākais piemērotais vakara posms ir #{on_date(best['date'])} no plkst. #{best['from']} līdz #{best['until']} (#{hours(best['minutes'])}). Tabulā var salīdzināt labāko vakaru katrā mēnesī pēc šā paša kritērija.",
      rows:nights.each_with_index.map { |v,i| viewing_row(v,i+1) },help:viewing_help,
      links:[link("/saullekts-saulriets/#{id}/","Dienasgaisma #{place}"),link('/meness-kalendars/2027/','Pārbaudīt fāzes 2027. gadā'),link(ASTRONOMY,'Civilās krēslas skaidrojums (USNO)')]}
   end
