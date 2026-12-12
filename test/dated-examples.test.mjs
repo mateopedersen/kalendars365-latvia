@@ -1,6 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {createRequire} from 'node:module';
+const require=createRequire(new URL('../tooling/critical-css/package.json',import.meta.url));
+const {parseDocument}=require('htmlparser2');
+const {findAll,nextElementSibling,textContent}=require('domutils');
 import {citySky,formatTime} from '../assets/sky-core.mjs';
 const load=name=>JSON.parse(fs.readFileSync(new URL('../'+name,import.meta.url),'utf8'));
 const cities=new Map(load('_data/cities.json').cities.map(c=>[c.id,c]));
@@ -96,24 +100,28 @@ test('each public non-blog route shows its own question, complete worked answer 
   const pages=routes.filter(({url})=>!url.startsWith('/blogs/'));
   assert.equal(pages.length,914);
   const destinations=new Set(routes.map(r=>r.url)),titles=new Set(),answers=new Set();
-  const decode=s=>s.replace(/&#39;|&#x27;|&apos;/g,"'").replaceAll('&quot;','"').replaceAll('&amp;','&').replaceAll('&nbsp;',' ').replace(/\s+/g,' ').trim();
-  const text=s=>decode(s.replace(/<[^>]*>/g,''));
+  // Source copy is plain text. Let the HTML parser interpret entities once,
+  // including literal &amp; strings which would otherwise be decoded twice.
+  const normalize=s=>s.replace(/\s+/g,' ').trim();
+  const text=node=>normalize(textContent(node));
   const problems=[];
   for(const {url} of pages){
     const {caseHeading,caseLinks,paragraphs}=notes[url]??{};
     assert.ok(caseHeading?.endsWith('?') && caseLinks?.length && paragraphs?.length,url);
-    const answer=decode(paragraphs.at(-1));
+    const answer=normalize(paragraphs.at(-1));
     assert.ok(!titles.has(caseHeading) && !answers.has(answer),'repeated case '+url);
     titles.add(caseHeading);answers.add(answer);
     const html=fs.readFileSync('_site'+url+'index.html','utf8');
-    const hits=[...html.matchAll(/<h3\b[^>]*>([^<]*)<\/h3>\s*<p\b[^>]*>([\s\S]*?)<\/p>/g)].filter(([,title])=>text(title)===decode(caseHeading));
+    const doc=parseDocument(html);
+    const hits=findAll(n=>n.name==='h3' && text(n)===normalize(caseHeading),doc.children);
     if(hits.length!==1){problems.push([url,'headings',hits.length]);continue;}
-    const paragraph=hits[0][2];
+    const paragraph=nextElementSibling(hits[0]);
+    if(paragraph?.name!=='p'){problems.push([url,'missing answer paragraph']);continue;}
+    const rendered=findAll(n=>n.name==='a' && n.attribs.href,paragraph.children);
     if(!text(paragraph).includes(answer))problems.push([url,'incomplete answer']);
     for(const {text:anchor,url:to} of caseLinks){
       assert.ok(destinations.has(to.split('?')[0]),to);
-      const rendered=[...paragraph.matchAll(/<a\b[^>]*\bhref="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
-      if(!rendered.some(([,href,label])=>decode(href)===to && text(label)===anchor))problems.push([url,to,'link']);
+      if(!rendered.some(a=>a.attribs.href===to && text(a)===normalize(anchor)))problems.push([url,to,'link']);
     }
   }
   assert.equal(problems.length,0,JSON.stringify(problems.slice(0,10)));
