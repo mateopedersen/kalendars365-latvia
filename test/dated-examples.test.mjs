@@ -126,3 +126,39 @@ test('each public non-blog route shows its own question, complete worked answer 
   }
   assert.equal(problems.length,0,JSON.stringify(problems.slice(0,10)));
 });
+
+test('monthly holiday summaries count working days and name only the additional weekdays off',()=>{
+  const holidays=load('assets/calendar-data.json').holidays;
+  const week=['svētdiena','pirmdiena','otrdiena','trešdiena','ceturtdiena','piektdiena','sestdiena'];
+  const months='janvāris februāris marts aprīlis maijs jūnijs jūlijs augusts septembris oktobris novembris decembris'.split(' ');
+  const pages=routes.filter(r=>r.family==='holiday_month');
+  assert.equal(pages.length,48);
+  for(const {url} of pages){
+    const {paragraphs,basis:{year,month}}=notes[url];
+    const opening=paragraphs[0], off=new Set(holidays.filter(h=>h.dayOff).map(h=>h.date));
+    const exceptions=[];
+    let work=0;
+    for(let day=1;day<=new Date(Date.UTC(year,month,0)).getUTCDate();day++){
+      const d=new Date(Date.UTC(year,month-1,day));
+      const wk=d.getUTCDay();
+      if(wk===0||wk===6)continue;
+      if(off.has(d.toISOString().slice(0,10)))exceptions.push(day+'. '+months[month-1]+' ('+week[wk]+')');
+      else work++;
+    }
+    assert.doesNotMatch(opening,/ir brīv[si] ir/u,url);
+    if(!exceptions.length)continue;
+    for(const date of exceptions)assert.ok(opening.includes(date),url+' '+date);
+    assert.ok(opening.includes('Pamatgrafikā paliek '+work+' '),url);
+  }
+});
+test('weekday and date in the August handover match the 2029 work calendar',()=>{
+  const {paragraphs}=notes['/darba-dienu-kalendars/2029/augusts/'];
+  const text=paragraphs.at(-1);
+  const dates=Array.from({length:31},(_,n)=>new Date(Date.UTC(2029,7,n+1))).filter(d=>d.getUTCDay()>0&&d.getUTCDay()<6);
+  const middle=dates[Math.floor(dates.length/2)];
+  assert.equal(dates.length*8/2,92);
+  assert.equal(middle.getUTCDate(),16);
+  assert.equal(middle.getUTCDay(),4);
+  assert.ok(text.includes('Ceturtdien, 16. augustā'));
+  assert.ok(text.includes('92 stundu'));
+});

@@ -319,7 +319,9 @@ class PageReadingNotes
       opening = if dates.empty?
         "#{prefix.capitalize} visas svētku dienas iekrīt sestdienā vai svētdienā. Pamatgrafikā no pirmdienas līdz piektdienai darbdienu skaits tādēļ nemainās."
       elsif month
-        "#{prefix.capitalize} no #{counts['days']} kalendāra dienām #{counts['weekends']} ir sestdienas vai svētdienas. Darba nedēļā no pirmdienas līdz piektdienai papildus ir #{when_off.one? ? 'brīvs ir' : 'brīvi ir'} #{when_off.join(', ')}."
+        day_list = when_off.one? ? when_off.first : "#{when_off[0...-1].join(', ')} un #{when_off.last}"
+        days = counts.fetch('workdays')
+        "#{prefix.capitalize} ir #{counts['weekends']} nedēļas nogales dienas. Ja strādā no pirmdienas līdz piektdienai, #{when_off.one? ? 'brīvs' : 'brīvi'} ir arī #{day_list}. Pamatgrafikā paliek #{days} #{days % 10 == 1 && days % 100 != 11 ? 'darbdiena' : 'darbdienas'}."
       else
         "Ja strādā no pirmdienas līdz piektdienai, #{year}. gadā papildus nedēļas nogalēm brīvo dienu skaits ir #{dates.size}. Gada pirmais šāds datums ir #{when_off.first}, pēdējais ir #{when_off.last}."
       end
