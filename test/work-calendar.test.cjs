@@ -111,3 +111,25 @@ test('all 53 work pages share the new UI and useful server-rendered results',()=
     assert.ok(!html.includes('/darba-dienu-kalendars/2026/'),url);
   }
 });
+
+test('work landing, annual and monthly pages lead with the requested task before printable files',()=>{
+  const routes=JSON.parse(fs.readFileSync('docs/route-manifest.json','utf8')).filter(page=>page.url.startsWith('/darba-dienu-kalendars/'));
+  assert.equal(routes.length,53);
+  for(const {url} of routes){
+    const doc=fs.readFileSync('_site'+url+'index.html','utf8').split('<main id="main">').at(-1);
+    const read=id=>doc.indexOf('id="'+id+'"');
+    const pos=['darba-periods','darba-parskats','darba-menesis'].map(read);
+    assert.ok(pos.every(i=>i>0),url);
+    const key=doc.match(/data-work-entry="([^"]+)"/)[1];
+    const year=Number(doc.match(/data-work-calendar data-work-year="(20\d\d)"/)[1]);
+    const m=Number(doc.match(/data-work-month="(\d+)"/)[1]);
+    assert.equal(Math.min(...pos),pos[['tool','year','month'].indexOf(key)],url);
+    assert.ok(doc.includes('data-work-csv="month"'),url);
+    if(key==='tool')continue;
+    assert.ok(read('page-reading-title')<doc.indexOf('data-print-type='),url);
+    assert.equal((doc.match(/id="page-reading-title"/g)||[]).length,1);
+    const period=key==='month'?W.annual(year).months[m-1]:W.annual(year);
+    for(const metric of ['work','hours','rest'])assert.ok(doc.includes(`data-work-answer="${metric}">${period[metric]}<`),url);
+    assert.match(doc,/href="#darba-grafiks"/);
+  }
+});

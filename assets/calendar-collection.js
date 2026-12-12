@@ -15,6 +15,43 @@
 
 if(typeof window==='object'&&typeof document==='object')(()=>{'use strict';
  const root=document.querySelector('[data-calendar-collection]');if(!root)return;
+ const drawer=root.querySelector('[data-sheet-drawer]'),filters=root.querySelector('[data-sheet-controls]');
+ // Plain links and native details still work if scripting is unavailable.
+ const sheets=filters?[...root.querySelectorAll('[data-sheet-format]')]:[];
+ const paper=filters?.querySelector('[data-sheet-orientation]'),marks=filters?.querySelector('[data-sheet-marks]');
+ const sheetMatches=link=>(!paper.value||link.dataset.sheetFormat===paper.value)&&(!marks.value||link.dataset.sheetHolidays===marks.value);
+ function narrowSheets(){
+  let found=0;
+  for(const link of sheets){
+   const ok=sheetMatches(link);
+   link.closest('.a3-design-card').hidden=!ok;
+   if(ok)found++;
+  }
+  filters.querySelector('[data-sheet-count]').textContent=`Atrastas veidnes: ${found} no ${sheets.length}`;
+ }
+ function clearFilters(){
+  paper.value='';marks.value='';narrowSheets();
+ }
+ function openPrintTarget(hash){
+  const target=hash&&document.getElementById(hash.slice(1));
+  if(!target||!root.contains(target))return;
+  const gallery=target.closest('.a3-year-gallery,.moon-print-section');
+  if(!gallery)return;
+  if(drawer)drawer.open=true;
+  if(filters&&target.hasAttribute('data-sheet-format')&&!sheetMatches(target))clearFilters();
+ }
+ if(filters&&sheets.length){
+  filters.addEventListener('change',narrowSheets);
+  filters.querySelector('[data-sheet-reset]').addEventListener('click',clearFilters);
+  filters.hidden=false;narrowSheets();
+  window.addEventListener('pageshow',narrowSheets);
+ }
+ if(drawer||filters)root.addEventListener('click',event=>{
+  const jump=event.target.closest('a[href^="#"]');
+  if(jump&&!event.defaultPrevented&&!event.metaKey&&!event.ctrlKey&&!event.shiftKey&&!event.altKey)openPrintTarget(jump.hash);
+ });
+ window.addEventListener('hashchange',()=>openPrintTarget(location.hash));
+ openPrintTarget(location.hash);
  const explorer=root.querySelector('[data-calendar-explorer]'),wide=window.matchMedia('(min-width:1101px)'),api=window.K365Collection;
  const prefix=root.dataset.collectionPrefix,year=Number(root.dataset.collectionYear),month=Number(root.dataset.collectionMonth)||null;
  const sidebar=root.querySelector('.calendar-collection-sidebar');let fitFrame=0;

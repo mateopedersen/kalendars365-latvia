@@ -58,3 +58,48 @@ test('print shells keep the full annual calendar while navigation stays outside 
   assert(!printable.includes('collection-month-list'));
  }
 });
+
+test('all three collections keep their original files accessible; print-only routes show previews immediately',()=>{
+  for(const year of [2027,2028,2029,2030])for(const month of [null,...Array.from({length:12},(_,i)=>i+1)]){
+    const groups=month?'menesa-a3':'gada-a3';
+    const sheets=JSON.parse(fs.readFileSync(`downloads/${groups}/manifest.json`)).items.filter(art=>art.year===year&&(art.month||null)===month);
+    for(const k of kinds){
+      const url=core.path(k,year,month);
+      const doc=fs.readFileSync('_site'+url+'index.html','utf8');
+      assert.equal(doc.includes('<details class="sheet-drawer" data-sheet-drawer>'),k!=='pdf-kalendari',url);
+      assert.equal(doc.includes('data-sheet-controls'),k!=='meness-kalendars',url);
+      if(k==='meness-kalendars')continue;
+      for(const art of sheets){
+        const attrs=`id="veidne-${art.design}" data-sheet-format="${art.orientation}" data-sheet-holidays="${art.holidays?'yes':'no'}" href="${art.image}"`;
+        assert(doc.includes(attrs),url+' '+art.design);
+      }
+      const pick=Number(doc.match(/data-sheet-suggestion href="#veidne-(\d+)"/)[1]);
+      assert(sheets.some(s=>s.design===pick),url);
+    }
+  }
+});
+
+test('month and ISO week finders include leap day, days off, and days belonging to a different week year',()=>{
+ const work=require('../assets/work-calendar-core.js');
+ for(let y=2027;y<=2030;y++){
+  const monthHtml=fs.readFileSync(`_site/menesa-kalendars/${y}/index.html`,'utf8');
+  const weekHtml=fs.readFileSync(`_site/nedelas-kalendars/${y}/index.html`,'utf8');
+  const annual=work.annual(y);
+  const weeks=[...weekHtml.matchAll(/href="([^"]+)" data-week-from="([\d-]+)" data-week-to="([\d-]+)"/g)];
+  for(const row of annual.rows){
+    const hits=weeks.filter(([,url,start,end])=>row.date>=start&&row.date<=end);
+    assert.equal(hits.length,1,row.date);
+    assert(fs.existsSync('_site'+hits[0][1].split('?')[0]+'index.html'));
+  }
+  for(const period of annual.months){
+    const last=period.rows.filter(d=>d.work).at(-1);
+    assert.ok(monthHtml.includes(`?date=${last.date}#calendar-period-content" data-month-result="${period.month}"`),last.date);
+    const row=monthHtml.match(new RegExp(`data-month-result="${period.month}"[^>]+`))[0];
+    assert(row.includes('data-month-length="'+period.days+'"'));
+    for(const field of ['short','off']){
+      const days=period.rows.filter(d=>field==='short'?d.shortened:d.holiday.length).map(d=>Number(d.date.slice(-2)));
+      assert.ok(row.includes(`data-month-${field}="${days.join(',')}"`));
+    }
+  }
+ }
+});

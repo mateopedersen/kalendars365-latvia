@@ -36,7 +36,14 @@ test('smaller browser datasets preserve every consumed date, name, holiday and M
  assert.deepEqual(summary.names,full.names.filter(n=>n.kind==='traditional').map(project));assert.equal(summary.names.length,1032);
  for(const key of Object.keys(full).filter(k=>k!=='names')){assert.deepEqual(runtime[key],full[key],key);assert.deepEqual(summary[key],full[key],key);}
  assert(fs.statSync('assets/calendar-summary.json').size<fs.statSync('assets/calendar-data.json').size*.15);
- const app=fs.readFileSync('assets/app.js','utf8');assert(app.includes("'K365BootstrapStore' in window"));assert(app.includes('/assets/calendar-runtime.json'));assert(app.includes('/assets/calendar-summary.json'));
+ const app=fs.readFileSync('assets/app.js','utf8');assert(app.includes("'K365BootstrapStore' in window"));assert(app.includes('/assets/calendar-summary.json'));
+ // Monthly indices already ship the VVC entries. Searching one name must not
+ // wait for the other eleven months or for an unrelated homepage calendar.
+ const nameBook=fs.readFileSync('assets/name-book.js','utf8');
+ assert(!app.includes('/assets/calendar-runtime.json'));
+ assert(!nameBook.includes('fetch('));
+ assert(nameBook.includes('[data-book-name]'));
+ assert(nameBook.includes('api.exportICS('));
 });
 test('first-paint privacy UI and critical school artwork do not wait for deferred widgets',()=>{
  for(const url of ['','skolas-brivlaiki/','meness-kalendars/2027/janvaris/','blogs/gimenes-kalendars-nedelas-planosana/']){

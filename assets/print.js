@@ -81,7 +81,7 @@
       top+=10;
     }
     if(o.photo){commands.push({op:'image',src:o.photo,x:left,y:top,w:W-left-right,h:landscape?32:42});top+=landscape?38:48;}
-    if(o.type==='named'&&o.name){const found=(data.names||[]).filter(n=>n.name?.toLocaleLowerCase('lv')===o.name.toLocaleLowerCase('lv')&&n.kind==='traditional');const nameday=found.length?` · Vārda diena: ${found.map(n=>`${n.day}.${String(n.month).padStart(2,'0')}.`).join(', ')}${found[0].edition?` (VVC ${found[0].edition})`:''}`:'';text(`${o.year}. gada kalendārs${nameday}`,left,top-3,3,muted);top+=3;}
+    if(o.type==='named'&&o.name){const found=(data.names||[]).filter(n=>n.name?.toLocaleLowerCase('lv')===o.name.trim().toLocaleLowerCase('lv')&&['traditional','extended'].includes(n.kind));const nameday=found.length?` · Vārda diena: ${found.map(n=>`${n.day}.${String(n.month).padStart(2,'0')}.`).join(', ')}${found[0].edition?` (VVC ${found[0].edition})`:''}`:'';text(`${o.year}. gada kalendārs${nameday}`,left,top-3,3,muted);top+=3;}
     if(o.type==='lunar-year')text('Mēness fāzes · USNO · Europe/Riga',left,top-5,2.4,muted);
     if(o.type==='work-year')text('Darba dienas · 5 dienu nedēļa · bez darba dienu pārcelšanas',left,top-5,2.3,muted);
     const cw=W-left-right;

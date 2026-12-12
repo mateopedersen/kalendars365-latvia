@@ -26,9 +26,11 @@ def work_date_tool_markup(year, month, annual, selected)
           <div class="work-date-shift" data-work-mode-part="add" hidden><label>Sākuma datums<input type="date" name="base" value="#{initial['from']}" min="1900-01-01" max="2100-12-31" required disabled></label><div><label>Skaits<input type="number" name="amount" value="30" min="-100000" max="100000" step="1" required disabled></label><label>Laika vienība<select name="unit" disabled><option value="days">Dienas</option><option value="weeks">Nedēļas</option><option value="months">Mēneši</option></select></label></div><p>Negatīvs skaitlis atņem laiku. Ja mēnesī nav izvēlētās dienas, izmantojam tā pēdējo dienu.</p></div>
           <div class="work-quick-ranges" data-work-range-presets><span>Ātrā izvēle</span><button type="button" data-work-range="month">Mēnesis</button><button type="button" data-work-range="year">Gads</button><button type="button" data-work-quick-days="30">30 dienas</button><button type="button" data-work-quick-days="90">90 dienas</button></div>
         </form>
-        <div class="work-tool-schedule" data-work-schedule>#{work_schedule_markup}</div>
+        <div id="darba-grafiks" class="work-tool-schedule" data-work-schedule>#{work_schedule_markup}
+          <div class="work-setting-back"><a href="#darba-menesis">Skatīt izvēlēto mēnesi</a><a href="#darba-parskats">Skatīt gada tabulu</a></div>
+        </div>
         <div class="work-calc-submit"><button type="submit" form="work-date-form" class="work-primary">#{work_symbol('calculate')} Aprēķināt</button><span>Rezultāts mainās uzreiz.</span></div>
-        <p class="work-calc-scope" data-work-tool-scope>Latvijas svētki: 2027–2030. Nedēļas grafiks attiecas arī uz gada un mēneša pārskatu zemāk.</p>
+        <p class="work-calc-scope" data-work-tool-scope>Latvijas svētki: 2027–2030. Nedēļas grafiks attiecas arī uz gada un mēneša pārskatu.</p>
       </div>
       <aside class="work-calc-result" aria-labelledby="work-result-title">
         <div class="work-result-top"><span>TAVS REZULTĀTS</span><span class="work-result-badge" data-work-result-badge>LATVIJA</span></div>

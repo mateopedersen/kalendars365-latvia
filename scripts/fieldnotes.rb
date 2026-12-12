@@ -27,6 +27,29 @@ module LatviaFieldnotes
       night:Integer(night), moon:moon, url:url}.freeze
   end.freeze
 
+  # Pin every editorial example to the name and day in the current VVC edition.
+  PERSONAL = rows('namedays', 4)
+  MONTH_NAMES = rows('namemonths', 4)
+  def personal_name(row)
+    date, title, note, greeting = PERSONAL.fetch(row.fetch('name'))
+    raise "VVC date changed for #{row['name']}" unless date == format('%02d-%02d',row['month'],row['day']) && row['kind']=='traditional'
+    {title:title, note:note, greeting:greeting}
+  end
+  def month_names(month, records)
+    day, examples, question, answer = MONTH_NAMES.fetch(format('%02d',month))
+    matches = records.select { |row| row['month'] == month && row['day'] == day.to_i }.map { |row| row['name'] }
+    raise "Review month #{month} after VVC update" unless (examples.split(',') - matches).empty?
+    {day:day.to_i, question:question, answer:answer}
+  end
+
+  FINDERS = rows('year-finders',5)
+  def finder(kind,year)
+    date,question,example,tip,link=FINDERS.fetch("#{kind}-#{year}")
+    day=Date.iso8601(date)
+    raise "Check example #{date}" unless day.year==year
+    {day:day,question:question,example:example,tip:tip,link:link}
+  end
+
   WEEKS = (2027..2031).to_h do |year|
     list = rows("weeks-#{year}", 1)
     count = year == 2031 ? 1 : Date.new(year, 12, 28).cweek

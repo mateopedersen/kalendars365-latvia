@@ -45,6 +45,7 @@
 <style>{{ "consent.css" | inline_styles }}</style>
 <style>{{ "share-entry.css" | inline_styles }}</style>
 <style>{{ "layout-stability.css" | inline_styles }}</style>
+{% if page.family == 'week_index' or page.family == 'month_index' %}<style>{{ "period-finder.css" | inline_styles }}</style><script defer src="/assets/period-finder.js?v={{ site.data.build.asset_version }}"></script>{% endif %}
 {% if page.calendar_collection %}<style>{{ "calendar-collection.css" | inline_styles }}</style><script defer src="/assets/calendar-collection.js?v={{ site.data.build.asset_version }}"></script>{% endif %}
 <style>{{ "footer.css" | inline_styles }}</style>
 {% if page.url == '/pdf-kalendari/' %}<style>{{ "print-library.css" | inline_styles }}</style><script type="module" src="/assets/print-library.mjs?v={{ site.data.build.asset_version }}"></script>{% endif %}
@@ -74,11 +75,12 @@
 {% if page.url == "/" %}<style>{{ "home-calendar.css" | inline_styles }}</style><style>{{ "upcoming-events.css" | inline_styles }}</style><script defer src="/assets/upcoming-events.js?v={{ site.data.build.asset_version }}"></script>{% endif %}
 <style>{{ "brand-consistency.css" | inline_styles }}</style>
 <style>{{ "practical.css" | inline_styles }}</style>
+{% if page.family == 'name_calendar' or page.family == 'name_day_month' %}<link rel="stylesheet" href="/assets/name-book.css?v={{ site.data.build.asset_version }}"><script defer src="/assets/name-book.js?v={{ site.data.build.asset_version }}"></script>{% endif %}
 {% if site.data.practical[page.url] %}<script defer src="/assets/practical.js?v={{ site.data.build.asset_version }}"></script>{% endif %}
 </head>
 <body id="page-top" class="{% if page.url == '/' %}home-page{% else %}site-page{% endif %}" data-family="{{ page.family }}" data-category="{{ page.category }}" data-year="{{ page.year }}" data-month="{{ page.month }}" data-week="{{ page.week }}" data-name="{{ page.calendar_name | escape }}" data-view="{{ page.view }}">
 {% include header.html %}
-<main id="main">{{ content }}{% unless page.url == '/' or page.family == 'iso_week' %}{% include practical.html %}{% endunless %}{% if page.reading_notes != false and page.family != 'iso_week' %}{% include page-guide.html %}{% endif %}{% include internal-navigation.html %}</main>
+<main id="main">{{ content }}{% unless page.family == 'work_year' or page.family == 'work_month' %}{% unless page.url == '/' or page.family == 'iso_week' %}{% include practical.html %}{% endunless %}{% if page.reading_notes != false and page.family != 'iso_week' %}{% include page-guide.html %}{% endif %}{% endunless %}{% include internal-navigation.html %}</main>
 {% include footer.html %}
 {% include sharing.html %}
 </body></html>

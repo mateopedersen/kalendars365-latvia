@@ -347,7 +347,10 @@ class PracticalPlans
       d=Date.new(2027,r['month'],r['day'])
       others=@names[[d.month,d.day]].select { |x| x['kind']=='traditional' && x['name']!=name }
       lead="«#{name}» vārda diena ir #{on_date(d.iso8601)}. "
-      lead+=others.any? ? "Tajā pašā datumā tradicionālajā sarakstā ir arī šādi vārdi: #{others.map { |a| a['name'] }.join(', ')}." : 'Šajā datumā tradicionālajā sarakstā nav cita vārda.'
+      lead+=others.any? ? "Tajā pašā datumā tradicionālajā sarakstā atrodami arī šie vārdi: #{others.map { |a| a['name'] }.join(', ')}." : 'Šajā datumā tradicionālajā sarakstā nav cita vārda.'
+      if others.length == 1
+        lead="«#{name}» vārda diena ir #{on_date(d.iso8601)}. Otrs tradicionālā saraksta vārds šajā datumā ir #{others.first['name']}."
+      end
       return {kind:'name',kicker:"#{name} · #{short(d)}",title:'Kad sarīkot vārda dienas svinības?',lead:lead,
         rows:rows,help:'Vārda dienu kalendārā datums nemainās. Tuvākā sestdiena ir ieteikums viesību plānam. Tā var būt pirms vai pēc apsveikuma datuma.',
         links:[link("/varda-dienas/#{SLUGS[d.month-1]}/","Visas #{GEN[d.month-1]} vārda dienas"),link('/gimenes-kalendars/','Saskaņot ģimenes plānu')]}
@@ -360,7 +363,7 @@ class PracticalPlans
       table(date_text(d),people.any? ? people.join(', ') : 'Nav ieraksta',DAYS[d.cwday-1].capitalize)
     end
     {kind:'names',kicker:"#{MONTHS[m-1].capitalize} · 2027",title:'Kam rakstīt nedēļas nogalēs?',rows:rows,
-      lead:"2027. gada #{LOC[m-1]} ir #{dates.count(&:saturday?)} sestdienas un #{dates.count(&:sunday?)} svētdienas. Pirmais brīvdienu apsveikums šajā mēnesī jāieplāno #{dates.first.day}. #{LOC[m-1]}.",
+      lead:"2027. gada #{LOC[m-1]} ir #{dates.count(&:saturday?)} sestdienas un #{dates.count(&:sunday?)} svētdienas. Pirmā no tām ir #{dates.first.day}. #{MONTHS[m-1]}.",
       help:'Šis ir tradicionālo vārdu saraksta piemērs pēc 2026. gada izdevuma. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.',
       links:[link('/varda-dienas/','Meklēt arī paplašinātajā sarakstā'),link(month_path('kalendars',2027,m),'Atvērt atbilstošo mēnesi')]}
   end

@@ -1,0 +1,55 @@
+.period-finder{color:#39252d;min-width:0;margin:18px 0 26px;text-wrap:pretty}
+.period-finder [hidden]{display:none!important}
+.period-finder h2{font-size:clamp(1.25rem,2.7vw,1.65rem);line-height:1.22;margin:14px 0}
+.period-finder p{margin:12px 0;max-width:85ch;color:#58464b;font-size:1rem;line-height:1.54}
+.period-query,.period-month-picker{display:grid;grid-template-columns:minmax(12.5rem,18rem) minmax(0,1fr);align-items:center;gap:10px 24px}
+.period-query{border:1px solid #ddc4bd;background:#fffaf3;padding:16px 19px;border-radius:15px}
+.period-query p{margin:0;line-height:1.43}
+.period-choice{display:flex;flex-wrap:wrap;gap:5px 13px;align-items:center}
+.period-choice p{flex:1 1 17rem;font-weight:700;font-variant-numeric:tabular-nums;color:#422731}
+.period-finder label{display:grid;min-width:0;gap:6px;color:#59333c;font-size:.9rem;font-weight:710;line-height:1.3;margin:0}
+.period-finder :is(input,select){display:block;width:100%;font-size:16px;min-width:0;min-height:46px;padding:7px 11px;box-sizing:border-box;background-color:#fff;border:1px solid #b68891;border-radius:9px;color:#472735}
+.period-finder select{padding-right:28px}
+.period-choice a,.period-example{display:inline-flex;align-items:center;color:#782139;font-weight:730;min-height:44px;line-height:1.42;padding:6px 0;text-decoration:underline;text-underline-offset:.2em}
+.period-choice a{padding:9px 16px;background:#832139;border:1px solid #832139;color:#fff;border-radius:9px;text-decoration:none;text-align:center;justify-content:center}
+.period-choice a:hover{background:#5c1128;color:white}
+.period-example:hover{color:#56142d}
+.period-month-picker{margin-block:13px 16px}
+.period-month-picker output{font-size:.94rem;color:#58464b;line-height:1.48}
+.month-results,.week-results{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.period-finder :is(.week-result,.month-result){color:#4e3c41;text-decoration:none;min-width:0;display:grid;line-height:1.3;align-content:start;gap:6px 10px;border-radius:12px;border:1px solid #decec7;background:#fff;padding:15px 17px}
+.month-result strong{font-size:1.22rem;color:#702039}
+.month-result small,.week-result small{display:block;color:#725c62;font-size:.86rem;line-height:1.42}
+.month-result small{border-top:1px solid #f0e2dc;padding-top:7px;margin-top:3px}
+.month-result .month-result-name{font-weight:750;font-size:1rem}
+.month-result [data-month-kind]{font-size:.94rem}
+.period-finder .month-result:is([data-day-kind=holiday],[data-day-kind=weekend]){background-color:#fff3f2;border-color:#debabb}
+.period-finder .month-result[data-day-kind=absent]{background:#f6f3ed}
+.period-finder .month-result[data-day-kind=absent] strong{color:#645860;font-size:1.06rem}
+.period-finder .week-result{grid-template-columns:repeat(2,minmax(0,auto));justify-content:space-between;align-items:center;gap:6px;padding:13px 15px}
+.week-result strong{font-size:1rem;color:#72233b}.week-result span{font-size:.9rem;font-variant-numeric:tabular-nums}.week-result small{grid-column:1/-1}
+.period-finder .week-picked{background:#ffefd6;border-color:#c38d42}
+.period-finder a:is(.month-result,.week-result):hover{background:#fff8f5;border-color:#9a3954;box-shadow:0 2px 8px #753e3b12}
+.period-finder :is(a,select,input):focus-visible{outline:3px solid #923750;outline-offset:3px}
+@media(max-width:1140px){.month-results,.week-results{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:850px){.month-results,.week-results{grid-template-columns:repeat(2,minmax(0,1fr))}.period-query,.period-month-picker{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:540px){
+  .period-query{padding:13px}.period-finder p{font-size:.94rem}
+  .period-choice a{width:100%}.month-results,.week-results{gap:8px}
+  .period-finder :is(.week-result,.month-result){grid-template-columns:minmax(0,1fr);padding:12px 10px;gap:4px}
+  .month-result strong{font-size:1.06rem}.month-result .month-result-name{font-size:.93rem}
+  .period-month-picker{gap:6px}.period-query,.period-finder .week-result{scroll-margin-top:105px}
+}
+@media(max-width:349px){.month-results,.week-results{grid-template-columns:minmax(0,1fr)}}
+@media print{.period-month-picker,.period-query,.period-example{display:none!important}.period-finder a{break-inside:avoid}}
+.period-query+.month-results{margin-top:14px}
+.month-result .month-result-name{display:flex;align-items:center;gap:8px}
+.month-result .month-result-name .icon{width:38px;height:34px;flex:none;object-fit:contain}
+@media(max-width:640px){
+  :is(.page-shell--month_index,.page-shell--week_index) .page-heading :is(.page-heading-context,.page-heading-art){display:none}
+  :is(.page-shell--month_index,.page-shell--week_index) .year-pills a{min-height:44px}
+  :is(.page-shell--month_index,.page-shell--week_index) .page-heading{margin-bottom:15px}
+  :is(.page-shell--month_index,.page-shell--week_index) .page-heading .page-heading-deck{font-size:.93rem;line-height:1.47}
+  .month-result .month-result-name .icon{width:30px;height:28px}
+}
+@media print{.month-result .month-result-name .icon{display:none}}

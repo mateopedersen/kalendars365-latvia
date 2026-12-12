@@ -79,3 +79,52 @@
 .work-calc-tabs>button>span{max-width:100%}
 .work-calc-tabs strong{overflow-wrap:anywhere}
 @media(prefers-reduced-motion:reduce){.work-calc-tabs>button{transition:none}}
+
+/* Give the requested period priority in visual and keyboard order. */
+.work-hero.work-hero-answer{padding:clamp(19px,2.5vw,34px);grid-template-columns:minmax(0,2.4fr) minmax(200px,1fr)}
+.work-hero-answer .work-hero-copy{min-width:0}
+.work-hero-answer .work-hero-art{max-width:330px;justify-self:center}
+.work-hero-answer h1{max-width:29ch;font-size:clamp(1.8rem,3.5vw,2.9rem);margin-bottom:18px;text-wrap:balance}
+.work-answer{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;margin:0 0 12px;max-width:38rem;padding-block:12px;border-block:1px solid #d9c2bc;font-variant-numeric:tabular-nums}
+.work-answer>div{display:flex;flex-direction:column-reverse;gap:1px;min-width:0}
+.work-answer>div+div{border-left:1px solid #dac3bd;padding-left:clamp(10px,1.8vw,23px)}
+.work-answer dt{font-size:clamp(.86rem,1.1vw,1rem);font-weight:640;line-height:1.3;color:#584149}
+.work-answer dd{font-weight:800;font-size:clamp(1.9rem,3vw,2.4rem);letter-spacing:-.035em;margin:0;line-height:1.15;color:var(--work-brand)}
+.work-hero-answer .work-hero-copy>p{color:#5a444b;max-width:64ch;line-height:1.48}
+.work-hero-answer .work-hero-actions{margin-top:15px;gap:8px}
+.work-hero-answer .work-hero-actions a{font-size:.92rem;min-height:44px}
+.work-hero-answer .work-hero-actions a:last-child{color:#76233b;background:none;border:none;text-decoration:underline;text-underline-offset:.2em;box-shadow:none}
+.work-experience :is(#darba-menesis,#darba-parskats,#darba-periods,#darba-grafiks),.page-shell--visual-work :is(#page-reading-title,#fieldbook-title){scroll-margin-top:110px}
+.work-experience .work-month-exports{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;min-width:min(100%,17.5rem)}
+.work-experience .work-month-exports button{display:inline-flex;flex:1 1 auto;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:9px 12px;border:1px solid #cda4ab;border-radius:11px;background:#fffdfa;color:#77253e;font-weight:700;line-height:1.28}
+.work-experience .work-month-exports button:hover{background:#f6e7e6;color:#52172c}
+.work-experience .work-month-exports svg{width:18px;height:18px;flex:none}
+.work-experience .work-section-heading p[data-work-month-summary]{font-size:.97rem;color:#553542;font-weight:600;max-width:58ch;line-height:1.48}
+.work-experience .work-calendar-prompt{margin:12px 0 2px;color:#5c4951;font-size:.9rem}
+.work-experience .work-calendar-nav a{white-space:normal;text-align:center}
+.work-experience .work-setting-note{color:#5c4951}
+.work-experience .work-setting-back{display:flex;flex-wrap:wrap;gap:6px 16px;line-height:1.38}
+.work-setting-back a{display:inline-flex;min-height:44px;align-items:center;font-size:.94rem;text-decoration:underline;text-underline-offset:.24em;font-weight:650;color:#77253e}
+.work-setting-back a:hover{color:#52172c}
+@media(max-width:900px){
+  .work-hero.work-hero-answer{grid-template-columns:minmax(0,1fr)}
+  .work-hero-answer .work-hero-art{display:none}
+  .work-hero-answer h1{max-width:none}
+}
+@media(max-width:580px){
+  .work-hero.work-hero-answer{margin-bottom:16px;padding:16px 13px}
+  .work-hero-answer h1{margin:6px 0 12px;font-size:clamp(1.46rem,6.6vw,1.85rem)}
+  .work-answer{padding-block:10px;margin-bottom:10px}
+  .work-answer dt{font-size:.84rem;max-width:12ch}
+  .work-answer>div+div{padding-left:7px}
+  .work-answer dd{font-size:clamp(1.44rem,6.2vw,1.9rem)}
+  .work-hero-answer .work-hero-copy>p{font-size:.91rem}
+  .work-hero-answer .work-hero-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:11px;gap:3px 7px}
+  .work-hero-answer .work-hero-actions a{width:100%;min-width:0;padding:6px 4px;line-height:1.22;text-align:center;white-space:normal}
+  .work-hero-answer .work-hero-actions a:last-child{grid-column:1/-1}
+  .work-month-explorer .work-section-heading{gap:12px;margin-bottom:13px}
+  .work-experience .work-month-exports{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .work-experience .work-month-exports button{padding:7px 5px;gap:5px;font-size:.89rem}
+  .work-month-explorer .work-section-heading h2{margin-block:2px 5px}
+}
+@media print{.work-setting-back,.work-month-exports{display:none!important}}

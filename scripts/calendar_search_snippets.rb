@@ -21,6 +21,10 @@ class CalendarSearchSnippets
       "Lejupielādē #{year}. gada kalendāru drukāšanai A3 formātā. Izvēlies kādu no 15 dizainiem, apskati priekšskatījumu un saglabā PDF dokumentu vai augstas izšķirtspējas attēlu."
     when 'print_month'
       "Lejupielādē #{year}. gada #{PageReadingNotes::GEN[month - 1]} kalendāru drukāšanai. Pieejami 15 dizaini A3 formātā ar PDF un 600 dpi attēlu katram dizainam."
+    when 'week_index'
+      "Kurai ISO nedēļai atbilst datums #{year}. gadā? Atrodi nedēļas numuru, pirmdienu un svētdienu, pārbaudi gadu miju un atver nedēļas plānu."
+    when 'month_index'
+      "Salīdzini #{year}. gada mēnešus Latvijā. Atrodi katra mēneša pēdējo darba dienu vai izvēlies datumu, lai pārbaudītu, kurā nedēļas dienā tas iekrīt."
     when 'name_day_month'
       names = @data.fetch('names').select { |r| r['month'] == month && r['day'] == 1 && r['kind'] == 'traditional' }.map { |r| r.fetch('name') }.uniq.first(3)
       "Atrodi vārda dienu #{PageReadingNotes::LOC[month - 1]} pēc vārda vai datuma. Mēneša pirmajā dienā tradicionālajā sarakstā: #{names.join(', ')}."
@@ -75,7 +79,8 @@ class CalendarSearchSnippets
       summary = list ? "Svētku brīvdienu datumi: #{list} #{PageReadingNotes::LOC[first.month-1]}." : 'Šajā mēnesī Latvijas kalendārā nav svētku brīvdienu.'
       "Svētku kalendārs #{period}. #{summary} Apskati arī atceres un atzīmējamās dienas."
     when 'work_month', 'work_year'
-      "Darba dienu skaits #{period} piecu dienu darba nedēļā: #{stats.fetch('workdays')}. Aprēķinā atskaitītas svētku brīvdienas. Pielāgo savu grafiku un nosaki darba stundu skaitu."
+      base=@notes.work_note(first.year, family == 'work_month' ? first.month : nil).fetch('basis')
+      "Darba dienas #{period}: #{base.fetch('workdays')}. Plānotais laiks no pirmdienas līdz piektdienai: #{base.fetch('hours')} h. Pielāgo grafiku un lejupielādē stundas pa datumiem CSV failā."
     end
   end
 

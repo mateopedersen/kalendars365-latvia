@@ -13,11 +13,16 @@
   const year=Number(root.dataset.workYear),monthSelect=$('[data-work-month-select]');
   let toolMode='workdays',toolResult=null,resultText='';
   let month=Number(root.dataset.workMonth),selected=`${year}-${String(month).padStart(2,'0')}-01`,annual=null,range=null,opts=null;
+  const answerMonth=root.dataset.workEntry==='month'?month:null;
+  const answerRule=document.querySelector('[data-work-answer-rule]');
+  const answerDefault=answerRule?.textContent;
+  const partialSchedule=()=>form.elements.hours.valueAsNumber*form.querySelectorAll('[name=weekday]:checked').length<40;
   function restoreQuery(){
     const query=new URLSearchParams(location.search);
     if(query.has('days')&&/^(?:[1-7](?:,[1-7])*)?$/.test(query.get('days'))){const days=query.get('days').split(',');for(const input of form.querySelectorAll('[name=weekday]'))input.checked=days.includes(input.value);}
     if(query.has('hours'))form.elements.hours.value=query.get('hours');
     for(const key of ['holidays','shorten'])if(query.has(key))form.elements[key].checked=query.get(key)!=='0';
+    if(!query.has('shorten')&&partialSchedule())form.elements.shorten.checked=false;
     for(const key of ['off','on'])if(query.has(key))form.elements[key].value=query.get(key);
     if(['workdays','difference','add'].includes(query.get('tool')))toolMode=query.get('tool');
     for(const key of ['from','to','base','amount','unit'])if(query.has(key))rangeForm.elements[key].value=query.get(key);
@@ -33,8 +38,24 @@
   }
   function settingsNote(){
     if(!opts.weekdays.length)return 'Nav izvēlēta neviena nedēļas darba diena. Tiek ņemtas vērā tikai ievadītās papildu darba dienas.';
+    if(opts.hours*opts.weekdays.length<40&&!opts.shorten)return `${number(opts.hours)} h dienā · ${opts.weekdays.length} ${one(opts.weekdays.length)?'darba diena':'darba dienas'} nedēļā. Nepilnam darba laikam pirmssvētku saīsinājums nav ieslēgts. To var atzīmēt atbilstoši līgumam.`;
     const base=`${number(opts.hours)} h dienā · ${opts.weekdays.length} ${one(opts.weekdays.length)?'darba diena':'darba dienas'} nedēļā`;
     return `${base}${opts.shorten?` · pirms svētkiem ${number(Math.max(0,opts.hours-1))} h`:''}.${opts.hours*opts.weekdays.length>40?' Pielāgotais grafiks pārsniedz 40 h nedēļā; tas nav normālā darba laika aprēķins.':opts.hours!==8?' Pielāgots stundu skaits; nepilnam darba laikam pirmssvētku saīsinājumu pārbaudi līgumā.':''}`;
+  }
+  function showAnswer(){
+    if(!answerRule)return;
+    const row=answerMonth?annual?.months[answerMonth-1]:annual;
+    for(const el of document.querySelectorAll('[data-work-answer]')){
+      el.textContent=row?number(row[el.dataset.workAnswer]):'–';
+    }
+    if(!row){answerRule.textContent=error.textContent;return;}
+    const standard=opts.weekdays.join(',')==='1,2,3,4,5'&&opts.hours===8&&opts.shorten&&opts.holidays&&!Object.keys(opts.overrides).length;
+    if(standard){answerRule.textContent=answerDefault;return;}
+    const weekdayList=opts.weekdays.map(n=>['P','O','T','C','Pk','S','Sv'][n-1]).join(', ');
+    const schedule=weekdayList?`${weekdayList} pa ${number(opts.hours)} h`:'Tikai norādītās darba dienas';
+    const holidays=opts.holidays?'Svētku brīvdienas ir atskaitītas.':'Svētku brīvdienas nav atskaitītas.';
+    const special=row.rows.some(r=>r.override!==null)?' Iekļauti īpašie datumi.':'';
+    answerRule.textContent=`Tavs grafiks: ${schedule}. ${holidays} Saīsinātas dienas: ${row.shortened}.${special}`;
   }
   function renderDetail(){
     const row=annual.rows.find(row=>row.date===selected);
@@ -48,7 +69,10 @@
     }).join('');
   }
   function renderMonth(){
-    monthSelect.value=String(month);
+    monthSelect.disabled=false;monthSelect.value=String(month);
+    const summary=annual.months[month-1];
+    $('[data-work-month-summary]').textContent=`Darba dienas: ${summary.work} · Stundas: ${number(summary.hours)} · Brīvdienas: ${summary.rest} · Saīsinātas dienas: ${summary.shortened}`;
+    $('[data-work-month-page]').hidden=month===answerMonth;
     $('[data-work-calendar-grid]').innerHTML=calendarHTML();
     $('#work-month-title').textContent=`${capitalize(C.months[month-1])} ${year}`;
     $$('[data-work-step]').forEach(button=>button.disabled=Number(button.dataset.workStep)<0?month===1:month===12);
@@ -67,7 +91,7 @@
     for(const key of ['from','to']){const input=rangeForm.elements[key];input.disabled=mode==='add';input.min=mode==='workdays'?W.MIN:'1900-01-01';input.max=mode==='workdays'?W.MAX:'2100-12-31';}
     $('[data-work-schedule]').hidden=mode!=='workdays';
     $('[data-work-range-presets]').hidden=mode==='add';
-    $('[data-work-tool-scope]').textContent=mode==='workdays'?'Latvijas svētki: 2027–2030. Nedēļas grafiks attiecas arī uz gada un mēneša pārskatu zemāk.':'Kalendāra datumi: 1900–2100. Aprēķins izmanto datumus, nevis pulksteņa stundas; vasaras laika maiņa dienu skaitu nemaina.';
+    $('[data-work-tool-scope]').textContent=mode==='workdays'?'Latvijas svētki: 2027–2030. Nedēļas grafiks attiecas arī uz gada un mēneša pārskatu.':'Kalendāra datumi: 1900–2100. Aprēķins izmanto datumus, nevis pulksteņa stundas; vasaras laika maiņa dienu skaitu nemaina.';
     calculateRange();
   }
   function calculateRange(){
@@ -137,20 +161,27 @@
         card.querySelector('.work-month-bar>span').style.width=(100*data.work/data.days)+'%';
         card.href=`/darba-dienu-kalendars/${year}/${slugs[n-1]}/?${query()}`;
       });
-      $$('[data-work-table-month]').forEach(row=>{const data=annual.months[Number(row.dataset.workTableMonth)-1];[...row.querySelectorAll('[data-table-value]')].forEach(el=>el.textContent=number(data[el.dataset.tableValue]));row.querySelector('a').href=`/darba-dienu-kalendars/${year}/${slugs[data.month-1]}/?${query()}`;});
+      $$('[data-work-table-month]').forEach(row=>{const data=annual.months[Number(row.dataset.workTableMonth)-1];
+        row.querySelector('a').href=`/darba-dienu-kalendars/${year}/${slugs[data.month-1]}/?${query()}`;
+        [...row.querySelectorAll('[data-table-value]')].forEach(el=>el.textContent=number(data[el.dataset.tableValue]));row.querySelector('a').href=`/darba-dienu-kalendars/${year}/${slugs[data.month-1]}/?${query()}`;});
       $$('a[data-work-year]').forEach(a=>a.href=`/darba-dienu-kalendars/${a.dataset.workYear}/?${query()}`);
       $('[data-work-caption]').textContent=`Kalendārās dienas: ${annual.days} · Svētku brīvdienas atlasītajā grafikā: ${annual.excludedHolidays}`;
       $('[data-work-setting-note]').textContent=settingsNote();
       $$('[data-work-csv],[data-work-print]').forEach(button=>button.disabled=false);
-      renderMonth();calculateRange();
+      showAnswer();renderMonth();calculateRange();
     }catch(e){
       error.hidden=false;error.textContent=e.message;
       $$('[data-work-total],[data-month-value],[data-table-value],[data-work-table-total]').forEach(el=>el.textContent='—');
       $('[data-work-caption]').textContent='Rezultāti tiks parādīti pēc iestatījumu labošanas.';
-      $('[data-work-calendar-grid]').innerHTML='<p style="grid-column:1/-1">Pārbaudi darba grafika iestatījumus augstāk.</p>';
+      $('[data-work-calendar-grid]').innerHTML='<p style="grid-column:1/-1">Pārbaudi darba grafika iestatījumus.</p>';
       $('[data-work-day-detail]').textContent='Darba grafika iestatījumos ir kļūda.';
       $$('[data-work-csv],[data-work-print]').forEach(button=>button.disabled=true);
-      opts=null;annual=null;range=null;calculateRange();
+      opts=null;annual=null;range=null;
+      showAnswer();
+      $('[data-work-month-summary]').textContent=error.textContent;
+      $('[data-work-month-dates]').replaceChildren();
+      for(const button of $$('[data-work-step],[data-work-month-select]'))button.disabled=true;
+      calculateRange();
     }
   }
   function selectMonth(value){if(!annual)return;month=value;selected=annual.months[month-1].from;renderMonth();}
@@ -171,7 +202,14 @@
   window.addEventListener('beforeprint',preparePrint);
   window.addEventListener('afterprint',clearPrint);
   form.addEventListener('submit',event=>event.preventDefault());
-  form.addEventListener('input',event=>{if(event.target.name==='hours'&&event.target.value!=='8')form.elements.shorten.checked=false;render();});
+  form.addEventListener('input',event=>{
+    if(['hours','weekday'].includes(event.target.name)&&partialSchedule())form.elements.shorten.checked=false;
+    render();
+  });
+  document.querySelector('[data-work-configure]')?.addEventListener('click',()=>applyToolMode('workdays'));
+  document.querySelector('[data-work-open-answer]')?.addEventListener('click',()=>{
+    if(answerMonth&&month!==answerMonth)selectMonth(answerMonth);
+  });
   form.addEventListener('reset',()=>setTimeout(()=>{render();$('[data-work-feedback]').textContent='Atjaunots noklusējums: pirmdiena–piektdiena, 8 h un pirmssvētku saīsinājums.';},0));
   rangeForm.addEventListener('submit',event=>{event.preventDefault();calculateRange()});
   rangeForm.addEventListener('input',calculateRange);
@@ -182,11 +220,15 @@
     const copier=event.target.closest('[data-work-copy]');if(copier){copyTool(copier.dataset.workCopy);return;}
     if(event.target.closest('[data-work-swap]')){const from=rangeForm.elements.from,to=rangeForm.elements.to;[from.value,to.value]=[to.value,from.value];calculateRange();return;}
     const quick=event.target.closest('[data-work-quick-days]');if(quick){try{const end=W.shiftDate(rangeForm.elements.from.value,Number(quick.dataset.workQuickDays)-(toolMode==='workdays'?1:0),'days').date;rangeForm.elements.to.value=toolMode==='workdays'&&end>W.MAX?W.MAX:end;calculateRange();}catch(e){$('[data-work-copy-feedback]').textContent=e.message;}return;}
-    const picker=event.target.closest('[data-work-pick-month]');if(picker&&annual){event.preventDefault();selectMonth(Number(picker.dataset.workPickMonth));$('#darba-menesis').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'start'});return;}
+    const picker=event.target.closest('[data-work-pick-month]');if(picker&&annual&&!answerMonth&&!event.metaKey&&!event.ctrlKey&&!event.shiftKey&&!event.altKey&&event.button===0){event.preventDefault();selectMonth(Number(picker.dataset.workPickMonth));$('#darba-menesis').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'start'});return;}
     const step=event.target.closest('[data-work-step]');if(step){selectMonth(month+Number(step.dataset.workStep));return;}
-    const day=event.target.closest('[data-work-day]');if(day&&annual){selected=day.dataset.workDay;renderMonth();return;}
+    const day=event.target.closest('[data-work-day]');if(day&&annual){selected=day.dataset.workDay;
+      const previous=$('[data-work-day][aria-pressed=true]');
+      if(previous)previous.setAttribute('aria-pressed','false');
+      day.setAttribute('aria-pressed','true');
+      renderDetail();return;}
     const preset=event.target.closest('[data-work-range]');if(preset&&annual){const data=preset.dataset.workRange==='year'?annual:annual.months[month-1];rangeForm.elements.from.value=data.from;rangeForm.elements.to.value=data.to;calculateRange();return;}
-    const exporter=event.target.closest('[data-work-csv]');if(exporter){const data=exporter.dataset.workCsv==='year'?annual:range;if(data)download(data,`kalendars365-darba-dienas-${data.from}-${data.to}.csv`);return;}
+    const exporter=event.target.closest('[data-work-csv]');if(exporter){const data=exporter.dataset.workCsv==='year'?annual:exporter.dataset.workCsv==='month'?annual?.months[month-1]:range;if(data)download(data,`kalendars365-darba-dienas-${data.from}-${data.to}.csv`);return;}
     if(event.target.closest('[data-work-print]')&&annual)printMonth();
   });
   restoreQuery();render();applyToolMode();

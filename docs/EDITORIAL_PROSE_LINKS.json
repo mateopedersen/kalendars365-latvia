@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "scope": "Inline links within explanatory paragraphs, excluding navigation and recommendations",
-  "linkedPages": 797,
-  "linkOccurrences": 1309,
+  "linkedPages": 760,
+  "linkOccurrences": 1260,
   "pages": {
     "/astronomiskais-kalendars/": {
       "family": "hub",
@@ -93,24 +93,9 @@
       "family": "work_month",
       "links": [
         {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2027/aprilis/"
-        },
-        {
           "paragraph": 3,
           "text": "saīsinājumu",
           "url": "/blogs/darba-dienas-un-stundas-ka-skaitit/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2027/augusts/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2027/augusts/"
         }
       ]
     },
@@ -126,36 +111,6 @@
           "paragraph": 3,
           "text": "saīsinājumu",
           "url": "/blogs/darba-dienas-un-stundas-ka-skaitit/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2027/februaris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2027/februaris/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2027/janvaris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2027/janvaris/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2027/julijs/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2027/julijs/"
         }
       ]
     },
@@ -177,11 +132,6 @@
     "/darba-dienu-kalendars/2027/maijs/": {
       "family": "work_month",
       "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2027/maijs/"
-        },
         {
           "paragraph": 3,
           "text": "saīsinājumu",
@@ -208,34 +158,9 @@
       "family": "work_month",
       "links": [
         {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2027/novembris/"
-        },
-        {
           "paragraph": 3,
           "text": "saīsinājumu",
           "url": "/blogs/darba-dienas-un-stundas-ka-skaitit/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2027/oktobris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2027/oktobris/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2027/septembris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2027/septembris/"
         }
       ]
     },
@@ -269,16 +194,6 @@
         }
       ]
     },
-    "/darba-dienu-kalendars/2028/augusts/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2028/augusts/"
-        }
-      ]
-    },
     "/darba-dienu-kalendars/2028/decembris/": {
       "family": "work_month",
       "links": [
@@ -289,44 +204,9 @@
         }
       ]
     },
-    "/darba-dienu-kalendars/2028/februaris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2028/februaris/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2028/janvaris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2028/janvaris/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2028/julijs/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2028/julijs/"
-        }
-      ]
-    },
     "/darba-dienu-kalendars/2028/junijs/": {
       "family": "work_month",
       "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2028/junijs/"
-        },
         {
           "paragraph": 3,
           "text": "saīsinājumu",
@@ -349,48 +229,13 @@
         }
       ]
     },
-    "/darba-dienu-kalendars/2028/marts/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2028/marts/"
-        }
-      ]
-    },
     "/darba-dienu-kalendars/2028/novembris/": {
       "family": "work_month",
       "links": [
         {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2028/novembris/"
-        },
-        {
           "paragraph": 3,
           "text": "saīsinājumu",
           "url": "/blogs/darba-dienas-un-stundas-ka-skaitit/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2028/oktobris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2028/oktobris/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2028/septembris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2028/septembris/"
         }
       ]
     },
@@ -413,24 +258,9 @@
       "family": "work_month",
       "links": [
         {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2029/aprilis/"
-        },
-        {
           "paragraph": 3,
           "text": "saīsinājumu",
           "url": "/blogs/darba-dienas-un-stundas-ka-skaitit/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2029/augusts/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2029/augusts/"
         }
       ]
     },
@@ -444,44 +274,9 @@
         }
       ]
     },
-    "/darba-dienu-kalendars/2029/februaris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2029/februaris/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2029/janvaris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2029/janvaris/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2029/julijs/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2029/julijs/"
-        }
-      ]
-    },
     "/darba-dienu-kalendars/2029/junijs/": {
       "family": "work_month",
       "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2029/junijs/"
-        },
         {
           "paragraph": 3,
           "text": "saīsinājumu",
@@ -508,44 +303,9 @@
       "family": "work_month",
       "links": [
         {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2029/marts/"
-        },
-        {
           "paragraph": 3,
           "text": "saīsinājumu",
           "url": "/blogs/darba-dienas-un-stundas-ka-skaitit/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2029/novembris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2029/novembris/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2029/oktobris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2029/oktobris/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2029/septembris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2029/septembris/"
         }
       ]
     },
@@ -579,16 +339,6 @@
         }
       ]
     },
-    "/darba-dienu-kalendars/2030/augusts/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2030/augusts/"
-        }
-      ]
-    },
     "/darba-dienu-kalendars/2030/decembris/": {
       "family": "work_month",
       "links": [
@@ -604,46 +354,6 @@
         }
       ]
     },
-    "/darba-dienu-kalendars/2030/februaris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2030/februaris/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2030/janvaris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2030/janvaris/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2030/julijs/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2030/julijs/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2030/junijs/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2030/junijs/"
-        }
-      ]
-    },
     "/darba-dienu-kalendars/2030/maijs/": {
       "family": "work_month",
       "links": [
@@ -656,46 +366,6 @@
           "paragraph": 2,
           "text": "Saīsinājumu",
           "url": "/blogs/darba-dienas-un-stundas-ka-skaitit/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2030/marts/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2030/marts/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2030/novembris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2030/novembris/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2030/oktobris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2030/oktobris/"
-        }
-      ]
-    },
-    "/darba-dienu-kalendars/2030/septembris/": {
-      "family": "work_month",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "svētku brīvdienas",
-          "url": "/svetku-dienas/2030/septembris/"
         }
       ]
     },
@@ -1228,7 +898,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1243,7 +913,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1258,7 +928,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1273,7 +943,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1288,7 +958,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1303,7 +973,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1318,7 +988,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1333,7 +1003,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1348,7 +1018,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1363,7 +1033,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1378,7 +1048,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1393,7 +1063,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1408,7 +1078,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1423,7 +1093,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1438,7 +1108,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1453,7 +1123,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1468,7 +1138,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1483,7 +1153,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1498,7 +1168,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -1513,7 +1183,7 @@
       "family": "name_calendar",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "VVC sarakstos",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -2101,66 +1771,6 @@
           "paragraph": 2,
           "text": "gada pārskatu",
           "url": "/kalendars/"
-        }
-      ]
-    },
-    "/menesa-kalendars/2027/": {
-      "family": "month_index",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "kalendāru",
-          "url": "/kalendars/2027/"
-        },
-        {
-          "paragraph": 2,
-          "text": "PDF kalendāram",
-          "url": "/pdf-kalendari/2027/"
-        }
-      ]
-    },
-    "/menesa-kalendars/2028/": {
-      "family": "month_index",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "kalendāru",
-          "url": "/kalendars/2028/"
-        },
-        {
-          "paragraph": 2,
-          "text": "PDF kalendāram",
-          "url": "/pdf-kalendari/2028/"
-        }
-      ]
-    },
-    "/menesa-kalendars/2029/": {
-      "family": "month_index",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "kalendāru",
-          "url": "/kalendars/2029/"
-        },
-        {
-          "paragraph": 2,
-          "text": "PDF kalendāram",
-          "url": "/pdf-kalendari/2029/"
-        }
-      ]
-    },
-    "/menesa-kalendars/2030/": {
-      "family": "month_index",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "kalendāru",
-          "url": "/kalendars/2030/"
-        },
-        {
-          "paragraph": 2,
-          "text": "PDF kalendāram",
-          "url": "/pdf-kalendari/2030/"
         }
       ]
     },
@@ -4484,16 +4094,6 @@
         }
       ]
     },
-    "/nedelas-kalendars/2027/": {
-      "family": "week_index",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "ISO nedēļai",
-          "url": "/blogs/iso-nedelu-numuri-kalendara/"
-        }
-      ]
-    },
     "/nedelas-kalendars/2027/01/": {
       "family": "iso_week",
       "links": [
@@ -5011,16 +4611,6 @@
           "paragraph": 2,
           "text": "nedēļas numuram",
           "url": "/nedelu-numuri/"
-        }
-      ]
-    },
-    "/nedelas-kalendars/2028/": {
-      "family": "week_index",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "ISO nedēļai",
-          "url": "/blogs/iso-nedelu-numuri-kalendara/"
         }
       ]
     },
@@ -5544,16 +5134,6 @@
         }
       ]
     },
-    "/nedelas-kalendars/2029/": {
-      "family": "week_index",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "ISO nedēļai",
-          "url": "/blogs/iso-nedelu-numuri-kalendara/"
-        }
-      ]
-    },
     "/nedelas-kalendars/2029/01/": {
       "family": "iso_week",
       "links": [
@@ -6071,16 +5651,6 @@
           "paragraph": 2,
           "text": "nedēļas numuram",
           "url": "/nedelu-numuri/"
-        }
-      ]
-    },
-    "/nedelas-kalendars/2030/": {
-      "family": "week_index",
-      "links": [
-        {
-          "paragraph": 1,
-          "text": "ISO nedēļai",
-          "url": "/blogs/iso-nedelu-numuri-kalendara/"
         }
       ]
     },
@@ -10333,7 +9903,7 @@
       "family": "name_day_month",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "tradicionālajā kalendārā",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -10348,7 +9918,7 @@
       "family": "name_day_month",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "tradicionālajā kalendārā",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -10363,7 +9933,7 @@
       "family": "name_day_month",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "tradicionālajā kalendārā",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -10378,7 +9948,7 @@
       "family": "name_day_month",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "tradicionālajā kalendārā",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -10393,7 +9963,7 @@
       "family": "name_day_month",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "tradicionālajā kalendārā",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -10408,7 +9978,7 @@
       "family": "name_day_month",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "tradicionālajā kalendārā",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -10423,7 +9993,7 @@
       "family": "name_day_month",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "tradicionālajā kalendārā",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -10438,7 +10008,7 @@
       "family": "name_day_month",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "tradicionālajā kalendārā",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -10453,7 +10023,7 @@
       "family": "name_day_month",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "tradicionālajā kalendārā",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -10468,7 +10038,7 @@
       "family": "name_day_month",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "tradicionālajā kalendārā",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -10483,7 +10053,7 @@
       "family": "name_day_month",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "tradicionālajā kalendārā",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
@@ -10498,7 +10068,7 @@
       "family": "name_day_month",
       "links": [
         {
-          "paragraph": 1,
+          "paragraph": 2,
           "text": "tradicionālajā kalendārā",
           "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/"
         },
