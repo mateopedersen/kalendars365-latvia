@@ -10,7 +10,16 @@
   return date.getUTCFullYear()>=2027&&date.getUTCFullYear()<=2030?date.toISOString().slice(0,10):null;
  }
  function destination(prefix,state){if(!state||!/^\d{4}-\d{2}-\d{2}$/.test(state.shown))return null;const year=Number(state.shown.slice(0,4)),month=Number(state.shown.slice(5,7));return path(prefix,year,state.view==='year'?null:month);}
- return {path,step,destination};
+ // Only decorate links which actually leave this page. Making the gallery
+ // fragment absolute reloaded the month and discarded the selected date.
+ function lunarLink(href,base,city){
+  if(!href||href.startsWith('#'))return null;
+  const url=new URL(href,base);
+  if(url.origin!==new URL(base).origin||!url.pathname.startsWith('/meness-kalendars/'))return null;
+  url.searchParams.set('city',city);
+  return url.href;
+ }
+ return {path,step,destination,lunarLink};
 });
 
 if(typeof window==='object'&&typeof document==='object')(()=>{'use strict';
@@ -63,7 +72,10 @@ if(typeof window==='object'&&typeof document==='object')(()=>{'use strict';
   if(prefix!=='meness-kalendars')return;
   const selected=root.querySelector('[data-lunar-city]')?.value||new URLSearchParams(location.search).get('city');
   if(!window.K365Cities?.some(city=>city.id===selected))return;
-  root.querySelectorAll('.calendar-collection-sidebar a,.collection-period-nav a').forEach(link=>{const url=new URL(link.href);if(url.pathname.startsWith('/meness-kalendars/')){url.searchParams.set('city',selected);link.href=url.href;}});
+  root.querySelectorAll('.calendar-collection-sidebar a,.collection-period-nav a').forEach(link=>{
+   const next=api.lunarLink(link.getAttribute('href'),location.href,selected);
+   if(next)link.href=next;
+  });
  }
  carryLunarCity();root.querySelector('[data-lunar-city]')?.addEventListener('change',carryLunarCity);
  const calendar=root.querySelector('.collection-calendar-app'),calendarTitle=calendar?.querySelector('#calendar-title');if(!calendarTitle)return;

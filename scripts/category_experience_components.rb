@@ -155,5 +155,8 @@ def category_export_data
   tools=tool_directory_catalog
   photo_sources=JSON.parse(File.read('_data/category-photos.json')).fetch('sources')
   season_photos=[CITIES.find{|c|c['id']=='iecava'}.fetch('photo')]+%w[summer autumn winter].map{|id|photo_sources.find{|p|p['id']==id}}
-  File.write('assets/category-data.json',JSON.generate({names:DATA['names'],namesSource:CURRENT_NAMES.slice('checkedAt','edition','counts').merge('checkedAt'=>JSON.parse(File.read('_data/name-days-verification.json')).fetch('checkedAt')),moon:DATA['moon'],seasons:DATA['seasons'],seasonPhotos:season_photos,seasonScenes:JSON.parse(File.read('_data/season-scenes.json')).fetch('scenes'),articles:articles,tools:tools,years:[2027,2028,2029,2030]}))
+  # Keep provenance in the full calendar data; only the values used for
+  # lookup, Latgalian labels and exports belong in the shared tool download.
+  names = DATA.fetch('names').map { |entry| entry.slice('name', 'day', 'month', 'kind', 'language') }
+  File.write('assets/category-data.json',JSON.generate({names:names,namesSource:CURRENT_NAMES.slice('checkedAt','edition','counts').merge('checkedAt'=>JSON.parse(File.read('_data/name-days-verification.json')).fetch('checkedAt')),moon:DATA['moon'],seasons:DATA['seasons'],seasonPhotos:season_photos,seasonScenes:JSON.parse(File.read('_data/season-scenes.json')).fetch('scenes'),articles:articles,tools:tools,years:[2027,2028,2029,2030]}))
 end

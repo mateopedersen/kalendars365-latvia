@@ -134,6 +134,10 @@
     filter();query.focus();
   });
   const p=new URLSearchParams(location.search);
+  if([...year.options].some(o=>o.value===p.get('year'))){
+    year.value=p.get('year');
+    yearChosen=true;
+  }
   query.value=(p.get('q')||'').slice(0,60);
   if(records.some(item=>String(item.number)===p.get('day'))) day.value=p.get('day');
   if(['traditional','extra'].includes(p.get('kind'))) kind.value=p.get('kind');

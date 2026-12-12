@@ -31,5 +31,5 @@ if(root){
  // Separate study and family editing areas are navigable without a wall of forms.
  for(const section of $$('.organizer-two-col>.organizer-card')){section.classList.add('v2-editor-card');}
  // Clear an unnecessary Jan 1 default when an actual month is given in the URL.
- const names=$('[data-names-form]');if(names){const params=new URLSearchParams(location.search);for(const key of ['year','month','kind']){const value=params.get(key),el=names.elements[key];if(value!==null&&[...el.options].some(o=>o.value===value))el.value=value;}names.dispatchEvent(new Event('change',{bubbles:true}));}
+ // The name explorer applies its URL filters before loading the directory.
 }

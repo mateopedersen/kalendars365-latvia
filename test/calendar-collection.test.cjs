@@ -103,3 +103,12 @@ test('month and ISO week finders include leap day, days off, and days belonging 
   }
  }
 });
+
+test('carry the chosen lunar city to a different period, never to a same-document print link',()=>{
+ const base='https://kalendars365.lv/meness-kalendars/2028/februaris/?date=2028-02-29';
+ assert.equal(core.lunarLink('#meness-drukai',base,'jelgava'),null);
+ assert.equal(core.lunarLink('/kalendars/2028/',base,'jelgava'),null);
+ assert.equal(core.lunarLink('https://example.org/meness-kalendars/',base,'jelgava'),null);
+ const next=core.lunarLink('../marts/?date=2028-03-01&city=riga#dati',base,'jelgava');
+ assert.equal(next,'https://kalendars365.lv/meness-kalendars/2028/marts/?date=2028-03-01&city=jelgava#dati');
+});

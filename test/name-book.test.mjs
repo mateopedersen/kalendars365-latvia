@@ -43,3 +43,11 @@ test('personal calendars link to the exact day, with a distinct greeting and the
  }
  assert.equal(messages.size,20);
 });
+
+test('shared tools contain all five visible VVC fields without thousands of repeated source URLs',()=>{
+ const data=read('assets/category-data.json');
+ assert.deepEqual(data.names,read('assets/calendar-data.json').names.map(({name,day,month,kind,language})=>({name,day,month,kind,language})));
+ assert.equal(data.names.length,5652);
+ assert(data.names.some(n=>n.language==='ltg'));
+ assert(data.namesSource.checkedAt);
+});
