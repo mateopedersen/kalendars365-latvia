@@ -85,7 +85,9 @@ module TrustPages
 
   def trust_page_markup(url)
     page=PAGES.fetch(url)
-    return File.read(File.expand_path('../_includes/contact-page.html',__dir__)) if page.fetch('kind')=='contact'
+    if page.fetch('kind')=='contact'
+      return File.read(File.expand_path('../_includes/contact-page.html',__dir__)).sub('<!-- contact-example -->') { ReadingCases.inline(url) }
+    end
     sections=page.fetch('kind')=='faq' ? FAQ.fetch('groups').map { |g| {'id'=>g.fetch('id'),'title'=>g.fetch('title')} } : page.fetch('sections')
     outline=sections.map { |section| %(<a href="##{section.fetch('id')}">#{trust_h(section.fetch('title'))}</a>) }.join
     outline+='<a href="#avoti">Avoti un redakcijas datums</a>' unless page.fetch('sources').empty?
@@ -97,6 +99,6 @@ module TrustPages
     body=page.fetch('kind')=='faq' ? trust_faq_markup : page.fetch('sections').each_with_index.map { |section,i| trust_section(section,i) }.join
     sidebar=%(<aside class="trust-sidebar"><div><p class="trust-eyebrow">ŠAJĀ LAPĀ</p><nav aria-label="Lapas sadaļas">#{outline}</nav><button type="button" data-trust-print>Drukāt šo lapu <span aria-hidden="true">↗</span></button></div><a class="trust-help-card" href="/kontakti/#zina"><strong>Neatradi atbildi?</strong><span>Apraksti savu jautājumu.</span><b aria-hidden="true">→</b></a></aside>)
     directory=page.fetch('kind')=='about' ? '' : trust_navigation(url)
-    %(<div class="trust-page trust-page--#{page.fetch('kind')}" data-trust-page="#{page.fetch('kind')}">#{heading}#{directory}<div class="trust-layout">#{sidebar}<div class="trust-content">#{body}#{trust_sources(page)}<section class="trust-end-note"><h2>Skaidri jautājumi. Pārdomātas izvēles.</h2><p>Ja informācija nav saprotama vai pamani neprecizitāti, uzraksti vietnes uzturētājam. Norādi konkrēto lapu un vajadzīgo precizējumu.</p>#{trust_links([{'url'=>'/kontakti/','label'=>'Sazināties ar mums'},{'url'=>'/biezak-uzdotie-jautajumi/','label'=>'Jautājumi un atbildes'}].reject{|link|link['url']==url})}</section></div></div></div>)
+    %(<div class="trust-page trust-page--#{page.fetch('kind')}" data-trust-page="#{page.fetch('kind')}">#{heading}#{directory}<div class="trust-layout">#{sidebar}<div class="trust-content">#{body}#{trust_sources(page)}<section class="trust-end-note"><h2>Kā paziņot par neprecizitāti?</h2><p>Ja informācija nav saprotama vai pamani neprecizitāti, uzraksti vietnes uzturētājam. Norādi konkrēto lapu un vajadzīgo precizējumu.</p>#{ReadingCases.inline(url)}#{trust_links([{'url'=>'/kontakti/','label'=>'Sazināties ar mums'},{'url'=>'/biezak-uzdotie-jautajumi/','label'=>'Jautājumi un atbildes'}].reject{|link|link['url']==url})}</section></div></div></div>)
   end
 end

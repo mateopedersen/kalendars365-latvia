@@ -19,7 +19,14 @@ test('every published page has two or three substantive notes with no duplicated
   assert.equal(Object.keys(notes).length,expected.size);
   const paragraphs=new Set();
   for(const [url,note] of Object.entries(notes)){
-    assert.ok([2,3].includes(note.paragraphs.length),url);
+    const coreLength=note.paragraphs.length-(note.caseHeading ? 1 : 0);
+    assert.ok([2,3].includes(coreLength),url);
+    if(note.caseHeading){
+      assert.ok(note.caseHeading.endsWith('?'),url);
+      assert.ok(note.paragraphs.at(-1).length>=95,url);
+      assert.deepEqual(note.linkedParagraphs.at(-1).filter(x=>x.url).map(x=>x.url).sort(),
+        note.caseLinks.map(x=>x.url).sort(),url);
+    }
     assert.ok(note.heading.trim(),url);
     for(const resource of note.resources||[]){
       assert.ok(resource.title,url);
@@ -117,7 +124,13 @@ test('name notes preserve traditional and extended source scopes',()=>{
     const rows=data.names.filter(r=>b.name?r.name===b.name:Number(r.month)===b.month);
     assert.equal(b.traditionalRecords,rows.filter(r=>r.kind==='traditional').length,url);
     assert.equal(b.extendedRecords,rows.filter(r=>r.kind!=='traditional').length,url);
-    assert.equal(note.sources.length,2,url);
+    const expected = ['names-traditional','names-extended'].map(id=>data.sources.find(s=>s.id===id).url);
+    if(b.name==='Olivers'){
+      const closing = data.holidays.find(h=>h.date==='2028-07-09' && h.dateSource);
+      assert.match(note.paragraphs.join(' '), /2028\. gada 10\. jūlijs/);
+      expected.push(closing.dateSource);
+    }
+    assert.deepEqual(note.sources.map(source=>source.url),expected,url);
   }
 });
 

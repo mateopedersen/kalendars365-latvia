@@ -50447,11 +50447,11 @@
   "/pasakumi/ledus-skulpturu-festivals-jelgava/": {
     "kind": "check",
     "kicker": "Apmeklētāja piezīmes",
-    "title": "Kad redzēt vienu skulptūru divās gaismās?",
-    "lead": "Jelgavā 2027. gada 6. un 7. februārī vari salīdzināt ledus virsmu dienasgaismā un vakara apgaismojumā. Izvēlies vienu skulptūru, kuru vēlies redzēt abos brīžos, un sāc ar to jau pirms saulrieta.",
+    "title": "Kur satikties, ja tikai daļa grupas ies uz izstādi?",
+    "lead": "Pasta salā ieeja izstādē ir ar biļeti, bet tirdziņa zonu Čakstes bulvārī var apmeklēt bez maksas. Ja daļa draugu paliek tirdziņā, kopīgo tikšanos ieplānojiet ārpus biļešu zonas.",
     "items": [
-      "Jelgavas Saules laiku tabulā atrodi apmeklējuma dienas rietu un izvēlies agrāku ierašanos.",
-      "Biļetes noteikumos pārbaudi atkārtotas ieejas iespēju, pirms ieplāno pārtraukumu ārpus teritorijas."
+      "Atzīmējiet konkrētu tirgotāju vai ēku, pie kuras visi varēs piekļūt no bulvāra.",
+      "Tiem, kuri iet uz izstādi, ierēķiniet laiku rindai un ceļam atpakaļ pāri upei."
     ]
   },
   "/pasakumi/zemes-stunda/": {
@@ -50853,6 +50853,26 @@
     "items": [
       "Pieraksti divus iespējamos brauciena posmus un vajadzīgo brīvo darba dienu skaitu.",
       "Izvēlētās pilsētas kalendārā pārbaudi dienas garumu abiem variantiem."
+    ]
+  },
+  "/blogs/latvijas-karoga-dienas-2027-seru-lente/": {
+    "kind": "check",
+    "kicker": "Izmēģini pats",
+    "title": "Kā sadalīt pienākumus, ja mājā ir divas ieejas?",
+    "lead": "Svētdien, 2027. gada 4. jūlijā, pie abām ieejām ir vajadzīgs sēru noformējums. Ja vienā vietā karogu liek kātā, bet otrā ir masts, abu ieeju uzdevumi atšķiras.",
+    "items": [
+      "Pievieno pie katra ieraksta ieejas nosaukumu un norādi, kur glabājas lente.",
+      "Pēc importa atver 4. jūliju un pārliecinies, ka kalendārā nav nejauši izveidots ikgadējs atkārtojums."
+    ]
+  },
+  "/blogs/riga-jelgava-vilciens-dienas-gaisma/": {
+    "kind": "check",
+    "kicker": "Izmēģini pats",
+    "title": "Vai no marta līdz jūnijam ir vērts braukt vēlāk?",
+    "lead": "Ja atpakaļceļš ar ceļu līdz stacijai aizņem 42 minūtes, vilciens plkst. 17.40 prasa iziet līdz plkst. 16.58 arī vasarā. Vēlāks saulriets pats par sevi vēl nepagarina pastaigu.",
+    "items": [
+      "Nomaini tikai atpakaļceļa vilcienu un salīdzini, par cik minūtēm mainās pastaigas ilgums.",
+      "Pārbaudi, ka otrais reiss kursē tieši izvēlētajā dienā un ka biļete tam ir derīga."
     ]
   },
   "/blogs/latvijas-svetku-dienas-2027-planosana/": {

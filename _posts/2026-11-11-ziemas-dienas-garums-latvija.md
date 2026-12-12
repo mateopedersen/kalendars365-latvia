@@ -25,6 +25,10 @@ Kalendārā dienas garums parasti ir laiks starp aprēķināto saullēktu un sau
 
 Ja salīdzini vairākus avotus, pārbaudi aprēķina definīciju un koordinātas. Pilsētas centra punkts un konkrēta adrese nav identiski. Arī minūšu noapaļošana var dot nelielu starpību starp tabulā parādītu lēkta un rieta atņemšanu un atsevišķi noapaļotu intervālu. Neliela atšķirība vispirms jāizskaidro, nevis automātiski jāsauc par kļūdu.
 
+### Kurā dienas pusē pēc mēneša būs lielākais ieguvums?
+
+Rīgā 2027. gada 22. decembrī noapaļotais saullēkta laiks ir plkst. 9.00, saulrieta laiks plkst. 15.44. [2028. gada 22. janvārī](/saullekts-saulriets/riga/?date=2028-01-22) tie ir attiecīgi plkst. 8.41 un 16.29. No rīta klāt nākušas aptuveni 19 minūtes, vakarā 45. Ja pastaigu sāc plkst. 15.00, decembrī līdz saulrietam ir tikai 44 minūtes, bet janvāra piemērā stunda un 29 minūtes. Abos gadījumos laiku salīdzini vienā vietā, jo, pārceļot pastaigu uz citu pilsētu, mainās arī sākotnējie dati.
+
 ## Saulgrieži ir atskaites punkts
 {: #section-2}
 

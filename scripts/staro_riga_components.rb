@@ -55,6 +55,7 @@ def staro_riga_page(article)
       <section class="staro-riga-overview" aria-labelledby="staro-2027">
         <h2 id="staro-2027">Staro Rīga 2027: 18.–21. novembris</h2>
         <p>LiveRiga norāda, ka gaismas festivāls notiks no ceturtdienas līdz svētdienai Vecrīgā un centra parkos. Apmeklējums paredzēts bez maksas no plkst. 17.00 līdz 23.00. 2027. gada objektu karte un pilns saraksts vēl jāprecizē pie rīkotāja.</p>
+        #{ReadingCases.inline("/svetki-un-tradicijas/staro-riga/")}
         <div class="staro-evenings">#{featured_evenings}</div>
         <div class="staro-actions">#{a(edition.fetch('programmeUrl'),'Pārbaudīt 2027. gada datumus LiveRiga','button primary')}<a class="button" href="/kalendari/staro-riga-2027.ics" download>Saglabāt 2027. gada vakarus kalendārā</a></div>
         <p class="staro-note">Plānojot 18. novembra apmeklējumu, pārbaudi arī #{a('/svetki-un-tradicijas/latvijas-republikas-proklamesanas-diena/','Latvijas Republikas proklamēšanas dienas kalendāru')}. Festivāla datumi pārbaudīti 11.12.2026.</p>

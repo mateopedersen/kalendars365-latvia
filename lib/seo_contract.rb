@@ -52,8 +52,16 @@ module CalendarSeoContract
     'Xil'=>['Person', 'Xil'],
     'Rīgas pašvaldības aģentūra “Rīgas investīciju un tūrisma aģentūra”'=>['Organization', 'Rīgas pašvaldības aģentūra “Rīgas investīciju un tūrisma aģentūra”']
   }.transform_values(&:freeze).freeze
+  # Retain the catalogue credit verbatim. For photos with archive, agency or
+  # transfer credits, bind the verified photographer to the original file.
+  PHOTO_CREATORS = JSON.parse(File.read(File.join(__dir__, 'source_creators.json'))).freeze
   module_function
   def source_image_creator(source)
+    reviewed=PHOTO_CREATORS[source.fetch('sourceUrl')]
+    if reviewed
+      return reviewed['creator'] if reviewed.fetch('credit')==source.fetch('author')
+      return nil
+    end
     identity=SOURCE_CREATORS[source.fetch('author')]
     {'@type'=>identity[0], 'name'=>identity[1]} if identity
   end

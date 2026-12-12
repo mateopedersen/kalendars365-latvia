@@ -56,6 +56,10 @@ test('same-page university explorer includes sources and local campus derivative
   assert.equal((page.match(/data-university="/g)||[]).length,11);
   assert.ok(page.includes('data-school-counter'));assert.ok(page.includes('data-school-month-grid'));
   assert.ok(page.includes('data-uni-search-input'));assert.ok(page.includes('data-uni-verified-only'));
+  const periods=Array.from(page.matchAll(/<ul class="school-uni-events" id="([^"]+)"/g),m=>m[1]);
+  assert.ok(periods.length>=5);
+  assert.equal(periods.length,new Set(periods).size);
+  for(const id of periods)assert.ok(page.includes('aria-controls="'+id+'"'),id);
   for(const photo of require('../_data/university-card-images.json').photos){
     assert.ok(page.includes(photo.src));
     for(const file of photo.files){const bytes=fs.readFileSync(path.join(__dirname,'..',file.src));assert.equal(bytes.length,file.bytes);}

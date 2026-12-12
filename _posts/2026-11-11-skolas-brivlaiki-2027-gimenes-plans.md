@@ -39,6 +39,10 @@ Mācību gada noslēgums, [valsts pārbaudes darbs](/valsts-parbaudes-darbi/) un
 
 Plānā atsevišķi ieraksti eksāmenu, nepieciešamo ierašanās laiku un sagatavošanās posmu. Precīzos organizatoriskos norādījumus saņem no skolas. Kalendāra rīks var palīdzēt sadalīt laiku, taču tas neapstiprina telpu, atļautos materiālus vai konkrēta skolēna pārbaudījuma kārtību. Šīs detaļas jāsalīdzina ar aktuālo oficiālo paziņojumu.
 
+### Kāpēc pirmā jūnija nedēļa var izjaukt kopīgu izbraucienu?
+
+Iedomājies ģimeni ar septītklasnieku un devītklasnieku. Jaunākais skolēns jūnija sākumā varētu doties prom, bet vecākajam 2027. gada 2. jūnijā paredzēts centralizētais eksāmens dabaszinātņu mācību jomā. Atver [valsts pārbaudes darbu norises noteikumus](https://likumi.lv/ta/id/371024-par-valsts-parbaudes-darbu-norises-laiku-20262027-macibu-gada) un atrodi tieši pamatskolas noslēguma pārbaudījumus. [Jūnija kalendārā](/kalendars/2027/junijs/) vispirms ieraksti eksāmenus un skolas konsultācijas. Tikai pēc tam atzīmē kopīgu izbraukšanas dienu. Papildtermiņš paredzēts noteiktām situācijām, tāpēc ceļojumu neplāno, paļaujoties uz iespēju pārcelt eksāmenu.
+
 ## Nesajauc brīvlaiku ar valsts svētkiem
 {: #section-4}
 
@@ -63,7 +67,7 @@ Pārtraukumam no skolas nav obligāti jākļūst par [citu pilnu stundu sarakstu
 ## Pavasara brīvlaika deviņas dienas
 {: #section-7}
 
-MK noteikumos [2027. gada pārskatā](/skolas-brivlaiki/2027/) pavasara brīvlaiks ir no 8. līdz 12. martam. Ja pieskaiti abas nedēļas nogales, no 6. līdz 14. martam ir deviņas kalendāra dienas bez ierastajām mācībām. Darba dienu pieskatīšana jāplāno no pirmdienas līdz piektdienai. Rudens semestris pieder citam mācību gadam.
+Kā redzams [2027. gada skolas brīvlaiku pārskatā](/skolas-brivlaiki/2027/), pavasara brīvlaiks ir no 8. līdz 12. martam. Ja pieskaiti abas nedēļas nogales, no 6. līdz 14. martam ir deviņas kalendāra dienas bez ierastajām mācībām. Darba dienu pieskatīšana jāplāno no pirmdienas līdz piektdienai. Rudens semestris pieder citam mācību gadam.
 
 Pirms sākas pārtraukums, noskaidro arī interešu nodarbību kārtību. Skolas brīvlaiks ne vienmēr automātiski atceļ katru pulciņu vai sporta nodarbību. Pārbaudi pie konkrētā organizatora, kuras tikšanās notiks un vai mainīsies to laiks. Ja kaut kas atcelts, izņem to no kopīgās lapas, nevis tikai pasaki vienam ģimenes loceklim. Pārskata pēdējā versija palīdz izvairīties no lieka brauciena un atbrīvo vietu citai iecerei. Atceries, ka apstiprināts valsts intervāls un individuāla nodarbību organizēšana ir divi savstarpēji papildinoši informācijas avoti.
 

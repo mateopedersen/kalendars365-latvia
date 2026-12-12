@@ -823,6 +823,8 @@ end
 File.write('_data/page-guides.json',JSON.pretty_generate({schemaVersion:1,locale:'lv-LV',editorial:{aiAssisted:true,nativeEditorReviewed:false},pages:READING_NOTES.pages})+"\n")
 manifest.concat(BlogComponents.generate(ROOT) { |url| social_cover_frontmatter(url) })
 manifest.map!{|record|CalendarSeoContract.enrich(record).transform_keys(&:to_sym)}
+unmatched_cases = ReadingCases::ALL.keys - READING_NOTES.pages.keys
+abort "Unknown editorial routes: #{unmatched_cases.join(', ')}" unless unmatched_cases.empty?
 practical_plans=PracticalPlans.new(data:DATA,work:WORK_CALENDAR_SNAPSHOTS,cities:CITIES,notes:READING_NOTES.pages).build(manifest)
 File.write('_data/practical.json',JSON.pretty_generate(practical_plans)+"\n")
 navigation_records=manifest+[

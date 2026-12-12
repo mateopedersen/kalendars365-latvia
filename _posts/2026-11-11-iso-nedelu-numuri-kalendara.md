@@ -16,7 +16,7 @@ og_image_alt: Kā noteikt ISO nedēļas numuru gadu mijā | Kalendārs365 Latvij
 ---
 Nedēļas numurs ir īss veids, kā vienoties par termiņu, piegādi vai nodarbību plānu. Tomēr pieraksts “pirmā nedēļa” var kļūt neskaidrs tieši tad, kad tas šķiet visvienkāršākais: gadu mijā. Janvāra sākuma diena reizēm pieder iepriekšējā gada pēdējai [ISO nedēļai](https://www.iso.org/iso-8601-date-and-time-format.html), bet decembra beigas jau nākamā gada pirmajai nedēļai.
 
-Lai nerastos pārpratumi, ir jāatšķir kalendārais gads no ISO nedēļas gada. Tie lielākoties sakrīt, taču dažās robežnedēļās atšķirība ir būtiska. Šis ceļvedis palīdzēs pārbaudīt numuru, saprotami pierakstīt termiņu un izmantot nedēļas skatu kopā ar parastu datumu, nevis tā vietā.
+Lai nerastos pārpratumi, ir jāatšķir kalendārais gads no ISO nedēļas gada. Tie lielākoties sakrīt, taču dažās robežnedēļās atšķirība ir būtiska. Pajautā noliktavai, kurā datumā tai sākas pirmā nedēļa. Ja atbildē saņem gan gadu, gan pirmdienas datumu, vari pārbaudīt pasūtījuma termiņu bez minējumiem.
 
 ## Kā tiek noteikta pirmā nedēļa
 {: #section-1}
@@ -52,6 +52,10 @@ Praktiskai lietošanai nevajag mēģināt atcerēties garu gadu sarakstu. Atver 
 Iekšējā plānā var lietot, piemēram, “2027. gada 1. ISO nedēļa, no 4. līdz 10. janvārim”. Saņēmējam uzreiz ir redzams gan numurs, gan intervāls. Ja vajadzīga konkrēta piegādes diena, pievieno pilnu datumu un laiku; nedēļas apzīmējums pats par sevi nenosaka precīzu izpildes brīdi.
 
 Daloties ar tabulu ārpus savas komandas, paskaidro, ka nedēļa sākas pirmdienā. Lietojot [dažādus kalendārus](/nedelu-numuri/), nedēļas sākuma iestatījumi var atšķirties. Ekrānuzņēmumā redzama rinda vēl negarantē, ka otram cilvēkam ieslēgta tā pati numerācijas sistēma vai laika josla.
+
+### Kuru gadu rakstīt faila nosaukumā 31. decembrī?
+
+Pirmdiena, 2029. gada 31. decembris, ievada [2030. gada 1. nedēļu](/nedelas-kalendars/2030/01/). Ja visu septiņu dienu kopīgo darbu sarakstu saglabā kā “2029-W01”, tas mapē nonāks gandrīz gadu par agru. Pieraksts “2030-W01, sākums 2029-12-31” pasaka gan nedēļas gadu, gan pirmo faktisko datumu. Izrakstot par šo pirmdienu atsevišķu pavadzīmi, lieto pašu datumu 2029-12-31. Abi pieraksti ir pareizi savā vietā. Nedēļas nosaukums apraksta periodu, bet dokumenta datums nosaka vienu dienu.
 
 ## Nedēļas numurs nav darba dienu skaits
 {: #section-6}

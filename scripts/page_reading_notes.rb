@@ -2,6 +2,7 @@
 require 'json'
 require 'date'
 require_relative 'fieldnotes'
+require_relative 'reading_cases'
 require 'set'
 require 'uri'
 require_relative 'event_guides'
@@ -91,11 +92,21 @@ class PageReadingNotes
       work = @work_calendar.fetch(year.to_s).fetch('months').fetch(month-1).fetch('rows').select { |r| r['work'] }
       monday = Date.commercial(first.cwyear,first.cweek)
       last_sunday = Date.commercial(last.cwyear,last.cweek,7)
-      practical = "Mēneša plāns aizņem #{(last_sunday-monday+1).to_i/7} nedēļu rindas. Pirmā darba diena ir #{short_date(work.first.fetch('date'))}, pēdējā ir #{short_date(work.last.fetch('date'))}. "
-      practical += if longest
-        "Garākais pārtraukums svētku kalendārā šā mēneša robežās ir no #{date_label(longest.first, :genitive)} līdz #{date_label(longest.last, :dative)}."
+      lines = (last_sunday-monday+1).to_i / 7
+      practical = "Drukājot no pirmdienas līdz svētdienai, mēnesim vajag #{lines} nedēļu rindas. Piecu dienu darba nedēļā pirmā darbdiena ir #{short_date(work.first.fetch('date'))}, pēdējā ir #{short_date(work.last.fetch('date'))}. "
+      # Look past a month boundary only where the national calendar is covered.
+      around = rest_blocks([Date.new(2027,1,1), first-6].max, [Date.new(2030,12,31), last+6].min)
+      crossing = around.find do |block|
+        block.first <= last && block.last >= first && (block.first < first || block.last > last)
+      end
+      practical += if crossing
+        "Svētku kalendārā apskati arī blakus mēnesi. Brīvais posms no #{date_label(crossing.first, :genitive)} līdz #{date_label(crossing.last, :dative)} turpinās pāri mēneša robežai."
+      elsif longest
+        "Garākais brīvais posms šā mēneša svētku kalendārā ir no #{date_label(longest.first, :genitive)} līdz #{date_label(longest.last, :dative)}."
       else
-        "Ja meklē trīs brīvas dienas pēc kārtas, salīdzini #{year}. gada #{GEN[month-1]} malas ar blakus mēnešiem svētku kalendārā."
+        saturday = (first...last).find(&:saturday?)
+        sunday = (first..last).to_a.reverse.find(&:sunday?)
+        "Pirmā pilnā nedēļas nogale ir #{saturday.day}. un #{saturday.next_day.day}. #{LOC[month-1]}, pēdējā ir #{sunday.prev_day.day}. un #{sunday.day}. #{LOC[month-1]}. Citas atzīmes svētku kalendārā pašas par sevi nepagarina atpūtu."
       end
       related = [link("/svetku-dienas/#{year}/#{SLUGS[month-1]}/", 'Šā mēneša svētku datumi'), link("/pdf-kalendari/#{year}/#{SLUGS[month-1]}/", 'Šā mēneša izdrukas')]
     else
@@ -121,7 +132,10 @@ class PageReadingNotes
       code = item.fetch('holidays') ? 'ar svētku atzīmēm' : 'bez svētku atzīmēm'
       link(item.fetch('pdf'),"#{item.fetch('title')} · PDF #{code}")
     end
-    use = "Veidne «#{pick['title']}». #{note.fetch(:printing)}"
+    direction = pick.fetch('orientation') == 'portrait' ? 'vertikāli' : 'horizontāli'
+    use = "Veidni «#{pick['title']}» drukā #{direction}. #{note.fetch(:printing)}"
+    raster = "#{pick.fetch('width')} × #{pick.fetch('height')}"
+    use += " Izvēlētās veidnes attēls pilnā izmērā ir #{raster} pikseļi. Saglabā failu no lejupielādes saites, jo priekšskatījums ir mazāks."
     {'heading'=>"Kuru #{name} izdruku izvēlēties?",'paragraphs'=>[choice,use],'icon'=>'print','sources'=>source(['holidays']),'related'=>[link(calendar,'Kalendārs un datumu pārskats'),link('/izveidot-kalendaru/','Pielāgot savu kalendāru')],'resources'=>resources,'basis'=>{'designs'=>art.size,'landscape'=>landscape,'markedHolidays'=>marked,'year'=>year,'month'=>month}}
   end
 
@@ -144,16 +158,21 @@ class PageReadingNotes
     phases=@data.fetch('moon').select { |r| r['date']>=first.iso8601 && r['date']<=last.iso8601 }
     full=phases.select { |r| r['phaseKey']=='Full Moon' }
     new_moon=phases.select { |r| r['phaseKey']=='New Moon' }
-    scope=month ? "#{year}. gada #{LOC[month-1]}" : "#{year}. gadā"
-    phase_text=phases.first(month ? 5 : 2).map { |r| "#{r['phase']} #{date_label(r['date'],:locative)} plkst. #{r['time']}" }.join('; ')
-    p1="USNO datu kopā #{scope} galveno Mēness fāžu brīžu skaits ir #{phases.length}; pilnmēness ierakstu skaits #{full.length}, jaunmēness ierakstu skaits #{new_moon.length}. #{month ? 'Šā mēneša notikumi' : 'Gada pirmie notikumi'}: #{phase_text}. Norādīts Latvijas vietējais laiks, nevis UTC."
-    p2=if month
-      "Mēness attēlu skaits #{year}. gada #{GEN[month-1]} kalendārā ir #{last.day}. Katrs raksturo attiecīgās dienas plkst. 12.00 pēc Latvijas laika, tāpēc diska apgaismojums nav obligāti maksimāls tieši pilnmēness datuma attēlā. Nospied dienu, lai nolasītu tās apgaismojumu un vietējos lēkta un rieta aprēķinus; pilsētas maiņa nemaina pašu globālo galvenās fāzes brīdi."
+    phase_text = phases.first(month ? 5 : 2).map { |r| "#{r['phase'].downcase} #{date_label(r['date'],:locative)} plkst. #{r['time']}" }
+    if month
+      p1 = "Mēness fāzes pēc Latvijas laika. #{phase_text.map(&:capitalize).join('. ')}."
+      pivot = phases.max_by { |r| (r['time'][0..1].to_i * 60 + r['time'][3..].to_i - 720).abs }
+      point = Date.iso8601(pivot.fetch('date'))
+      offset = pivot['time'][0..1].to_i * 60 + pivot['time'][3..].to_i - 720
+      difference = format('%d h %02d min', offset.abs / 60, offset.abs % 60)
+      p2 = "#{point.day}. #{GEN[month-1]} attēlā diska apgaismojums rādīts plkst. 12.00. #{date_label(point, :locative)} #{pivot['phase'].downcase} iestājas #{difference} #{offset.positive? ? 'pēc attēla laika' : 'pirms attēla laika'}. Izvēlies datumu, lai salīdzinātu fāzes brīdi ar vietējiem lēkta un rieta aprēķiniem."
     else
-      "#{year}. gada pārskats aptver #{(last-first).to_i+1} dienas. Fāžu cikls nav vienāda garuma ar kalendāra mēnesi, tāpēc galveno brīžu skaits mēnešos nav vienmēr četri. Atver atsevišķo mēnesi, lai fāzes salīdzinātu ar ikdienas attēliem, nevis pieņemtu, ka viena gada shēma atkārtojas nākamajā gadā."
+      p1 = "#{year}. gada kalendārā pēc Latvijas laika ir #{full.length} pilnmēneši un #{new_moon.length} jaunmēneši. Pirmās divas fāzes ir #{phase_text.join(' un ')}."
+      ending = phases.last
+      p2 = "Fāžu cikls turpinās pāri gadu mijai. Pēdējā galvenā fāze šajā gadā ir #{ending['phase'].downcase} #{date_label(ending['date'],:locative)} plkst. #{ending['time']}. Katra mēneša skatā redzēsi arī dienas starp fāzēm un Mēness diska izskatu plkst. 12.00."
     end
     p3 = LatviaFieldnotes.period(year, month).fetch(:moon)
-    {'heading'=>"#{year}#{month ? '. gada '+GEN[month-1] : '. gada'} Mēness cikla skaidrojums",'paragraphs'=>[p1,p3,p2],'icon'=>'moon','sources'=>[link("https://aa.usno.navy.mil/api/moon/phases/year?year=#{year}",'USNO galveno Mēness fāžu dati')],'related'=>[link('/meness-lekts-un-riets/','Mēness laiki manā pilsētā'),link('/meness-fazes/','Fāžu brīžu pārskats')],'basis'=>{'phaseCount'=>phases.length,'fullMoonCount'=>full.length,'newMoonCount'=>new_moon.length,'year'=>year,'month'=>month}}
+    {'heading'=>"#{year}#{month ? '. gada '+GEN[month-1] : '. gada'} Mēness cikla skaidrojums",'paragraphs'=>[p1,p3,p2],'icon'=>'moon','sources'=>[link("https://aa.usno.navy.mil/api/moon/phases/year?year=#{year}",'USNO galveno Mēness fāžu dati'), link('https://aa.usno.navy.mil/faq/RST_defs','Kā nosaka lēktu, rietu un krēslu (USNO)')],'related'=>[link('/meness-lekts-un-riets/','Mēness laiki manā pilsētā'),link('/meness-fazes/','Fāžu brīžu pārskats')],'basis'=>{'phaseCount'=>phases.length,'fullMoonCount'=>full.length,'newMoonCount'=>new_moon.length,'year'=>year,'month'=>month}}
   end
   def city_note(city, family)
     lat = format('%.4f', city.fetch('lat')).tr('.', ',')
@@ -293,10 +312,17 @@ class PageReadingNotes
     else
       weekday = relevant.select { |record| Date.iso8601(record.fetch('date')).cwday < 6 }
       dates = weekday.map { |record| record.fetch('date') }.uniq
-      labels = weekday.first(3).map { |record| "#{short_date(record.fetch('date'))} (#{record.fetch('title')})" }
-      opening = "#{prefix.capitalize} piecu dienu grafikā svētku brīvdienu datumi samazina darba dienu skaitu par #{dates.size}."
-      opening = "#{prefix.capitalize} svētki iekrīt nedēļas nogalē un darba dienu skaits nemainās." if dates.empty?
-      opening += " #{labels.join(', ').sub(/\A./, &:upcase)}#{dates.size > labels.size ? ' ir piemēri no gada saraksta' : ''}." if labels.any?
+      when_off = weekday.uniq { |r| r.fetch('date') }.map do |record|
+        day = Date.iso8601(record.fetch('date'))
+        "#{short_date(day)} (#{weekday(day)})"
+      end
+      opening = if dates.empty?
+        "#{prefix.capitalize} visas svētku dienas iekrīt sestdienā vai svētdienā. Pamatgrafikā no pirmdienas līdz piektdienai darbdienu skaits tādēļ nemainās."
+      elsif month
+        "#{prefix.capitalize} no #{counts['days']} kalendāra dienām #{counts['weekends']} ir sestdienas vai svētdienas. Darba nedēļā no pirmdienas līdz piektdienai papildus ir #{when_off.one? ? 'brīvs ir' : 'brīvi ir'} #{when_off.join(', ')}."
+      else
+        "Ja strādā no pirmdienas līdz piektdienai, #{year}. gadā papildus nedēļas nogalēm brīvo dienu skaits ir #{dates.size}. Gada pirmais šāds datums ir #{when_off.first}, pēdējais ir #{when_off.last}."
+      end
     end
     scope = month ? "#{SLUGS[month-1]}/" : ''
     heading = memorial ? "#{name.capitalize}: atceres un atzīmējamās dienas" : "#{name.capitalize}: kuri datumi maina darba nedēļu?"
@@ -304,7 +330,37 @@ class PageReadingNotes
     {'heading'=>heading,'paragraphs'=>[opening,practice],'icon'=>memorial ? 'memorial' : 'holiday','sources'=>source(['holidays']),'related'=>[link('/svetki-un-tradicijas/','Svētku un piemiņas apraksti'), link("/darba-dienu-kalendars/#{year}/#{scope}",'Atbilstošais darba dienu kalendārs')],'basis'=>{'year'=>year,'month'=>month,'recordCount'=>relevant.length}}
   end
 
+  # Reference a definition or procedure the reader can actually check on
+  # this page. Interface notes are distinct from the data-source catalogue.
+  def reference_for_task(url)
+    case url
+    when '/nedelas-kalendars/', '/nedelu-numuri/', '/datumu-kalkulators/'
+      link('https://www.iso.org/iso-8601-date-and-time-format.html', 'ISO 8601 par datumu un nedēļu pierakstu')
+    when '/dienu-skaititajs/', '/dzimsanas-dienu-kalendars/'
+      link('https://aa.usno.navy.mil/faq/leap_years','ASV Jūras observatorija par garajiem gadiem')
+    when '/gimenes-kalendars/'
+      link('https://support.google.com/calendar/answer/37082?hl=lv','Kalendāra kopīgošana un piekļuves tiesības Google kalendārā')
+    when '/dienas-planotajs/', '/privatuma-politika/'
+      link('https://support.mozilla.org/en-US/kb/storage','Kā pārvaldīt pārlūkā saglabātos vietnes datus (Firefox)')
+    when '/dienas-kalendars/', '/visi-riki/'
+      link('https://support.google.com/calendar/answer/37118?co=GENIE.Platform%3DDesktop&hl=lv','Kā datorā importēt notikumus Google kalendārā')
+    when '/izveidot-kalendaru/', '/menesa-kalendars/', '/tukss-kalendars/'
+      link('https://helpx.adobe.com/acrobat/desktop/print-documents/set-up-and-print-pdfs/page-size.html','Adobe Acrobat norādes par PDF drukas mērogu')
+    when '/zodiaka-zimes/', '/horoskops/', '/horoskopa-zimes-kalkulators/'
+      link('https://spaceplace.nasa.gov/constellations/en/', 'NASA par zvaigznājiem un nakts debesu vērojumiem')
+    when '/stundu-saraksts/'
+      link('https://likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku','Ministru kabineta noteikumi par 2026./2027. mācību gada semestriem')
+    when '/labojumi/', '/redakcijas-politika/', '/kalendars/', '/meklesana/', '/lietošanas-noteikumi/'
+      source(['holidays']).first
+    when '/mainu-grafiks/'
+      link('https://likumi.lv/ta/id/220215','Noteikumi par pāreju uz vasaras laiku')
+    end
+  end
+
   def authored_sources(url)
+    return source(['holidays','school']) if url=='/'
+    reference = reference_for_task(url)
+    return [reference] if reference
     extra=(@extra.fetch('directTargets')+[@extra.fetch('educationPage')]+@extra.fetch('culturalPages')).find { |row| row['url']==url }
     return source(extra['sourceIds']) if extra && Array(extra['sourceIds']).any?
     return source(['names-traditional','names-extended']) if url.include?('varda') || url.include?('vardu')
@@ -389,7 +445,17 @@ class PageReadingNotes
     end
     raise "Wrong paragraph count #{url}" unless note.fetch('paragraphs').length.between?(2,3)
     raise "Empty reading note #{url}" if note.fetch('paragraphs').any? { |text| text.strip.empty? }
-    @pages[url]=note
+    reviewed = ReadingCases.attach(url, note)
+    if reviewed['paragraphs'].join(' ').match?(/karog|sēru noformēj/i)
+      reviewed['sources'] = (Array(reviewed['sources']) + [link('https://likumi.lv/ta/id/200642-latvijas-valsts-karoga-likums', 'Latvijas valsts karoga likums')]).uniq { |s| s.fetch('url') }
+    end
+    if reviewed['paragraphs'].join(' ').match?(/dziesmu un (?:XVIII )?deju svētk/i) && (url.include?('/2028/') || reviewed['paragraphs'].join(' ').include?('2028.'))
+      event_source = @data.fetch('holidays').find { |item| item['date']=='2028-07-09' && item['dateSource'] }
+      if event_source
+        reviewed['sources'] = (Array(reviewed['sources']) + [link(event_source.fetch('dateSource'), 'Ministru kabineta rīkojums par Dziesmu un deju svētkiem 2028. gadā')]).uniq { |s| s.fetch('url') }
+      end
+    end
+    @pages[url]=reviewed
   end
 
   def icon(url,family)
@@ -450,26 +516,24 @@ class PageReadingNotes
      'sources'=>source(['holidays']),'basis'=>{'year'=>year,'februaryDays'=>Date.new(year,2,-1).day,'weekendMonthStarts'=>weekend_starts,'exampleDate'=>day.iso8601}}
   end
 
+  SCHOOL_YEARS = LatviaFieldnotes.rows('school-years',3).freeze
   def school_note(year, family)
     academic = family == 'school_academic'
     label = academic ? "#{year}./#{year + 1}. mācību gads" : "#{year}. kalendāra gads"
     partial = !academic && year == 2027
-    intro = if partial
-      "Lai ieplānotu kopīgu atpūtu 2027. gada 8.–12. martā, salīdzini skolas pavasara brīvlaiku ar savu darba grafiku. Brīvlaika piecas darba dienas kopā ar abām nedēļas nogalēm dod deviņas dienas bez ierastajām mācībām."
-    elsif academic
-      "#{label}: pilnais brīvlaiku grafiks vēl nav publicēts. Pirms plāno rudens nometni vai ziemas braucienu, pārbaudi, kad sākas un beidzas skolēnu pārtraukums tieši šajā mācību gadā."
+    if partial
+      heading = 'Kā sasaistīt 2027. gada pavasara brīvlaiku ar vasaras plānu?'
+      intro = "Lai ieplānotu kopīgu atpūtu 2027. gada 8.–12. martā, salīdzini skolas pavasara brīvlaiku ar savu darba grafiku. Brīvlaika piecas darba dienas kopā ar abām nedēļas nogalēm dod deviņas dienas bez ierastajām mācībām."
+      check = "Šajā 2027. gada pārskatā vasaras brīvlaiks no 1. jūnija attiecas uz 1.–8. un 10.–11. klasi. Ja bērns beidz 9. vai 12. klasi, atsevišķi atzīmē eksāmenus, konsultācijas un skolas noteikto izlaiduma dienu."
     else
-      "#{label}: oficiālais grafiks vēl nav publicēts. Gada pirmajos mēnešos pārbaudi #{year - 1}./#{year}. mācību gada plānu, bet pēc vasaras atver #{year}./#{year + 1}. mācību gadu."
-    end
-    check = if partial
-      "Šajā 2027. gada pārskatā vasaras brīvlaiks no 1. jūnija attiecas uz 1.–8. un 10.–11. klasi. Ja bērns beidz 9. vai 12. klasi, atsevišķi atzīmē eksāmenus, konsultācijas un skolas noteikto izlaiduma dienu."
-    else
-      "Veidojot ģimenes kalendāru periodam «#{label}», atzīmē publiskās svētku dienas jau tagad. Kad skola paziņo pārbaudījumu, konsultāciju un brīvlaiku grafiku, papildini to saviem bērniem katram atsevišķi."
+      key = academic ? "#{year}-#{(year+1)%100}" : year.to_s
+      heading, intro, check = SCHOOL_YEARS.fetch(key)
     end
     sources = [link('https://likumi.lv/ta/id/50759-izglitibas-likums','Izglītības likums un pārejas noteikumi')]
+    sources += source(['holidays'])
     sources += source(['school']) if partial
     related = [link("/svetku-dienas/#{year}/",'Svētku brīvdienas'), link('/valsts-parbaudes-darbi/','Valsts pārbaudes darbu pārskats')]
-    {'heading'=>"#{label}: ko var ieplānot jau tagad?",'paragraphs'=>[intro,check],'icon'=>'school','sources'=>sources,'related'=>related,'basis'=>{'status'=>partial ? 'partially-published' : 'not-published','label'=>label}}
+    {'heading'=>heading,'paragraphs'=>[intro,check],'icon'=>'school','sources'=>sources,'related'=>related,'basis'=>{'status'=>partial ? 'partially-published' : 'not-published','label'=>label}}
   end
   def occasion_note(article)
     if article['type']=='festival'
@@ -497,54 +561,23 @@ class PageReadingNotes
     slug=article.fetch('url').split('/').last
     {'heading'=>'Datuma pamats un personīgā plāna izvēle','paragraphs'=>[p1,p2],'icon'=>'culture','sources'=>[],'related'=>TRADITION_LINKING.tools(slug).map { |tool| link(tool['url'],tool['label']) },'basis'=>{'dateModel'=>model['type'],'dates'=>dates.map { |r| r['date'] }}}
   end
+  GARDEN_CHAPTERS = LatviaFieldnotes.rows('garden-months',3).freeze
+  SIGN_READINGS = LatviaFieldnotes.rows('sign-readings',3).freeze
+
   def garden_month_note(month)
     active=@garden.fetch('crops').select { |c| @garden_actions.call(c).any? { |a| %w[sow plant].include?(a['task']) && Array(a['months']).include?(month) } }
     harvest=@garden.fetch('crops').select { |c| @garden_actions.call(c).any? { |a| a['task']=='harvest' && Array(a['months']).include?(month) } }
-    active_names=active.first(6).map { |c| c['name'] }.join(', ')
-    harvest_names=harvest.first(5).map { |c| c['name'] }.join(', ')
-    a=active.empty? ? "#{LOC[month-1].capitalize} šajā datu kopā nav kultūraugu sējas vai stādīšanas pamatloga. Tas nav apgalvojums, ka dārzā nav nekā darāma: šķirņu izvēli, pierakstus un audzēšanas vietas sagatavošanu vari plānot atsevišķi." : "#{LOC[month-1].capitalize} kultūraugu skaits ar sējas vai stādīšanas orientieri ir #{active.length}; piemēri #{active_names}. Šie logi nav viens kopīgs izstādīšanas datums: pie katra auga jālasa audzēšanas vieta, šķirne un augsnes vai salnu nosacījumi."
-    b=harvest.empty? ? "#{MONTHS[month-1].capitalize} pārskatā nav atsevišķi norādītu ražas periodu. Šī atzīme attiecas tikai uz šeit iekļautajiem kultūraugiem un avotu orientieriem; tā neapraksta katru Latvijas saimniecību, siltumnīcu vai glabāto ražu." : "#{MONTHS[month-1].capitalize}: kultūraugu skaits ar ražas orientieri ir #{harvest.length}; piemēri #{harvest_names}. Gatavību pārbaudi pēc augam un šķirnei atbilstošām pazīmēm, nevis novāc visu tikai mēneša maiņas dēļ."
-    month_tips = [
-      'Ja palikušas vecas sēklas, pirms jauna pasūtījuma izdiedzē nelielu paraugu un pieraksti, cik sēklu sadīga.',
-      'Pirms aizņem palodzi ar kastēm, šķirnes aprakstā noskaidro, cik ilgi dēsti vēl augs telpās.',
-      'Sadalot sēju partijās, pieraksti katras kastes datumu. Tad varēsi salīdzināt sadīgšanu savā telpā.',
-      'Dobes sagatavošanu un sēšanu kalendārā liec atsevišķi. Ja augsne vēl slapja, sēšanas datumu vari pārcelt.',
-      'Pirms izstādīšanas atstāj vairākas dienas dēstu pieradināšanai āra apstākļiem. Atsevišķi atzīmē šķirni un dobes vietu.',
-      'Ja pēc pirmās ražas plāno otru sēju, izrēķini, vai šķirnei līdz rudens salnām vēl pietiks laika.',
-      'Pieraksti ražas sākumu katrai šķirnei atsevišķi. Pēc tā varēsi izvēlēties, ko nākamgad sēt agrāk vai vēlāk.',
-      'Ja plāno brīvu dobi nākamajai kultūrai, vispirms iezīmē, kad vari pabeigt ražas novākšanu.',
-      'Pirms ražas novākšanas salīdzini katras dobes briedumu. Neatstāj bojātus augļus kopā ar glabāšanai paredzētajiem.',
-      'Kad dobe tukša, pieraksti, kas tajā audzis, lai nākamā gada augu maiņu varētu saplānot pēc saglabātā ieraksta.',
-      'Pārskati ražas pierakstus un atzīmē, kurām šķirnēm vajag ieplānot vairāk vietas vai citu dobi.',
-      'Pirms pasūti sēklas, izlem, kur būs vieta dēstiem un cik dobes vari sagatavot pavasarī.'
-    ]
-    protected_examples=harvest.flat_map { |c| @garden_actions.call(c).select { |r| r['task']=='harvest' && Array(r['months']).include?(month) && r['places']==['greenhouse'] }.map { |r| "#{c['name']}: #{r['window']}. #{r['condition']}" } }.first(2)
-    b+=' Segtās platības piemērs: '+protected_examples.join(' ') unless protected_examples.empty?
-    b+=' '+month_tips.fetch(month-1)
+    heading, a, b = GARDEN_CHAPTERS.fetch(month.to_s)
     source_ids=(active+harvest).uniq { |c| c['id'] }.flat_map { |c| @garden_actions.call(c).select { |r| Array(r['months']).include?(month) }.flat_map { |r| Array(r['sourceIds']) } }.uniq
     source_ids=['garden-di-guide','garden-di-april'] if source_ids.empty?
-    {'heading'=>"#{MONTHS[month-1].capitalize}: kā pārvērst orientieri dārza darbā",'paragraphs'=>[a,b],'icon'=>"month-#{month}",'sources'=>source(source_ids),'related'=>[link('/sejas-kalendars/','Visi kultūraugi un to apraksti'),link('/saullekts-saulriets/','Saules laiki dārza darbu plānam')],'basis'=>{'month'=>month,'sowingCropIds'=>active.map { |c| c['id'] },'harvestCropIds'=>harvest.map { |c| c['id'] }}}
+    {'heading'=>heading,'paragraphs'=>[a,b],'icon'=>"month-#{month}",'sources'=>source(source_ids),'related'=>[link('/sejas-kalendars/','Visi kultūraugi un to apraksti'),link('/saullekts-saulriets/','Saules laiki dārza darbu plānam')],'basis'=>{'month'=>month,'sowingCropIds'=>active.map { |c| c['id'] },'harvestCropIds'=>harvest.map { |c| c['id'] }}}
   end
   def horoscope_note(profile)
-    prompts={'auns'=>'Kuru pirmo soli vari pabeigt, pirms uzņemies nākamo?','versis'=>'Kas šodien jānostiprina, lai ieradums būtu vienkāršāk uzturams?','dvini'=>'Kuru jautājumu vajadzētu precizēt pirms tālākas sarunas?','vezis'=>'Kādu mazu, konkrētu rūpi vari parādīt sev vai tuvam cilvēkam?','lauva'=>'Kuram darbam tu vēlies piešķirt personīgu un pamanāmu kvalitāti?','jaunava'=>'Kura viena detaļa patiešām palīdzēs uzdevumu pabeigt?','svari'=>'Kuras izvēles priekšrocības un trūkumi tev jānosauc skaidri?','skorpions'=>'Kuru pieņēmumu vari pārbaudīt, pirms uz to paļaujies?','strelnieks'=>'Kā plašu ieceri pārvērst vienā šodien izmēģināmā darbībā?','mezazis'=>'Kurš mazais posms palīdzēs turpināt ilgāku plānu?','udensvirs'=>'Kuru jaunu pieeju vari izmēģināt nelielā un pārskatāmā apjomā?','zivis'=>'Kā domu vai izjūtu izteikt vienā saprotamā iecerē?'}
-    examples = {
-      'auns'=>'Pirms sāc nākamo darbu, izvēlies vienu iesāktu uzdevumu un uzraksti, kā izskatīsies tā pabeigtā versija.',
-      'versis'=>'Ja vēlies uzturēt ieradumu, pieraksti mazāko atkārtojamo soli un izvēlies tam vietu esošajā dienas ritmā.',
-      'dvini'=>'Ja sarunā radušies divi skaidrojumi, uzraksti tos un uzdod jautājumu, uz kuru iespējams atbildēt vienā teikumā.',
-      'vezis'=>'Ja sarunā kādam apsoli palīdzēt, vienojieties par vienu konkrētu lietu un laiku, kurā to vari izdarīt.',
-      'lauva'=>'Vienai prezentācijai izvēlies galveno domu, kuru klausītājam vajadzētu atcerēties. Pārbaudi, vai tā dzirdama jau sākumā.',
-      'jaunava'=>'Izvēlies vienu pārbaudāmu kvalitātes kritēriju iesāktam darbam. Ja tas izpildīts, nodod darbu atgriezeniskajai saitei.',
-      'svari'=>'Salīdzini divas reālas izvēles. Pie katras pieraksti vienu ieguvumu un vienu izmaksu, kas ir svarīga tieši tev.',
-      'skorpions'=>'Aizdomai par plāna risku blakus pieraksti vienu faktu, ko vari pārbaudīt, un avotu, kur to meklēt.',
-      'strelnieks'=>'Ja iecere ir apgūt ko jaunu, nosauc vienu vingrinājumu, ko vari izmēģināt 15 minūtēs, un atzīmē, ko no tā uzzināji.',
-      'mezazis'=>'Projektam ar attālu termiņu izvēlies vienu starprezultātu šai nedēļai. Nosauc, ko vari parādīt, līdz tas ir gatavs.',
-      'udensvirs'=>'Pirms pārkārto visas komandas darba kārtību, izmēģini vienu jauno soli ar vienu uzdevumu un salīdzini rezultātu.',
-      'zivis'=>'Pirms raksti garu ziņu, formulē vienā teikumā, ko gribi pateikt. Pēc tam pievieno tikai to, kas palīdz otru cilvēku saprast.'
-    }
     slug = profile.fetch('slug')
-    name = profile.fetch('name')
-    prompt = prompts.fetch(slug)
-    example = examples.fetch(slug)
-    {'heading'=>"#{name}: no simboliskas tēmas līdz savai iecerei",'paragraphs'=>["«#{name}» apraksts pieder populārās Rietumu astroloģijas simbolikai; zīmei šajā tradīcijā norādīts elements «#{profile.dig('element','label')}». Tas nav mērījums par konkrētu cilvēku. Lasījumu vari pārvērst savā pārdomu jautājumā: #{prompt} Atbildē izmanto savu situāciju, nevis pieņem tekstu par nenovēršamu nākotnes notikumu.","Saglabājot piezīmi pie #{profile['genitive']} lasījuma, ieraksti vienu darbību un datumu, kad vēlies to pārskatīt. Dienas tēma un pastāvīgais zīmes apraksts ir atšķirīgs saturs; vispirms nolasi rādīto izdevuma datumu. #{example}"],'icon'=>'zodiac','sources'=>[],'related'=>[link('/zodiaka-zimes/','Zīmju simbolu pārskats'),link('/dienas-planotajs/','Mana dienas iecere')],'basis'=>{'sign'=>profile['slug'],'contentType'=>'symbolic_entertainment'}}
+    heading, opening, reflection = SIGN_READINGS.fetch(slug)
+    {'heading'=>heading, 'paragraphs'=>[opening,reflection], 'icon'=>'zodiac',
+     'sources'=>[link('https://spaceplace.nasa.gov/constellations/en/', 'Astronomija un zvaigznāji NASA skaidrojumā')],
+     'related'=>[link('/zodiaka-zimes/','Zīmju simbolu pārskats'),link('/dienas-planotajs/','Mana dienas iecere')],
+     'basis'=>{'sign'=>slug,'contentType'=>'symbolic_entertainment'}}
   end
 end

@@ -41,5 +41,13 @@ for key,crop in [('carrots','burkani'),('tomatoes','tomati')]:
     r=garden[crop];add(key,r['sourceFile'],r,r['alt'],r['alt']+'. Ilustratīvs kultūrauga attēls, nevis konkrētā Latvijas dārza raža.')
 r=dict(author='NASA/Bill Ingalls',license='No known copyright restrictions (Flickr Commons)',licenseUrl='https://www.flickr.com/commons/usage/',sourceUrl='https://commons.wikimedia.org/wiki/File:Perseid_Meteor_Shower_(29386554635).jpg',originalUrl='https://upload.wikimedia.org/wikipedia/commons/4/41/Perseid_Meteor_Shower_%2829386554635%29.jpg')
 add('perseids','/assets/blog/sources/perseids.jpg',r,'Meteora gaismas svītra zvaigžņotās debesīs virs tumšas kalnu un koku malas','30 sekunžu ekspozīcija Spruce Knob, Rietumvirdžīnijā, 2016. gada 12. augustā. NASA/Bill Ingalls. Tā nav Latvijā uzņemta fotogrāfija.')
+# These locally archived Commons photos have separately approved WebP renditions.
+for record in load('scripts/blog-licensed-photos.json'):
+    if sha(ROOT / record['sourceFile'].lstrip('/')) != record['sourceSha256']:
+        raise ValueError('New photo review needed: ' + record['id'])
+    for variant in record['files']:
+        if sha(ROOT / variant['src'].lstrip('/')) != variant['sha256']:
+            raise ValueError('Restore the reviewed blog photo: ' + variant['src'])
+    photos.append(record)
 (ROOT/'_data/blog-photos.json').write_text(json.dumps({'photos':photos},ensure_ascii=False,indent=2)+'\n')
 print(json.dumps({'photos':len(photos),'derivativeBytes':sum(x['bytes'] for p in photos for x in p['files'])}))

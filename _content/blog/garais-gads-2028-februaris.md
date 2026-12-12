@@ -20,6 +20,10 @@ Salīdzinot gada kopējās vērtības, atceries par atšķirīgo dienu skaitu. P
 
 Ja veido pārskatu tabulā, pieraksti izmantoto periodu: viss kalendārais gads, mācību gads vai pēdējās divpadsmit mēnešu lapas. Šie laika posmi nav savstarpēji aizvietojami. Arī [darba dienu skaits](/blogs/darba-dienas-un-stundas-ka-skaitit/) nav vienkārši 366 mīnus nedēļas nogales, ja jāņem vērā svētki un konkrēts darba grafiks.
 
+### Kā salīdzināt skaitītāja rādījumus divos dažāda garuma februāros?
+
+Ja februārī patērē 280 kWh un nākamā gada februārī 290 kWh, kopējais patēriņš otrajā reizē šķiet lielāks. Pieņemot, ka mērījumi aptver tieši abus pilnos mēnešus, [2027. gada februārī](/kalendars/2027/februaris/) iznāk 280 dalīts ar 28 jeb 10 kWh dienā. Garajā gadā 290 dalīts ar 29 dod tās pašas 10 kWh dienā. Pirms secini, ka mājās kaut kas mainījies, pārbaudi mērījumu sākuma un beigu laiku. Rēķina periods var sākties arī mēneša vidū.
+
 ## Atkārtoti notikumi prasa izvēli
 
 [Dzimšanas dienai](/dzimsanas-dienu-kalendars/) vai citam personīgam notikumam 29. februārī jāizlemj, kā to atgādināt parastajos gados. Dažādās lietotnēs šāds ieraksts var tikt apstrādāts atšķirīgi. Personīgai svinēšanai cilvēks var izvēlēties sev ērtu dienu, bet oficiāliem termiņiem jāskatās attiecīgais regulējums vai līguma nosacījumi.

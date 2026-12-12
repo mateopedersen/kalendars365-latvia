@@ -46,6 +46,10 @@ Dienas garums parasti raksturo intervālu no saullēkta līdz saulrietam. Gaisma
 
 Praktiskam pasākumam nosaki, kāda gaisma ir vajadzīga. Pastaigai pa zināmu pilsētas maršrutu un detalizēta darba veikšanai ārā var būt atšķirīgas vajadzības. Neizmanto vienu saulrieta minūti kā universālu atbildi uz visiem gaismas jautājumiem. Apskati apstākļus, apkārtnes apgaismojumu un sava plāna rezervi.
 
+### Vai pēc saulrieta vēl pietiks laika aiziet līdz pieturai?
+
+[Jelgavā 2027. gada 20. aprīlī](/saullekts-saulriets/jelgava/?date=2027-04-20) Saules disks pazūd aiz aprēķinātā apvāršņa ap plkst. 20.43. Civilā krēsla beidzas ap plkst. 21.26. Starpība ir 43 minūtes. Ja pēc saulrieta vēl desmit minūtes fotografē un līdz pieturai ir divdesmit minūšu gājiens, nonāksi tur ap plkst. 21.13. Līdz civilās krēslas beigām paliks trīspadsmit minūtes. Tas vēl neko nepasaka par autobusa atiešanas laiku vai to, cik gaišs būs posms zem kokiem.
+
 ## Vasara un ziema izskatās atšķirīgi
 {: #section-5}
 

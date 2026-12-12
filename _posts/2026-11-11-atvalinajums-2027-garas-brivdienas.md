@@ -54,6 +54,10 @@ Pirms maksājuma salīdzini cenu par visu periodu, atcelšanas noteikumus un to,
 
 Ja darba atvaļinājums vēl nav saskaņots, īpaši uzmanīgi izturies pret neatceļamām saistībām. Kalendāra rīks var palīdzēt ieraudzīt iespēju, taču tas nedod darba devēja apstiprinājumu un negarantē pakalpojuma atmaksu. Lēmuma secība ir svarīga: pārbaude, saskaņošana un tikai tad galīgā rezervācija.
 
+### Vai izdevīgāk braukt ceturtdienas vakarā vai piektdienas rītā?
+
+Izmēģini salīdzinājumu [novembra svētku nedēļai](/nedelas-kalendars/2027/46/), ja esi jau saskaņojis brīvu piektdienu, 19. novembri. Pieņemsim, ka naktsmītne maksā 72 eiro un ceļš aizņem divas stundas katrā virzienā. Ierodoties ceturtdien plkst. 20.00 un izbraucot svētdien plkst. 12.00, uz vietas būs 64 stundas par 216 eiro. Ierodoties piektdien plkst. 10.00, paliks 50 stundas par 144 eiro. Starpība ir 14 stundas, no kurām lielu daļu aizņem miegs. Pirms izvēlies lētāko variantu, pārliecinies, vai piektdienas rītā drīkstēsi atstāt mantas.
+
 ## Atstāj vietu atgriešanās dienai
 {: #section-6}
 

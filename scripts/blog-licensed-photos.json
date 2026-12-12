@@ -1,0 +1,80 @@
+[
+  {
+    "id": "latvijas-karogi",
+    "sourceFile": "/assets/blog/sources/latvijas-karogi.jpg",
+    "sourceSha256": "deccf669410aa6d29b987808269d5038ae7d48320c2bf27642780c92a707e441",
+    "author": "Reinis Inkēns, Saeimas Kanceleja / Saeima",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latvijas_karogi.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Latvijas_karogi.jpg",
+    "alt": "Divi Latvijas karogi vējā pie gaišas ēkas ar arkveida logiem.",
+    "caption": "Karogi pie ēkas parastajā noformējumā. Pie kāta virs karoga sēru dienās piestiprina melnu lenti.",
+    "src": "/assets/blog/latvijas-karogi-1200.webp",
+    "srcset": "/assets/blog/latvijas-karogi-640.webp 640w, /assets/blog/latvijas-karogi-1200.webp 1200w",
+    "width": 1200,
+    "height": 799,
+    "files": [
+      {
+        "src": "/assets/blog/latvijas-karogi-640.webp",
+        "width": 640,
+        "height": 426,
+        "bytes": 40988,
+        "sha256": "7f06e8aade57e459411860959c1c7e9796baa6df3472923249b58b9ea48a6068"
+      },
+      {
+        "src": "/assets/blog/latvijas-karogi-1200.webp",
+        "width": 1200,
+        "height": 799,
+        "bytes": 99444,
+        "sha256": "4155a1b325339c1acac4435412ec9e9a97c966fcf60e1aa19f84d0193789fa0e"
+      }
+    ],
+    "changes": "Samazināts izmērs un pārveidots WebP. Kartītēs iespējams attēla apgriezums.",
+    "visualReview": {
+      "date": "2026-12-12",
+      "sourceSha256": "deccf669410aa6d29b987808269d5038ae7d48320c2bf27642780c92a707e441",
+      "observation": "Divi Latvijas karogi vējā pie gaišas ēkas ar arkveida logiem.",
+      "method": "Actual-pixel contact-sheet review and Commons file, photographer and license check."
+    }
+  },
+  {
+    "id": "jelgavas-stacija",
+    "sourceFile": "/assets/blog/sources/jelgavas-stacija.jpg",
+    "sourceSha256": "46f52fb8f7040bae13a6ba7f0c868ec6d7dd41a9d7a83db82a76b088c1c8d337",
+    "author": "Ken Eckert",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jelgava_Train_Station%2C_Latvia.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Jelgava_Train_Station%2C_Latvia.jpg",
+    "alt": "Jelgavas stacijas ēka ar arkveida logiem aiz laukuma un zaļa zāliena.",
+    "caption": "Jelgavas stacija no pilsētas puses. Atpakaļceļam no laukuma līdz peronam arī vajadzīgs laiks.",
+    "src": "/assets/blog/jelgavas-stacija-1200.webp",
+    "srcset": "/assets/blog/jelgavas-stacija-640.webp 640w, /assets/blog/jelgavas-stacija-1200.webp 1200w",
+    "width": 1200,
+    "height": 675,
+    "files": [
+      {
+        "src": "/assets/blog/jelgavas-stacija-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 52594,
+        "sha256": "f6afa81111f28989b0a627f614bfbb268884e20244c7c458e9dff3e623eb2d66"
+      },
+      {
+        "src": "/assets/blog/jelgavas-stacija-1200.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 172466,
+        "sha256": "dfc71c7e74956d5fbcc971cdd4fc74d2e253b7cbf5a8c9128b23adb113ddd300"
+      }
+    ],
+    "changes": "Samazināts izmērs un pārveidots WebP. Kartītēs iespējams attēla apgriezums.",
+    "visualReview": {
+      "date": "2026-12-12",
+      "sourceSha256": "46f52fb8f7040bae13a6ba7f0c868ec6d7dd41a9d7a83db82a76b088c1c8d337",
+      "observation": "Jelgavas stacijas ēka ar arkveida logiem aiz laukuma un zaļa zāliena.",
+      "method": "Actual-pixel contact-sheet review and Commons file, photographer and license check."
+    }
+  }
+]

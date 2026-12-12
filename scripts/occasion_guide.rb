@@ -125,6 +125,7 @@ def occasion_practical_markup(article)
         <section><h3>Kā sagatavoties?</h3><p>#{h(info.fetch('plan'))}</p></section>
         <section><h3>Vai tā ir brīvdiena?</h3><p>#{h(OccasionGuide.status_answer(article))}</p></section>
       </div>
+      #{ReadingCases.inline("/svetki-un-tradicijas/#{slug}/")}
     </section>
   HTML
 end

@@ -1,0 +1,16 @@
+<section id="raksta-riks" class="journal-workshop" aria-labelledby="karoga-saraksts">
+  <h2 id="karoga-saraksts">Karoga dienas mājas kalendāram</h2>
+  <p>Atzīmē datumus, par kuriem jau esi vienojies ar kaimiņiem. Ķeksīši paliek tikai atvērtajā lapā. Izdrukā sarakstu vai lejupielādē visus desmit datumus.</p>
+  <fieldset>
+    <legend>2027. gada darbu saraksts</legend>
+    {% for day in article.flagDays %}
+    <label class="journal-flag-day">
+      <input type="checkbox">
+      <time datetime="{{ day.iso }}">{{ day.iso | latvian_date }}</time>
+      <span>{% if day.mourning %}Sēru noformējumā{% else %}Parastajā noformējumā{% endif %}</span>
+    </label>
+    {% endfor %}
+  </fieldset>
+  <a class="journal-get-ics" href="/assets/blog/karoga-dienas-2027.ics" download>Lejupielādēt 10 datumus (ICS)</a>
+  <p>Failā ir visas dienas ieraksti bez paziņojumiem. Tie neaizņem tavu laiku kā rezervēta tikšanās.</p>
+</section>

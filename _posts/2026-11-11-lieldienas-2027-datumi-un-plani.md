@@ -33,6 +33,10 @@ Cilvēkam ar parastu darba nedēļu no pirmdienas līdz piektdienai Lielā piekt
 
 [Kopīgajā plānā](/blogs/gimenes-kalendars-nedelas-planosana/) atzīmē, kura diena ir pasākumam un kura ceļam. Ja viesi ierodas sestdienā, bet kopīgās pusdienas ir svētdienā, abi ieraksti ir vajadzīgi. Līdzīgi atsevišķi jāpieraksta nakšņošana un atgriešanās, lai pēdējā dienā neizrādītos, ka visi domājuši par atšķirīgu izbraukšanas laiku.
 
+### Kā vienā braucienā sadalīt nakšņošanu un ciemošanos?
+
+Ja uz laukiem izbraucat 2027. gada 26. marta rītā un mājup dodaties 29. martā pēc pusdienām, brīvas ir četras kalendāra dienas. Viesu namā vajadzīgas trīs naktis. Ar divām nakšņošanas reizēm pietiks, ja ieradīsieties sestdien vai jau svētdien dosieties mājup. [Lieldienu nedēļas pārskatā](/nedelas-kalendars/2027/12/) svētdiena ir pēdējā aile, tāpēc atgriešanās pirmdienu meklē nākamajā lapā. Rezervācijas apstiprinājumā salīdzini ne tikai summu, bet arī izrakstīšanās datumu. Citādi ģimenes pusdienas var sakrist ar brīdi, kad jānodod atslēgas.
+
 ## Neuzskati skolas brīvlaiku par zināmu
 {: #section-3}
 

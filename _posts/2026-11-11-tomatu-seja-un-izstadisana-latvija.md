@@ -16,7 +16,7 @@ og_image_alt: Kad sēt tomātus un izstādīt dēstus Latvijā | Kalendārs365 L
 ---
 [Tomātu audzēšanas plāns](/sejas-kalendars/tomati/) sākas agrāk par izstādīšanu siltumnīcā vai dobē, taču tas nenozīmē, ka visiem jāsteidzas sēt vienā ziemas datumā. Piemērots grafiks ir atkarīgs no šķirnes, audzēšanas vietas, stādu apstākļiem un plānotās izstādīšanas. Latvijā īpaši svarīgi nesajaukt apkurinātu vidi, neapkurinātu siltumnīcu un atklātu lauku.
 
-Šis ceļvedis palīdz sakārtot lēmumu secību. Tas nepiedāvā vienu garantētu sējas dienu visiem dārziem, jo tādas nav. Konkrētās šķirnes norādes un aktuālie apstākļi jāsavieno ar [sezonas kalendāru](/blogs/pavasara-seja-latvija-darza-plans/), nevis jāaizvieto ar dekoratīvu atzīmi vienā mēneša rūtiņā.
+Blakus šķirnes nosaukumam uzraksti divas lietas. Kur stāds atradīsies, kad tam uz palodzes vairs nepietiks vietas? Ko darīsi, ja naktis vēl būs aukstas? [Pavasara sējas plānā](/blogs/pavasara-seja-latvija-darza-plans/) atstāj vietu arī otrajam variantam.
 
 ## Sāc ar galamērķi
 {: #section-1}
@@ -45,6 +45,10 @@ Izvēlies tādu stādu skaitu, kuru vari pārraudzīt. Ja daļu plāno atdot, sa
 Pie katras šķirnes norādi sējas datumu, izmantoto partiju, ja tā zināma, un novērotās dīgšanas sākumu. Pieraksts nav vajadzīgs tikai kļūdu meklēšanai. Tas palīdz nākamajā gadā salīdzināt, ko patiešām darīji, nevis paļauties uz atmiņu, ka viss noticis “kaut kad martā”.
 
 Ja sējumus veido vairākos laikos, dod tiem atšķirīgu marķējumu. Tad vēlāk varēsi saprast, kuri augi nāk no kuras grupas. Neko nevajag secināt tikai pēc tā, ka viens stāds ir lielāks. To var ietekmēt dažādi apstākļi, un labs pieraksts palīdz vismaz daļu atšķirību godīgi salīdzināt.
+
+### Kā atšķirt agrāku sēju no ātrākas sadīgšanas?
+
+Pieņemsim, ka vienas šķirnes sēklas iesēji 8. martā un pirmos dīgstus pamanīji 16. martā. Otru sējumu sāki 13. martā, un pirmie dīgsti parādījās 18. martā. [Marta plānā](/kalendars/2027/marts/) starp abām sējām ir piecas dienas, bet starp pirmajiem dīgstiem tikai divas. Katram traukam pieraksti arī šķirni, vietu un to, vai uzdīga viena sēkla vai vairums. Pēc viena mēģinājuma vēl nevar pateikt, vai starpību noteica siltums, mitrums vai pašas sēklas. Nākamreiz salīdzini vienādu sēklu skaitu.
 
 ## Izstādīšanu nenosaka mēness attēls
 {: #section-5}

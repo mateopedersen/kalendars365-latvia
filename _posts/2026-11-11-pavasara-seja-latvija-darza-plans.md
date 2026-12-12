@@ -53,6 +53,10 @@ Agri iesēti augi telpās vēlāk prasīs vietu, gaismu un kopšanu. [Tomātu d�
 
 Sēšanas prieks nav jāvērtē pēc maksimālā trauku skaita. Neliels, skaidri marķēts komplekts palīdz labāk sekot attīstībai. Ja plāno dalīties ar stādiem, vienojies par to iepriekš. Kalendārā pieraksti arī pārstādīšanu un paredzamo izstādīšanas pārbaudi, saglabājot rezervi laikapstākļu izmaiņām.
 
+### Cik dēstu patiesībā varēsi novietot pie loga?
+
+Uz palodzes ir 72 cm gara un 24 cm dziļa brīva vieta. Ja katram podiņam ar paliktni vajag 12 reiz 12 cm, teorētiski satilpst divas rindas pa sešiem. Pēc pārstādīšanas 16 cm platos traukos tajā pašā vietā ietilpst tikai četri. [Marta sējas plānā](/sejas-kalendars/menesis/marts/) atzīmē, kur četri lielie podi paliks un kur pārvietosi pārējos. Pārbaudi loga atvēršanas virzienu un vietu lapām. Mērījums pirms sējas ļauj samazināt stādu skaitu, kamēr vēl nav ko pārstādīt.
+
 ## Laika prognozi izmanto tuvam lēmumam
 {: #section-6}
 

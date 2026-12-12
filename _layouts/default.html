@@ -61,6 +61,7 @@
 {% if page.url == '/atvalinajuma-planotajs/' %}<style>{{ "vacation-planner.css" | inline_styles }}</style><script defer src="/assets/category-core.js?v={{ site.data.build.asset_version }}"></script><script type="module" src="/assets/vacation-planner.mjs?v={{ site.data.build.asset_version }}"></script>{% endif %}
 {% if page.url == "/" %}<style>{{ "home-density.css" | inline_styles }}</style>{% endif %}
 {% if page.family == 'blog_index' or page.family == 'blog_article' or page.url == '/par-projektu/' or page.url == '/pilsetas-un-fotografijas/' %}<style>{{ "blog.css" | inline_styles }}</style>{% endif %}
+{% if page.blog_slug == 'riga-jelgava-vilciens-dienas-gaisma' %}<script type="module" src="/assets/jelgava-trip.mjs?v={{ site.data.build.asset_version }}"></script>{% endif %}
 {% if page.family == 'blog_index' %}<script defer src="/assets/blog.js?v={{ site.data.build.asset_version }}"></script>{% endif %}
 {% if page.family == 'blog_article' or page.family == 'blog_index' %}<link rel="alternate" type="application/rss+xml" title="Kalendārs365 blogs" href="/blogs/feed.xml">{% endif %}
 {% if page.family == 'blog_article' %}<meta name="author" content="{{ site.owner | escape }}"><meta property="article:published_time" content="{{ seo.articlePublished }}">{% endif %}

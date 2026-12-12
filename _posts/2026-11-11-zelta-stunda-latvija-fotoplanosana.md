@@ -16,7 +16,7 @@ og_image_alt: Kā ieplānot zeltaino stundu fotografēšanai Latvijā | Kalendā
 ---
 Zeltainā stunda ir ērts nosaukums gaismas apstākļiem ap laiku, kad Saule atrodas zemu virs horizonta. Tomēr tā nav garantēta tieši sešdesmit minūšu gara josla, kas visās Latvijas vietās sākas vienā laikā. Gadalaiks, mākoņi, apkārtne un izvēlētais skata virziens var būtiski mainīt rezultātu.
 
-Fotografēšanas plānam noder [saullēkta un saulrieta dati](/blogs/saullekts-saulriets-latvijas-pilsetas/), bet ar vienu tabulas minūti nepietiek. Jāzina arī, kur atrodas fotografējamais objekts un kas aizsedz gaismu. Šis ceļvedis piedāvā vienkāršu sagatavošanās secību, kas palīdz ierasties laikus un atstāt vietu reālajiem apstākļiem, nevis tikai teorētiskam grafikam.
+Fotografēšanas plānam noder [saullēkta un saulrieta dati](/blogs/saullekts-saulriets-latvijas-pilsetas/), bet ar vienu tabulas minūti nepietiek. Jāzina arī, kur atrodas fotografējamais objekts un kas aizsedz gaismu. Ja plāno portretu, vispirms apskati sejas augstumā krītošās ēnas. Pie viena un tā paša ezera zem koka un uz laipas tās atšķirsies jau vienas minūtes laikā.
 
 ## Izvēlies konkrētu objektu un virzienu
 {: #section-1}
@@ -38,6 +38,10 @@ Tabulā redzamais saulriets attiecas uz [aprēķina horizontu](https://aa.usno.n
 Viena precīza minūte rada trauslu plānu. Izvēlies ierašanās intervālu un paredzi iespēju fotografēt pirms un pēc saulrieta. Gaisma pakāpeniski mainās, un reizēm iecerētā aina labāk izskatās agrāk, nekā sākumā šķitis. Elastīgs logs dod iespēju vērot, nevis tikai steigā izpildīt iepriekš sagatavotu sarakstu.
 
 Ja fotografē cilvēkus, saskaņo ne tikai tikšanos, bet arī to, cik ilgi viņi var palikt. Atsevišķi ieplāno pārģērbšanos vai pārvietošanos starp vietām. Pārāk daudz lokāciju vienā vakarā var paņemt tieši to īso gaismas posmu, kura dēļ tikāties. Viena labi izvēlēta vieta bieži dod vairāk praktisku iespēju.
+
+### Kā pārrēķināt portreta laiku, ja vietu nomaini pēdējā brīdī?
+
+[2027. gada 14. februārī Rīgā](/saullekts-saulriets/riga/?date=2027-02-14) saulriets ir ap plkst. 17.22. Pieņemsim, ka iepriekšējā apskatē pamanīji, ka ēkas ēna izvēlēto soliņu sasniedz jau pusstundu pirms saulrieta. Fotografēšanai atvēli 25 minūtes un tehnikas salikšanai vēl desmit. Tad jāierodas ap plkst. 16.17. Ja tajā pašā dienā pārej uz atklātu krastmalu, aprēķinātais saulriets paliek spēkā, taču soliņa ēnas laiku vairs nelieto. Paskaties, no kuras puses sejai krīt gaisma jaunajā vietā.
 
 ## Prognoze palīdz, bet neapsola kadru
 {: #section-4}

@@ -20,6 +20,10 @@ Ja darba iesniegšana ir piektdienā, pats darbs nesākas tikai piektdienas rīt
 
 Pirms iesniegšanas atstāj rezervi failu pārbaudei un tehniskām aizķerēm. Pārliecinies par formātu, vajadzīgajiem pielikumiem un to, vai saņemts apstiprinājums. Saglabāts fails datorā un veiksmīgi iesniegts darbs nav viens un tas pats. Pēdējais kalendāra ieraksts var būt īsa pārbaude, ka process tiešām ir pabeigts.
 
+### Ko darīt, ja starp eksāmeniem ir tikai viena pilna diena?
+
+Pieņemsim, ka pirmais pārbaudījums ir otrdien plkst. 14.00 un nākamais ceturtdien plkst. 9.00. Kalendārā starp abiem ir 43 stundas, taču otrdienas pēcpusdienā vēl rakstīsi darbu un ceturtdienas rītā būs jābrauc uz augstskolu. [Pirmdienas plānā](/dienas-planotajs/) otrajam priekšmetam rezervē vienu izmēģinājuma uzdevumu. Trešdien no rīta izlabo tajā atrastās kļūdas, bet pēcpusdienā atstāj laiku vienam pilnam mēģinājumam bez piezīmēm. Ja pārcels pirmo eksāmenu, zināsi, kuru posmu vēl vajag pārlikt.
+
 ## Salāgo studijas ar darbu
 
 Ja strādā paralēli studijām, kopīgajā pārskatā ievieto faktisko [darba grafiku](/blogs/darba-dienas-un-stundas-ka-skaitit/), nevis tikai vēlamo pieejamību. Tad kļūst redzams, kur pārklājas maiņa, lekcija un ceļš. Darba devējam un pasniedzējam var būt vajadzīga savlaicīga saziņa; kalendāra ieraksts pats par sevi nevienu atbrīvojumu nenodrošina.

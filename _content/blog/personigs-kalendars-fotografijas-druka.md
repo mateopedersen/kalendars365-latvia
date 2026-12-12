@@ -14,6 +14,10 @@ Izmanto savu fotogrāfiju vai attēlu, kuru drīksti izmantot paredzētajam mēr
 
 Apskati kompozīciju jau izvēlētajā maketā. Vertikāls portrets un plata ainava atšķirīgi ieguļ vienā attēla laukā. Svarīgai sejai, ēkai vai horizontam nevajadzētu nejauši pazust aiz malas. Ja griezums nav piemērots, izvēlies citu izkārtojumu, nevis stiep attēlu tā, ka mainās tā proporcijas.
 
+### Kuru fotoattēla malu nogriezīs vertikālais rāmis?
+
+Iedomājies horizontālu ģimenes fotoattēlu, kura izmērs ir 4000 reiz 3000 pikseļu. Lai ar to aizpildītu vertikālu rāmi ar malu attiecību 3 pret 4 un saglabātu visu augstumu, no platuma var izmantot tikai 2250 pikseļus. Centrējot attēlu, no katras malas pazūd 875 pikseļi. Ja cilvēki stāv tālu cits no cita, izvēlies citu kadru vai atstāj brīvas malas. Pirms drukas pārbaudi priekšskatījumu arī mazākā mērogā. Tā vieglāk pamanīt seju, kas nonākusi pārāk tuvu rāmja malai.
+
 ## Izšķirtspēja un skaidrība
 
 Attēla kvalitāti nosaka ne tikai faila nosaukums vai norādīts dpi skaitlis. Svarīgs ir pikseļu daudzums, sākotnējais asums, kompresija un tas, cik lielā laukumā attēlu drukā. Mazs attēls pēc palielināšanas nekļūst detalizētāks tikai tāpēc, ka failā ierakstīta augstāka drukas izšķirtspēja.

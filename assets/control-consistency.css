@@ -551,7 +551,7 @@ main p a:not([class*="button"]):not(.primary){text-decoration:underline;text-und
     grid-column: 1 / -1;
     display: grid;
     grid-template-columns: repeat(3,minmax(0,1fr));
-    align-items: start;
+    align-items: stretch;
     gap: 24px;
     width: 100%;
     margin: 0;

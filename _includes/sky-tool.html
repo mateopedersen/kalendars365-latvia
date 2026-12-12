@@ -3,7 +3,7 @@
   {% assign sky_subject = 'Saules' %}{% if include.kind == 'moon' %}{% assign sky_subject = 'Mēness' %}{% endif %}
   <script type="application/json" data-sky-phases>[{% for phase in site.data.calendar.moon %}["{{ phase.utc }}",{{ phase.phase | jsonify }}]{% unless forloop.last %},{% endunless %}{% endfor %}]</script>
   <section class="sky-date-strip" hidden data-sky-strip aria-labelledby="horizon-date">
-    <div><span class="sky-overline">LATVIJAS LAIKS</span><h2 id="horizon-date" data-sky-day></h2><p data-sky-hint></p></div>
+    <div><span class="sky-overline">LATVIJAS LAIKS</span><h2 id="horizon-date" data-sky-day>Izvēlētās dienas laiki</h2><p data-sky-hint></p></div>
     <div class="sky-times" data-sky-events></div>
   </section>
   <noscript><p>Lai mainītu datumu un skatītu grafiku, ieslēdz JavaScript. Zem rīka vari lasīt aprēķinu piemērus.</p></noscript>

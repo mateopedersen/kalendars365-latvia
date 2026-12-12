@@ -46,6 +46,10 @@ Reizināt darba dienu skaitu ar astoņām var būt noderīgs aptuvens modelis, j
 
 Ja veido savu tabulu, pie stundu rezultāta norādi, vai tas ir vienkāršs modelis vai detalizēti piemērota norma. Neizmanto aprēķinu algas pārbaudei, pirms neesi salīdzinājis attiecīgos nosacījumus. Strīda vai neskaidrības gadījumā izmanto aktuālo [Darba likumu](https://likumi.lv/ta/id/26019-darba-likums) un kompetentu skaidrojumu par konkrēto situāciju.
 
+### Vai 22 darba dienas vienmēr dod 176 stundas?
+
+[2027. gada jūlijā](/darba-dienu-kalendars/2027/julijs/) piecas darba dienas nedēļā un astoņas stundas dienā dod 176 stundas. Salīdzini ar [2027. gada novembri](/darba-dienu-kalendars/2027/novembris/). Arī tajā ir 22 datumi no pirmdienas līdz piektdienai, taču 18. novembris ir svētku diena. Pamata aprēķinā paliek 21 darba diena, un 17. novembrī paredzēta īsāka pirmssvētku darba diena. Iznāk 21 reiz astoņas mīnus viena jeb 167 stundas. Abus skaitļus salīdzini ar savu darba laika uzskaiti, īpaši tad, ja strādā pēc maiņu grafika.
+
 ## Gada skaitlis palīdz salīdzināt
 {: #section-5}
 

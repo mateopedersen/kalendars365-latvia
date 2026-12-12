@@ -8,6 +8,10 @@ Par pamatu izmanto [likumu par svētku, atceres un atzīmējamām dienām](https
 
 Izvēlies atšķirīgus apzīmējumus: vienu svētku brīvdienām, otru atceres notikumiem un trešo saviem plāniem. Arī melnbaltā izdrukā atšķirībai jābūt saprotamai no nosaukuma, ne tikai krāsas. Blakus privātam pasākumam ieraksti tā laiku un atbildīgo cilvēku, jo valsts kalendārs šo informāciju nevar zināt.
 
+### Kāpēc par 11. un 18. novembri jāvienojas atsevišķi?
+
+Abas ceturtdienas 2027. gadā šķir tieši nedēļa. Ja ielūgumā rakstīts «tiekamies svētku ceturtdienā», ar to vien var nepietikt. Lāčplēša dienai 11. novembrī [novembra darba kalendārā](/darba-dienu-kalendars/2027/novembris/) ir cita nozīme nekā 18. novembrim. Pirmajā datumā ģimene varēs doties uz piemiņas vietu tikai pēc darba, savukārt otrajā daudziem būs brīva visa diena. Ielūgumā ieraksti, piemēram, «ceturtdien, 11. novembrī, plkst. 18.15 pie muzeja ieejas», un pievieno laiku, kad dosieties tālāk. Tas palīdzēs arī cilvēkam, kurš brauc no citas pilsētas.
+
 ## Iezīmē gada atskaites punktus
 
 2027. gada 1. janvāris ir piektdiena. Pavasarī Lielā piektdiena ir 26. martā, Pirmās Lieldienas 28. martā, bet Otrās Lieldienas 29. martā. Latvijas Republikas Neatkarības atjaunošanas diena, 4. maijs, iekrīt otrdienā. Šie datumi jau ļauj pamanīt vairākus atšķirīgus atpūtas posmus, taču starp tiem esošās darba dienas pašas no sevis nepazūd.

@@ -141,6 +141,26 @@ document.querySelectorAll('[data-university-explorer]').forEach(explorer=>{
     const picker=$(incomingCard,'[data-uni-variant-picker]');
     if(picker&&knownCalendar&&[...picker.options].some(option=>option.value===calendar))picker.value=calendar;
   }
+  // Without JavaScript and in print the list is complete. Filtering always
+  // considers every published period, including those beyond the preview.
+  function updatePeriods(panel, expanded) {
+    const rows=$$(panel,'[data-uni-event-kind]');
+    const toggle=$(panel,'[data-more-dates]');
+    const limit=3;
+    let visible=0;
+    rows.forEach(row=>{
+      row.hidden=kind.value!=='all'&&kind.value!==row.dataset.uniEventKind;
+      if(!row.hidden)visible++;
+      row.classList.toggle('is-folded-date',!row.hidden&&!expanded&&visible>limit);
+    });
+    toggle.hidden=visible<=limit;
+    toggle.setAttribute('aria-expanded',String(expanded));
+    toggle.textContent=expanded?'Rādīt mazāk':`Visi studiju periodi (${visible})`;
+    $(panel,'.school-uni-filter-empty').hidden=visible>0;
+  }
+  $$(explorer,'[data-more-dates]').forEach(toggle=>toggle.addEventListener('click',()=>{
+    updatePeriods(toggle.closest('[data-uni-variant]'),toggle.getAttribute('aria-expanded')!=='true');
+  }));
   const render=()=>{
     const query=C.normalize(search.value.trim());let count=0;
     cards.forEach(card=>{
@@ -148,9 +168,8 @@ document.querySelectorAll('[data-university-explorer]').forEach(explorer=>{
       if(!card.hidden)count++;
       const picker=$(card,'[data-uni-variant-picker]');
       $$ (card,'[data-uni-variant]').forEach((panel,index)=>{
-        panel.hidden=picker?panel.dataset.uniVariant!==picker.value:index!==0;let visible=0;
-        $$ (panel,'[data-uni-event-kind]').forEach(row=>{row.hidden=kind.value!=='all'&&kind.value!==row.dataset.uniEventKind;if(!row.hidden)visible++});
-        $(panel,'.school-uni-filter-empty').hidden=visible>0;
+        panel.hidden=picker?panel.dataset.uniVariant!==picker.value:index!==0;
+        updatePeriods(panel,choice.value!=='all');
       });
     });
     $(explorer,'[data-uni-result]').textContent=`Parādītas ${count} no ${cards.length} augstskolām`;

@@ -253,3 +253,167 @@
   .category-inline-form > :is(button, p) { grid-column: 1 / -1; }
   .category-inline-form > button { width: 100%; white-space: normal; }
 }
+
+/* Match recurring cards only on screens with columns. Full-width mobile
+   articles and print sheets keep their natural height. */
+@media screen {
+  main :is(.lunar-day-grid,.school-month-grid,.names-calendar-grid,.directory-hero-groups,.category-metrics,
+    .studio-presets,.staro-facts,.week-results,.vacation-summary,.vacation-custom-result,
+    .occasion-related>div:not(.section-heading),.layer-grid,.daylight-selected,.metrics) {
+    grid-auto-rows:1fr;
+    align-items:stretch;
+  }
+  main .daylight-selected>.daylight-selected-metric{height:auto;align-self:stretch;display:flex;flex-direction:column;justify-content:center;min-width:0}
+  main .v2-design-grid>.v2-design-tile{min-width:0;align-items:stretch}
+  main .v2-design-grid>.v2-design-tile>span:first-child{align-self:stretch;flex:none;width:100%;box-sizing:border-box}
+  main .v2-design-grid>.v2-design-tile>span:first-child>img{display:block;width:100%;height:100%;object-fit:contain}
+  main .v2-design-grid>.v2-design-tile>.v2-tile-action{margin-top:auto}
+  main .school-universities .is-folded-date{display:none}
+  main .school-more-dates{display:block;width:100%;min-height:44px;margin:.75rem 0;padding:.55rem .7rem;
+    border:1px solid #d6b7c0;border-radius:.6rem;background:#fff7f8;color:#78253f;font-size:.9rem;font-weight:720}
+  main .school-more-dates:is(:hover,:focus-visible){background:#772440;color:#fff}
+  main .school-uni-grid{align-items:stretch}
+  main .school-uni-grid:has(.school-more-dates[aria-expanded=true]:not([hidden])){align-items:start}
+  main .school-uni-card:not([hidden]),main .school-uni-body,main .school-uni-body [data-uni-variant]:not([hidden]){
+    display:flex;flex-direction:column;min-width:0
+  }
+  main .school-uni-body,main .school-uni-body [data-uni-variant]:not([hidden]){flex:1}
+  main .school-uni-body .school-uni-actions{margin-top:auto}
+  main .school-uni-status{align-self:flex-start}
+  main .observance-grid>.observance-card img{width:100%;object-fit:cover}
+}
+@media screen and (min-width:541px){
+  main :is(.internal-related-links,.sign-profile-grid,.garden-reading,.horoscope-day-sections,.horoscope-collection-grid,
+    .link-grid,.vacation-year-grid,.journal-grid,.fish-place-grid,.fish-practical-grid,.design-gallery,.editorial-policy-grid,
+    .hub-holiday-timeline,.tradition-story-grid,.directory-tools-grid,.v2-design-grid,.observance-grid) {
+    grid-auto-rows:1fr;
+    align-items:stretch;
+  }
+  main :is(.internal-related-card,.design-card,.journal-card,.directory-tool,.observance-card):not([hidden]){align-self:stretch;min-width:0}
+  main .collection-personal-grid{align-items:stretch;grid-auto-rows:1fr}
+  main .collection-personal-grid>section.card:not([hidden]){margin-block:0;min-width:0;display:flex;flex-direction:column}
+  main .collection-personal-grid .notes-card>textarea{flex:1 1 auto}
+  main .collection-personal-grid :is(.day-plan>button,.tasks-card>.inline-form){margin-top:auto}
+  main .collection-personal-grid .tasks-card>div{margin-bottom:.9rem}
+  main :is(.organizer-form-grid,.extra-tool-form){align-items:stretch}
+}
+@media screen and (min-width:901px){
+  main .week-view>.week-day{display:flex;flex-direction:column}
+  main .week-view>.week-day>div{display:flex;flex-direction:column;flex:1;min-width:0}
+  main .week-view>.week-day>div>[data-add-date]{margin-top:auto}
+}
+@media print{.school-more-dates{display:none!important}}
+@media screen {
+  footer .footer-directory,main :is(.internal-discover-links,.v2-section-nav,.names-result-grid,.v2-name-week>div:not(.v2-block-heading),.category-filter-bar,.home-feature-grid,.fish-species-grid){
+    grid-auto-rows:1fr
+  }
+  main .names-calendar-grid>.names-calendar-day:not([hidden]){display:flex;flex-direction:column;align-items:flex-start}
+  main .names-calendar-grid>.names-calendar-day>button{margin-top:auto}
+  main :is(.v2-phase-arc,.pension-age-track){align-items:stretch}
+  main :is(.v2-phase-arc,.pension-age-track)>div{height:auto;align-self:stretch}
+  main .design-gallery>.design-card>.actions{margin-top:auto!important}
+  main .school-uni-card>.school-campus{flex:none;width:100%;min-height:0;aspect-ratio:1.8}
+  main .school-uni-card>.school-campus:not(.school-campus--emblem)>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  main .school-universities .school-uni-event{font-size:.9rem;line-height:1.4}
+  main .school-universities .school-uni-event small{font-size:.82rem}
+  main .school-universities .school-uni-actions{gap:.55rem}
+  main .school-universities .school-uni-actions>:is(a,button){min-height:44px;font-size:.875rem}
+  main .school-uni-grid:has(.school-more-dates[aria-expanded=true]:not([hidden])){grid-auto-rows:auto}
+}
+@media screen and (min-width:380px){
+  main .occasion-year-cards{grid-auto-rows:1fr}
+}
+@media screen and (max-width:630px){
+  main .collection-personal-grid{grid-auto-rows:auto}
+  main .category-filter-bar{grid-auto-rows:auto}
+  main .category-filter-bar>button{align-self:stretch}
+}
+@media screen and (min-width:700px){
+  main .g-source-section ul,main .school-uni-grid{grid-auto-rows:1fr}
+}
+@media screen and (min-width:620px) and (max-width:1024px){
+  main .category-day-panel>.notes-card{display:flex;flex-direction:column}
+  main .category-day-panel>.notes-card>textarea{flex:1 1 auto;min-height:105px}
+}
+@media screen {
+  @container (min-width:620px) {
+    .fieldbook .fieldbook-list{grid-auto-rows:1fr}
+  }
+}
+@media screen{
+  main .observance-card.cultural-card:not([hidden]){display:block}
+  main :is(.layer-grid,.local-tools .button-grid){grid-template-columns:repeat(auto-fit,minmax(min(100%,9.2rem),1fr))}
+  main .layer-grid>:is(button,label){min-width:0;overflow-wrap:anywhere}
+  main .names-calendar-grid .names-calendar-day>button{align-self:stretch;width:100%}
+  main .collection-period-nav{grid-auto-rows:1fr}
+  main .category-day-panel .layer-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,10rem),1fr))}
+  main :is(.organizer-form-grid,.extra-tool-form,.garden-reminder-form,.garden-variety-tool form)>label{box-sizing:border-box;min-height:100%;align-self:stretch}
+}
+@media screen and (min-width:660px) and (max-width:1190px) {
+  main .dashboard .right-column{align-items:stretch}
+  main .dashboard .right-column>.notes-card{display:flex;flex-direction:column}
+  main .dashboard .right-column>.notes-card>textarea{flex:1 1 auto}
+  main .category-day-panel{align-items:stretch}
+}
+@media screen and (min-width:621px) and (max-width:900px){
+  main .category-day-panel>:is(.tasks-card,.category-data-actions){grid-column:1/-1}
+}
+@media screen{
+  main .organizer-form-grid>label>:is(input:not([type=checkbox],[type=radio]),select){box-sizing:border-box;min-height:max(50px,3.125rem)}
+  main .garden-reminder-form>label>:is(input,select){box-sizing:border-box;min-height:max(44px,2.75rem)}
+}
+
+/* Keep the question with the chapter whose example it is, including narrow
+   columns in festival, print and pension articles. */
+main .worked-example {
+  grid-column: 1 / -1;
+  margin-block: 1.2rem .4rem;
+  border-inline-start: .22rem solid var(--wine, #96344b);
+  padding: .2rem 0 .2rem clamp(.85rem, 2vw, 1.35rem);
+  max-inline-size: 74ch;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+  break-inside: avoid;
+}
+main .worked-example > h3 {
+  margin: 0 0 .45rem;
+  font: inherit;
+  font-size: 1.12rem;
+  font-weight: 750;
+  line-height: 1.35;
+  color: inherit;
+}
+main .worked-example > p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: inherit;
+}
+main .worked-example > p > a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+main .worked-example > p > a:hover { text-decoration-thickness: .14em; }
+
+
+/* Shared-height factual cards. Do not expand every row when one name
+   entry is opened, or when a panel is a single stacked list. */
+@media screen {
+  main :is(.advent-year-overview dl,.metrics-grid,.month-results) { grid-auto-rows: 1fr }
+  main .work-answer { align-items: stretch }
+  main .work-answer > div { justify-content: flex-end }
+  main .names-result-grid > .name-result-card:not([hidden]) { display: flex; flex-direction: column }
+  main .name-result-card > a:last-child { margin-top: auto }
+}
+@media screen and (min-width:621px) {
+  main .useful-panel > form[data-useful-city] > label { align-self: stretch }
+  main .useful-panel > form[data-useful-city] > label > :is(input,select) { box-sizing: border-box; min-height: max(50px,3.125rem) }
+  main :is([data-useful-phase-list],.astronomy-event-list) { grid-auto-rows: 1fr }
+}
+@media screen and (min-width:761px) {
+  main .benefit-group .benefit-grid { grid-auto-rows: 1fr }
+}
+@media screen and (min-width:38rem) and (max-width:57.99rem) {
+  main .name-book .name-book-days:not(:has(details[open])) { grid-auto-rows: 1fr }
+}

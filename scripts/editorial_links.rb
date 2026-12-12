@@ -35,7 +35,8 @@ class EditorialLinks
     family = @rules.fetch('families').fetch(row.fetch('family'),[])
     # Only the crops explicitly named in that month's actual data can match.
     crops = row['family']=='garden_month' ? @crops.map { |c| {'text'=>c.fetch('name'),'url'=>"/sejas-kalendars/#{c.fetch('id')}/"} } : []
-    (reviewed+family+crops).map do |rule|
+    local = Array(note['caseLinks']).map { |rule| rule.merge('required'=>true, 'only'=>note.fetch('paragraphs').length-1) }
+    (local+reviewed+family+crops).map do |rule|
       next if rule['year'] && rule['year']!=ctx[:year]
       text = rule.fetch('text') % ctx; target = rule.fetch('url') % ctx
       raise "Invalid editorial target #{url} -> #{target}" unless target.start_with?('/') && indexable?(target)
@@ -50,10 +51,12 @@ class EditorialLinks
       paragraphs = note.fetch('paragraphs')
       selected = Array.new(paragraphs.length) { [] }; used = Set.new
       # Home tool links already appear once in their dedicated cards.
-      if row['indexable'] && url != '/'
+      if row['indexable']
         candidates(row,note).each do |rule|
+          next if url == '/' && !rule.key?('only')
           pattern = Regexp.new("(?<![[:alpha:]])#{Regexp.escape(rule.fetch('text'))}(?![[:alpha:]])",Regexp::IGNORECASE)
           found = paragraphs.each_with_index.map do |text,index|
+            next if rule.key?('only') ? index != rule['only'] : (note['caseHeading'] && index == paragraphs.length - 1)
             match = pattern.match(text)
             match && [index,match]
           end.compact.first

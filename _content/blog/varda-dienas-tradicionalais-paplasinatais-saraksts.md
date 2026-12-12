@@ -26,6 +26,10 @@ Latviešu valodas diakritiskās zīmes ir būtiska vārda daļa. “Ā”, “ī
 
 Ja ir vairāki līdzīgi vārdi, salīdzini tos burtu pa burtam. Viena vārda locīta forma ziņā vai sarakstē nav jauns patstāvīgs kalendārvārds. Ja cilvēkam ir vairāki vārdi, nepievieno datumus tikai pēc minējuma; sameklē katru attiecīgo ierakstu un noskaidro, kuru no tiem viņš vēlas atzīmēt.
 
+### Kā pārbaudīt, vai pārkopējot vārdu nav pazudušas garumzīmes?
+
+Piemēram, darba sarakstā redzams “Martins”, bet kolēģis savās vēstulēs parakstās “Mārtiņš”. Sāc ar paša cilvēka lietoto rakstību. [Novembra vārda dienu sarakstā](/varda-dienas/novembris/) pie 10. novembra meklē Mārtiņu. Ja divi kolēģi patiešām raksta savus vārdus atšķirīgi, nepārdēvē vienu no viņiem tikai tāpēc, lai abi iekļautos vienā meklējuma rezultātā. Pajautā, kurā datumā katrs svin. Apsveikumu sarakstā saglabā gan vēlamo vārda formu, gan sarunāto datumu. Īpaši noderīgi tas ir starptautiskā komandā.
+
 ## Veido savu apsveikumu sarakstu
 
 [Personīgajā plānā](/blogs/gimenes-kalendars-nedelas-planosana/) pievieno cilvēka vārdu, datumu un īsu piezīmi par to, kā vēlies apsveikt. Vienam pietiek ar ziņu, citam var noderēt laikus sagatavota kartīte. Ja plāno sūtīt pa pastu, atsevišķi ieraksti sagatavošanas un nosūtīšanas dienu, nevis tikai pašu vārda dienu.

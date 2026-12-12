@@ -10,6 +10,13 @@ const expectedRoutes=new Set([...manifest.map(row=>row.url),'/404.html','/500.ht
 const coverCatalog=JSON.parse(read('_data/social-images.json')).pages;
 const expectedPhotoPages=Object.values(coverCatalog).filter(row=>row.sources?.length).length;
 const expectedPhotoSources=Object.values(coverCatalog).reduce((count,row)=>count+(row.sources?.length||0),0);
+const sourceCreators=JSON.parse(read('lib/source_creators.json'));
+function creatorFor(source){
+ const reviewed=sourceCreators[source.sourceUrl];
+ if(!reviewed)return reviewedCreators.get(source.author);
+ assert.equal(reviewed.credit,source.author,source.sourceUrl);
+ return reviewed.creator;
+}
 const reviewedCreators=new Map([
  ['Ainars Brūvelis',{'@type':'Person',name:'Ainars Brūvelis'}],
  ['AleWi',{'@type':'Person',name:'AleWi'}],
@@ -71,7 +78,7 @@ test('image metadata resolver distinguishes original compositions, known creator
   for(const source of covers[route].sources||[]){
    photos++;
    const photo=images.find(row=>row['@id']===origin+source.src+'#image');
-   assert.deepEqual(photo.creator,reviewedCreators.get(source.author),source.src);
+   assert.deepEqual(photo.creator,creatorFor(source),source.src);
    assert.equal(photo.acquireLicensePage,source.sourceUrl);
    assert.equal(photo.creditText,source.author);
    assert(photo.copyrightNotice.includes(source.author),source.src);
@@ -102,6 +109,16 @@ test('image metadata resolver distinguishes original compositions, known creator
   const matching=Object.values(result).flat().filter(row=>row.contentUrl===origin+src);
   assert(matching.length>0,src);
   for(const image of matching)assert.deepEqual(image.creator,{'@type':'Person',name},src);
+ }
+ for(const [path, suffix, name] of [
+   ['/pasakumi/senas-uguns-nakts/', 'ventspils-960.webp','Edgars Šulcs'],
+   ['/pasakumi/zinatnieku-nakts/', 'rtu.jpg','Rīgas pašvaldības aģentūra “Rīgas investīciju un tūrisma aģentūra”'],
+   ['/saullekts-saulriets/auce/', 'auce-960.webp','Aldonis'],
+   ['/svetki-un-tradicijas/barikazu-aizstavju-atceres-diena/', 'barricades-2bc16298d73c-960.webp','Aivis Freidenfelds'],
+ ]){
+  const photo=result[path].find(image=>image.contentUrl.endsWith('/'+suffix));
+  assert.equal(photo.creator.name,name,path);
+  assert.equal(photo.creator['@type'],suffix==='rtu.jpg'?'Organization':'Person');
  }
  const homepage=result['/'];
  for(const image of homepage)for(const field of ['creator','creditText','copyrightNotice','license','acquireLicensePage'])assert(image[field],field);
@@ -147,7 +164,7 @@ test('photo-based social covers preserve exact third-party credit, source identi
    assert.equal(image.license,rights,route);
    assert.equal(image.acquireLicensePage,source.sourceUrl);
    assert(image.copyrightNotice.includes(source.author));assert(image.copyrightNotice.includes(source.license));
-   assert.deepEqual(image.creator,reviewedCreators.get(source.author),'Use reviewed source identities without assigning third-party photographs to the publisher');
+   assert.deepEqual(image.creator,creatorFor(source),'Use reviewed source identities without assigning third-party photographs to the publisher');
   }
  }
  assert.equal(pages,expectedPhotoPages);assert.equal(sources,expectedPhotoSources);

@@ -26,6 +26,10 @@ Vasaras vakars ir garš, tomēr [saulrieta laiks](/blogs/saullekts-saulriets-lat
 
 Saulriets nav slēdzis, kas vienā mirklī nodzēš visu gaismu. Pēc tā turpinās krēsla, bet mākoņi, koki un reljefs maina to, cik gaiša šķiet konkrētā vieta. Āra nodarbēm saglabā elastīgu secību: ja debesis ir piemērotas agrāk, nevajag gaidīt tikai vienu iepriekš pierakstītu minūti.
 
+### Vai uz saulrietu jābrauc vienā un tajā pašā laikā visā Latvijā?
+
+2027. gada 23. jūnijā tabulā [Daugavpilij](/saullekts-saulriets/daugavpils/?date=2027-06-23) saulriets ir ap plkst. 22.04, bet [Liepājai](/saullekts-saulriets/liepaja/?date=2027-06-23) ap plkst. 22.31. Ja gribat pie ūdens būt divdesmit minūtes iepriekš un no lauku mājām līdz krastam jāiet ceturtdaļstunda, Daugavpils piemērā jādodas ceļā ap plkst. 21.29, Liepājas piemērā ap plkst. 21.56. Pie meža ezera Saule aiz kokiem pazudīs agrāk. Pirms viesiem nosaukt laiku, izstaigā taku un apskati, vai rietumu pusē ir atvērts skats.
+
 ## Atstāj vietu laikapstākļu variantam
 
 Pārbaudi prognozi tuvāk pasākumam, nevis paļaujies uz sen saglabātu ekrānuzņēmumu. Arī tad, ja diena solīta silta, vakaram var vajadzēt papildu apģērbu un vietu, kur patverties no lietus. Norādi viesiem, vai būs iespējams ieiet telpās un kur nolikt slapjās mantas.

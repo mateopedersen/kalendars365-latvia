@@ -42,7 +42,7 @@ module AdventCalendar
     year=nil unless (2026..2030).include?(year)
     label=year ? "Adventes kalendārs #{year}" : 'Adventes kalendārs'
     yearnav=(2026..2030).map{|y| %(<a href="/adventes-kalendars/#{y}/#adventes-lodzini"#{year==y ? ' aria-current="page"' : ''}>#{y}</a>)}.join
-    overview = %(<section class="advent-year-overview"><div><h2>Kuru kalendāru atvērt?</h2><p>Izvēlies gadu, kurā plāno decembri. No 1. līdz 24. decembrim lodziņi piedāvā ikdienas idejas, bet svētdienu datumus atradīsi gada pārskatā. Ja vajag kopīgu plānu vairākām ierīcēm, izvēlies vienu ideju un saglabā to kā notikumu savā kalendārā.</p></div></section>)
+    overview = %(<section class="advent-year-overview"><div><h2>Kuru kalendāru atvērt?</h2><p>Izvēlies gadu, kurā plāno decembri. No 1. līdz 24. decembrim lodziņi piedāvā ikdienas idejas, bet svētdienu datumus atradīsi gada pārskatā. Ja vajag kopīgu plānu vairākām ierīcēm, izvēlies vienu ideju un saglabā to kā notikumu savā kalendārā.</p>#{ReadingCases.inline("/adventes-kalendars/")}</div></section>)
     if year
       christmas=Date.new(year,12,25);last_sunday=christmas-1;last_sunday-=1 until last_sunday.sunday?;sundays=(0..3).map{|i|last_sunday-21+i*7}
       weekday=%w[svētdiena pirmdiena otrdiena trešdiena ceturtdiena piektdiena sestdiena]
@@ -60,7 +60,7 @@ module AdventCalendar
       else
         "Ceturtā Advente ir #{fourth_sunday.day}. decembrī. Pēc tās līdz Ziemassvētku vakaram paliek #{24-fourth_sunday.day} dienas."
       end
-      overview=%(<section class="advent-year-overview"><div><p class="advent-kicker">#{year}. GADA DATUMI</p><h2>Kā decembris iekrīt #{year}. gadā?</h2><p>Pirmais lodziņš atveras 1. decembrī (#{weekday[door_start.wday]}). Pēdējais pārsteigums gaida 24. decembrī, Ziemassvētku vakarā. </p><p>#{h(first_week)} #{h(final_week)}</p><p><a href="https://katolis.lv/2023/12/svetdien-pirma-adventa-svetdiena/">Par četrām Adventes svētdienām</a></p></div><dl>#{sundays.each_with_index.map{|d,i| %(<div><dt>#{i+1}. Advente</dt><dd>#{d.day}. #{d.month==11 ? 'novembris' : 'decembris'} #{year}</dd></div>)}.join}</dl></section>)
+      overview=%(<section class="advent-year-overview"><div><p class="advent-kicker">#{year}. GADA DATUMI</p><h2>Kā decembris iekrīt #{year}. gadā?</h2><p>Pirmais lodziņš atveras 1. decembrī (#{weekday[door_start.wday]}). Pēdējais pārsteigums gaida 24. decembrī, Ziemassvētku vakarā. </p><p>#{h(first_week)} #{h(final_week)}</p><p><a href="https://katolis.lv/2023/12/svetdien-pirma-adventa-svetdiena/">Par četrām Adventes svētdienām</a></p>#{ReadingCases.inline("/adventes-kalendars/#{year}/")}</div><dl>#{sundays.each_with_index.map{|d,i| %(<div><dt>#{i+1}. Advente</dt><dd>#{d.day}. #{d.month==11 ? 'novembris' : 'decembris'} #{year}</dd></div>)}.join}</dl></section>)
     end
     doors=DATA['days'].map do |d|
       day=d['day'];tone=day%5==0 || day==24 ? 'ivory' : 'wine'

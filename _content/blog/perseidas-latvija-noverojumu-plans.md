@@ -12,7 +12,7 @@ Nosaukums saistīts ar šķietamo izcelsmes apgabalu debesīs, nevis prasību vi
 
 Plūsma atkārtojas ik gadu, taču maksimuma laika novērtējums un novērošanas apstākļi jāskatās konkrētajam gadam. Iepriekšējā augusta raksts nav automātisks nākamā gada grafiks. Īpaši uzmanīgi pārbaudi laika joslu, ja avots publicē notikuma brīdi UTC vai citai valstij paredzētā laikā.
 
-Šis ceļvedis nesola vienu nemainīgu maksimuma stundu 2027.–2030. gadam. Pirms katras sezonas pārbaudi aktuālu astronomisko avotu un vietējos apstākļus. Kalendārā var iepriekš atzīmēt iespējamu augusta novērojumu posmu, bet galīgo vakaru izvēlies tuvāk notikumam, kad ir pieejama lietderīga laikapstākļu prognoze.
+2027. gada grafikā atrasto maksimuma stundu nepārcel uz 2028. gada kalendāru. Pirms katras sezonas pārbaudi aktuālu astronomisko avotu un vietējos apstākļus. Kalendārā var iepriekš atzīmēt iespējamu augusta novērojumu posmu, bet galīgo vakaru izvēlies tuvāk notikumam, kad ir pieejama lietderīga laikapstākļu prognoze.
 
 ## Mēness gaisma ir svarīgs nosacījums
 
@@ -31,6 +31,10 @@ Meklē plašāku skatu prom no spilgtām vietējām gaismām, bet pārbaudi piek
 Dažas minūtes pie loga un ilgāks vakars ar atklātu debess skatu nav salīdzināmi novērojumi. Sagatavo ērtu sēdvietu, piemērotu apģērbu un iespēju mierīgi palikt izvēlētajā vietā. Bieža skatīšanās spilgtā telefona ekrānā var traucēt pierast pie tumsas un novērst uzmanību no debesīm.
 
 Nav vajadzīgs īpašs instruments, lai vienkārši vērotu meteorus ar plašu skatu. Ja ņem līdzi kameru, atvēli laiku tās sagatavošanai, bet neaizmirsti arī pats skatīties. Viena izdevusies ilgākas ekspozīcijas fotogrāfija neparāda to pašu, ko cilvēks redzēja vienā acumirklī, un nav godīgs garantētā iespaida paraugs.
+
+### Kā salīdzināt divus novērotājus, kas ieradušies dažādos laikos?
+
+Pieņemsim, ka pirmais novērotājs 40 minūtēs pamanījis sešus meteorus, bet otrs 20 minūtēs četrus. Vienādos 20 minūšu posmos vidēji iznāk trīs un četri. Lai saprastu starpību, pierakstiet arī pārtraukumus, skata virzienu un mākoņainību. Ja viens ieradās pēc [Mēness rieta Rīgā](/meness-lekts-un-riets/riga/?date=2027-08-13), kamēr otrs vēroja gaišākas debesis, apstākļi bija atšķirīgi. No tik īsa, personīga novērojuma nevar droši izsecināt visas plūsmas aktivitāti. Vislabāk salīdzināt minūtes, kurās abi vienlaikus skatījāties debesīs.
 
 ## Pieraksti apstākļus, ne tikai skaitu
 

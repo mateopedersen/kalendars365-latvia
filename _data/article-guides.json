@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-12",
+  "reviewedAt": "2026-12-12",
   "scope": "Concise summaries of the existing article body, not independent expert review.",
   "articles": {
     "latvijas-svetku-dienas-2027-planosana": {
@@ -221,6 +221,28 @@
       "action": {
         "label": "Salīdzināt dienas garumu",
         "href": "/dienas-garums/"
+      }
+    },
+    "latvijas-karoga-dienas-2027-seru-lente": {
+      "points": [
+        "2027. gadā četras no desmit ikgadējām karoga dienām ir sestdienā vai svētdienā.",
+        "Sēru noformējumam pie kāta vajag lenti, mastā karogu nolaiž līdz pusmastam.",
+        "Decembra atceres diena 2027. gadā ir 5. decembrī, bet 2028. gadā jau 3. decembrī."
+      ],
+      "action": {
+        "label": "Salīdzināt 2027. gada atceres dienas",
+        "href": "/atceres-dienas/2027/"
+      }
+    },
+    "riga-jelgava-vilciens-dienas-gaisma": {
+      "points": [
+        "Izvēlies pienākšanas un atiešanas laiku vienā stacijā, Jelgavā.",
+        "Atpakaļceļu līdz peronam atskaiti no vilciena laika. Gaismas rezervi atskaiti no saulrieta.",
+        "No abiem iegūtajiem laikiem agrākais nosaka pastaigas beigas."
+      ],
+      "action": {
+        "label": "Skatīt saulrieta laiku Jelgavā",
+        "href": "/saullekts-saulriets/jelgava/"
       }
     }
   }

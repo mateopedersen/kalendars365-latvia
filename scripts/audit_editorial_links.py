@@ -17,7 +17,7 @@ class ProseParser(html.parser.HTMLParser):
         self.stack=[];self.paragraphs=[];self.current=None;self.anchor=None
     def handle_starttag(self,tag,attrs):
         attrs=dict(attrs);classes=set(attrs.get('class','').split())
-        mode='article' if 'journal-prose' in classes else 'explanation' if 'page-reading-copy' in classes else None
+        mode='article' if 'journal-prose' in classes else 'explanation' if classes.intersection({'page-reading-copy','worked-example'}) else None
         if mode is None:mode=self.stack[-1][1] if self.stack else None
         if tag=='p' and mode:
             self.current={'kind':mode,'text':'','links':[]};self.paragraphs.append(self.current)

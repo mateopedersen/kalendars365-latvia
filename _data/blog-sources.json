@@ -110,5 +110,17 @@
   "commons-license": {
     "title": "Wikimedia Commons: failu izmantošana un licences",
     "url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia"
+  },
+  "flag-law": {
+    "title": "Latvijas valsts karoga likums, 7. un 15. pants",
+    "url": "https://likumi.lv/ta/id/200642-latvijas-valsts-karoga-likums"
+  },
+  "vivi": {
+    "title": "Vivi informācija vilcienu pasažieriem",
+    "url": "https://www.vivi.lv/lv/informacija-pasazieriem/"
+  },
+  "vivi-jelgava": {
+    "title": "Vivi paziņojumi par izmaiņām Jelgavas līnijā",
+    "url": "https://vivi.lv/lv/remontdarbi-un-izmainas/jelgavas-linijas-izmainas/"
   }
 }

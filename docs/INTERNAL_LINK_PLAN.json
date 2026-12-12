@@ -304,7 +304,13 @@
           "kind": "next"
         }
       ],
-      "reading": [],
+      "reading": [
+        {
+          "url": "/blogs/latvijas-karoga-dienas-2027-seru-lente/",
+          "title": "Latvijas karoga dienas 2027. gadā. Kad vajag melno lenti?",
+          "kind": "guide"
+        }
+      ],
       "discover": null,
       "blogRelated": [],
       "context": "2027"
@@ -5032,6 +5038,11 @@
       ],
       "pagination": [],
       "reading": [
+        {
+          "url": "/blogs/riga-jelgava-vilciens-dienas-gaisma/",
+          "title": "Ar vilcienu no Rīgas uz Jelgavu. Cik gara būs pastaiga gaismā?",
+          "kind": "guide"
+        },
         {
           "url": "/blogs/gimenes-kalendars-nedelas-planosana/",
           "title": "Kā izveidot ģimenes nedēļas kalendāru",
@@ -37278,7 +37289,13 @@
         }
       ],
       "pagination": [],
-      "reading": [],
+      "reading": [
+        {
+          "url": "/blogs/riga-jelgava-vilciens-dienas-gaisma/",
+          "title": "Ar vilcienu no Rīgas uz Jelgavu. Cik gara būs pastaiga gaismā?",
+          "kind": "guide"
+        }
+      ],
       "discover": null,
       "blogRelated": [],
       "context": "Jelgava"
@@ -42604,7 +42621,13 @@
         }
       ],
       "pagination": [],
-      "reading": [],
+      "reading": [
+        {
+          "url": "/blogs/latvijas-karoga-dienas-2027-seru-lente/",
+          "title": "Latvijas karoga dienas 2027. gadā. Kad vajag melno lenti?",
+          "kind": "guide"
+        }
+      ],
       "discover": null,
       "blogRelated": [],
       "context": null
@@ -45001,13 +45024,13 @@
       ],
       "reading": [
         {
-          "url": "/blogs/latvijas-svetku-dienas-2027-planosana/",
-          "title": "Kā plānot 2027. gada svētku brīvdienas Latvijā",
+          "url": "/blogs/latvijas-karoga-dienas-2027-seru-lente/",
+          "title": "Latvijas karoga dienas 2027. gadā. Kad vajag melno lenti?",
           "kind": "guide"
         },
         {
-          "url": "/blogs/atvalinajums-2027-garas-brivdienas/",
-          "title": "Kā izmantot garās brīvdienas atvaļinājumam 2027. gadā",
+          "url": "/blogs/latvijas-svetku-dienas-2027-planosana/",
+          "title": "Kā plānot 2027. gada svētku brīvdienas Latvijā",
           "kind": "guide"
         }
       ],
@@ -49394,7 +49417,13 @@
         }
       ],
       "pagination": [],
-      "reading": [],
+      "reading": [
+        {
+          "url": "/blogs/riga-jelgava-vilciens-dienas-gaisma/",
+          "title": "Ar vilcienu no Rīgas uz Jelgavu. Cik gara būs pastaiga gaismā?",
+          "kind": "guide"
+        }
+      ],
       "discover": null,
       "blogRelated": [],
       "context": null
@@ -51102,6 +51131,94 @@
       "blogRelated": [],
       "context": null
     },
+    "/blogs/latvijas-karoga-dienas-2027-seru-lente/": {
+      "parent": "/blogs/",
+      "breadcrumbs": [
+        {
+          "url": "/",
+          "title": "Sākums"
+        },
+        {
+          "url": "/blogs/",
+          "title": "Kalendāra blogs"
+        },
+        {
+          "url": "/blogs/latvijas-karoga-dienas-2027-seru-lente/",
+          "title": "Latvijas karoga dienas 2027. gadā. Kad vajag melno lenti?"
+        }
+      ],
+      "heading": "Rakstā minētie rīki",
+      "related": [
+        {
+          "url": "/atceres-dienas/2027/",
+          "title": "2027. gada atceres dienas",
+          "kind": "related"
+        },
+        {
+          "url": "/svetki-un-tradicijas/lacplesa-diena/",
+          "title": "Lāčplēša diena",
+          "kind": "related"
+        },
+        {
+          "url": "/svetku-dienas/2027/",
+          "title": "2027. gada svētku dienas Latvijā",
+          "kind": "related"
+        }
+      ],
+      "pagination": [],
+      "reading": [],
+      "discover": null,
+      "blogRelated": [
+        "latvijas-svetku-dienas-2027-planosana",
+        "gimenes-kalendars-nedelas-planosana",
+        "atvalinajums-2027-garas-brivdienas"
+      ],
+      "context": "Svētki"
+    },
+    "/blogs/riga-jelgava-vilciens-dienas-gaisma/": {
+      "parent": "/blogs/",
+      "breadcrumbs": [
+        {
+          "url": "/",
+          "title": "Sākums"
+        },
+        {
+          "url": "/blogs/",
+          "title": "Kalendāra blogs"
+        },
+        {
+          "url": "/blogs/riga-jelgava-vilciens-dienas-gaisma/",
+          "title": "Ar vilcienu no Rīgas uz Jelgavu. Cik gara būs pastaiga gaismā?"
+        }
+      ],
+      "heading": "Rakstā minētie rīki",
+      "related": [
+        {
+          "url": "/saullekts-saulriets/jelgava/",
+          "title": "Saullēkts un saulriets Jelgavā",
+          "kind": "related"
+        },
+        {
+          "url": "/dienas-planotajs/",
+          "title": "Dienas plānotājs",
+          "kind": "related"
+        },
+        {
+          "url": "/pasakumi/ledus-skulpturu-festivals-jelgava/",
+          "title": "Ledus skulptūru festivāls Jelgavā 2027",
+          "kind": "related"
+        }
+      ],
+      "pagination": [],
+      "reading": [],
+      "discover": null,
+      "blogRelated": [
+        "saullekts-saulriets-latvijas-pilsetas",
+        "zelta-stunda-latvija-fotoplanosana",
+        "ziemas-dienas-garums-latvija"
+      ],
+      "context": "Plānošana"
+    },
     "/blogs/latvijas-svetku-dienas-2027-planosana/": {
       "parent": "/blogs/",
       "breadcrumbs": [
@@ -51142,7 +51259,7 @@
       "blogRelated": [
         "atvalinajums-2027-garas-brivdienas",
         "ligo-un-jani-planosana-latvija",
-        "lieldienas-2027-datumi-un-plani"
+        "latvijas-karoga-dienas-2027-seru-lente"
       ],
       "context": "Svētki"
     },
@@ -51640,7 +51757,7 @@
       "blogRelated": [
         "zelta-stunda-latvija-fotoplanosana",
         "ziemas-dienas-garums-latvija",
-        "meness-fazes-un-vietejais-laiks"
+        "riga-jelgava-vilciens-dienas-gaisma"
       ],
       "context": "Debesis"
     },

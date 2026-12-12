@@ -3983,6 +3983,36 @@
           "title": "Copes kalendārs un makšķerēšanas liegumi Latvijā"
         }
       ]
+    },
+    {
+      "src": "/assets/blog/latvijas-karogi-1200.webp",
+      "author": "Reinis Inkēns, Saeimas Kanceleja / Saeima",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latvijas_karogi.jpg",
+      "sourceSha256": "deccf669410aa6d29b987808269d5038ae7d48320c2bf27642780c92a707e441",
+      "covers": [
+        {
+          "url": "/blogs/latvijas-karoga-dienas-2027-seru-lente/",
+          "image": "/assets/social-cards/v2/5ab532a872f35a8d-cb72da29f97e.jpg",
+          "title": "Latvijas karoga dienas 2027. gadā. Kad vajag melno lenti?"
+        }
+      ]
+    },
+    {
+      "src": "/assets/blog/jelgavas-stacija-1200.webp",
+      "author": "Ken Eckert",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jelgava_Train_Station%2C_Latvia.jpg",
+      "sourceSha256": "46f52fb8f7040bae13a6ba7f0c868ec6d7dd41a9d7a83db82a76b088c1c8d337",
+      "covers": [
+        {
+          "url": "/blogs/riga-jelgava-vilciens-dienas-gaisma/",
+          "image": "/assets/social-cards/v2/8e3d675679b9da0e-f57a9f2f88a5.jpg",
+          "title": "Ar vilcienu no Rīgas uz Jelgavu. Cik gara būs pastaiga gaismā?"
+        }
+      ]
     }
   ]
 }

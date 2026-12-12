@@ -14,6 +14,10 @@ Kas notiks, kad tas notiks un kurš ir atbildīgs? “Treniņš” ir īss nosau
 
 Atšķir pasākuma sākumu no izbraukšanas laika. Ja nodarbība sākas sešos, bet ceļš prasa pusstundu, kopīgajam plānam jārāda arī aizņemtais pārvietošanās posms. Pretējā gadījumā piecos trīsdesmit var nejauši tikt ieplānots vēl viens darbs, kas matemātiski ietilpst dienā, bet praktiski nav izdarāms.
 
+### Kā pierakstīt, kurš paņems atslēgas?
+
+Ja otrdien mājās jāielaiž meistars, ieraksts “santehniķis 16.00” neko nepasaka par atslēgām. [Dienas plānā](/dienas-planotajs/) vispirms ieraksti, kurš plkst. 15.30 tās saņems, pēc tam cilvēku, kurš būs uz vietas līdz darba beigām. Ja tikšanās laiku pārceļ, jāmaina abi ieraksti. Durvju kodu vai atslēgas slēptuvi kopīgā izdrukā neatstāj. Pēc vizītes pietiek ar vienu atzīmi, ka atslēgas nodotas atpakaļ. Nākamais ģimenes loceklis tad zinās, pie kā tās meklēt.
+
 ## Nedēļas sarunai pietiek ar īsu formātu
 
 Izvēlieties atkārtojamu brīdi, kad apskatāt nākamās septiņas dienas. Vispirms salīdziniet [skolas brīvlaiku](/blogs/skolas-brivlaiki-2027-gimenes-plans/) un pieaugušo [maiņu grafiku](/mainu-grafiks/) ar nemaināmajiem laikiem, pēc tam sadaliet nokļūšanu un mājas darbus. Noslēgumā katrs pasaka vienu lietu, kurai vajadzīgs atbalsts. Šāda secība palīdz nepazust garā sarunā par visām iespējamām nākotnes problēmām.

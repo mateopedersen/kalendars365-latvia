@@ -241,7 +241,8 @@ def observance_collection_markup
     %(<a class="observance-card" href="/svetki-un-tradicijas/#{h(article['slug'])}/">#{image}<span><strong>#{h(article['title'])}</strong><small>#{article['dayOff'] ? 'Likumā noteikta brīvdiena' : 'Latvijas kalendāra ieraksts'}</small>#{caption}</span></a>)
   end.join
   cultural_cards = cultural.map do |article|
-    %(<a class="observance-card cultural-card" href="#{h(article['url'])}"><span><strong>#{h(article['h1'])}</strong><small>Kultūras, gadskārtu vai astronomijas tēma</small></span></a>)
+    photo = tradition_card_photo(tradition_photo_for(article.fetch('url').split('/').last))
+    %(<a class="observance-card cultural-card" href="#{h(article['url'])}"><img src="#{h(photo.fetch('src'))}" srcset="#{h(photo['srcset'])}" sizes="(max-width: 640px) 94vw, (max-width: 960px) 44vw, 360px" alt="#{h(photo.fetch('alt'))}" loading="lazy" decoding="async" width="#{photo.fetch('width')}" height="#{photo.fetch('height')}"><span><strong>#{h(article['h1'])}</strong><small>#{h(ReadingCases::ALL.dig(article['url'], 'question') || article.fetch('description'))}</small></span></a>)
   end.join
   %(<section class="content-card"><p class="lead">Atrodi Latvijas svētku dienas, gadskārtu notikumus un citas nozīmīgas tēmas. Likumā noteiktās brīvdienas, piemiņas dienas un kultūras tradīcijas ir nodalītas pēc to faktiskā statusa.</p><label class="observance-filter-label">Meklēt nosaukumu<input type="search" data-observance-search placeholder="Meklē Latvijas svētku kalendārā"></label><h2>Latvijas svētki un atzīmējamās dienas</h2><div class="observance-grid" data-observance-grid>#{statutory_cards}#{cultural_cards}</div><p class="print-hint">Fotoattēlu paraksti norāda, vai redzams konkrētais notikums, vēsturisks arhīvs vai ilustratīvs attēls.</p></section>)
 end

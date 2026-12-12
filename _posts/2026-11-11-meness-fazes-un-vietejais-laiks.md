@@ -32,6 +32,10 @@ Avots var publicēt brīdi UTC, bet Latvijas kalendārs to pārveido vietējā l
 
 Pierakstā “Rīgas laiks” runa ir par laika joslu [Europe/Riga](/pulkstena-pargriesana/), nevis par īpašu tikai Rīgas iedzīvotājiem paredzētu fāzi. Tas ir ērts vienots Latvijas laika attēlojums. Ja pārsūti tabulu cilvēkam citā valstī, saglabā šo norādi, lai viņš to nepārprastu kā savu vietējo pulksteni.
 
+### Kuru vakaru rezervēt aprīļa pilnmēnesim?
+
+[2027. gada aprīļa tabulā](/meness-kalendars/2027/aprilis/) pilnmēness ir trešdien, 21. aprīlī, plkst. 1.27 pēc Latvijas laika. Ja fotografēšanas vietā vēlies būt jau lēkta laikā, brauciens jāplāno otrdienas vakarā. [Jelgavā 20. aprīlī](/meness-lekts-un-riets/jelgava/?date=2027-04-20) Mēness lec ap plkst. 20.46, dažas minūtes pēc saulrieta. No lēkta līdz precīzajam pilnmēness brīdim paiet četras stundas un 41 minūte. Lai nepalaistu garām pirmos kadrus, atgādinājumu piesaisti izbraukšanai 20. aprīlī. Pie fotogrāfijas savukārt saglabā īsto uzņemšanas datumu un laiku.
+
 ## Dienas attēlam vajadzīga aprēķina stunda
 {: #section-3}
 

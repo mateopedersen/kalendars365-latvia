@@ -1,0 +1,29 @@
+<section id="raksta-riks" class="journal-workshop" aria-labelledby="jelgavas-plans">
+  <h2 id="jelgavas-plans">Cik minūtes varēsi staigāt pa Jelgavu?</h2>
+  <p>Piemēra laikus aizstāj ar sava brauciena datiem no <a href="https://www.vivi.lv/lv/">Vivi saraksta</a>. Abi reisi ir vienā dienā pēc Latvijas laika. Rīks nepārbauda, vai vilciens kursē.</p>
+  <noscript>Aprēķina piemērs 6. februārim ir rakstā. Lai pārrēķinātu laiku citiem datumiem, iespējo JavaScript.</noscript>
+  <form data-jelgava-trip hidden>
+    <label>Datums<input type="date" name="day" value="2027-02-06" min="2026-01-01" max="2030-12-31" required></label>
+    <fieldset>
+      <legend>Laiki Jelgavas stacijā</legend>
+      <div class="journal-inputs">
+        <label>Ierašanās<input type="time" name="arrive" value="12:10" required></label>
+        <label>Atiešana<input type="time" name="leave" value="17:40" required></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Ceļš un rezerves minūtēs</legend>
+      <div class="journal-inputs">
+        <label>Līdz pastaigas sākumam<input type="number" name="out" min="0" max="720" value="25" required></label>
+        <label>Atpakaļ līdz peronam<input type="number" name="back" min="0" max="720" value="30" required></label>
+        <label>Rezerve pirms vilciena<input type="number" name="train" min="0" max="720" value="12" required></label>
+        <label>Rezerve pirms saulrieta<input type="number" name="sun" min="0" max="720" value="20" required></label>
+        <label>Pusdienas un pauzes<input type="number" name="pause" min="0" max="720" value="60" required></label>
+      </div>
+    </fieldset>
+    <label class="journal-check"><input type="checkbox" name="walkBack"> Arī atpakaļ līdz peronam iešu dienas gaismā</label>
+    <output aria-live="polite" aria-atomic="true"></output>
+    <button type="reset">Atjaunot februāra piemēru</button>
+  </form>
+  <p>Laiks aprēķināts <a href="/saullekts-saulriets/jelgava/">Jelgavas centram</a>, pieņemot brīvu horizontu. Agrā rītā pastaiga sākas ne ātrāk par saullēktu. Ēnas un mākoņi var saīsināt gaišo laiku.</p>
+</section>

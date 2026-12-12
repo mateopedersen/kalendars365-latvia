@@ -2,6 +2,295 @@
   "posts": [
     {
       "order": 1,
+      "slug": "latvijas-karoga-dienas-2027-seru-lente",
+      "title": "Latvijas karoga dienas 2027. gadā. Kad vajag melno lenti?",
+      "category": "Svētki",
+      "photoKey": "latvijas-karogi",
+      "description": "Desmit datumi pie mājas izkaramajam karogam, melnās lentes izmēri un decembra svētdienas aprēķins. Lejupielādē 2027. gada karoga dienas savam kalendāram.",
+      "related": [
+        "/atceres-dienas/2027/",
+        "/svetki-un-tradicijas/lacplesa-diena/",
+        "/svetku-dienas/2027/"
+      ],
+      "sourceIds": [
+        "flag-law",
+        "holidays"
+      ],
+      "author": "Silvis Balodis",
+      "date": "2026-12-12",
+      "editorial": {
+        "aiAssisted": true,
+        "nativeEditorReviewed": false
+      },
+      "url": "/blogs/latvijas-karoga-dienas-2027-seru-lente/",
+      "wordCount": 807,
+      "readingMinutes": 5,
+      "photo": {
+        "id": "latvijas-karogi",
+        "sourceFile": "/assets/blog/sources/latvijas-karogi.jpg",
+        "sourceSha256": "deccf669410aa6d29b987808269d5038ae7d48320c2bf27642780c92a707e441",
+        "author": "Reinis Inkēns, Saeimas Kanceleja / Saeima",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latvijas_karogi.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Latvijas_karogi.jpg",
+        "alt": "Divi Latvijas karogi vējā pie gaišas ēkas ar arkveida logiem.",
+        "caption": "Karogi pie ēkas parastajā noformējumā. Pie kāta virs karoga sēru dienās piestiprina melnu lenti.",
+        "src": "/assets/blog/latvijas-karogi-1200.webp",
+        "srcset": "/assets/blog/latvijas-karogi-640.webp 640w, /assets/blog/latvijas-karogi-1200.webp 1200w",
+        "width": 1200,
+        "height": 799,
+        "files": [
+          {
+            "src": "/assets/blog/latvijas-karogi-640.webp",
+            "width": 640,
+            "height": 426,
+            "bytes": 40988,
+            "sha256": "7f06e8aade57e459411860959c1c7e9796baa6df3472923249b58b9ea48a6068"
+          },
+          {
+            "src": "/assets/blog/latvijas-karogi-1200.webp",
+            "width": 1200,
+            "height": 799,
+            "bytes": 99444,
+            "sha256": "4155a1b325339c1acac4435412ec9e9a97c966fcf60e1aa19f84d0193789fa0e"
+          }
+        ],
+        "changes": "Samazināts izmērs un pārveidots WebP. Kartītēs iespējams attēla apgriezums.",
+        "visualReview": {
+          "date": "2026-12-12",
+          "sourceSha256": "deccf669410aa6d29b987808269d5038ae7d48320c2bf27642780c92a707e441",
+          "observation": "Divi Latvijas karogi vējā pie gaišas ēkas ar arkveida logiem.",
+          "method": "Actual-pixel contact-sheet review and Commons file, photographer and license check."
+        }
+      },
+      "toc": [
+        {
+          "id": "section-1",
+          "title": "Kad 2027. gadā pie mājas jāizkar Latvijas karogs?"
+        },
+        {
+          "id": "section-2",
+          "title": "Kuras ir piecas sēru karoga dienas?"
+        },
+        {
+          "id": "section-3",
+          "title": "Kā piemeklēt melno lenti?"
+        },
+        {
+          "id": "section-4",
+          "title": "Ko darīt, ja pagalmā ir masts?"
+        },
+        {
+          "id": "section-5",
+          "title": "Kādēļ decembrim vajag atsevišķu atkārtošanās kārtulu?"
+        },
+        {
+          "id": "section-6",
+          "title": "Vai atceres diena nozīmē sēru noformējumu?"
+        },
+        {
+          "id": "section-7",
+          "title": "Kā sagatavoties, ja maijā būsi prom?"
+        },
+        {
+          "id": "section-8",
+          "title": "Kā pārbaudīt sagatavoto kalendāru?"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Latvijas valsts karoga likums, 7. un 15. pants",
+          "url": "https://likumi.lv/ta/id/200642-latvijas-valsts-karoga-likums"
+        },
+        {
+          "title": "Latvijas svētku, atceres un atzīmējamo dienu likums",
+          "url": "https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam"
+        }
+      ],
+      "guide": {
+        "points": [
+          "2027. gadā četras no desmit ikgadējām karoga dienām ir sestdienā vai svētdienā.",
+          "Sēru noformējumam pie kāta vajag lenti, mastā karogu nolaiž līdz pusmastam.",
+          "Decembra atceres diena 2027. gadā ir 5. decembrī, bet 2028. gadā jau 3. decembrī."
+        ],
+        "action": {
+          "label": "Salīdzināt 2027. gada atceres dienas",
+          "href": "/atceres-dienas/2027/"
+        }
+      },
+      "flagDays": [
+        {
+          "iso": "2027-03-25",
+          "mourning": true
+        },
+        {
+          "iso": "2027-05-01",
+          "mourning": false
+        },
+        {
+          "iso": "2027-05-04",
+          "mourning": false
+        },
+        {
+          "iso": "2027-06-14",
+          "mourning": true
+        },
+        {
+          "iso": "2027-06-17",
+          "mourning": true
+        },
+        {
+          "iso": "2027-07-04",
+          "mourning": true
+        },
+        {
+          "iso": "2027-08-21",
+          "mourning": false
+        },
+        {
+          "iso": "2027-11-11",
+          "mourning": false
+        },
+        {
+          "iso": "2027-11-18",
+          "mourning": false
+        },
+        {
+          "iso": "2027-12-05",
+          "mourning": true
+        }
+      ],
+      "contentSha256": "673d33fd50c21a837fd3a23540cbbcf47112e42568079aab5709adbcfa6aee41"
+    },
+    {
+      "order": 2,
+      "slug": "riga-jelgava-vilciens-dienas-gaisma",
+      "title": "Ar vilcienu no Rīgas uz Jelgavu. Cik gara būs pastaiga gaismā?",
+      "category": "Plānošana",
+      "photoKey": "jelgavas-stacija",
+      "description": "Ievadi vilcienu laikus Jelgavā un ceļu līdz stacijai. Aprēķini, vai pastaigu saīsinās agrs saulriets vai atpakaļceļa vilciens, un salīdzini trīs gadalaikus.",
+      "related": [
+        "/saullekts-saulriets/jelgava/",
+        "/dienas-planotajs/",
+        "/pasakumi/ledus-skulpturu-festivals-jelgava/"
+      ],
+      "sourceIds": [
+        "vivi",
+        "vivi-jelgava",
+        "usno-rise"
+      ],
+      "author": "Silvis Balodis",
+      "date": "2026-12-12",
+      "editorial": {
+        "aiAssisted": true,
+        "nativeEditorReviewed": false
+      },
+      "url": "/blogs/riga-jelgava-vilciens-dienas-gaisma/",
+      "wordCount": 811,
+      "readingMinutes": 5,
+      "photo": {
+        "id": "jelgavas-stacija",
+        "sourceFile": "/assets/blog/sources/jelgavas-stacija.jpg",
+        "sourceSha256": "46f52fb8f7040bae13a6ba7f0c868ec6d7dd41a9d7a83db82a76b088c1c8d337",
+        "author": "Ken Eckert",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jelgava_Train_Station%2C_Latvia.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Jelgava_Train_Station%2C_Latvia.jpg",
+        "alt": "Jelgavas stacijas ēka ar arkveida logiem aiz laukuma un zaļa zāliena.",
+        "caption": "Jelgavas stacija no pilsētas puses. Atpakaļceļam no laukuma līdz peronam arī vajadzīgs laiks.",
+        "src": "/assets/blog/jelgavas-stacija-1200.webp",
+        "srcset": "/assets/blog/jelgavas-stacija-640.webp 640w, /assets/blog/jelgavas-stacija-1200.webp 1200w",
+        "width": 1200,
+        "height": 675,
+        "files": [
+          {
+            "src": "/assets/blog/jelgavas-stacija-640.webp",
+            "width": 640,
+            "height": 360,
+            "bytes": 52594,
+            "sha256": "f6afa81111f28989b0a627f614bfbb268884e20244c7c458e9dff3e623eb2d66"
+          },
+          {
+            "src": "/assets/blog/jelgavas-stacija-1200.webp",
+            "width": 1200,
+            "height": 675,
+            "bytes": 172466,
+            "sha256": "dfc71c7e74956d5fbcc971cdd4fc74d2e253b7cbf5a8c9128b23adb113ddd300"
+          }
+        ],
+        "changes": "Samazināts izmērs un pārveidots WebP. Kartītēs iespējams attēla apgriezums.",
+        "visualReview": {
+          "date": "2026-12-12",
+          "sourceSha256": "46f52fb8f7040bae13a6ba7f0c868ec6d7dd41a9d7a83db82a76b088c1c8d337",
+          "observation": "Jelgavas stacijas ēka ar arkveida logiem aiz laukuma un zaļa zāliena.",
+          "method": "Actual-pixel contact-sheet review and Commons file, photographer and license check."
+        }
+      },
+      "toc": [
+        {
+          "id": "section-1",
+          "title": "Kā sameklēt turpceļu un atpakaļceļu?"
+        },
+        {
+          "id": "section-2",
+          "title": "Kāpēc saulrietu skatīties Jelgavai?"
+        },
+        {
+          "id": "section-3",
+          "title": "No stacijas līdz pirmajai pieturai"
+        },
+        {
+          "id": "section-4",
+          "title": "Cikos jāsāk iet atpakaļ?"
+        },
+        {
+          "id": "section-5",
+          "title": "Cik laika atliek pašai pastaigai?"
+        },
+        {
+          "id": "section-6",
+          "title": "Ko maina jūnijs un decembris?"
+        },
+        {
+          "id": "section-7",
+          "title": "Kā rīkoties, ja pirmais vilciens kavējas?"
+        },
+        {
+          "id": "section-8",
+          "title": "Ko nosūtīt pārējiem braucējiem?"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vivi informācija vilcienu pasažieriem",
+          "url": "https://www.vivi.lv/lv/informacija-pasazieriem/"
+        },
+        {
+          "title": "Vivi paziņojumi par izmaiņām Jelgavas līnijā",
+          "url": "https://vivi.lv/lv/remontdarbi-un-izmainas/jelgavas-linijas-izmainas/"
+        },
+        {
+          "title": "USNO: lēkta, rieta un krēslas definīcijas",
+          "url": "https://aa.usno.navy.mil/faq/RST_defs"
+        }
+      ],
+      "guide": {
+        "points": [
+          "Izvēlies pienākšanas un atiešanas laiku vienā stacijā, Jelgavā.",
+          "Atpakaļceļu līdz peronam atskaiti no vilciena laika. Gaismas rezervi atskaiti no saulrieta.",
+          "No abiem iegūtajiem laikiem agrākais nosaka pastaigas beigas."
+        ],
+        "action": {
+          "label": "Skatīt saulrieta laiku Jelgavā",
+          "href": "/saullekts-saulriets/jelgava/"
+        }
+      },
+      "contentSha256": "418e805236678df8fea198ac50e735362d6fe48647a003011e68889b63b2914a"
+    },
+    {
+      "order": 3,
       "slug": "latvijas-svetku-dienas-2027-planosana",
       "title": "Kā plānot 2027. gada svētku brīvdienas Latvijā",
       "category": "Svētki",
@@ -23,8 +312,8 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/latvijas-svetku-dienas-2027-planosana/",
-      "wordCount": 818,
-      "readingMinutes": 5,
+      "wordCount": 902,
+      "readingMinutes": 6,
       "photo": {
         "id": "flag",
         "sourceFile": "/assets/category-photos/sources/flag.jpg",
@@ -119,10 +408,10 @@
           "href": "/svetku-dienas/2027/"
         }
       },
-      "contentSha256": "a15e4331479f8e44971f2772b8284c3788d1ca97329c3a150980339daccdf066"
+      "contentSha256": "fcf33c8b6dd6157ded12a38a6782a7cbffea078709390a3a3b154eb10371363b"
     },
     {
-      "order": 2,
+      "order": 4,
       "slug": "iso-nedelu-numuri-kalendara",
       "title": "Kā noteikt ISO nedēļas numuru gadu mijā",
       "category": "Plānošana",
@@ -143,7 +432,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/iso-nedelu-numuri-kalendara/",
-      "wordCount": 792,
+      "wordCount": 867,
       "readingMinutes": 5,
       "photo": {
         "id": "monthly",
@@ -239,10 +528,10 @@
           "href": "/nedelas-kalendars/2027/"
         }
       },
-      "contentSha256": "b117418859093477bd01fb6e193f72562b0ff8eeedd7e57bb70d352e753cfd2d"
+      "contentSha256": "d8963a242ec35fced7989ee53bc96be2ad2f4cbb00aa6eb253e66b6313aacd73"
     },
     {
-      "order": 3,
+      "order": 5,
       "slug": "garais-gads-2028-februaris",
       "title": "Ko 2028. gada 29. februāris maina kalendārā",
       "category": "Plānošana",
@@ -264,7 +553,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/garais-gads-2028-februaris/",
-      "wordCount": 791,
+      "wordCount": 868,
       "readingMinutes": 5,
       "photo": {
         "id": "clock",
@@ -360,10 +649,10 @@
           "href": "/kalendars/2028/februaris/"
         }
       },
-      "contentSha256": "301c7248219225f36849100c3313380bb492ecb50000ebca248c410a3f8933e9"
+      "contentSha256": "9d63fb8c294df82be192c4322cfdd7006326f0d611bdb7410cffed89e78a4dc3"
     },
     {
-      "order": 4,
+      "order": 6,
       "slug": "ligo-un-jani-planosana-latvija",
       "title": "Līgo vakara un Jāņu dienas plānošana",
       "category": "Svētki",
@@ -386,7 +675,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/ligo-un-jani-planosana-latvija/",
-      "wordCount": 786,
+      "wordCount": 867,
       "readingMinutes": 5,
       "photo": {
         "id": "ligo",
@@ -486,10 +775,10 @@
           "href": "/svetki-un-tradicijas/ligo-diena/"
         }
       },
-      "contentSha256": "422cea9455bece0827851f080404dadb3d3701cb7c00153e95e8166d652ecc70"
+      "contentSha256": "e492eb1395a746578821eda80b1486f70b8054bc60a12f89b7bb0d030900ba5b"
     },
     {
-      "order": 5,
+      "order": 7,
       "slug": "lieldienas-2027-datumi-un-plani",
       "title": "Kad ir Lieldienas 2027. gadā un kā plānot brīvdienas",
       "category": "Svētki",
@@ -511,7 +800,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/lieldienas-2027-datumi-un-plani/",
-      "wordCount": 790,
+      "wordCount": 869,
       "readingMinutes": 5,
       "photo": {
         "id": "easter",
@@ -611,10 +900,10 @@
           "href": "/svetku-dienas/2027/marts/"
         }
       },
-      "contentSha256": "91fd3958de22b860cee589b95612555300a472f265c4f25c594021aeac91f314"
+      "contentSha256": "8e99c6538c72f765c69a019a29fe3334b8d949ad5834f2472781b091c0891ddd"
     },
     {
-      "order": 6,
+      "order": 8,
       "slug": "varda-dienas-tradicionalais-paplasinatais-saraksts",
       "title": "Ar ko atšķiras tradicionālais un paplašinātais vārdadienu saraksts",
       "category": "Svētki",
@@ -635,7 +924,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/",
-      "wordCount": 778,
+      "wordCount": 853,
       "readingMinutes": 5,
       "photo": {
         "id": "flowers",
@@ -731,10 +1020,10 @@
           "href": "/varda-dienas/"
         }
       },
-      "contentSha256": "f3d3f81cc8dde58b7f1fde2caba82fab8ed640c7b52c523b4029041b316e4bb8"
+      "contentSha256": "4bd304349754eddba47819fb22bb0b482c9e83a4eebe1d575b7d4d38e2f2ea3f"
     },
     {
-      "order": 7,
+      "order": 9,
       "slug": "skolas-brivlaiki-2027-gimenes-plans",
       "title": "Kā ģimenei plānot skolas brīvlaikus 2027. gadā",
       "category": "Plānošana",
@@ -757,7 +1046,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/skolas-brivlaiki-2027-gimenes-plans/",
-      "wordCount": 808,
+      "wordCount": 882,
       "readingMinutes": 5,
       "photo": {
         "id": "school",
@@ -857,10 +1146,10 @@
           "href": "/skolas-brivlaiki/"
         }
       },
-      "contentSha256": "a4bb7bcd07a728e1532d736b4fb6cd23bccd121dd4e0f95559053fe3b4454603"
+      "contentSha256": "14a069f9572931536184e9335ec64f2eba7f3323c636b1b021988d0bb6eb4dc8"
     },
     {
-      "order": 8,
+      "order": 10,
       "slug": "studiju-kalendars-sesija-un-brivlaiks",
       "title": "Kā augstskolas kalendārā atrast sesiju un brīvlaiku",
       "category": "Plānošana",
@@ -882,7 +1171,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/studiju-kalendars-sesija-un-brivlaiks/",
-      "wordCount": 798,
+      "wordCount": 876,
       "readingMinutes": 5,
       "photo": {
         "id": "university",
@@ -982,10 +1271,10 @@
           "href": "/studiju-kalendars/"
         }
       },
-      "contentSha256": "4875a84cff23bfa406ceba43b3bddf63ca632f07c5f6127c9ee92b1fb2f991bb"
+      "contentSha256": "3631b4df6810994ab2fce253bce97417f4177fe10165f44a4a0099502490c558"
     },
     {
-      "order": 9,
+      "order": 11,
       "slug": "gimenes-kalendars-nedelas-planosana",
       "title": "Kā izveidot ģimenes nedēļas kalendāru",
       "category": "Plānošana",
@@ -1006,7 +1295,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/gimenes-kalendars-nedelas-planosana/",
-      "wordCount": 806,
+      "wordCount": 878,
       "readingMinutes": 5,
       "photo": {
         "id": "family",
@@ -1098,10 +1387,10 @@
           "href": "/gimenes-kalendars/"
         }
       },
-      "contentSha256": "e516dd76b75930f099a0446183f9377a83e8e7bca72fcdd719c93c50a607461b"
+      "contentSha256": "9587423117cd21582461b13ebfbe6aee6eb3029d01b9663b40287312faf52c67"
     },
     {
-      "order": 10,
+      "order": 12,
       "slug": "darba-dienas-un-stundas-ka-skaitit",
       "title": "Kā aprēķināt darba dienas un stundas Latvijā",
       "category": "Plānošana",
@@ -1123,7 +1412,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/darba-dienas-un-stundas-ka-skaitit/",
-      "wordCount": 785,
+      "wordCount": 865,
       "readingMinutes": 5,
       "photo": {
         "id": "calculator",
@@ -1219,10 +1508,10 @@
           "href": "/darba-dienu-kalendars/"
         }
       },
-      "contentSha256": "a668fc4679d4a1d27157b985bfc6ad355800430e23dca9785b04f2fc47b9f7c1"
+      "contentSha256": "d51e674f359e8479840bd84a61c3f20dd259a2ae7da8730ecef920069c9f5d3b"
     },
     {
-      "order": 11,
+      "order": 13,
       "slug": "atvalinajums-2027-garas-brivdienas",
       "title": "Kā izmantot garās brīvdienas atvaļinājumam 2027. gadā",
       "category": "Plānošana",
@@ -1244,7 +1533,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/atvalinajums-2027-garas-brivdienas/",
-      "wordCount": 784,
+      "wordCount": 869,
       "readingMinutes": 5,
       "photo": {
         "id": "jurmala",
@@ -1340,10 +1629,10 @@
           "href": "/garas-brivdienas/2027/"
         }
       },
-      "contentSha256": "f1ceba3abacd32fad54ace90f0a02db87de162e95caa1b3bff6fb41eddc302f0"
+      "contentSha256": "209d92c8532462589837858ddd15d1edb2ce5e68915d18851f8ffce7b3605917"
     },
     {
-      "order": 12,
+      "order": 14,
       "slug": "personigs-kalendars-fotografijas-druka",
       "title": "Kā sagatavot drukai kalendāru ar savām fotogrāfijām",
       "category": "Plānošana",
@@ -1364,7 +1653,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/personigs-kalendars-fotografijas-druka/",
-      "wordCount": 786,
+      "wordCount": 865,
       "readingMinutes": 5,
       "photo": {
         "id": "burgundy-planner",
@@ -1456,10 +1745,10 @@
           "href": "/izveidot-kalendaru/"
         }
       },
-      "contentSha256": "fc088470994d78a53fe9e97d42c8b16b76bdc263cf930d031a6d5d97ae8fa379"
+      "contentSha256": "f845d405639f4aa82623a61b1dd00ba5af240b591785ac41d0a934976a295028"
     },
     {
-      "order": 13,
+      "order": 15,
       "slug": "saullekts-saulriets-latvijas-pilsetas",
       "title": "Kāpēc saullēkts Rīgā un Liepājā nav vienā laikā?",
       "category": "Debesis",
@@ -1480,7 +1769,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/saullekts-saulriets-latvijas-pilsetas/",
-      "wordCount": 798,
+      "wordCount": 876,
       "readingMinutes": 5,
       "photo": {
         "id": "riga",
@@ -1576,10 +1865,10 @@
           "href": "/saullekts-saulriets/"
         }
       },
-      "contentSha256": "cc3a7376f055ddbab1f92242077cdc27502c6bcddbe2f0c9f346cff3cbbeb7f5"
+      "contentSha256": "51e53fe7dfdadd7bb1b89151e2be10e58759c0705176adc1eeb6a839d5da878d"
     },
     {
-      "order": 14,
+      "order": 16,
       "slug": "meness-fazes-un-vietejais-laiks",
       "title": "Kā lasīt Mēness fāžu kalendāru Latvijas laikā",
       "category": "Debesis",
@@ -1602,7 +1891,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/meness-fazes-un-vietejais-laiks/",
-      "wordCount": 801,
+      "wordCount": 877,
       "readingMinutes": 5,
       "photo": {
         "id": "moon",
@@ -1695,10 +1984,10 @@
           "href": "/meness-kalendars/"
         }
       },
-      "contentSha256": "8b24823b2154fec53572d3762447dae0d803e0ddefcc4b23e486ff31b29c34dd"
+      "contentSha256": "5ac7dffe317201c7935dac3d4e8b4170d5988f4e81a529eb15163f9070416ceb"
     },
     {
-      "order": 15,
+      "order": 17,
       "slug": "zelta-stunda-latvija-fotoplanosana",
       "title": "Kā ieplānot zeltaino stundu fotografēšanai Latvijā",
       "category": "Debesis",
@@ -1719,7 +2008,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/zelta-stunda-latvija-fotoplanosana/",
-      "wordCount": 799,
+      "wordCount": 883,
       "readingMinutes": 5,
       "photo": {
         "id": "summer",
@@ -1815,10 +2104,10 @@
           "href": "/saullekts-saulriets/"
         }
       },
-      "contentSha256": "e1c38b5834f57fe981aceafdced5efed1ce22b8d5a94ce393a22ad3d80398f57"
+      "contentSha256": "97768d59027d268468c6a44845fba2cd2b3e96e2de334888aed76e2640698dcb"
     },
     {
-      "order": 16,
+      "order": 18,
       "slug": "perseidas-latvija-noverojumu-plans",
       "title": "Kā izvēlēties nakti Perseīdu vērošanai Latvijā",
       "category": "Debesis",
@@ -1841,7 +2130,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/perseidas-latvija-noverojumu-plans/",
-      "wordCount": 805,
+      "wordCount": 881,
       "readingMinutes": 5,
       "photo": {
         "id": "perseids",
@@ -1941,10 +2230,10 @@
           "href": "/perseidas/"
         }
       },
-      "contentSha256": "8e7fd206b1cb4ebf80efe58df4b2d910a6b766fd21f8736ca4230dae35b723c5"
+      "contentSha256": "bd298470b6b0f190d18c5360cda739414567eadcc6938a06ce333e6695e32ec2"
     },
     {
-      "order": 17,
+      "order": 19,
       "slug": "pavasara-seja-latvija-darza-plans",
       "title": "Kā plānot pavasara sēju Latvijas dārzā",
       "category": "Dārzs",
@@ -1965,8 +2254,8 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/pavasara-seja-latvija-darza-plans/",
-      "wordCount": 857,
-      "readingMinutes": 5,
+      "wordCount": 936,
+      "readingMinutes": 6,
       "photo": {
         "id": "carrots",
         "sourceFile": "/assets/garden/photos/sources/burkani.jpg",
@@ -2061,10 +2350,10 @@
           "href": "/sejas-kalendars/"
         }
       },
-      "contentSha256": "dfd7c14781bbe32f945f831188b99bb2fe0af2ddc4a4b4d0887f6c68a52fb173"
+      "contentSha256": "5ca7ec27a43a27dd06b1647e741420960b7ba17c2f2e45b96c738fdd06c03e87"
     },
     {
-      "order": 18,
+      "order": 20,
       "slug": "tomatu-seja-un-izstadisana-latvija",
       "title": "Kad sēt tomātus un izstādīt dēstus Latvijā",
       "category": "Dārzs",
@@ -2085,7 +2374,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/tomatu-seja-un-izstadisana-latvija/",
-      "wordCount": 794,
+      "wordCount": 869,
       "readingMinutes": 5,
       "photo": {
         "id": "tomatoes",
@@ -2181,10 +2470,10 @@
           "href": "/sejas-kalendars/tomati/"
         }
       },
-      "contentSha256": "5277883ffc780b22f2ded60c8007a7c8ecb232a068efbcbb51e7e0f8c8a8cef4"
+      "contentSha256": "95a3d40a42a82df95d9767c4c9de43bb504c413e3e29e78b6d48b9fa7699dcc4"
     },
     {
-      "order": 19,
+      "order": 21,
       "slug": "rudens-latvija-gadalaiki-un-izbraucieni",
       "title": "Rudens sākums Latvijā un izbraucienu plānošana",
       "category": "Latvija",
@@ -2205,7 +2494,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/rudens-latvija-gadalaiki-un-izbraucieni/",
-      "wordCount": 802,
+      "wordCount": 875,
       "readingMinutes": 5,
       "photo": {
         "id": "autumn",
@@ -2297,10 +2586,10 @@
           "href": "/gadalaiki/"
         }
       },
-      "contentSha256": "0fa940804f10f212204affe0f4cbce1b82d405d6f2113df495f992a61ecc2773"
+      "contentSha256": "aecc24bc45f7f6d56ede9915eb9826e03f56fb2bb2cd622cc0d4a87da6c04dcb"
     },
     {
-      "order": 20,
+      "order": 22,
       "slug": "ziemas-dienas-garums-latvija",
       "title": "Kā ieplānot ziemas gaišās stundas Latvijā",
       "category": "Latvija",
@@ -2323,8 +2612,8 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/ziemas-dienas-garums-latvija/",
-      "wordCount": 826,
-      "readingMinutes": 5,
+      "wordCount": 909,
+      "readingMinutes": 6,
       "photo": {
         "id": "winter",
         "sourceFile": "/assets/category-photos/sources/winter.webp",
@@ -2423,10 +2712,10 @@
           "href": "/dienas-garums/"
         }
       },
-      "contentSha256": "8a4ad667d8e8901f51f9a58cfdb47cd29b8389752d032615c082c0bfffd24b9f"
+      "contentSha256": "5b53e54b9ebf8c7921bd57047d70b2718e30217f1790c1a0af58650ef5674503"
     }
   ],
-  "count": 20,
-  "wordCount": 16004,
-  "publishedAt": "2026-11-11"
+  "count": 22,
+  "wordCount": 19185,
+  "publishedAt": "2026-12-12"
 }

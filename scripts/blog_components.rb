@@ -1,5 +1,6 @@
 # frozen_string_literal: true
 require 'digest'
+require_relative 'flag_calendar'
 # Original long-form content is held separately from the route matrix and generated deterministically.
 module BlogComponents
   def self.word_count(text)
@@ -11,7 +12,7 @@ module BlogComponents
     photos=JSON.parse(File.read(File.join(root,'_data/blog-photos.json'))).fetch('photos').to_h{|p|[p.fetch('id'),p]}
     sources=JSON.parse(File.read(File.join(root,'_data/blog-sources.json')))
     owner=JSON.parse(File.read(File.join(root,'_data/owner.json')))
-    raise 'Expected 20 blog articles' unless briefs.length==20
+    raise 'Expected 22 blog articles' unless briefs.length==22 && briefs.map { |b| b.fetch('slug') }.uniq.length == 22
     posts=briefs.map do |brief|
       raw=File.read(File.join(root,"_content/blog/#{brief.fetch('slug')}.md"),encoding:'UTF-8')
       count=word_count(raw)
@@ -27,6 +28,7 @@ module BlogComponents
       photo=photos.fetch(brief.fetch('photoKey'))
       post=brief.merge('url'=>"/blogs/#{brief.fetch('slug')}/",'wordCount'=>count,'readingMinutes'=>(count/180.0).ceil,'photo'=>photo,'toc'=>toc,'sources'=>brief.fetch('sourceIds').map{|key|sources.fetch(key)})
       post['guide']=guides.fetch(brief.fetch('slug'))
+      post['flagDays']=FlagCalendar.export(root) if post['slug']=='latvijas-karoga-dienas-2027-seru-lente'
       post['contentSha256']=Digest::SHA256.hexdigest(JSON.generate([brief,raw,photo,post['sources'],post['guide']]))
       front={'layout'=>'blog-post','family'=>'blog_article','permalink'=>post['url'],'title'=>post['title'],'description'=>post['description'],'author'=>owner.fetch('name'),'date'=>post['date'],'reading_notes'=>false,'blog_slug'=>post['slug']}
       front.merge!(yield(post.fetch('url')))

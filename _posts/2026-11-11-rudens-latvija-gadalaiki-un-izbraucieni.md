@@ -39,6 +39,10 @@ Rudenī dienas saīsinās, un ceļš var paņemt lielu daļu no vēlamās pastai
 
 Saulrieta laiks nav solījums par pilnīgi vienādu redzamību visur. Mežā, reljefā un mākoņainā dienā apstākļi var atšķirties. Atstāj rezervi atgriešanās posmam un izvēlies maršrutu, kuru nepieciešamības gadījumā var saīsināt. Gaišā laika pārbaude palīdz pieņemt mierīgu lēmumu vēl pirms došanās ceļā.
 
+### Kā mainīt pārgājiena sākumu oktobra pēdējā svētdienā?
+
+Rīgā 2027. gada 30. oktobrī saulriets ir ap plkst. 17.45. [Svētdien, 31. oktobrī](/saullekts-saulriets/riga/?date=2027-10-31), pulkstenis saulrieta brīdī rāda jau ap 16.43. Ja apļa veikšanai vajag divas stundas un pie autostāvvietas vēlies atgriezties pusstundu pirms saulrieta, sestdienas sākuma robeža ir plkst. 15.15. Svētdien tā ir plkst. 14.13. Lielāko daļu starpības rada [pāreja uz ziemas laiku](/pulkstena-pargriesana/). Ceļam no mājām līdz takai pieskaiti vēl atsevišķu rezervi.
+
 ## Pārbaudi vietas aktuālo informāciju
 {: #section-4}
 
