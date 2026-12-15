@@ -882,6 +882,8 @@ exit if PREPARING_SOCIAL_COVERS
 File.write('_data/page-revisions.json',JSON.pretty_generate(page_revisions)+"\n")
 CalendarSitemap.write_source!(manifest)
 redirects = [
+  '/apple-touch-icon.png /assets/favicon-180.png 200',
+  '/apple-touch-icon-precomposed.png /assets/favicon-180.png 200',
   '/avoti/ /avoti-un-metodika/ 301',
   '/sikdatnes/ /sikdatnu-politika/ 301',
   '/lietošanas-noteikumi /lietošanas-noteikumi/ 301',
