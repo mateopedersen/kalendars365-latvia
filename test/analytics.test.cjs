@@ -33,3 +33,22 @@ test('saved valid choice is honored and blocked storage retains a session-only c
  const b=browser({saved:{version:1,analytics:true,expiresAt:Date.now()+5000}});assert.equal(b.scripts.length,1);assert(b.banner.hidden);
  const blocked=browser({blocked:true});blocked.click({consent:'analytics'});assert.equal(blocked.scripts.length,1);assert(blocked.banner.hidden);assert.equal(blocked.data.has(key),false);
 });
+
+test('footer reopens privacy settings with advertising off and keeps the saved choice until changed',()=>{
+ const footer=fs.readFileSync('_includes/footer.html','utf8');
+ const [button]=footer.match(/<button\b[^>]*\bdata-cookie-preferences\b[^>]*>/g)||[];
+ assert.ok(button,'footer privacy button');
+ const action=button.match(/\bdata-action="([^"]+)"/)?.[1];
+ assert.equal(action,'consent');
+ for(const analytics of [false,true]){
+  const b=browser({saved:{version:1,analytics,expiresAt:Date.now()+60000}});
+  const before=b.data.get(key);
+  b.click({action});
+  assert.equal(b.dialogs[0].open,true);
+  assert.equal(b.data.get(key),before);
+  assert.equal(b.scripts.length,Number(analytics));
+  b.click({analyticsChoice:analytics?'no':'yes'});
+  assert.equal(b.dialogs[0].open,false);
+  assert.equal(b.context.K365Analytics.choice().analytics,!analytics);
+ }
+});
