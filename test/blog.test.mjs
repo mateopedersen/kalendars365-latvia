@@ -73,3 +73,14 @@ test('reader worksheets exist and the clock-change entries start at 18:00 in Rig
  assert.ok(ics.includes('DTSTART:20270327T160000Z\r\n'));
  assert.ok(ics.includes('DTSTART:20271030T150000Z\r\n'));
 });
+
+test('personalized Latvian name-day pages link their illustrations to the licence directory',()=>{
+ const stories=json('_data/calendar-stories.json');
+ const paths=Object.keys(stories.entries).filter(path=>path.startsWith('/kalendars-ar-vardu/'));
+ assert.ok(paths.length>=21);
+ for(const path of paths) {
+  const entry=stories.entries[path], photo=stories.photos[entry.image], html=read('_site'+path+'index.html');
+  assert.ok(html.includes('class="calendar-story"') && html.includes('href="/pilsetas-un-fotografijas/#'+photo.credit+'"'),path);
+  assert.ok(html.includes(entry.heading),path);
+ }
+});

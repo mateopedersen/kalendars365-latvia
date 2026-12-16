@@ -407,6 +407,94 @@
       "height": 533,
       "alt": "Perseīdu meteori un Piena Ceļš virs Paranalas observatorijas Čīlē 2010. gadā.",
       "credit": "gada-foto-perseidas"
+    },
+    "kafija": {
+      "src": "/assets/calendar-photos/kafija-800.webp",
+      "srcset": "/assets/calendar-photos/kafija-400.webp 400w, /assets/calendar-photos/kafija-800.webp 800w, /assets/calendar-photos/kafija-1200.webp 1200w",
+      "width": 800,
+      "height": 600,
+      "alt": "Uz gaiša šķīvīša nolikta kafijas tasīte ar karotīti.",
+      "credit": "gada-foto-kafija"
+    },
+    "ragavas": {
+      "src": "/assets/calendar-photos/ragavas-800.webp",
+      "srcset": "/assets/calendar-photos/ragavas-400.webp 400w, /assets/calendar-photos/ragavas-800.webp 800w, /assets/calendar-photos/ragavas-1200.webp 1200w",
+      "width": 800,
+      "height": 560,
+      "alt": "Brauciens ar vadāmām ragavām pa sniegu Somijā.",
+      "credit": "gada-foto-ragavas"
+    },
+    "krasotas-olas": {
+      "src": "/assets/calendar-photos/krasotas-olas-800.webp",
+      "srcset": "/assets/calendar-photos/krasotas-olas-400.webp 400w, /assets/calendar-photos/krasotas-olas-800.webp 800w, /assets/calendar-photos/krasotas-olas-1200.webp 1200w",
+      "width": 800,
+      "height": 800,
+      "alt": "Krāsotas Lieldienu olas groziņā.",
+      "credit": "gada-foto-krasotas-olas"
+    },
+    "roze": {
+      "src": "/assets/calendar-photos/roze-800.webp",
+      "srcset": "/assets/calendar-photos/roze-400.webp 400w, /assets/calendar-photos/roze-800.webp 800w, /assets/calendar-photos/roze-1200.webp 1200w",
+      "width": 800,
+      "height": 1067,
+      "alt": "Rozā zieds un pumpuri uz krokainās rozes zara.",
+      "credit": "gada-foto-roze"
+    },
+    "kanelmaizites": {
+      "src": "/assets/calendar-photos/kanelmaizites-800.webp",
+      "srcset": "/assets/calendar-photos/kanelmaizites-400.webp 400w, /assets/calendar-photos/kanelmaizites-800.webp 800w, /assets/calendar-photos/kanelmaizites-1200.webp 1200w",
+      "width": 800,
+      "height": 600,
+      "alt": "Kanēļmaizītes ar cukura graudiņiem uz cepamā papīra.",
+      "credit": "gada-foto-kanelmaizites"
+    },
+    "margrietina": {
+      "src": "/assets/calendar-photos/margrietina-800.webp",
+      "srcset": "/assets/calendar-photos/margrietina-400.webp 400w, /assets/calendar-photos/margrietina-800.webp 800w, /assets/calendar-photos/margrietina-1200.webp 1200w",
+      "width": 800,
+      "height": 727,
+      "alt": "Balts pīpenes zieds ar dzeltenu vidu.",
+      "credit": "gada-foto-margrietina"
+    },
+    "berzs": {
+      "src": "/assets/calendar-photos/berzs-800.webp",
+      "srcset": "/assets/calendar-photos/berzs-400.webp 400w, /assets/calendar-photos/berzs-800.webp 800w, /assets/calendar-photos/berzs-1200.webp 1200w",
+      "width": 800,
+      "height": 1070,
+      "alt": "Zaļš bērza vainags uz zilu debesu fona.",
+      "credit": "gada-foto-berzs"
+    },
+    "vasaras-ezers": {
+      "src": "/assets/calendar-photos/vasaras-ezers-800.webp",
+      "srcset": "/assets/calendar-photos/vasaras-ezers-400.webp 400w, /assets/calendar-photos/vasaras-ezers-800.webp 800w, /assets/calendar-photos/vasaras-ezers-1200.webp 1200w",
+      "width": 800,
+      "height": 533,
+      "alt": "Mežaina sala un Saimes ezera smilšainais krasts Somijā.",
+      "credit": "gada-foto-vasaras-ezers"
+    },
+    "maize": {
+      "src": "/assets/calendar-photos/maize-800.webp",
+      "srcset": "/assets/calendar-photos/maize-400.webp 400w, /assets/calendar-photos/maize-800.webp 800w, /assets/calendar-photos/maize-1200.webp 1200w",
+      "width": 800,
+      "height": 533,
+      "alt": "Maizes klaips un divas nogrieztas šķēles.",
+      "credit": "gada-foto-maize"
+    },
+    "garais-gads": {
+      "src": "/assets/calendar-photos/garais-gads-800.webp",
+      "srcset": "/assets/calendar-photos/garais-gads-400.webp 400w, /assets/calendar-photos/garais-gads-800.webp 800w, /assets/calendar-photos/garais-gads-1200.webp 1200w",
+      "width": 800,
+      "height": 533,
+      "alt": "Atvērts nedēļas plānotājs ar 29. februāri un marta pirmajām dienām.",
+      "credit": "gada-foto-garais-gads"
+    },
+    "koru-estrade": {
+      "src": "/assets/blog/koru-estrade-1200.webp",
+      "srcset": "/assets/blog/koru-estrade-640.webp 640w, /assets/blog/koru-estrade-1200.webp 1200w",
+      "width": 1200,
+      "height": 800,
+      "alt": "Dziedātāji un klausītāji sarkanā gaismā Mežaparka estrādē.",
+      "credit": "blog-photo-koru-estrade"
     }
   },
   "entries": {
@@ -1130,6 +1218,174 @@
       "text": "Fotogrāfijā sakrātās meteoru pēdas grūti salīdzināt ar īsu skatienu debesīs. Pieraksti novērojuma sākumu un beigas, mākoņu daudzumu un meteoru skaitu. Salīdzini divus vienādi garus posmus.",
       "link": "/blogs/perseidas-latvija-noverojumu-plans/",
       "label": "Sagatavot novērojumu lapu"
+    },
+    "/kalendars-ar-vardu/alise/": {
+      "image": "tulpes",
+      "heading": "Kad ieplānot Alises vārda dienas brokastis?",
+      "text": "2027. gada 4. marts ir ceturtdiena, bet 2028. gadā tas iekrīt sestdienā. Ja sestdien gribi Alisi pārsteigt ar brokastīm un tulpēm, piektdienas pirkumu sarakstā jau laikus ieraksti ziedus.",
+      "link": "/dienas-planotajs/",
+      "label": "Izveido piektdienas pirkumu sarakstu"
+    },
+    "/kalendars-ar-vardu/amelija/": {
+      "image": "rudens",
+      "heading": "Rudens pastaiga Amēlijas vārda dienā",
+      "text": "2028. gada 5. oktobris ir ceturtdiena. Ja gribat pēc darba nofotografēties pie rudens lapām, vispirms noskaidrojiet, cikos jūsu pilsētā riet saule. Tikšanās laiku izvēlieties tā, lai pietiktu arī ceļam līdz parkam.",
+      "link": "/saullekts-saulriets/",
+      "label": "Atrodi saulrieta laiku savā pilsētā"
+    },
+    "/kalendars-ar-vardu/anna/": {
+      "image": "roze",
+      "heading": "Rozes Annai un atsevišķs ieraksts Martai",
+      "text": "2028. gada 26. jūlijs ir trešdiena. Nākamajā dienā vārda dienu svin Marta. Ja sveic abas, jau otrdien sagatavo divas kartītes un uz katras uzraksti savu novēlējumu.",
+      "link": "/kalendars-ar-vardu/marta/",
+      "label": "Atver Martas vārda dienas kalendāru"
+    },
+    "/kalendars-ar-vardu/emilija/": {
+      "image": "abolziedi",
+      "heading": "Kā saglabāt maija noskaņu dāvanā?",
+      "text": "Emīlijas vārda diena 2028. gadā ir pirmdien, 22. maijā. Kalendāram ar paša uzņemtu ziedošas ābeles foto atstāj brīvu malu uzrakstam. Pirms drukas pārbaudi, vai vārdā redzams garais ī.",
+      "link": "/blogs/personigs-kalendars-fotografijas-druka/",
+      "label": "Kā pielāgot fotogrāfiju drukai"
+    },
+    "/kalendars-ar-vardu/emils/": {
+      "image": "berzs",
+      "heading": "Emīla vārda diena pirms Līgo",
+      "text": "Trešdien, 2028. gada 21. jūnijā, līdz Līgo dienai paliek divas dienas. Ja svētku nedēļā brauksiet uz laukiem, uzraksti Emīlam jau trešdien. Apsveikuma nodošanu klātienē vari ieplānot kopā ar braucienu.",
+      "link": "/blogs/ligo-un-jani-planosana-latvija/",
+      "label": "Pārskati pirmssvētku nedēļu"
+    },
+    "/kalendars-ar-vardu/emma/": {
+      "image": "margrietina",
+      "heading": "Kā vienoties par jūnija pirmo piektdienu?",
+      "text": "2028. gada 2. jūnijs ir piektdiena. Emmas vārda dienas ielūgumā norādi, vai gaidi viesus uzreiz pēc darba vai vēlāk vakarā. Ja tikšanās ir dārzā, pievieno arī adresi, kur pulcēsieties lietus gadījumā.",
+      "link": "/nedelas-kalendars/2028/22/",
+      "label": "Apskati nedēļu, kad maiju nomaina jūnijs"
+    },
+    "/kalendars-ar-vardu/estere/": {
+      "image": "vasaras-ezers",
+      "heading": "Esteres svētdiena pie ūdens",
+      "text": "2028. gada 16. jūlijā Esteri var sveikt svētdienas izbraucienā. Ja daļa viesu brauc ar autobusu, vispirms noskaidro pēdējo reisu mājup un tikai tad izvēlies piknika sākumu. Svētdienas saraksts var atšķirties no darbdienu saraksta.",
+      "link": "/gimenes-kalendars/",
+      "label": "Saskaņo izbrauciena laikus"
+    },
+    "/kalendars-ar-vardu/everts/": {
+      "image": "tornis",
+      "heading": "Pēcpusdiena Dzintaros kopā ar Evertu",
+      "text": "Evertam vārda diena 2028. gadā ir otrdien, 22. augustā. Ja tikšanās vieta ir Dzintaru mežaparks, ielūgumā nosauc konkrētu vietu, piemēram, laukumu pie skatu torņa. Viesiem būs vieglāk citam citu atrast.",
+      "link": "/kalendars/2028/augusts/",
+      "label": "Skatīt augusta otrdienas"
+    },
+    "/kalendars-ar-vardu/gustavs/": {
+      "image": "krasotas-olas",
+      "heading": "Kad Lieldienas sakrīt ar Gustava svinībām?",
+      "text": "2027. gada 27. marts ir sestdiena starp Lielo piektdienu un Pirmajām Lieldienām. Savukārt 2028. gadā Gustava vārda diena ir pirmdien, un Lieldienas būs tikai aprīlī. Ielūgumā ieraksti pilnu datumu ar gadu.",
+      "link": "/blogs/lieldienas-2027-datumi-un-plani/",
+      "label": "Salīdzini brīvās dienas ap Lieldienām"
+    },
+    "/kalendars-ar-vardu/jekabs/": {
+      "image": "maize",
+      "heading": "Brokastu galds Jēkabam",
+      "text": "2028. gada 25. jūlijs ir otrdiena. Ja draugu lokā ir gan Jēkabs, gan Anna, brokastis varat sarīkot kopā. Kopīgo tikšanos ieraksti vienreiz, bet vārdus kalendārā atstāj katru savā datumā.",
+      "link": "/kalendars-ar-vardu/anna/",
+      "label": "Pārbaudi, kad sveikt Annu"
+    },
+    "/kalendars-ar-vardu/karlis/": {
+      "image": "ragavas",
+      "heading": "Kārļa vārda diena un brīvdiena kalnā",
+      "text": "Piektdien, 2028. gada 28. janvārī, iepriecini Kārli ar uzaicinājumu sestdien doties uz kalnu. Ja sniega nav, vienojieties par citu nodarbi. Rezerves plānu pievieno tam pašam sestdienas ierakstam.",
+      "link": "/kalendars/2028/janvaris/",
+      "label": "Atver janvāra pēdējo nedēļu"
+    },
+    "/kalendars-ar-vardu/marks/": {
+      "image": "kanelmaizites",
+      "heading": "Divi datumi novembra otrajā nedēļā",
+      "text": "2028. gada 10. novembris ir piektdiena. Ja piektdien darbā paredzēta kopīga kafijas pauze par godu Markam un Teodoram, maizītes pasūti abiem reizē. Teodoru atceries apsveikt jau iepriekšējā dienā.",
+      "link": "/kalendars-ar-vardu/teodors/",
+      "label": "Pārbaudi Teodora vārda dienu"
+    },
+    "/kalendars-ar-vardu/marta/": {
+      "image": "summer",
+      "heading": "Martas vārda dienas vakars pie jūras",
+      "text": "2028. gada 27. jūlijs ir ceturtdiena. Ja gribi Martai uzdāvināt kopīgu fotogrāfiju saulrietā, ieplāno arī gājienu no pieturas līdz jūrai. Saulrieta laiku skaties konkrētajai vietai piekrastē.",
+      "link": "/blogs/zelta-stunda-latvija-fotoplanosana/",
+      "label": "Izvēlies laiku vakara fotogrāfijai"
+    },
+    "/kalendars-ar-vardu/nora/": {
+      "image": "kanelmaizites",
+      "heading": "Kad cienāt Noru ar tikko ceptām maizītēm?",
+      "text": "2028. gada 12. jūnijs ir pirmdiena. Ja darba dienas rīts ir aizņemts, uz svētdienas vakaru pārcel iepirkšanos un galda klāšanu. Pirmdienas plānā atstāj laiku cepšanai un brokastīm.",
+      "link": "/dienas-planotajs/",
+      "label": "Saplāno pirmdienas rītu"
+    },
+    "/kalendars-ar-vardu/olivers/": {
+      "image": "sea",
+      "heading": "Izbrauciens Olivera vārda dienā",
+      "text": "2028. gada 10. jūlijs ir pirmdiena. Ja Oliveru gribi pārsteigt ar braucienu uz Ventspili, vispirms pārbaudi, vai izvēlētais atpūtas kuģītis pirmdienās kursē. Rezervācijā norādīto piestātni pievieno kalendāra ierakstam.",
+      "link": "/kalendars/2028/julijs/",
+      "label": "Atver 2028. gada jūliju"
+    },
+    "/kalendars-ar-vardu/olivija/": {
+      "image": "tradition-valentina-diena",
+      "heading": "Divas kartītes vienam datumam",
+      "text": "Olīvija un Olivers vārda dienu svin 10. jūlijā. Ja pasūti divus pušķus, pie katra pievieno kartīti ar saņēmēja vārdu. Pirms drukas pārbaudi, vai vārdā «Olīvija» pēc burta «l» ir garais «ī».",
+      "link": "/kalendars-ar-vardu/olivers/",
+      "label": "Apskati Olivera kalendāru"
+    },
+    "/kalendars-ar-vardu/ricards/": {
+      "image": "kafija",
+      "heading": "Kafija svētdien vai pirmdien?",
+      "text": "2027. gada 7. februārī Ričardu var sveikt svētdienas brokastīs. Pēc gada vārda diena iekrīt pirmdienā. Ja gribi saglabāt ieradumu tikties svētdienā, 2028. gadā ielūdz Ričardu jau 6. februārī.",
+      "link": "/kalendars/2028/februaris/",
+      "label": "Salīdzini februāra nedēļas nogales"
+    },
+    "/kalendars-ar-vardu/roberts/": {
+      "image": "winter",
+      "heading": "Ziemas pastaiga Roberta vārda dienā",
+      "text": "2028. gada 14. janvāris ir piektdiena. Ja Rīgā vēlies satikt Robertu vēl dienas gaismā, apskati saulrieta laiku pirms tikšanās sarunāšanas. Vakaram izvēlies labi apgaismotu vietu, kuru pazīst visi viesi.",
+      "link": "/blogs/ziemas-dienas-garums-latvija/",
+      "label": "Kā ziemā atrast gaišāko laiku"
+    },
+    "/kalendars-ar-vardu/sofija/": {
+      "image": "kuka",
+      "heading": "Kad pasūtīt Sofijas vārda dienas kūku?",
+      "text": "2028. gadā Sofijas vārda diena ir pirmdien, 15. maijā. Ja konditoreja pirmdienās ir slēgta, noskaidro piegādes iespējas jau iepriekšējā nedēļā. Pieraksti pasūtījuma numuru pie saņemšanas laika.",
+      "link": "/kalendars/2028/maijs/",
+      "label": "Apskati maija vidu kalendārā"
+    },
+    "/kalendars-ar-vardu/teodors/": {
+      "image": "pulkstenis",
+      "heading": "Kur satikt Teodoru pēc darba?",
+      "text": "2028. gada 9. novembris ir ceturtdiena. Ja satiekaties pie Laimas pulksteņa Rīgā, ieraksti ielūgumā arī laiku, kad dosieties tālāk. Tā cilvēks, kas kavējas, zinās, vai nākt pie pulksteņa vai uzreiz uz kafejnīcu.",
+      "link": "/nedelas-kalendars/2028/45/",
+      "label": "Apskati ceturtdienas plānu"
+    },
+    "/kalendars-ar-vardu/": {
+      "image": "kanelmaizites",
+      "heading": "Viens cienasts, divi apsveikumi",
+      "text": "Olivers un Olīvija vārda dienu svin 10. jūlijā. Kopīgajam cienastam kalendārā pietiek ar vienu ierakstu. Ja drukā kalendāru katram, pirms otrās kopijas saglabāšanas nomaini vārdu arī virsrakstā.",
+      "link": "/kalendars-ar-vardu/olivija/",
+      "label": "Apskati kalendāru ar vārdu Olīvija"
+    },
+    "/garais-gads/": {
+      "image": "garais-gads",
+      "heading": "No pirmdienas līdz trešdienai pāri mēneša robežai",
+      "text": "2028. gada 28. februāris ir pirmdiena, 29. februāris ir otrdiena, bet 1. marts ir trešdiena. Ja drukā tikai vienu mēnesi, pēdējās nedēļas darbi paliek uz divām lapām. Nedēļas skats parāda visus trīs datumus kopā.",
+      "link": "/nedelas-kalendars/2028/09/",
+      "label": "Skatīt 2028. gada 9. nedēļu"
+    },
+    "/skolas-kalendars/": {
+      "image": "school",
+      "heading": "Kuru dienu ierakstīt kā pirmo skolas dienu pēc brīvlaika?",
+      "text": "Kalendārā atrodi pēdējo brīvlaika dienu un pārbaudi, vai tai neseko nedēļas nogale vai svētku diena. Atsevišķi pieraksti pirmās stundas sākumu un skolas autobusa atiešanas laiku. Klases audzinātāja ziņā pārbaudi, vai nav izmaiņu tieši tavai klasei.",
+      "link": "/blogs/skolas-brivlaiki-2027-gimenes-plans/",
+      "label": "Kā saskaņot brīvlaiku ar ģimenes plāniem"
+    },
+    "/dienu-skaititajs/": {
+      "image": "koru-estrade",
+      "heading": "Kurā brīdī korim jābūt gatavam izbraukt?",
+      "text": "Ja mēģinājums sākas plkst. 15.00, ceļš aizņem 50 minūtes un tērpa maiņai vajag vēl 20, izbraukšana jāplāno ne vēlāk kā plkst. 13.50. Kalendārā ieraksti abus laikus. Atpakaļskaitīšanai izvēlies to brīdi, kad visiem jābūt autobusā.",
+      "link": "/blogs/kora-skates-diena-2027-laika-plans/",
+      "label": "Aprēķini kora skates dienas grafiku"
     }
   }
 }

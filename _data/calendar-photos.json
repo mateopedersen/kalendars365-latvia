@@ -681,5 +681,415 @@
     "sourceSha256": "6266235c965d1afa1622a8f2366c82c96131d6218b30614550cc3c278750f785",
     "credit": "gada-foto-debesis",
     "reviewedAt": "2026-12-16"
+  },
+  "kafija": {
+    "src": "/assets/calendar-photos/kafija-800.webp",
+    "width": 800,
+    "height": 600,
+    "bytes": 22368,
+    "sha256": "a31d6552e7afd9930bd6822470fa1d10bcb9476f1f4bdb4fd20aa969cdba579d",
+    "files": [
+      {
+        "src": "/assets/calendar-photos/kafija-400.webp",
+        "width": 400,
+        "height": 300,
+        "bytes": 7774,
+        "sha256": "dd2fa44a4269f38cdddc8d8e9828823e73a0235cf4137f00fa0515e0a9d3a502"
+      },
+      {
+        "src": "/assets/calendar-photos/kafija-800.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 22368,
+        "sha256": "a31d6552e7afd9930bd6822470fa1d10bcb9476f1f4bdb4fd20aa969cdba579d"
+      },
+      {
+        "src": "/assets/calendar-photos/kafija-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 44820,
+        "sha256": "83c3813c5f5b4f7df6ab863ded2100a59664f3a7b25a157b65e2da7f8f2b748a"
+      }
+    ],
+    "srcset": "/assets/calendar-photos/kafija-400.webp 400w, /assets/calendar-photos/kafija-800.webp 800w, /assets/calendar-photos/kafija-1200.webp 1200w",
+    "alt": "Uz gaiša šķīvīša nolikta kafijas tasīte ar karotīti.",
+    "author": "Julius Schorzman",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/A_small_cup_of_coffee.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceFile": "docs/sources/calendar-20261216/kafija.jpg",
+    "sourceSha256": "a3a5ad6f98018be9c3b8b26a5c15d426fe598067a1a70fc381a6258cd3db96f8",
+    "credit": "gada-foto-kafija",
+    "reviewedAt": "2026-12-16"
+  },
+  "ragavas": {
+    "src": "/assets/calendar-photos/ragavas-800.webp",
+    "width": 800,
+    "height": 560,
+    "bytes": 25576,
+    "sha256": "7f8dd98386f199143706e028803db6809de1c590affeeed892b6137d94d78f38",
+    "files": [
+      {
+        "src": "/assets/calendar-photos/ragavas-400.webp",
+        "width": 400,
+        "height": 280,
+        "bytes": 9404,
+        "sha256": "e125cb4dd3ffeca50591faaa8ad5f0c779b68b43a9be876adc335815d20bf112"
+      },
+      {
+        "src": "/assets/calendar-photos/ragavas-800.webp",
+        "width": 800,
+        "height": 560,
+        "bytes": 25576,
+        "sha256": "7f8dd98386f199143706e028803db6809de1c590affeeed892b6137d94d78f38"
+      },
+      {
+        "src": "/assets/calendar-photos/ragavas-1200.webp",
+        "width": 1200,
+        "height": 840,
+        "bytes": 46686,
+        "sha256": "706fd1d4103533c5e610cadc0e7eb5aae227e88728354e1820ab9d7edb5632b8"
+      }
+    ],
+    "srcset": "/assets/calendar-photos/ragavas-400.webp 400w, /assets/calendar-photos/ragavas-800.webp 800w, /assets/calendar-photos/ragavas-1200.webp 1200w",
+    "alt": "Brauciens ar vadāmām ragavām pa sniegu Somijā.",
+    "author": "kallerna",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowracer_in_Yyteri_1.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Snowracer_in_Yyteri_1.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceFile": "docs/sources/calendar-20261216/ragavas.jpg",
+    "sourceSha256": "6eb1017166f8a1ff9c836ca8bc88890754185be7fdf1b381621f2d53874f6a97",
+    "credit": "gada-foto-ragavas",
+    "reviewedAt": "2026-12-16"
+  },
+  "krasotas-olas": {
+    "src": "/assets/calendar-photos/krasotas-olas-800.webp",
+    "width": 800,
+    "height": 800,
+    "bytes": 49820,
+    "sha256": "ab48eabbe02585d3cd1e24bd4729790733d3a91e452ba017c8f558d07834b7c7",
+    "files": [
+      {
+        "src": "/assets/calendar-photos/krasotas-olas-400.webp",
+        "width": 400,
+        "height": 400,
+        "bytes": 18080,
+        "sha256": "177acc463c5fce207c619ac4d12899a9a99c160ce2744940f295956dbe04fbbd"
+      },
+      {
+        "src": "/assets/calendar-photos/krasotas-olas-800.webp",
+        "width": 800,
+        "height": 800,
+        "bytes": 49820,
+        "sha256": "ab48eabbe02585d3cd1e24bd4729790733d3a91e452ba017c8f558d07834b7c7"
+      },
+      {
+        "src": "/assets/calendar-photos/krasotas-olas-1200.webp",
+        "width": 1200,
+        "height": 1200,
+        "bytes": 85112,
+        "sha256": "d81929defd0b253336c650be5c7d0404a6fc3dcc397ff4066f44b3c3fde27f35"
+      }
+    ],
+    "srcset": "/assets/calendar-photos/krasotas-olas-400.webp 400w, /assets/calendar-photos/krasotas-olas-800.webp 800w, /assets/calendar-photos/krasotas-olas-1200.webp 1200w",
+    "alt": "Krāsotas Lieldienu olas groziņā.",
+    "author": "Ikonact",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bg-easter-eggs.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Bg-easter-eggs.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceFile": "docs/sources/calendar-20261216/krasotas-olas.jpg",
+    "sourceSha256": "1a2f0607cf34d34e67733979081f01c8185ffc7aa3080f8e3a2ca267c78fcd87",
+    "credit": "gada-foto-krasotas-olas",
+    "reviewedAt": "2026-12-16"
+  },
+  "roze": {
+    "src": "/assets/calendar-photos/roze-800.webp",
+    "width": 800,
+    "height": 1067,
+    "bytes": 116544,
+    "sha256": "38dc337957c329ed727a8ec22bae20aad79cfd9205958f699ad06ff29330398b",
+    "files": [
+      {
+        "src": "/assets/calendar-photos/roze-400.webp",
+        "width": 400,
+        "height": 533,
+        "bytes": 40052,
+        "sha256": "2a8b7a049757f3f5f35d7a9e60e7da08e4eda975f38dba734de159ead24016eb"
+      },
+      {
+        "src": "/assets/calendar-photos/roze-800.webp",
+        "width": 800,
+        "height": 1067,
+        "bytes": 116544,
+        "sha256": "38dc337957c329ed727a8ec22bae20aad79cfd9205958f699ad06ff29330398b"
+      },
+      {
+        "src": "/assets/calendar-photos/roze-1200.webp",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 218164,
+        "sha256": "8092334f281432ce6b06ed02ef37ee72c327e67898cecd9dba00e5e96a10a6f7"
+      }
+    ],
+    "srcset": "/assets/calendar-photos/roze-400.webp 400w, /assets/calendar-photos/roze-800.webp 800w, /assets/calendar-photos/roze-1200.webp 1200w",
+    "alt": "Rozā zieds un pumpuri uz krokainās rozes zara.",
+    "author": "Qwert1234",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosa_rugosa_Tokyo.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Rosa_rugosa_Tokyo.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceFile": "docs/sources/calendar-20261216/roze.jpg",
+    "sourceSha256": "1b703df37378b63c0ff8975ab78909d7560440b55986671251810239403f468d",
+    "credit": "gada-foto-roze",
+    "reviewedAt": "2026-12-16"
+  },
+  "kanelmaizites": {
+    "src": "/assets/calendar-photos/kanelmaizites-800.webp",
+    "width": 800,
+    "height": 600,
+    "bytes": 105110,
+    "sha256": "5ba705ec791c6e9cad9457fb4f823dbf3db3eff12d8169102e566a1fed92235d",
+    "files": [
+      {
+        "src": "/assets/calendar-photos/kanelmaizites-400.webp",
+        "width": 400,
+        "height": 300,
+        "bytes": 31502,
+        "sha256": "590185f41fbd6c4043a14b2083bde45eeeaf74071f40f35fcabae7ddde7dbcf9"
+      },
+      {
+        "src": "/assets/calendar-photos/kanelmaizites-800.webp",
+        "width": 800,
+        "height": 600,
+        "bytes": 105110,
+        "sha256": "5ba705ec791c6e9cad9457fb4f823dbf3db3eff12d8169102e566a1fed92235d"
+      },
+      {
+        "src": "/assets/calendar-photos/kanelmaizites-1200.webp",
+        "width": 1200,
+        "height": 900,
+        "bytes": 213898,
+        "sha256": "969a00c707bf45737728c3828332c919b2aadd3d92b5f9bdb0569fb44d75b2c5"
+      }
+    ],
+    "srcset": "/assets/calendar-photos/kanelmaizites-400.webp 400w, /assets/calendar-photos/kanelmaizites-800.webp 800w, /assets/calendar-photos/kanelmaizites-1200.webp 1200w",
+    "alt": "Kanēļmaizītes ar cukura graudiņiem uz cepamā papīra.",
+    "author": "Anneli Salo",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cinnamon_rollsKorvapuusteja_DSC08061_C.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Cinnamon_rollsKorvapuusteja_DSC08061_C.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceFile": "docs/sources/calendar-20261216/kanelmaizites.jpg",
+    "sourceSha256": "6794b4293cbfe48fce5588d842dbd1d3f1e88745eb841bd12ee084a155b6482b",
+    "credit": "gada-foto-kanelmaizites",
+    "reviewedAt": "2026-12-16"
+  },
+  "margrietina": {
+    "src": "/assets/calendar-photos/margrietina-800.webp",
+    "width": 800,
+    "height": 727,
+    "bytes": 38512,
+    "sha256": "e1c67f313c0ae76048339789acf5e0e7f4abd4a1a6ff99d41b51b53ac3768969",
+    "files": [
+      {
+        "src": "/assets/calendar-photos/margrietina-400.webp",
+        "width": 400,
+        "height": 364,
+        "bytes": 14158,
+        "sha256": "28c973b9fa7618397fb16f2b9f5980d8f7b7021f3c67896eb5085f09e2106d33"
+      },
+      {
+        "src": "/assets/calendar-photos/margrietina-800.webp",
+        "width": 800,
+        "height": 727,
+        "bytes": 38512,
+        "sha256": "e1c67f313c0ae76048339789acf5e0e7f4abd4a1a6ff99d41b51b53ac3768969"
+      },
+      {
+        "src": "/assets/calendar-photos/margrietina-1200.webp",
+        "width": 1200,
+        "height": 1091,
+        "bytes": 68554,
+        "sha256": "830e726f775a520f20e3f23723dbef239035a90f5612b2dbf41b090132d2e444"
+      }
+    ],
+    "srcset": "/assets/calendar-photos/margrietina-400.webp 400w, /assets/calendar-photos/margrietina-800.webp 800w, /assets/calendar-photos/margrietina-1200.webp 1200w",
+    "alt": "Balts pīpenes zieds ar dzeltenu vidu.",
+    "author": "© 2008 Derek Ramsey (Ram-Man) un Chanticleer Garden",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leucanthemum_vulgare_%27Filigran%27_Flower_2200px.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Leucanthemum_vulgare_%27Filigran%27_Flower_2200px.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceFile": "docs/sources/calendar-20261216/margrietina.jpg",
+    "sourceSha256": "f659ead8aa48b198712ef7bdbbbdef9426dab64fa86fcc1985327bb239098a2e",
+    "credit": "gada-foto-margrietina",
+    "reviewedAt": "2026-12-16"
+  },
+  "berzs": {
+    "src": "/assets/calendar-photos/berzs-800.webp",
+    "width": 800,
+    "height": 1070,
+    "bytes": 294276,
+    "sha256": "d0b43fa2f5f9561625db71f2fc193999c5c5cbbcf1259c88130c833e00561e8d",
+    "files": [
+      {
+        "src": "/assets/calendar-photos/berzs-400.webp",
+        "width": 400,
+        "height": 535,
+        "bytes": 71596,
+        "sha256": "ddec5dfa1cc40e0df5214e58b76c2f9af6c2aa4b7673207470d75e2a2720b045"
+      },
+      {
+        "src": "/assets/calendar-photos/berzs-800.webp",
+        "width": 800,
+        "height": 1070,
+        "bytes": 294276,
+        "sha256": "d0b43fa2f5f9561625db71f2fc193999c5c5cbbcf1259c88130c833e00561e8d"
+      },
+      {
+        "src": "/assets/calendar-photos/berzs-1200.webp",
+        "width": 1200,
+        "height": 1604,
+        "bytes": 460392,
+        "sha256": "b2b2125309094761d0b03ae02c6a3a58b404521a9227f4f111abe1bad8449648"
+      }
+    ],
+    "srcset": "/assets/calendar-photos/berzs-400.webp 400w, /assets/calendar-photos/berzs-800.webp 800w, /assets/calendar-photos/berzs-1200.webp 1200w",
+    "alt": "Zaļš bērza vainags uz zilu debesu fona.",
+    "author": "Willow",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Betula_pendula_001.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Betula_pendula_001.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "sourceFile": "docs/sources/calendar-20261216/berzs.jpg",
+    "sourceSha256": "4b592f8860b1135ec64c58c3581fb9ed0c139d9cae623f16d04a9763700e9405",
+    "credit": "gada-foto-berzs",
+    "reviewedAt": "2026-12-16"
+  },
+  "vasaras-ezers": {
+    "src": "/assets/calendar-photos/vasaras-ezers-800.webp",
+    "width": 800,
+    "height": 533,
+    "bytes": 77088,
+    "sha256": "496dbd5ccd95daecdcb42e38332a9925deaf102a057f50bba65408643ead55d8",
+    "files": [
+      {
+        "src": "/assets/calendar-photos/vasaras-ezers-400.webp",
+        "width": 400,
+        "height": 267,
+        "bytes": 19386,
+        "sha256": "e97f6918a3caa39c4de252be0c0368ee9310f72d4e55bed6f294e1c76eca0326"
+      },
+      {
+        "src": "/assets/calendar-photos/vasaras-ezers-800.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 77088,
+        "sha256": "496dbd5ccd95daecdcb42e38332a9925deaf102a057f50bba65408643ead55d8"
+      },
+      {
+        "src": "/assets/calendar-photos/vasaras-ezers-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 153218,
+        "sha256": "03a93f06e32e6ca302fd724a57b64eb011cc42e6e0abce32bc4a78e28cc93391"
+      }
+    ],
+    "srcset": "/assets/calendar-photos/vasaras-ezers-400.webp 400w, /assets/calendar-photos/vasaras-ezers-800.webp 800w, /assets/calendar-photos/vasaras-ezers-1200.webp 1200w",
+    "alt": "Mežaina sala un Saimes ezera smilšainais krasts Somijā.",
+    "author": "Timo Saarinen",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hietasaari,_Lake_Saimaa.JPG",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Hietasaari%2C_Lake_Saimaa.JPG",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceFile": "docs/sources/calendar-20261216/vasaras-ezers.jpg",
+    "sourceSha256": "6026f7cf03edcd65671defab2cb913db285590af36e48e96582655e0d5904079",
+    "credit": "gada-foto-vasaras-ezers",
+    "reviewedAt": "2026-12-16"
+  },
+  "maize": {
+    "src": "/assets/calendar-photos/maize-800.webp",
+    "width": 800,
+    "height": 533,
+    "bytes": 88328,
+    "sha256": "2013cbe795a8030a26d406635d44fd13b3af761de040351635ec10b62f777dc6",
+    "files": [
+      {
+        "src": "/assets/calendar-photos/maize-400.webp",
+        "width": 400,
+        "height": 267,
+        "bytes": 23426,
+        "sha256": "bd96d01c11c48cad5254bf75ce5999fd784c6d3bc63451d3a77b970c63a881c5"
+      },
+      {
+        "src": "/assets/calendar-photos/maize-800.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 88328,
+        "sha256": "2013cbe795a8030a26d406635d44fd13b3af761de040351635ec10b62f777dc6"
+      },
+      {
+        "src": "/assets/calendar-photos/maize-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 176762,
+        "sha256": "18e248541df80324d6807552ae6ec8a47b669c410c8f6c33d65bb0bc9d0bddda"
+      }
+    ],
+    "srcset": "/assets/calendar-photos/maize-400.webp 400w, /assets/calendar-photos/maize-800.webp 800w, /assets/calendar-photos/maize-1200.webp 1200w",
+    "alt": "Maizes klaips un divas nogrieztas šķēles.",
+    "author": "FranHogan",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fresh_made_bread_05.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Fresh_made_bread_05.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceFile": "docs/sources/calendar-20261216/maize.jpg",
+    "sourceSha256": "de3234dcb4572a8684f93b8708897af94d56c279dcb14c0a9e85a52f733c8c9e",
+    "credit": "gada-foto-maize",
+    "reviewedAt": "2026-12-16"
+  },
+  "garais-gads": {
+    "src": "/assets/calendar-photos/garais-gads-800.webp",
+    "width": 800,
+    "height": 533,
+    "bytes": 24874,
+    "sha256": "cd1d84708b6718c7b222c126221d3b837ec97b2eb207b7e401688fbe1fdd97d9",
+    "files": [
+      {
+        "src": "/assets/calendar-photos/garais-gads-400.webp",
+        "width": 400,
+        "height": 267,
+        "bytes": 9046,
+        "sha256": "7ab3d555c4f27d8d620241bf0c7b29bf44b2b376fa3568276ddb4fb0e22a952a"
+      },
+      {
+        "src": "/assets/calendar-photos/garais-gads-800.webp",
+        "width": 800,
+        "height": 533,
+        "bytes": 24874,
+        "sha256": "cd1d84708b6718c7b222c126221d3b837ec97b2eb207b7e401688fbe1fdd97d9"
+      },
+      {
+        "src": "/assets/calendar-photos/garais-gads-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 35916,
+        "sha256": "a6c7c174b316224f936c07f6deba86a155301a1adc0df2eb0c49fb48f4adb3d4"
+      }
+    ],
+    "srcset": "/assets/calendar-photos/garais-gads-400.webp 400w, /assets/calendar-photos/garais-gads-800.webp 800w, /assets/calendar-photos/garais-gads-1200.webp 1200w",
+    "alt": "Atvērts nedēļas plānotājs ar 29. februāri un marta pirmajām dienām.",
+    "author": "Fluff",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calendar-leapyeardate.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Calendar-leapyeardate.jpg",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceFile": "docs/sources/calendar-20261216/garais-gads.jpg",
+    "sourceSha256": "60028d1009e01495350c7e7d2e9962cf240b02b5458b2f76614c6dbaee7247af",
+    "credit": "gada-foto-garais-gads",
+    "reviewedAt": "2026-12-16"
   }
 }
