@@ -45,6 +45,8 @@ test('all day photos, social previews and credits use the same reviewed identity
   assert.equal(source.sourceSha256,photo.sourceSha256,a.url+' reviewed source checksum');
   assert(html.includes('property="og:image" content="https://kalendars365.lv'+preview.src+'"'),a.url);
   assert(html.includes('property="og:image:alt" content="'+esc(preview.alt)+'"'),a.url);
+  const creditHref='href="/pilsetas-un-fotografijas/#occasion-photo-'+a.photo.id+'"';
+  assert.equal(html.split(creditHref).length - 1, 1, a.url+' must link to its own credit exactly once');
   assert(credits.includes('id="occasion-photo-'+a.photo.id+'"'),a.url);
   assert.deepEqual(usage[a.photo.id],[{title:a.title,url:a.url}]);
  }

@@ -144,7 +144,9 @@ def tradition_sources_markup(slug, heading='Avoti par šo tēmu')
     note = source['note'].to_s.empty? ? '' : %(<small>#{h(source['note'])}</small>)
     %(<li>#{a(source.fetch('url'),source.fetch('title'))}#{note}</li>)
   end.join
-  %(<section class="tradition-sources" id="temas-avoti" data-tradition-sources><h3>#{h(heading)}</h3><ul>#{links}</ul></section>)
+  image = TRADITION_LINKING.topic(slug).fetch('photo')
+  photo_link = a("/pilsetas-un-fotografijas/#occasion-photo-#{image.fetch('id')}", 'Ievada foto autors, avots un licence')
+  %(<section class="tradition-sources" id="temas-avoti" data-tradition-sources><h3>#{h(heading)}</h3><ul>#{links}<li>#{photo_link}</li></ul></section>)
 end
 
 def tradition_related_markup(slug)
