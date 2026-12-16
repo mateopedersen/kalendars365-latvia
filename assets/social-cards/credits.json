@@ -44,16 +44,6 @@
           "title": "Rīgas dzimšanas diena 2027"
         },
         {
-          "url": "/pasakumi/melna-piektdiena/",
-          "image": "/assets/social-cards/v2/3d311317c741b873-67784c06833a.jpg",
-          "title": "Melnā piektdiena 2027 Latvijā"
-        },
-        {
-          "url": "/pasakumi/kiberpirmdiena/",
-          "image": "/assets/social-cards/v2/8bb31e18dda5359f-59d2d53a6b9d.jpg",
-          "title": "Kiberpirmdiena 2027 Latvijā"
-        },
-        {
           "url": "/blogs/saullekts-saulriets-latvijas-pilsetas/",
           "image": "/assets/social-cards/v2/3a74caefebb96732-479b17003998.jpg",
           "title": "Kāpēc saullēkts Rīgā un Liepājā nav vienā laikā?"
@@ -3830,6 +3820,36 @@
       ]
     },
     {
+      "src": "/assets/event-guides/melna-piektdiena-960.webp",
+      "author": "Kippelboy",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Friday_2015_Cerdanyola.jpg",
+      "sourceSha256": "3cf0246fd7fcfda6b5b779c4cd128f87353ff795e17da466f08ee2f60b048dd6",
+      "covers": [
+        {
+          "url": "/pasakumi/melna-piektdiena/",
+          "image": "/assets/social-cards/v2/3d311317c741b873-9507168cd935.jpg",
+          "title": "Melnā piektdiena 2027 Latvijā"
+        }
+      ]
+    },
+    {
+      "src": "/assets/event-guides/kiberpirmdiena-960.webp",
+      "author": "© European Union, 2026 · Bogdan Hoyaux / European Commission",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shopping_online_with_bank_card.jpg",
+      "sourceSha256": "ef4aa05c684d83b1df2da53b4e948490a2f4ce49eca515d77349f3a223bd3bf8",
+      "covers": [
+        {
+          "url": "/pasakumi/kiberpirmdiena/",
+          "image": "/assets/social-cards/v2/8bb31e18dda5359f-383ab159a125.jpg",
+          "title": "Kiberpirmdiena 2027 Latvijā"
+        }
+      ]
+    },
+    {
       "src": "/assets/blog/flag-780.webp",
       "author": "Xil",
       "license": "CC BY-SA 3.0",
@@ -4011,6 +4031,36 @@
           "url": "/blogs/riga-jelgava-vilciens-dienas-gaisma/",
           "image": "/assets/social-cards/v2/8e3d675679b9da0e-f57a9f2f88a5.jpg",
           "title": "Ar vilcienu no Rīgas uz Jelgavu. Cik gara būs pastaiga gaismā?"
+        }
+      ]
+    },
+    {
+      "src": "/assets/blog/koru-estrade-1200.webp",
+      "author": "Ernests Dinka, Saeima",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dziesmu_un_deju_sv%C4%93tku_pas%C4%81kumi_2018_(43264700262).jpg",
+      "sourceSha256": "f7460debba0a0eba49bb50f21760228d4eab302a8219277e190e8827a1297635",
+      "covers": [
+        {
+          "url": "/blogs/kora-skates-diena-2027-laika-plans/",
+          "image": "/assets/social-cards/v2/05400c75956af0f3-0693b431f1cf.jpg",
+          "title": "Koru skates 2027. Kā saplānot ceļu, mēģinājumu un uzstāšanos?"
+        }
+      ]
+    },
+    {
+      "src": "/assets/blog/doma-pulkstenis-1200.webp",
+      "author": "Voytek S",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riga_-_Dome_Cathedral_-_Tower.jpg",
+      "sourceSha256": "8bae6023027a34ea38464cc948892f7887189c7210bde00a90ed142c428b5ba4",
+      "covers": [
+        {
+          "url": "/blogs/pulkstena-pargriesana-2027-nakts/",
+          "image": "/assets/social-cards/v2/fe844c8b15924b48-aea514168487.jpg",
+          "title": "Pulksteņa pagriešana 2027. gadā. Cikos ir pusčetri naktī?"
         }
       ]
     }

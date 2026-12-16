@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kalendars365.lv//Pulkstena maina 2027//LV
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270327-pulkstenis@kalendars365.lv
+DTSTAMP:20261216T090000Z
+DTSTART:20270327T160000Z
+DTEND:20270327T161000Z
+SUMMARY:Rīt pāreja uz vasaras laiku
+DESCRIPTION:Naktī pulkstenis no 03.00 pāries uz 04.00.
+TRANSP:TRANSPARENT
+URL:https://kalendars365.lv/pulkstena-pargriesana/
+END:VEVENT
+BEGIN:VEVENT
+UID:20271030-pulkstenis@kalendars365.lv
+DTSTAMP:20261216T090000Z
+DTSTART:20271030T150000Z
+DTEND:20271030T151000Z
+SUMMARY:Rīt jāgriež pulkstenis atpakaļ
+DESCRIPTION:Naktī pulkstenis no 04.00 atgriezīsies pie 03.00.
+TRANSP:TRANSPARENT
+URL:https://kalendars365.lv/pulkstena-pargriesana/
+END:VEVENT
+END:VCALENDAR

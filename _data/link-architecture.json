@@ -857,7 +857,7 @@
     "lieldienas-2027-datumi-un-plani": [
       "latvijas-svetku-dienas-2027-planosana",
       "gimenes-kalendars-nedelas-planosana",
-      "pavasara-seja-latvija-darza-plans"
+      "pulkstena-pargriesana-2027-nakts"
     ],
     "varda-dienas-tradicionalais-paplasinatais-saraksts": [
       "gimenes-kalendars-nedelas-planosana",
@@ -877,7 +877,7 @@
     "gimenes-kalendars-nedelas-planosana": [
       "skolas-brivlaiki-2027-gimenes-plans",
       "varda-dienas-tradicionalais-paplasinatais-saraksts",
-      "atvalinajums-2027-garas-brivdienas"
+      "kora-skates-diena-2027-laika-plans"
     ],
     "darba-dienas-un-stundas-ka-skaitit": [
       "iso-nedelu-numuri-kalendara",
@@ -943,6 +943,16 @@
       "saullekts-saulriets-latvijas-pilsetas",
       "zelta-stunda-latvija-fotoplanosana",
       "ziemas-dienas-garums-latvija"
+    ],
+    "kora-skates-diena-2027-laika-plans": [
+      "iso-nedelu-numuri-kalendara",
+      "gimenes-kalendars-nedelas-planosana",
+      "riga-jelgava-vilciens-dienas-gaisma"
+    ],
+    "pulkstena-pargriesana-2027-nakts": [
+      "lieldienas-2027-datumi-un-plani",
+      "saullekts-saulriets-latvijas-pilsetas",
+      "darba-dienas-un-stundas-ka-skaitit"
     ]
   }
 }

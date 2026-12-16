@@ -12,7 +12,7 @@ module BlogComponents
     photos=JSON.parse(File.read(File.join(root,'_data/blog-photos.json'))).fetch('photos').to_h{|p|[p.fetch('id'),p]}
     sources=JSON.parse(File.read(File.join(root,'_data/blog-sources.json')))
     owner=JSON.parse(File.read(File.join(root,'_data/owner.json')))
-    raise 'Expected 22 blog articles' unless briefs.length==22 && briefs.map { |b| b.fetch('slug') }.uniq.length == 22
+    raise 'Expected 24 blog articles' unless briefs.length==24 && briefs.map { |b| b.fetch('slug') }.uniq.length == 24
     posts=briefs.map do |brief|
       raw=File.read(File.join(root,"_content/blog/#{brief.fetch('slug')}.md"),encoding:'UTF-8')
       count=word_count(raw)

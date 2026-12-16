@@ -5039,13 +5039,13 @@
       "pagination": [],
       "reading": [
         {
-          "url": "/blogs/riga-jelgava-vilciens-dienas-gaisma/",
-          "title": "Ar vilcienu no Rīgas uz Jelgavu. Cik gara būs pastaiga gaismā?",
+          "url": "/blogs/kora-skates-diena-2027-laika-plans/",
+          "title": "Koru skates 2027. Kā saplānot ceļu, mēģinājumu un uzstāšanos?",
           "kind": "guide"
         },
         {
-          "url": "/blogs/gimenes-kalendars-nedelas-planosana/",
-          "title": "Kā izveidot ģimenes nedēļas kalendāru",
+          "url": "/blogs/riga-jelgava-vilciens-dienas-gaisma/",
+          "title": "Ar vilcienu no Rīgas uz Jelgavu. Cik gara būs pastaiga gaismā?",
           "kind": "guide"
         }
       ],
@@ -5596,13 +5596,13 @@
       "pagination": [],
       "reading": [
         {
-          "url": "/blogs/skolas-brivlaiki-2027-gimenes-plans/",
-          "title": "Kā ģimenei plānot skolas brīvlaikus 2027. gadā",
+          "url": "/blogs/kora-skates-diena-2027-laika-plans/",
+          "title": "Koru skates 2027. Kā saplānot ceļu, mēģinājumu un uzstāšanos?",
           "kind": "guide"
         },
         {
-          "url": "/blogs/gimenes-kalendars-nedelas-planosana/",
-          "title": "Kā izveidot ģimenes nedēļas kalendāru",
+          "url": "/blogs/skolas-brivlaiki-2027-gimenes-plans/",
+          "title": "Kā ģimenei plānot skolas brīvlaikus 2027. gadā",
           "kind": "guide"
         }
       ],
@@ -10638,6 +10638,11 @@
       ],
       "pagination": [],
       "reading": [
+        {
+          "url": "/blogs/pulkstena-pargriesana-2027-nakts/",
+          "title": "Pulksteņa pagriešana 2027. gadā. Cikos ir pusčetri naktī?",
+          "kind": "guide"
+        },
         {
           "url": "/blogs/darba-dienas-un-stundas-ka-skaitit/",
           "title": "Kā aprēķināt darba dienas un stundas Latvijā",
@@ -35847,7 +35852,13 @@
         }
       ],
       "pagination": [],
-      "reading": [],
+      "reading": [
+        {
+          "url": "/blogs/pulkstena-pargriesana-2027-nakts/",
+          "title": "Pulksteņa pagriešana 2027. gadā. Cikos ir pusčetri naktī?",
+          "kind": "guide"
+        }
+      ],
       "discover": null,
       "blogRelated": [],
       "context": null
@@ -38510,7 +38521,13 @@
         }
       ],
       "pagination": [],
-      "reading": [],
+      "reading": [
+        {
+          "url": "/blogs/pulkstena-pargriesana-2027-nakts/",
+          "title": "Pulksteņa pagriešana 2027. gadā. Cikos ir pusčetri naktī?",
+          "kind": "guide"
+        }
+      ],
       "discover": null,
       "blogRelated": [],
       "context": "Rīga"
@@ -42065,7 +42082,13 @@
         }
       ],
       "pagination": [],
-      "reading": [],
+      "reading": [
+        {
+          "url": "/blogs/kora-skates-diena-2027-laika-plans/",
+          "title": "Koru skates 2027. Kā saplānot ceļu, mēģinājumu un uzstāšanos?",
+          "kind": "guide"
+        }
+      ],
       "discover": null,
       "blogRelated": [],
       "context": null
@@ -51131,6 +51154,94 @@
       "blogRelated": [],
       "context": null
     },
+    "/blogs/kora-skates-diena-2027-laika-plans/": {
+      "parent": "/blogs/",
+      "breadcrumbs": [
+        {
+          "url": "/",
+          "title": "Sākums"
+        },
+        {
+          "url": "/blogs/",
+          "title": "Kalendāra blogs"
+        },
+        {
+          "url": "/blogs/kora-skates-diena-2027-laika-plans/",
+          "title": "Koru skates 2027. Kā saplānot ceļu, mēģinājumu un uzstāšanos?"
+        }
+      ],
+      "heading": "Rakstā minētie rīki",
+      "related": [
+        {
+          "url": "/svetki-un-tradicijas/dziesmu-un-deju-svetki/",
+          "title": "Dziesmu un deju svētki",
+          "kind": "related"
+        },
+        {
+          "url": "/dienas-planotajs/",
+          "title": "Dienas plānotājs",
+          "kind": "related"
+        },
+        {
+          "url": "/gimenes-kalendars/",
+          "title": "Ģimenes kalendārs",
+          "kind": "related"
+        }
+      ],
+      "pagination": [],
+      "reading": [],
+      "discover": null,
+      "blogRelated": [
+        "iso-nedelu-numuri-kalendara",
+        "gimenes-kalendars-nedelas-planosana",
+        "riga-jelgava-vilciens-dienas-gaisma"
+      ],
+      "context": "Latvija"
+    },
+    "/blogs/pulkstena-pargriesana-2027-nakts/": {
+      "parent": "/blogs/",
+      "breadcrumbs": [
+        {
+          "url": "/",
+          "title": "Sākums"
+        },
+        {
+          "url": "/blogs/",
+          "title": "Kalendāra blogs"
+        },
+        {
+          "url": "/blogs/pulkstena-pargriesana-2027-nakts/",
+          "title": "Pulksteņa pagriešana 2027. gadā. Cikos ir pusčetri naktī?"
+        }
+      ],
+      "heading": "Rakstā minētie rīki",
+      "related": [
+        {
+          "url": "/pulkstena-pargriesana/",
+          "title": "Pulksteņa pagriešana",
+          "kind": "related"
+        },
+        {
+          "url": "/mainu-grafiks/",
+          "title": "Maiņu grafiks",
+          "kind": "related"
+        },
+        {
+          "url": "/saullekts-saulriets/riga/",
+          "title": "Saullēkts un saulriets Rīgā",
+          "kind": "related"
+        }
+      ],
+      "pagination": [],
+      "reading": [],
+      "discover": null,
+      "blogRelated": [
+        "lieldienas-2027-datumi-un-plani",
+        "saullekts-saulriets-latvijas-pilsetas",
+        "darba-dienas-un-stundas-ka-skaitit"
+      ],
+      "context": "Plānošana"
+    },
     "/blogs/latvijas-karoga-dienas-2027-seru-lente/": {
       "parent": "/blogs/",
       "breadcrumbs": [
@@ -51425,7 +51536,7 @@
       "blogRelated": [
         "latvijas-svetku-dienas-2027-planosana",
         "gimenes-kalendars-nedelas-planosana",
-        "pavasara-seja-latvija-darza-plans"
+        "pulkstena-pargriesana-2027-nakts"
       ],
       "context": "Svētki"
     },
@@ -51591,7 +51702,7 @@
       "blogRelated": [
         "skolas-brivlaiki-2027-gimenes-plans",
         "varda-dienas-tradicionalais-paplasinatais-saraksts",
-        "atvalinajums-2027-garas-brivdienas"
+        "kora-skates-diena-2027-laika-plans"
       ],
       "context": "Plānošana"
     },

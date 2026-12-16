@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "scope": "local built files; no external requests",
   "origin": "https://kalendars365.lv",
-  "pageUrls": 935,
-  "indexablePages": 935,
-  "htmlDocuments": 938,
-  "imagePages": 935,
-  "uniqueImages": 4492,
-  "imageReferences": 9259,
+  "pageUrls": 939,
+  "indexablePages": 939,
+  "htmlDocuments": 942,
+  "imagePages": 939,
+  "uniqueImages": 4651,
+  "imageReferences": 9846,
   "excluded": [
     "/404.html",
     "/500.html",
@@ -15,17 +15,17 @@
   ],
   "files": {
     "sitemap.xml": {
-      "bytes": 99312,
-      "sha256": "86860eceffc3ef1ed7a7144c9834f409b5d52873b1712c2316acb567468adf22"
+      "bytes": 99791,
+      "sha256": "518b30e9066fe7d6381d0501decf5825d4f661c232f44b1314a8499559d1b13c"
     },
     "image-sitemap.xml": {
-      "bytes": 1302844,
-      "sha256": "1a7120c0c61d3c3bc7f0ccb0eeeff028a6e0fe23a06b29424a6804d5a2ad2a77"
+      "bytes": 1378717,
+      "sha256": "5403f44901f0b935ae53cf7519f349b1c838dfb89cb7c2acb6a14ca5739c907b"
     }
   },
   "families": {
     "benefit_guide": 8,
-    "blog_article": 20,
+    "blog_article": 24,
     "blog_index": 1,
     "calendar_month": 48,
     "event_guide": 20,

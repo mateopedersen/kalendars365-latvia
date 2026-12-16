@@ -7031,7 +7031,7 @@
         "Pirms nedēļas sākuma salīdziniet tikšanās laikus ar ceļā pavadāmo laiku. Nodarbība vienā pilsētas pusē un darbs otrā var prasīt atsevišķu vienošanos par aizvešanu un sagaidīšanu. Ieraksta nosaukumā lieto konkrētu darbību; ar vārdu «skola» vien nepietiek, lai citi zinātu, kas un kad jāpaveic.",
         "Atstājiet arī neplānotu laiku. Nedēļas beigās izrunājiet, kurš plāns izdevās un ko vajadzētu pārcelt vai vienkāršot. Paveikta darba atzīme palīdz pārskatīt izdarīto; regulāru ierakstu turpiniet tikai tik ilgi, cik tas atbilst jūsu ikdienai. Ja mainās nodarbības laiks vai pienākumu sadalījums, labojiet sākotnējo ierakstu.",
         "Ģimenes nedēļu sāc ar laikiem, kas ir fiksēti: mācības, maiņas un rezervētās vizītes. Pie bērnu nodarbības ieraksti arī, kurš ved un cik ilgs ir ceļš. Kopīgo tieši šo nedēļu, ja pārējie ieraksti ir privāti.",
-        "Treniņš beidzas plkst. 17.40, bet mūzikas skolas koncerts sākas plkst. 18.00. Ja pārbrauciens aizņem 25 minūtes, starp ierakstiem ir piecu minūšu iztrūkums jau pirms pārģērbšanās. Dienas plānā pievieno arī ceļā pavadāmo laiku un pie katras sagaidīšanas ieraksti cilvēku, kurš to ir apstiprinājis."
+        "Treniņš beidzas plkst. 17.40, bet mūzikas skolas koncerts sākas plkst. 18.00. Ja pārbrauciens aizņem 25 minūtes, starp ierakstiem ir piecu minūšu iztrūkums jau pirms pārģērbšanās. Dienas plānā pievieno arī ceļā pavadāmo laiku un pie katras sagaidīšanas ieraksti cilvēku, kurš to ir apstiprinājis. Ja ģimenē uzstājas kāds no koristiem, izmanto arī kora skates laika plānu, lai nošķirtu dalībnieka un klausītāja ierašanās laiku."
       ],
       "icon": "family",
       "sources": [
@@ -7055,6 +7055,10 @@
         {
           "text": "Dienas plānā",
           "url": "/dienas-planotajs/"
+        },
+        {
+          "text": "kora skates laika plānu",
+          "url": "/blogs/kora-skates-diena-2027-laika-plans/"
         }
       ],
       "linkedParagraphs": [
@@ -7096,7 +7100,14 @@
             "url": "/dienas-planotajs/"
           },
           {
-            "text": " pievieno arī ceļā pavadāmo laiku un pie katras sagaidīšanas ieraksti cilvēku, kurš to ir apstiprinājis."
+            "text": " pievieno arī ceļā pavadāmo laiku un pie katras sagaidīšanas ieraksti cilvēku, kurš to ir apstiprinājis. Ja ģimenē uzstājas kāds no koristiem, izmanto arī "
+          },
+          {
+            "text": "kora skates laika plānu",
+            "url": "/blogs/kora-skates-diena-2027-laika-plans/"
+          },
+          {
+            "text": ", lai nošķirtu dalībnieka un klausītāja ierašanās laiku."
           }
         ]
       ]
@@ -49560,7 +49571,7 @@
         "Latvijas vietējā laika pierakstam izmantota Europe/Riga laika josla, kurā piemēro datumam atbilstošo nobīdi. Pārejas diena var būt īsāka vai garāka par parastu 24 stundu diennakti. Tādēļ divu blakus kalendāra datumu atšķirību un starp tiem pagājušās stundas ne vienmēr var aizstāt vienu ar otru.",
         "Plānojot starptautisku tikšanos, saglabā laika joslu kopā ar pulksteņa laiku, jo citā valstī pāreja var notikt citā datumā. Saullēkta pulksteņa laika lēciens pārejas nedēļā pats par sevi nenozīmē strauju astronomiskā dienas garuma izmaiņu. Nākotnes noteikumu izmaiņu gadījumā priekšroka dodama oficiālajam paziņojumam un atjauninātai laika joslu datu kopai.",
         "2027. gada 28. martā Latvijā pēc plkst. 03.00 pulkstenis rāda 04.00. Ja ieplāno agru braucienu vai maiņu, pieraksti vietējo sākuma laiku un pārliecinies, ka kalendāra ierīce lieto Latvijas laika joslu.",
-        "2027. gada 31. oktobrī Latvijā, pārejot no vasaras laika, stunda pēc plkst. 3.00 atkārtojas. Plkst. 3.30 ar nobīdi UTC+3 ir plkst. 0.30 pēc pasaules laika, bet plkst. 3.30 ar nobīdi UTC+2 ir par stundu vēlāk. Nakts reisam pārliecinies, kuru no abiem laikiem norādījis pārvadātājs."
+        "2027. gada 31. oktobrī Latvijā, pārejot no vasaras laika, stunda pēc plkst. 3.00 atkārtojas. Plkst. 3.30 ar nobīdi UTC+3 ir plkst. 0.30 pēc pasaules laika, bet plkst. 3.30 ar nobīdi UTC+2 ir par stundu vēlāk. Nakts reisam pārliecinies, kuru no abiem laikiem norādījis pārvadātājs. Apskati nakts brauciena piemēru un saglabā abu sestdienu ierakstus savā kalendārā."
       ],
       "icon": "calendar",
       "sources": [
@@ -49584,6 +49595,10 @@
         {
           "text": "2027. gada 31. oktobrī",
           "url": "/kalendars/2027/oktobris/"
+        },
+        {
+          "text": "nakts brauciena piemēru",
+          "url": "/blogs/pulkstena-pargriesana-2027-nakts/"
         }
       ],
       "linkedParagraphs": [
@@ -49622,7 +49637,14 @@
             "url": "/kalendars/2027/oktobris/"
           },
           {
-            "text": " Latvijā, pārejot no vasaras laika, stunda pēc plkst. 3.00 atkārtojas. Plkst. 3.30 ar nobīdi UTC+3 ir plkst. 0.30 pēc pasaules laika, bet plkst. 3.30 ar nobīdi UTC+2 ir par stundu vēlāk. Nakts reisam pārliecinies, kuru no abiem laikiem norādījis pārvadātājs."
+            "text": " Latvijā, pārejot no vasaras laika, stunda pēc plkst. 3.00 atkārtojas. Plkst. 3.30 ar nobīdi UTC+3 ir plkst. 0.30 pēc pasaules laika, bet plkst. 3.30 ar nobīdi UTC+2 ir par stundu vēlāk. Nakts reisam pārliecinies, kuru no abiem laikiem norādījis pārvadātājs. Apskati "
+          },
+          {
+            "text": "nakts brauciena piemēru",
+            "url": "/blogs/pulkstena-pargriesana-2027-nakts/"
+          },
+          {
+            "text": " un saglabā abu sestdienu ierakstus savā kalendārā."
           }
         ]
       ]

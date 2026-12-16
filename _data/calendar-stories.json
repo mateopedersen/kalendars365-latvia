@@ -1,0 +1,1135 @@
+{
+  "photos": {
+    "karogi": {
+      "src": "/assets/calendar-photos/karogi-800.webp",
+      "srcset": "/assets/calendar-photos/karogi-400.webp 400w, /assets/calendar-photos/karogi-800.webp 800w, /assets/calendar-photos/karogi-1200.webp 1200w",
+      "width": 800,
+      "height": 600,
+      "alt": "Divi vertikāli Latvijas karogi pie ēkas ieejas.",
+      "credit": "gada-foto-karogi"
+    },
+    "svecites": {
+      "src": "/assets/calendar-photos/svecites-800.webp",
+      "srcset": "/assets/calendar-photos/svecites-400.webp 400w, /assets/calendar-photos/svecites-800.webp 800w, /assets/calendar-photos/svecites-1200.webp 1200w",
+      "width": 800,
+      "height": 533,
+      "alt": "Cilvēki iededz svecītes 11. novembra krastmalā Lāčplēša dienā 2014. gadā.",
+      "credit": "gada-foto-svecites"
+    },
+    "tulpes": {
+      "src": "/assets/calendar-photos/tulpes-800.webp",
+      "srcset": "/assets/calendar-photos/tulpes-400.webp 400w, /assets/calendar-photos/tulpes-800.webp 800w, /assets/calendar-photos/tulpes-1200.webp 1143w",
+      "width": 800,
+      "height": 1088,
+      "alt": "Dzeltenas un sarkanas tulpes pavasara saulē.",
+      "credit": "gada-foto-tulpes"
+    },
+    "tornis": {
+      "src": "/assets/calendar-photos/tornis-800.webp",
+      "srcset": "/assets/calendar-photos/tornis-400.webp 400w, /assets/calendar-photos/tornis-800.webp 600w",
+      "width": 600,
+      "height": 902,
+      "alt": "Dzintaru mežaparka skatu tornis starp priedēm Jūrmalā.",
+      "credit": "gada-foto-tornis"
+    },
+    "newyear": {
+      "src": "/assets/tradition-covers/newyear-0fcceaf86712-640.webp",
+      "srcset": "/assets/tradition-covers/newyear-6fa4ca8c8922-320.webp 320w, /assets/tradition-covers/newyear-0fcceaf86712-640.webp 640w, /assets/tradition-covers/newyear-e84166b34c36-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Salūts virs koku galotnēm naktī Rīgā",
+      "credit": "occasion-photo-newyear"
+    },
+    "tradition-valentina-diena": {
+      "src": "/assets/tradition-covers/tradition-valentina-diena-7ac002846784-640.webp",
+      "srcset": "/assets/tradition-covers/tradition-valentina-diena-37bee9d246f2-320.webp 320w, /assets/tradition-covers/tradition-valentina-diena-7ac002846784-640.webp 640w, /assets/tradition-covers/tradition-valentina-diena-4e4d5aecc52c-960.webp 960w, /assets/tradition-covers/tradition-valentina-diena-36c7cbb4c58a-1280.webp 1280w",
+      "width": 640,
+      "height": 360,
+      "alt": "Sarkanu rožu, gerberu un baltu ziedu pušķis",
+      "credit": "occasion-photo-tradition-valentina-diena"
+    },
+    "easter": {
+      "src": "/assets/tradition-covers/easter-72bc9c94bd12-640.webp",
+      "srcset": "/assets/tradition-covers/easter-bd37d844c6a9-320.webp 320w, /assets/tradition-covers/easter-72bc9c94bd12-640.webp 640w, /assets/tradition-covers/easter-183a52566db9-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Olas, sīpolu mizas un audums Lieldienu olu krāsošanai",
+      "credit": "occasion-photo-easter"
+    },
+    "latgale": {
+      "src": "/assets/tradition-covers/latgale-c6d5bb6044b2-640.webp",
+      "srcset": "/assets/tradition-covers/latgale-1c3e74ce07e5-320.webp 320w, /assets/tradition-covers/latgale-c6d5bb6044b2-640.webp 640w, /assets/tradition-covers/latgale-5cc88095d9d6-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Latgales kongresa simtgades gājiena dalībnieki Rēzeknē",
+      "credit": "occasion-photo-latgale"
+    },
+    "day-mates-diena": {
+      "src": "/assets/tradition-covers/day-mates-diena-8d1213a512fd-640.webp",
+      "srcset": "/assets/tradition-covers/day-mates-diena-77aeee200a2c-320.webp 320w, /assets/tradition-covers/day-mates-diena-8d1213a512fd-640.webp 640w, /assets/tradition-covers/day-mates-diena-ee3250be65c3-960.webp 960w, /assets/tradition-covers/day-mates-diena-37a888841ce0-1280.webp 1280w",
+      "width": 640,
+      "height": 360,
+      "alt": "Smaidoša māte ar bērnu gaišā kapucē",
+      "credit": "occasion-photo-day-mates-diena"
+    },
+    "ligo-uguns": {
+      "src": "/assets/calendar-photos/ligo-uguns-800.webp",
+      "srcset": "/assets/calendar-photos/ligo-uguns-400.webp 400w, /assets/calendar-photos/ligo-uguns-800.webp 800w, /assets/calendar-photos/ligo-uguns-1200.webp 1200w",
+      "width": 800,
+      "height": 531,
+      "alt": "Jāņu pūdeles iedegšana ar lāpu krēslā.",
+      "credit": "gada-foto-ligo-uguns"
+    },
+    "sea": {
+      "src": "/assets/tradition-covers/sea-8e457985b6c5-640.webp",
+      "srcset": "/assets/tradition-covers/sea-fac284fae632-320.webp 320w, /assets/tradition-covers/sea-8e457985b6c5-640.webp 640w, /assets/tradition-covers/sea-4e725b0d0260-800.webp 800w",
+      "width": 640,
+      "height": 360,
+      "alt": "Svētku karodziņiem rotāts kuģītis Ventspils ostā Jūras svētkos",
+      "credit": "occasion-photo-sea"
+    },
+    "tradition-jaunavas-marijas-debesbrauksanas-svetki": {
+      "src": "/assets/tradition-covers/tradition-jaunavas-marijas-debesbrauksanas-svetki-9c577bfe0705-640.webp",
+      "srcset": "/assets/tradition-covers/tradition-jaunavas-marijas-debesbrauksanas-svetki-d641c5d5b28e-320.webp 320w, /assets/tradition-covers/tradition-jaunavas-marijas-debesbrauksanas-svetki-9c577bfe0705-640.webp 640w, /assets/tradition-covers/tradition-jaunavas-marijas-debesbrauksanas-svetki-53d9a1b0867f-960.webp 960w, /assets/tradition-covers/tradition-jaunavas-marijas-debesbrauksanas-svetki-6cd392d79ebb-1280.webp 1280w",
+      "width": 640,
+      "height": 360,
+      "alt": "Aglonas bazilikas baltā fasāde ar diviem torņiem",
+      "credit": "occasion-photo-tradition-jaunavas-marijas-debesbrauksanas-svetki"
+    },
+    "day-tevu-diena": {
+      "src": "/assets/tradition-covers/day-tevu-diena-a9fd8318c5f7-640.webp",
+      "srcset": "/assets/tradition-covers/day-tevu-diena-73c19cf5a7bb-320.webp 320w, /assets/tradition-covers/day-tevu-diena-a9fd8318c5f7-640.webp 640w, /assets/tradition-covers/day-tevu-diena-07c3cc35500a-960.webp 960w, /assets/tradition-covers/day-tevu-diena-14ee69e5266c-1280.webp 1280w",
+      "width": 640,
+      "height": 360,
+      "alt": "Tēvs nes bērnu sev uz pleciem",
+      "credit": "occasion-photo-day-tevu-diena"
+    },
+    "day-valsts-valodas-diena": {
+      "src": "/assets/tradition-covers/day-valsts-valodas-diena-7077ea8a70fd-640.webp",
+      "srcset": "/assets/tradition-covers/day-valsts-valodas-diena-f0a28aeb7e95-320.webp 320w, /assets/tradition-covers/day-valsts-valodas-diena-7077ea8a70fd-640.webp 640w, /assets/tradition-covers/day-valsts-valodas-diena-8c5a2209f360-960.webp 960w, /assets/tradition-covers/day-valsts-valodas-diena-b9bddcd0c233-1280.webp 1280w",
+      "width": 640,
+      "height": 360,
+      "alt": "Latviešu valodas divvalodu vārdnīcu muguriņas",
+      "credit": "occasion-photo-day-valsts-valodas-diena"
+    },
+    "november18": {
+      "src": "/assets/tradition-covers/november18-6b1f67943c80-640.webp",
+      "srcset": "/assets/tradition-covers/november18-995978512ac6-320.webp 320w, /assets/tradition-covers/november18-6b1f67943c80-640.webp 640w, /assets/tradition-covers/november18-cb7a425db689-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Ziedu nolikšanas dalībnieki Latvijas valsts simtgades ceremonijā",
+      "credit": "occasion-photo-november18"
+    },
+    "christmas": {
+      "src": "/assets/tradition-covers/christmas-1d88e52234c8-640.webp",
+      "srcset": "/assets/tradition-covers/christmas-eefd4d7c0e52-320.webp 320w, /assets/tradition-covers/christmas-1d88e52234c8-640.webp 640w, /assets/tradition-covers/christmas-d694b1f89c4e-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Ziemassvētku tirdziņa namiņi un egle Rīgas vecpilsētas laukumā",
+      "credit": "occasion-photo-christmas"
+    },
+    "pentecost": {
+      "src": "/assets/tradition-covers/pentecost-4c876243d171-640.webp",
+      "srcset": "/assets/tradition-covers/pentecost-e39e24978066-320.webp 320w, /assets/tradition-covers/pentecost-4c876243d171-640.webp 640w, /assets/tradition-covers/pentecost-818b764b13a4-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Rīgas Doma centrālais joms ar soliem, velvēm un sarkanu paklāju",
+      "credit": "occasion-photo-pentecost"
+    },
+    "bralu-kapi": {
+      "src": "/assets/calendar-photos/bralu-kapi-800.webp",
+      "srcset": "/assets/calendar-photos/bralu-kapi-400.webp 400w, /assets/calendar-photos/bralu-kapi-800.webp 800w, /assets/calendar-photos/bralu-kapi-1200.webp 1200w",
+      "width": 800,
+      "height": 600,
+      "alt": "Mūžīgā uguns un Mātes Latvijas tēls Rīgas Brāļu kapos.",
+      "credit": "gada-foto-bralu-kapi"
+    },
+    "tradition-pavasara-ekvinokcija": {
+      "src": "/assets/tradition-covers/tradition-pavasara-ekvinokcija-8466fe02ba17-640.webp",
+      "srcset": "/assets/tradition-covers/tradition-pavasara-ekvinokcija-dde79f939062-320.webp 320w, /assets/tradition-covers/tradition-pavasara-ekvinokcija-8466fe02ba17-640.webp 640w, /assets/tradition-covers/tradition-pavasara-ekvinokcija-e129b8740abf-960.webp 960w, /assets/tradition-covers/tradition-pavasara-ekvinokcija-69c63901cfeb-1280.webp 1280w",
+      "width": 640,
+      "height": 360,
+      "alt": "Zaļojošs koks pie ūdens gaišā pavasara dienā",
+      "credit": "occasion-photo-tradition-pavasara-ekvinokcija"
+    },
+    "goodfriday": {
+      "src": "/assets/tradition-covers/goodfriday-3e57b1d111f8-640.webp",
+      "srcset": "/assets/tradition-covers/goodfriday-a21a5f3bacfe-320.webp 320w, /assets/tradition-covers/goodfriday-3e57b1d111f8-640.webp 640w, /assets/tradition-covers/goodfriday-c3f1a61be6cd-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Lielās Piektdienas procesijas dalībnieki nes krustu Rīgas ielā",
+      "credit": "occasion-photo-goodfriday"
+    },
+    "barikades": {
+      "src": "/assets/calendar-photos/barikades-800.webp",
+      "srcset": "/assets/calendar-photos/barikades-400.webp 400w, /assets/calendar-photos/barikades-800.webp 800w, /assets/calendar-photos/barikades-1200.webp 1200w",
+      "width": 800,
+      "height": 561,
+      "alt": "Betona barikāžu bloki Jēkaba ielā Rīgā.",
+      "credit": "gada-foto-barikades"
+    },
+    "ngo": {
+      "src": "/assets/tradition-covers/ngo-459881872788-640.webp",
+      "srcset": "/assets/tradition-covers/ngo-5435cccfad0a-320.webp 320w, /assets/tradition-covers/ngo-459881872788-640.webp 640w, /assets/tradition-covers/ngo-a947214c726d-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Divas sanāksmes dalībnieces strādā pie datoriem valdības un NVO tikšanās laikā",
+      "credit": "occasion-photo-ngo"
+    },
+    "resistance": {
+      "src": "/assets/tradition-covers/resistance-de2a2fa1d5e2-640.webp",
+      "srcset": "/assets/tradition-covers/resistance-e9332febc26b-320.webp 320w, /assets/tradition-covers/resistance-de2a2fa1d5e2-640.webp 640w, /assets/tradition-covers/resistance-e1275248952d-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Konstantīnam Čakstem veltīta piemiņas plāksne uz ēkas sienas Rīgā",
+      "credit": "occasion-photo-resistance"
+    },
+    "wwii": {
+      "src": "/assets/tradition-covers/wwii-7ac19e2b0425-640.webp",
+      "srcset": "/assets/tradition-covers/wwii-0f5d3606e8a3-320.webp 320w, /assets/tradition-covers/wwii-7ac19e2b0425-640.webp 640w, /assets/tradition-covers/wwii-4db1ad9fcadd-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Rīgas Brāļu kapu centrālais memoriāls pavasarī",
+      "credit": "occasion-photo-wwii"
+    },
+    "cesisbattle": {
+      "src": "/assets/tradition-covers/cesisbattle-70252c34e11c-640.webp",
+      "srcset": "/assets/tradition-covers/cesisbattle-a5e53c1afe57-320.webp 320w, /assets/tradition-covers/cesisbattle-70252c34e11c-640.webp 640w, /assets/tradition-covers/cesisbattle-1341894a9601-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Cēsu kaujām veltīts akmens piemineklis starp meža kokiem",
+      "credit": "occasion-photo-cesisbattle"
+    },
+    "holocaust": {
+      "src": "/assets/tradition-covers/holocaust-4d0c8a83e145-640.webp",
+      "srcset": "/assets/tradition-covers/holocaust-d6c21f9d022b-320.webp 320w, /assets/tradition-covers/holocaust-4d0c8a83e145-640.webp 640w, /assets/tradition-covers/holocaust-c1f37503e394-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Rīgas Lielās horālās sinagogas piemiņas vietas mūra sienas",
+      "credit": "occasion-photo-holocaust"
+    },
+    "blackribbon": {
+      "src": "/assets/tradition-covers/blackribbon-ac3c5c54947e-640.webp",
+      "srcset": "/assets/tradition-covers/blackribbon-d94aa6ea277a-320.webp 320w, /assets/tradition-covers/blackribbon-ac3c5c54947e-640.webp 640w, /assets/tradition-covers/blackribbon-39730a020ea9-836.webp 836w",
+      "width": 640,
+      "height": 360,
+      "alt": "Baltijas ceļa dalībnieki sadevušies rokās uz Cēsu–Valmieras ceļa",
+      "credit": "occasion-photo-blackribbon"
+    },
+    "balticunity": {
+      "src": "/assets/tradition-covers/balticunity-36457a758b18-640.webp",
+      "srcset": "/assets/tradition-covers/balticunity-d6ece1a809ff-320.webp 320w, /assets/tradition-covers/balticunity-36457a758b18-640.webp 640w, /assets/tradition-covers/balticunity-87d323a32c06-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Baltu vienības dienas svinību ietvaros notiek tikšanās Saldū",
+      "credit": "occasion-photo-balticunity"
+    },
+    "biblioteka": {
+      "src": "/assets/calendar-photos/biblioteka-800.webp",
+      "srcset": "/assets/calendar-photos/biblioteka-400.webp 400w, /assets/calendar-photos/biblioteka-800.webp 800w, /assets/calendar-photos/biblioteka-1200.webp 1200w",
+      "width": 800,
+      "height": 450,
+      "alt": "Latvijas Nacionālās bibliotēkas ēkas slīpā fasāde Rīgā.",
+      "credit": "gada-foto-biblioteka"
+    },
+    "november21": {
+      "src": "/assets/tradition-covers/november21-44699da4b524-640.webp",
+      "srcset": "/assets/tradition-covers/november21-b3f588378c9f-320.webp 320w, /assets/tradition-covers/november21-44699da4b524-640.webp 640w, /assets/tradition-covers/november21-39fca328832d-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Zolitūdes traģēdijas memoriāls ar zaļu stikla piemiņas zīmi",
+      "credit": "occasion-photo-november21"
+    },
+    "occupation": {
+      "src": "/assets/tradition-covers/occupation-0a8776ca37e7-640.webp",
+      "srcset": "/assets/tradition-covers/occupation-eb8cc49926e8-320.webp 320w, /assets/tradition-covers/occupation-0a8776ca37e7-640.webp 640w, /assets/tradition-covers/occupation-015460c23c2b-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Latvijas Okupācijas muzeja ēka un laukums tās priekšā Rīgā",
+      "credit": "occasion-photo-occupation"
+    },
+    "women": {
+      "src": "/assets/tradition-covers/women-214df1c74500-640.webp",
+      "srcset": "/assets/tradition-covers/women-18f93eaaf53c-320.webp 320w, /assets/tradition-covers/women-214df1c74500-640.webp 640w, /assets/tradition-covers/women-685701d4b3eb-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Raiņa un Aspazijas piemineklis Majoros, Jūrmalā",
+      "credit": "occasion-photo-women"
+    },
+    "abolziedi": {
+      "src": "/assets/calendar-photos/abolziedi-800.webp",
+      "srcset": "/assets/calendar-photos/abolziedi-400.webp 400w, /assets/calendar-photos/abolziedi-800.webp 800w, /assets/calendar-photos/abolziedi-1200.webp 1200w",
+      "width": 800,
+      "height": 615,
+      "alt": "Balts ābeles zieds ar sārtu malu zaļu lapu ielokā.",
+      "credit": "gada-foto-abolziedi"
+    },
+    "independence": {
+      "src": "/assets/tradition-covers/independence-c0aaf9448b96-640.webp",
+      "srcset": "/assets/tradition-covers/independence-3905b29348ee-320.webp 320w, /assets/tradition-covers/independence-c0aaf9448b96-640.webp 640w, /assets/tradition-covers/independence-b9b99a8baee8-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Saeimas Prezidija pārstāves noliek ziedus pie Brīvības pieminekļa",
+      "credit": "occasion-photo-independence"
+    },
+    "ligo": {
+      "src": "/assets/tradition-covers/ligo-6a2122e312d9-640.webp",
+      "srcset": "/assets/tradition-covers/ligo-216cb427db9b-320.webp 320w, /assets/tradition-covers/ligo-6a2122e312d9-640.webp 640w, /assets/tradition-covers/ligo-e1d8cbe9515a-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Līgo vakarā ar lāpu tiek iedegta augstā stabā pacelta pūdele",
+      "credit": "occasion-photo-ligo"
+    },
+    "summer": {
+      "src": "/assets/tradition-covers/summer-d3606507b276-640.webp",
+      "srcset": "/assets/tradition-covers/summer-fa40e128edb7-320.webp 320w, /assets/tradition-covers/summer-d3606507b276-640.webp 640w, /assets/tradition-covers/summer-5e9e22e6c3d2-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Saule riet Baltijas jūrā pie akmeņainās Vidzemes piekrastes",
+      "credit": "occasion-photo-summer"
+    },
+    "tradition-mikeli": {
+      "src": "/assets/tradition-covers/tradition-mikeli-b0c710f1d552-640.webp",
+      "srcset": "/assets/tradition-covers/tradition-mikeli-4ad01bad4c4c-320.webp 320w, /assets/tradition-covers/tradition-mikeli-b0c710f1d552-640.webp 640w, /assets/tradition-covers/tradition-mikeli-87fdc14c8ee8-960.webp 960w, /assets/tradition-covers/tradition-mikeli-e441fdcbdd01-1280.webp 1280w",
+      "width": 640,
+      "height": 360,
+      "alt": "Sarkani apaļi un dzelteni iegareni ķirbji pēc ražas novākšanas",
+      "credit": "occasion-photo-tradition-mikeli"
+    },
+    "language": {
+      "src": "/assets/tradition-covers/language-3568e5678764-640.webp",
+      "srcset": "/assets/tradition-covers/language-d3cd7c8e6629-320.webp 320w, /assets/tradition-covers/language-3568e5678764-640.webp 640w, /assets/tradition-covers/language-89468de86579-960.webp 960w, /assets/tradition-covers/language-e7b598ed97f6-1280.webp 1280w",
+      "width": 640,
+      "height": 360,
+      "alt": "Dainu skapis Latvijas Nacionālās bibliotēkas ekspozīcijā",
+      "credit": "occasion-photo-language"
+    },
+    "tradition-martindiena": {
+      "src": "/assets/tradition-covers/tradition-martindiena-c02435aa3ceb-640.webp",
+      "srcset": "/assets/tradition-covers/tradition-martindiena-ad9de4832d16-320.webp 320w, /assets/tradition-covers/tradition-martindiena-c02435aa3ceb-640.webp 640w, /assets/tradition-covers/tradition-martindiena-c8f48f2c0c1a-960.webp 960w, /assets/tradition-covers/tradition-martindiena-0adf4a85cf4d-1007.webp 1007w",
+      "width": 640,
+      "height": 360,
+      "alt": "Budēļi tradicionālās maskās un salmu galvassegās sniegotā laukā",
+      "credit": "occasion-photo-tradition-martindiena"
+    },
+    "piparkukas": {
+      "src": "/assets/calendar-photos/piparkukas-800.webp",
+      "srcset": "/assets/calendar-photos/piparkukas-400.webp 400w, /assets/calendar-photos/piparkukas-800.webp 750w",
+      "width": 750,
+      "height": 560,
+      "alt": "Tikko ceptas piparkūkas uz cepamā papīra.",
+      "credit": "gada-foto-piparkukas"
+    },
+    "winter": {
+      "src": "/assets/tradition-covers/winter-593485997c42-640.webp",
+      "srcset": "/assets/tradition-covers/winter-16e9f2bade64-320.webp 320w, /assets/tradition-covers/winter-593485997c42-640.webp 640w, /assets/tradition-covers/winter-cd4e023f87fc-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Apsniguši koki un Rīgas Kristus Piedzimšanas katedrāle ziemā",
+      "credit": "occasion-photo-winter"
+    },
+    "school": {
+      "src": "/assets/tradition-covers/school-671bbd2845c3-640.webp",
+      "srcset": "/assets/tradition-covers/school-15c99f812a7f-320.webp 320w, /assets/tradition-covers/school-671bbd2845c3-640.webp 640w, /assets/tradition-covers/school-470d8dd2eb84-960.webp 960w",
+      "width": 640,
+      "height": 360,
+      "alt": "Olaines pirmās vidusskolas ēka un laukums tās priekšā",
+      "credit": "occasion-photo-school"
+    },
+    "preili": {
+      "src": "/assets/cities/preili-960.webp",
+      "srcset": "/assets/cities/preili-480.webp 480w, /assets/cities/preili-960.webp 960w",
+      "width": 960,
+      "height": 727,
+      "alt": "Preiļu katoļu baznīca aiz rudens kokiem",
+      "credit": "preili"
+    },
+    "iecava": {
+      "src": "/assets/cities/iecava-960.webp",
+      "srcset": "/assets/cities/iecava-480.webp 480w, /assets/cities/iecava-960.webp 960w",
+      "width": 960,
+      "height": 720,
+      "alt": "Iecavas pilsētas centrs pavasarī skatā no augšas",
+      "credit": "iecava"
+    },
+    "kuka": {
+      "src": "/assets/calendar-photos/kuka-800.webp",
+      "srcset": "/assets/calendar-photos/kuka-400.webp 400w, /assets/calendar-photos/kuka-800.webp 800w, /assets/calendar-photos/kuka-1200.webp 1200w",
+      "width": 800,
+      "height": 543,
+      "alt": "Apaļa dzimšanas dienas kūka ar košiem ziediem uz sarkana šķīvja.",
+      "credit": "gada-foto-kuka"
+    },
+    "pulkstenis": {
+      "src": "/assets/calendar-photos/pulkstenis-800.webp",
+      "srcset": "/assets/calendar-photos/pulkstenis-400.webp 400w, /assets/calendar-photos/pulkstenis-800.webp 800w, /assets/calendar-photos/pulkstenis-1200.webp 1200w",
+      "width": 800,
+      "height": 1313,
+      "alt": "Laimas pulkstenis un Brīvības piemineklis Rīgā 2012. gada vasarā.",
+      "credit": "gada-foto-pulkstenis"
+    },
+    "rudens": {
+      "src": "/assets/calendar-photos/rudens-800.webp",
+      "srcset": "/assets/calendar-photos/rudens-400.webp 400w, /assets/calendar-photos/rudens-800.webp 800w, /assets/calendar-photos/rudens-1200.webp 1200w",
+      "width": 800,
+      "height": 533,
+      "alt": "Rudenīgi koki ezera krastā Heinolā, Somijā.",
+      "credit": "gada-foto-rudens"
+    },
+    "debesis": {
+      "src": "/assets/calendar-photos/debesis-800.webp",
+      "srcset": "/assets/calendar-photos/debesis-400.webp 400w, /assets/calendar-photos/debesis-800.webp 800w, /assets/calendar-photos/debesis-1200.webp 1200w",
+      "width": 800,
+      "height": 552,
+      "alt": "Zvaigžņotās debesis un gaismas svītras virs kalniem Mohaves tuksnesī, ASV.",
+      "credit": "gada-foto-debesis"
+    },
+    "saules-aptumsums": {
+      "src": "/assets/calendar-photos/saules-aptumsums-800.webp",
+      "srcset": "/assets/calendar-photos/saules-aptumsums-400.webp 400w, /assets/calendar-photos/saules-aptumsums-800.webp 800w, /assets/calendar-photos/saules-aptumsums-1200.webp 1200w",
+      "width": 800,
+      "height": 455,
+      "alt": "Saules aptumsuma secīgi uzņēmumi 2008. gada 1. augustā Novosibirskā. Laiks attēlā norādīts pēc UTC.",
+      "credit": "gada-foto-saules-aptumsums"
+    },
+    "meness-aptumsums": {
+      "src": "/assets/calendar-photos/meness-aptumsums-800.webp",
+      "srcset": "/assets/calendar-photos/meness-aptumsums-400.webp 400w, /assets/calendar-photos/meness-aptumsums-800.webp 800w, /assets/calendar-photos/meness-aptumsums-1200.webp 1200w",
+      "width": 800,
+      "height": 792,
+      "alt": "Sarkanīgais Mēness pilna aptumsuma laikā. Uzņemts Kalifornijā, ASV.",
+      "credit": "gada-foto-meness-aptumsums"
+    },
+    "perseidas": {
+      "src": "/assets/calendar-photos/perseidas-800.webp",
+      "srcset": "/assets/calendar-photos/perseidas-400.webp 400w, /assets/calendar-photos/perseidas-800.webp 800w, /assets/calendar-photos/perseidas-1200.webp 1200w",
+      "width": 800,
+      "height": 533,
+      "alt": "Perseīdu meteori un Piena Ceļš virs Paranalas observatorijas Čīlē 2010. gadā.",
+      "credit": "gada-foto-perseidas"
+    }
+  },
+  "entries": {
+    "/svetku-dienas/": {
+      "image": "karogi",
+      "heading": "Karogs pie mājas un brīvdiena darbā",
+      "text": "Lāčplēša dienu atzīmē 11. novembrī, bet valsts proklamēšanas diena ir 18. novembrī. Abās dienās pie mājām redzēsi Latvijas karogus. Darba kalendārā kā svētku brīvdiena atzīmēts 18. novembris.",
+      "link": "/blogs/latvijas-karoga-dienas-2027-seru-lente/",
+      "label": "Kad izkārt Latvijas karogu?"
+    },
+    "/atceres-dienas/": {
+      "image": "svecites",
+      "heading": "11. novembra vakars krastmalā",
+      "text": "Lāčplēša dienas vakarā pie Rīgas pils mūra iededz svecītes. Ja gribi piedalīties, vispirms noskaidro, kur tieši tās atļauts novietot šogad. Fotogrāfijā redzams 2014. gada 11. novembris.",
+      "link": "/svetki-un-tradicijas/lacplesa-diena/",
+      "label": "Lāčplēša dienas vēsture"
+    },
+    "/varda-dienas/": {
+      "image": "tulpes",
+      "heading": "Kā atrast īsto vārda dienu?",
+      "text": "Ieraksti vārdu ar garumzīmēm un mīkstinājuma zīmēm. Piemēram, Līga kalendārā ir 23. jūnijā, bet Linda 21. augustā. Ja meklē retāku vārdu, ielūkojies arī paplašinātajā sarakstā.",
+      "link": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/",
+      "label": "Ar ko atšķiras abi vārda dienu saraksti?"
+    },
+    "/garas-brivdienas/": {
+      "image": "tornis",
+      "heading": "Izbrauciens uz Dzintariem",
+      "text": "Ja nedēļas nogalē gribi gan uzkāpt skatu tornī, gan izstaigāt piekrasti, pirms brauciena salīdzini parka darba laiku ar saulrietu Jūrmalā. Ziemā gaišās stundas var beigties krietni pirms atpakaļceļa.",
+      "link": "/saullekts-saulriets/jurmala/",
+      "label": "Dienas gaisma Jūrmalā"
+    },
+    "/svetku-dienas/2027/janvaris/": {
+      "image": "newyear",
+      "heading": "Gadu mija",
+      "text": "Pirmā diena jaunajā gadā ir 1. janvārī, piektdienā. Ja uguņošanu vēlies skatīties kopā ar draugiem, tikšanos pirms pusnakts ieraksti vēl iepriekšējā gada 31. decembrī.",
+      "link": "/svetki-un-tradicijas/jaungada-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2027/februaris/": {
+      "image": "tradition-valentina-diena",
+      "heading": "Valentīndiena",
+      "text": "2027. gada 14. februāris iekrīt svētdienā. Tā ir atzīmējama tradīcija, tādēļ pirms galdiņa rezervēšanas salīdzini abu darba grafikus.",
+      "link": "/svetki-un-tradicijas/valentina-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2027/marts/": {
+      "image": "easter",
+      "heading": "Pirmās Lieldienas martā",
+      "text": "2027. gadā Lielā piektdiena ir 26. martā, bet Pirmās Lieldienas jau 28. martā. Līdz ar Otrajām Lieldienām 29. martā piecu darba dienu nedēļā sanāk četras brīvas dienas pēc kārtas.",
+      "link": "/svetki-un-tradicijas/lieldienas/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2027/aprilis/": {
+      "image": "latgale",
+      "heading": "Latgales kongresa diena",
+      "text": "2027. gada 27. aprīlis iekrīt otrdienā. Atceroties 1917. gada kongresu Rēzeknē, pasākumi var notikt arī tuvākajā nedēļas nogalē. Precīzo laiku pārbaudi pie rīkotāja.",
+      "link": "/svetki-un-tradicijas/latgales-kongresa-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2027/maijs/": {
+      "image": "day-mates-diena",
+      "heading": "Maija otrā svētdiena",
+      "text": "Mātes diena 2027. gadā ir 9. maijā. Ja ģimene dzīvo dažādās pilsētās, salīdzini sestdienas vilcienus ar svētdienas atpakaļceļu.",
+      "link": "/svetki-un-tradicijas/mates-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2027/junijs/": {
+      "image": "ligo-uguns",
+      "heading": "Līgo vakars",
+      "text": "2027. gada 23. jūnijs iekrīt trešdienā. Attēlā redzama Jāņu pūdeles iedegšana. Ierašanos ieplāno 23. jūnijā, bet nakts vai rīta atpakaļceļu ieraksti jau 24. jūnijā.",
+      "link": "/svetki-un-tradicijas/ligo-diena/",
+      "label": "Līgo vakara paražas"
+    },
+    "/svetku-dienas/2027/julijs/": {
+      "image": "sea",
+      "heading": "Jūras svētki piekrastē",
+      "text": "Jūlija otrā sestdiena šogad ir 10. jūlijā. Piekrastes pilsētu svētki var ilgt vairākas dienas. Pirms brauciena pārbaudi, kurā datumā notiks tieši tevi interesējošais pasākums.",
+      "link": "/svetki-un-tradicijas/juras-svetku-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2027/augusts/": {
+      "image": "tradition-jaunavas-marijas-debesbrauksanas-svetki",
+      "heading": "Svētki Aglonā",
+      "text": "2027. gada 15. augusts iekrīt svētdienā. Ja dodies uz Aglonu 14. augusta vakarā, naktsmītnes rezervācijā pārbaudi ierašanās dienu un atsevišķi pieraksti dievkalpojuma laiku.",
+      "link": "/svetki-un-tradicijas/jaunavas-marijas-debesbrauksanas-svetki/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2027/septembris/": {
+      "image": "day-tevu-diena",
+      "heading": "Tēva diena",
+      "text": "Septembra otrā svētdiena ir 12. septembrī. Ja vēlies doties kopīgā pārgājienā, jau iepriekšējā vakarā vienojieties par sākuma vietu un ceļā pavadāmo laiku.",
+      "link": "/svetki-un-tradicijas/tevu-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2027/oktobris/": {
+      "image": "day-valsts-valodas-diena",
+      "heading": "Valsts valodas diena",
+      "text": "2027. gada 15. oktobris iekrīt piektdienā. Skolas valodas viktorīnai varat sameklēt divus viena priekšmeta nosaukumus dažādos Latvijas novados.",
+      "link": "/svetki-un-tradicijas/valsts-valodas-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2027/novembris/": {
+      "image": "november18",
+      "heading": "Valsts svētki novembrī",
+      "text": "2027. gada 18. novembris iekrīt ceturtdienā. Pirms vakara pasākuma pārbaudi, kur sabiedriskais transports kursēs pa citu maršrutu.",
+      "link": "/svetki-un-tradicijas/latvijas-republikas-proklamesanas-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2027/decembris/": {
+      "image": "christmas",
+      "heading": "Trīs Ziemassvētku dienas",
+      "text": "Ziemassvētku vakars ir 24. decembrī, piektdienā. Pieskaiti 25. un 26. decembri, lai redzētu visu svētku posmu. Tirdziņa darba laiku svētku dienās pārbaudi atsevišķi.",
+      "link": "/svetki-un-tradicijas/ziemassvetki/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2027/": {
+      "image": "pentecost",
+      "heading": "No Lieldienām līdz Vasarsvētkiem",
+      "text": "2027. gadā Pirmās Lieldienas ir 28. martā. Pieskaiti tieši septiņas nedēļas. Iegūsi 16. maiju, Vasarsvētku svētdienu.",
+      "link": "/svetki-un-tradicijas/vasarsvetki/",
+      "label": "Kā nosaka Vasarsvētku datumu?"
+    },
+    "/atceres-dienas/2027/": {
+      "image": "bralu-kapi",
+      "heading": "Decembra pirmā svētdiena",
+      "text": "2027. gadā tā ir 5. decembrī. Šajā dienā piemin pret latviešu tautu vērstā totalitārā komunistiskā režīma genocīda upurus. Fotoattēlā redzama piemiņas vieta Rīgā.",
+      "link": "/svetki-un-tradicijas/totalitara-komunistiska-rezima-genocida-upuru-pieminas-diena/",
+      "label": "Kāpēc piemiņas dienas datums mainās?"
+    },
+    "/garas-brivdienas/2027/": {
+      "image": "easter",
+      "heading": "Četras dienas ap Lieldienām",
+      "text": "Lielā piektdiena ir 26. martā, Otrās Lieldienas ir 29. martā. Ja izbrauksi piektdienas rītā un atgriezīsies pirmdienas vakarā, naktsmītne būs vajadzīga trim naktīm.",
+      "link": "/svetki-un-tradicijas/lieldienas/",
+      "label": "Lieldienu datumi un paražas"
+    },
+    "/svetku-dienas/2028/janvaris/": {
+      "image": "newyear",
+      "heading": "Gadu mija",
+      "text": "Pirmā diena jaunajā gadā ir 1. janvārī, sestdienā. Ja uguņošanu vēlies skatīties kopā ar draugiem, tikšanos pirms pusnakts ieraksti vēl iepriekšējā gada 31. decembrī.",
+      "link": "/svetki-un-tradicijas/jaungada-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2028/februaris/": {
+      "image": "tradition-valentina-diena",
+      "heading": "Valentīndiena",
+      "text": "2028. gada 14. februāris iekrīt pirmdienā. Tā ir atzīmējama tradīcija, tādēļ pirms galdiņa rezervēšanas salīdzini abu darba grafikus.",
+      "link": "/svetki-un-tradicijas/valentina-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2028/marts/": {
+      "image": "tradition-pavasara-ekvinokcija",
+      "heading": "Pavasara sākums un Lieldienas",
+      "text": "Marta ekvinokcija un Lieldienas šogad ir dažādos mēnešos. Pirmās Lieldienas ir 16. aprīlī. Izbraucienu, kas iecerēts Lielajā piektdienā, plāno 14. aprīlī.",
+      "link": "/svetki-un-tradicijas/pavasara-ekvinokcija/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2028/aprilis/": {
+      "image": "easter",
+      "heading": "Kad krāsot olas?",
+      "text": "Ja olas gribi likt galdā Pirmajās Lieldienās 16. aprīlī, krāsošanai atzīmē iepriekšējo dienu. Šogad tā ir 15. aprīlī. Otrās Lieldienas seko 17. aprīlī.",
+      "link": "/svetki-un-tradicijas/lieldienas/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2028/maijs/": {
+      "image": "day-mates-diena",
+      "heading": "Maija otrā svētdiena",
+      "text": "Mātes diena 2028. gadā ir 14. maijā. Ja ģimene dzīvo dažādās pilsētās, salīdzini sestdienas vilcienus ar svētdienas atpakaļceļu.",
+      "link": "/svetki-un-tradicijas/mates-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2028/junijs/": {
+      "image": "ligo-uguns",
+      "heading": "Līgo vakars",
+      "text": "2028. gada 23. jūnijs iekrīt piektdienā. Attēlā redzama Jāņu pūdeles iedegšana. Ierašanos ieplāno 23. jūnijā, bet nakts vai rīta atpakaļceļu ieraksti jau 24. jūnijā.",
+      "link": "/svetki-un-tradicijas/ligo-diena/",
+      "label": "Līgo vakara paražas"
+    },
+    "/svetku-dienas/2028/julijs/": {
+      "image": "sea",
+      "heading": "Jūras svētki piekrastē",
+      "text": "Jūlija otrā sestdiena šogad ir 8. jūlijā. Piekrastes pilsētu svētki var ilgt vairākas dienas. Pirms brauciena pārbaudi, kurā datumā notiks tieši tevi interesējošais pasākums.",
+      "link": "/svetki-un-tradicijas/juras-svetku-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2028/augusts/": {
+      "image": "tradition-jaunavas-marijas-debesbrauksanas-svetki",
+      "heading": "Svētki Aglonā",
+      "text": "2028. gada 15. augusts iekrīt otrdienā. Ja dodies uz Aglonu 14. augusta vakarā, naktsmītnes rezervācijā pārbaudi ierašanās dienu un atsevišķi pieraksti dievkalpojuma laiku.",
+      "link": "/svetki-un-tradicijas/jaunavas-marijas-debesbrauksanas-svetki/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2028/septembris/": {
+      "image": "day-tevu-diena",
+      "heading": "Tēva diena",
+      "text": "Septembra otrā svētdiena ir 10. septembrī. Ja vēlies doties kopīgā pārgājienā, jau iepriekšējā vakarā vienojieties par sākuma vietu un ceļā pavadāmo laiku.",
+      "link": "/svetki-un-tradicijas/tevu-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2028/oktobris/": {
+      "image": "day-valsts-valodas-diena",
+      "heading": "Valsts valodas diena",
+      "text": "2028. gada 15. oktobris iekrīt svētdienā. Skolas valodas viktorīnai varat sameklēt divus viena priekšmeta nosaukumus dažādos Latvijas novados.",
+      "link": "/svetki-un-tradicijas/valsts-valodas-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2028/novembris/": {
+      "image": "november18",
+      "heading": "Valsts svētki novembrī",
+      "text": "2028. gada 18. novembris iekrīt sestdienā. Tā kā datums ir nedēļas nogalē, atzīmē arī nākamo brīvo pirmdienu, 20. novembri.",
+      "link": "/svetki-un-tradicijas/latvijas-republikas-proklamesanas-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2028/decembris/": {
+      "image": "christmas",
+      "heading": "Trīs Ziemassvētku dienas",
+      "text": "Ziemassvētku vakars ir 24. decembrī, svētdienā. Pieskaiti 25. un 26. decembri, lai redzētu visu svētku posmu. Tirdziņa darba laiku svētku dienās pārbaudi atsevišķi.",
+      "link": "/svetki-un-tradicijas/ziemassvetki/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2028/": {
+      "image": "pentecost",
+      "heading": "No Lieldienām līdz Vasarsvētkiem",
+      "text": "2028. gadā Pirmās Lieldienas ir 16. aprīlī. Pieskaiti tieši septiņas nedēļas. Iegūsi 4. jūniju, Vasarsvētku svētdienu.",
+      "link": "/svetki-un-tradicijas/vasarsvetki/",
+      "label": "Kā nosaka Vasarsvētku datumu?"
+    },
+    "/atceres-dienas/2028/": {
+      "image": "bralu-kapi",
+      "heading": "Decembra pirmā svētdiena",
+      "text": "2028. gadā tā ir 3. decembrī. Šajā dienā piemin pret latviešu tautu vērstā totalitārā komunistiskā režīma genocīda upurus. Fotoattēlā redzama piemiņas vieta Rīgā.",
+      "link": "/svetki-un-tradicijas/totalitara-komunistiska-rezima-genocida-upuru-pieminas-diena/",
+      "label": "Kāpēc piemiņas dienas datums mainās?"
+    },
+    "/garas-brivdienas/2028/": {
+      "image": "easter",
+      "heading": "Četras dienas ap Lieldienām",
+      "text": "Lielā piektdiena ir 14. aprīlī, Otrās Lieldienas ir 17. aprīlī. Ja izbrauksi piektdienas rītā un atgriezīsies pirmdienas vakarā, naktsmītne būs vajadzīga trim naktīm.",
+      "link": "/svetki-un-tradicijas/lieldienas/",
+      "label": "Lieldienu datumi un paražas"
+    },
+    "/svetku-dienas/2029/janvaris/": {
+      "image": "newyear",
+      "heading": "Gadu mija",
+      "text": "Pirmā diena jaunajā gadā ir 1. janvārī, pirmdienā. Ja uguņošanu vēlies skatīties kopā ar draugiem, tikšanos pirms pusnakts ieraksti vēl iepriekšējā gada 31. decembrī.",
+      "link": "/svetki-un-tradicijas/jaungada-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2029/februaris/": {
+      "image": "tradition-valentina-diena",
+      "heading": "Valentīndiena",
+      "text": "2029. gada 14. februāris iekrīt trešdienā. Tā ir atzīmējama tradīcija, tādēļ pirms galdiņa rezervēšanas salīdzini abu darba grafikus.",
+      "link": "/svetki-un-tradicijas/valentina-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2029/marts/": {
+      "image": "goodfriday",
+      "heading": "Lielā piektdiena martā",
+      "text": "Lai gan Pirmās Lieldienas ir 1. aprīlī, garā nedēļas nogale sākas jau 30. martā. Ja plāno nakšņot ārpus mājām, atver arī aprīļa kalendāru.",
+      "link": "/svetki-un-tradicijas/liela-piektdiena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2029/aprilis/": {
+      "image": "easter",
+      "heading": "Kad krāsot olas?",
+      "text": "Ja olas gribi likt galdā Pirmajās Lieldienās 1. aprīlī, krāsošanai atzīmē iepriekšējo dienu. Šogad tā ir 31. martā. Otrās Lieldienas seko 2. aprīlī.",
+      "link": "/svetki-un-tradicijas/lieldienas/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2029/maijs/": {
+      "image": "day-mates-diena",
+      "heading": "Maija otrā svētdiena",
+      "text": "Mātes diena 2029. gadā ir 13. maijā. Ja ģimene dzīvo dažādās pilsētās, salīdzini sestdienas vilcienus ar svētdienas atpakaļceļu.",
+      "link": "/svetki-un-tradicijas/mates-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2029/junijs/": {
+      "image": "ligo-uguns",
+      "heading": "Līgo vakars",
+      "text": "2029. gada 23. jūnijs iekrīt sestdienā. Attēlā redzama Jāņu pūdeles iedegšana. Ierašanos ieplāno 23. jūnijā, bet nakts vai rīta atpakaļceļu ieraksti jau 24. jūnijā.",
+      "link": "/svetki-un-tradicijas/ligo-diena/",
+      "label": "Līgo vakara paražas"
+    },
+    "/svetku-dienas/2029/julijs/": {
+      "image": "sea",
+      "heading": "Jūras svētki piekrastē",
+      "text": "Jūlija otrā sestdiena šogad ir 14. jūlijā. Piekrastes pilsētu svētki var ilgt vairākas dienas. Pirms brauciena pārbaudi, kurā datumā notiks tieši tevi interesējošais pasākums.",
+      "link": "/svetki-un-tradicijas/juras-svetku-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2029/augusts/": {
+      "image": "tradition-jaunavas-marijas-debesbrauksanas-svetki",
+      "heading": "Svētki Aglonā",
+      "text": "2029. gada 15. augusts iekrīt trešdienā. Ja dodies uz Aglonu 14. augusta vakarā, naktsmītnes rezervācijā pārbaudi ierašanās dienu un atsevišķi pieraksti dievkalpojuma laiku.",
+      "link": "/svetki-un-tradicijas/jaunavas-marijas-debesbrauksanas-svetki/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2029/septembris/": {
+      "image": "day-tevu-diena",
+      "heading": "Tēva diena",
+      "text": "Septembra otrā svētdiena ir 9. septembrī. Ja vēlies doties kopīgā pārgājienā, jau iepriekšējā vakarā vienojieties par sākuma vietu un ceļā pavadāmo laiku.",
+      "link": "/svetki-un-tradicijas/tevu-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2029/oktobris/": {
+      "image": "day-valsts-valodas-diena",
+      "heading": "Valsts valodas diena",
+      "text": "2029. gada 15. oktobris iekrīt pirmdienā. Skolas valodas viktorīnai varat sameklēt divus viena priekšmeta nosaukumus dažādos Latvijas novados.",
+      "link": "/svetki-un-tradicijas/valsts-valodas-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2029/novembris/": {
+      "image": "november18",
+      "heading": "Valsts svētki novembrī",
+      "text": "2029. gada 18. novembris iekrīt svētdienā. Tā kā datums ir nedēļas nogalē, atzīmē arī nākamo brīvo pirmdienu, 19. novembri.",
+      "link": "/svetki-un-tradicijas/latvijas-republikas-proklamesanas-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2029/decembris/": {
+      "image": "christmas",
+      "heading": "Trīs Ziemassvētku dienas",
+      "text": "Ziemassvētku vakars ir 24. decembrī, pirmdienā. Pieskaiti 25. un 26. decembri, lai redzētu visu svētku posmu. Tirdziņa darba laiku svētku dienās pārbaudi atsevišķi.",
+      "link": "/svetki-un-tradicijas/ziemassvetki/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2029/": {
+      "image": "pentecost",
+      "heading": "No Lieldienām līdz Vasarsvētkiem",
+      "text": "2029. gadā Pirmās Lieldienas ir 1. aprīlī. Pieskaiti tieši septiņas nedēļas. Iegūsi 20. maiju, Vasarsvētku svētdienu.",
+      "link": "/svetki-un-tradicijas/vasarsvetki/",
+      "label": "Kā nosaka Vasarsvētku datumu?"
+    },
+    "/atceres-dienas/2029/": {
+      "image": "bralu-kapi",
+      "heading": "Decembra pirmā svētdiena",
+      "text": "2029. gadā tā ir 2. decembrī. Šajā dienā piemin pret latviešu tautu vērstā totalitārā komunistiskā režīma genocīda upurus. Fotoattēlā redzama piemiņas vieta Rīgā.",
+      "link": "/svetki-un-tradicijas/totalitara-komunistiska-rezima-genocida-upuru-pieminas-diena/",
+      "label": "Kāpēc piemiņas dienas datums mainās?"
+    },
+    "/garas-brivdienas/2029/": {
+      "image": "easter",
+      "heading": "Četras dienas ap Lieldienām",
+      "text": "Lielā piektdiena ir 30. martā, Otrās Lieldienas ir 2. aprīlī. Ja izbrauksi piektdienas rītā un atgriezīsies pirmdienas vakarā, naktsmītne būs vajadzīga trim naktīm.",
+      "link": "/svetki-un-tradicijas/lieldienas/",
+      "label": "Lieldienu datumi un paražas"
+    },
+    "/svetku-dienas/2030/janvaris/": {
+      "image": "newyear",
+      "heading": "Gadu mija",
+      "text": "Pirmā diena jaunajā gadā ir 1. janvārī, otrdienā. Ja uguņošanu vēlies skatīties kopā ar draugiem, tikšanos pirms pusnakts ieraksti vēl iepriekšējā gada 31. decembrī.",
+      "link": "/svetki-un-tradicijas/jaungada-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2030/februaris/": {
+      "image": "tradition-valentina-diena",
+      "heading": "Valentīndiena",
+      "text": "2030. gada 14. februāris iekrīt ceturtdienā. Tā ir atzīmējama tradīcija, tādēļ pirms galdiņa rezervēšanas salīdzini abu darba grafikus.",
+      "link": "/svetki-un-tradicijas/valentina-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2030/marts/": {
+      "image": "tradition-pavasara-ekvinokcija",
+      "heading": "Pavasara sākums un Lieldienas",
+      "text": "Marta ekvinokcija un Lieldienas šogad ir dažādos mēnešos. Pirmās Lieldienas ir 21. aprīlī. Izbraucienu, kas iecerēts Lielajā piektdienā, plāno 19. aprīlī.",
+      "link": "/svetki-un-tradicijas/pavasara-ekvinokcija/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2030/aprilis/": {
+      "image": "easter",
+      "heading": "Kad krāsot olas?",
+      "text": "Ja olas gribi likt galdā Pirmajās Lieldienās 21. aprīlī, krāsošanai atzīmē iepriekšējo dienu. Šogad tā ir 20. aprīlī. Otrās Lieldienas seko 22. aprīlī.",
+      "link": "/svetki-un-tradicijas/lieldienas/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2030/maijs/": {
+      "image": "day-mates-diena",
+      "heading": "Maija otrā svētdiena",
+      "text": "Mātes diena 2030. gadā ir 12. maijā. Ja ģimene dzīvo dažādās pilsētās, salīdzini sestdienas vilcienus ar svētdienas atpakaļceļu.",
+      "link": "/svetki-un-tradicijas/mates-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2030/junijs/": {
+      "image": "ligo-uguns",
+      "heading": "Līgo vakars",
+      "text": "2030. gada 23. jūnijs iekrīt svētdienā. Attēlā redzama Jāņu pūdeles iedegšana. Ierašanos ieplāno 23. jūnijā, bet nakts vai rīta atpakaļceļu ieraksti jau 24. jūnijā.",
+      "link": "/svetki-un-tradicijas/ligo-diena/",
+      "label": "Līgo vakara paražas"
+    },
+    "/svetku-dienas/2030/julijs/": {
+      "image": "sea",
+      "heading": "Jūras svētki piekrastē",
+      "text": "Jūlija otrā sestdiena šogad ir 13. jūlijā. Piekrastes pilsētu svētki var ilgt vairākas dienas. Pirms brauciena pārbaudi, kurā datumā notiks tieši tevi interesējošais pasākums.",
+      "link": "/svetki-un-tradicijas/juras-svetku-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2030/augusts/": {
+      "image": "tradition-jaunavas-marijas-debesbrauksanas-svetki",
+      "heading": "Svētki Aglonā",
+      "text": "2030. gada 15. augusts iekrīt ceturtdienā. Ja dodies uz Aglonu 14. augusta vakarā, naktsmītnes rezervācijā pārbaudi ierašanās dienu un atsevišķi pieraksti dievkalpojuma laiku.",
+      "link": "/svetki-un-tradicijas/jaunavas-marijas-debesbrauksanas-svetki/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2030/septembris/": {
+      "image": "day-tevu-diena",
+      "heading": "Tēva diena",
+      "text": "Septembra otrā svētdiena ir 8. septembrī. Ja vēlies doties kopīgā pārgājienā, jau iepriekšējā vakarā vienojieties par sākuma vietu un ceļā pavadāmo laiku.",
+      "link": "/svetki-un-tradicijas/tevu-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2030/oktobris/": {
+      "image": "day-valsts-valodas-diena",
+      "heading": "Valsts valodas diena",
+      "text": "2030. gada 15. oktobris iekrīt otrdienā. Skolas valodas viktorīnai varat sameklēt divus viena priekšmeta nosaukumus dažādos Latvijas novados.",
+      "link": "/svetki-un-tradicijas/valsts-valodas-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2030/novembris/": {
+      "image": "november18",
+      "heading": "Valsts svētki novembrī",
+      "text": "2030. gada 18. novembris iekrīt pirmdienā. Pirms vakara pasākuma pārbaudi, kur sabiedriskais transports kursēs pa citu maršrutu.",
+      "link": "/svetki-un-tradicijas/latvijas-republikas-proklamesanas-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2030/decembris/": {
+      "image": "christmas",
+      "heading": "Trīs Ziemassvētku dienas",
+      "text": "Ziemassvētku vakars ir 24. decembrī, otrdienā. Pieskaiti 25. un 26. decembri, lai redzētu visu svētku posmu. Tirdziņa darba laiku svētku dienās pārbaudi atsevišķi.",
+      "link": "/svetki-un-tradicijas/ziemassvetki/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/svetku-dienas/2030/": {
+      "image": "pentecost",
+      "heading": "No Lieldienām līdz Vasarsvētkiem",
+      "text": "2030. gadā Pirmās Lieldienas ir 21. aprīlī. Pieskaiti tieši septiņas nedēļas. Iegūsi 9. jūniju, Vasarsvētku svētdienu.",
+      "link": "/svetki-un-tradicijas/vasarsvetki/",
+      "label": "Kā nosaka Vasarsvētku datumu?"
+    },
+    "/atceres-dienas/2030/": {
+      "image": "bralu-kapi",
+      "heading": "Decembra pirmā svētdiena",
+      "text": "2030. gadā tā ir 1. decembrī. Šajā dienā piemin pret latviešu tautu vērstā totalitārā komunistiskā režīma genocīda upurus. Fotoattēlā redzama piemiņas vieta Rīgā.",
+      "link": "/svetki-un-tradicijas/totalitara-komunistiska-rezima-genocida-upuru-pieminas-diena/",
+      "label": "Kāpēc piemiņas dienas datums mainās?"
+    },
+    "/garas-brivdienas/2030/": {
+      "image": "easter",
+      "heading": "Četras dienas ap Lieldienām",
+      "text": "Lielā piektdiena ir 19. aprīlī, Otrās Lieldienas ir 22. aprīlī. Ja izbrauksi piektdienas rītā un atgriezīsies pirmdienas vakarā, naktsmītne būs vajadzīga trim naktīm.",
+      "link": "/svetki-un-tradicijas/lieldienas/",
+      "label": "Lieldienu datumi un paražas"
+    },
+    "/atceres-dienas/janvaris/": {
+      "image": "barikades",
+      "heading": "20. janvāris",
+      "text": "Pie barikāžu fotogrāfijas pieraksti ielas nosaukumu un gadu. Attēlā redzama Jēkaba iela Rīgā. 20. janvārī Latvijā atceras 1991. gada barikāžu aizstāvjus.",
+      "link": "/svetki-un-tradicijas/barikazu-aizstavju-atceres-diena/",
+      "label": "1991. gada barikādes"
+    },
+    "/atceres-dienas/februaris/": {
+      "image": "ngo",
+      "heading": "27. februāris",
+      "text": "Starptautiskajā nevalstisko organizāciju dienā vari iepazīt kādu sava novada biedrību. Atvērto durvju diena un pieteikšanās termiņš brīvprātīgajam darbam var būt atšķirīgi.",
+      "link": "/svetki-un-tradicijas/starptautiska-nevalstisko-organizaciju-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/atceres-dienas/marts/": {
+      "image": "resistance",
+      "heading": "17. un 25. marts",
+      "text": "17. martā piemin Nacionālās pretošanās kustību. Savukārt 25. martā piemin komunistiskā genocīda upurus. Skolas pasākuma afišā norādi, kuram vēstures notikumam tas veltīts.",
+      "link": "/svetki-un-tradicijas/nacionalas-pretosanas-kustibas-pieminas-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/atceres-dienas/aprilis/": {
+      "image": "latgale",
+      "heading": "Latgales kongresa diena",
+      "text": "27. aprīlis saistīts ar Latgales kongresu Rēzeknē 1917. gadā. Lasot vēsturiskas liecības, pievērs uzmanību, pēc kura kalendāra tajās norādīts datums.",
+      "link": "/svetki-un-tradicijas/latgales-kongresa-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/atceres-dienas/maijs/": {
+      "image": "wwii",
+      "heading": "8. maijs",
+      "text": "8. maijā atceramies Otrā pasaules kara upurus un nacisma sagrāvi. Nākamajā dienā, 9. maijā, Latvijā atzīmē Eiropas dienu. Tie ir divi atšķirīgi ieraksti.",
+      "link": "/svetki-un-tradicijas/nacisma-sagraves-un-otra-pasaules-kara-upuru-pieminas-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/atceres-dienas/junijs/": {
+      "image": "cesisbattle",
+      "heading": "22. jūnijs Cēsīs",
+      "text": "Dienu pirms Līgo piemin 1919. gada Cēsu kauju dalībniekus. Ja vēlies apmeklēt piemiņas vietu, atrodi precīzu pulcēšanās punktu, jo kaujas notika vairākās vietās.",
+      "link": "/svetki-un-tradicijas/varonu-pieminas-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/atceres-dienas/julijs/": {
+      "image": "holocaust",
+      "heading": "4. jūlijs",
+      "text": "4. jūlijā Latvijā piemin ebreju tautas genocīda upurus. Attēlā redzama Rīgas Lielās horālās sinagogas piemiņas vieta. Starptautiskā holokausta upuru piemiņas diena ir 27. janvārī.",
+      "link": "/svetki-un-tradicijas/ebreju-tautas-genocida-upuru-pieminas-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/atceres-dienas/augusts/": {
+      "image": "blackribbon",
+      "heading": "Baltijas ceļš 23. augustā",
+      "text": "1989. gada 23. augustā cilvēki sadevās rokās no Tallinas caur Rīgu līdz Viļņai. Atmiņu stāstam noder vietvārds un līdzās stāvējušo cilvēku vārdi.",
+      "link": "/svetki-un-tradicijas/stalinisma-un-nacisma-upuru-atceres-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/atceres-dienas/septembris/": {
+      "image": "balticunity",
+      "heading": "22. septembris",
+      "text": "Baltu vienības diena Latvijai un Lietuvai ir kopīga. Ja dodies uz pasākumu otrpus robežai, salīdzini pilsētu nosaukumus, norises vietu un programmas datumu.",
+      "link": "/svetki-un-tradicijas/baltu-vienibas-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/atceres-dienas/oktobris/": {
+      "image": "biblioteka",
+      "heading": "Valoda ikdienā",
+      "text": "Valsts valodas dienu atzīmē 15. oktobrī. Rīgas bibliotēku pasākumiem pārbaudi konkrēto ēku, jo Latvijas Nacionālā bibliotēka un pilsētas bibliotēku filiāles atrodas dažādās vietās.",
+      "link": "/svetki-un-tradicijas/valsts-valodas-diena/",
+      "label": "Kāpēc izvēlēts 15. oktobris?"
+    },
+    "/atceres-dienas/novembris/": {
+      "image": "november21",
+      "heading": "21. novembris Zolitūdē",
+      "text": "Šajā datumā piemin 2013. gada Zolitūdes traģēdijas upurus. Piemiņas vietu Rīgā var apmeklēt arī individuāli, ārpus publiska pasākuma laika.",
+      "link": "/svetki-un-tradicijas/zolitudes-tragedijas-atceres-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/atceres-dienas/decembris/": {
+      "image": "occupation",
+      "heading": "Kā atrast decembra piemiņas dienu?",
+      "text": "Atrodi 1. decembri un virzies pa kalendāru līdz pirmajai svētdienai. Ja 1. decembris jau ir svētdiena, piemiņas diena ir tieši šajā datumā.",
+      "link": "/svetki-un-tradicijas/totalitara-komunistiska-rezima-genocida-upuru-pieminas-diena/",
+      "label": "Par šo dienu un tās tradīcijām"
+    },
+    "/varda-dienas/janvaris/": {
+      "image": "newyear",
+      "heading": "Jaungada gaviļnieki",
+      "text": "Laimnesis, Solvija un Solvita vārda dienu svin 1. janvārī. Ja sveic pusnaktī, pie jaunā gada vēlējuma pieliec arī personisku uzrunu.",
+      "link": "/svetki-un-tradicijas/jaungada-diena/",
+      "label": "Par šo dienu"
+    },
+    "/varda-dienas/februaris/": {
+      "image": "tradition-valentina-diena",
+      "heading": "Valentīns 14. februārī",
+      "text": "Kalendārā Valentīna vārda diena sakrīt ar Valentīndienu. Atsevišķs ieraksts ar gaviļnieka vārdu palīdz nepazaudēt sveicienu starp vakara plāniem.",
+      "link": "/svetki-un-tradicijas/valentina-diena/",
+      "label": "Par šo dienu"
+    },
+    "/varda-dienas/marts/": {
+      "image": "women",
+      "heading": "Kas svin 8. martā?",
+      "text": "Dagmārai, Margai un Margitai vārda diena ir 8. martā. Par godu katrai gaviļniecei var sagatavot atšķirīgu sveicienu, arī ja abas kolēģes strādā vienā telpā.",
+      "link": "/svetki-un-tradicijas/starptautiska-sieviesu-diena/",
+      "label": "Par šo dienu"
+    },
+    "/varda-dienas/aprilis/": {
+      "image": "abolziedi",
+      "heading": "Kad ir Jurģi?",
+      "text": "23. aprīlī līdzās Jurģim kalendārā atradīsi Georgu, Jurgitu un Juri. Pirms sūtīt kartīti, pārbaudi, kā tieši gaviļnieks raksta savu vārdu.",
+      "link": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/",
+      "label": "Kā pārbaudīt retāku vārdu?"
+    },
+    "/varda-dienas/maijs/": {
+      "image": "independence",
+      "heading": "Divi iemesli svinēt 4. maijā",
+      "text": "Vijolīte, Viola un Vizbulīte vārda dienu svin Latvijas Republikas Neatkarības atjaunošanas dienā. Arī tad, ja pēc svētkiem ir vēl viena brīvdiena, vārda dienas datums paliek 4. maijs.",
+      "link": "/svetki-un-tradicijas/neatkaribas-atjaunosanas-diena/",
+      "label": "Par šo dienu"
+    },
+    "/varda-dienas/junijs/": {
+      "image": "ligo",
+      "heading": "Vispirms Līga, tad Jānis",
+      "text": "Līgu sveic 23. jūnijā, Jāni 24. jūnijā. Ja satiksieties vienā svētku vakarā, kopīgai dāvanai vari sagatavot divas atsevišķas kartītes.",
+      "link": "/svetki-un-tradicijas/ligo-diena/",
+      "label": "Par šo dienu"
+    },
+    "/varda-dienas/julijs/": {
+      "image": "tulpes",
+      "heading": "Annas diena",
+      "text": "26. jūlijā tradicionālajā sarakstā ir Ance, Anna un Annija. Ja draugu lokā ir vairākas Annas, vienam datumam vari pievienot vairākus vārdus.",
+      "link": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/",
+      "label": "Kā pārbaudīt retāku vārdu?"
+    },
+    "/varda-dienas/augusts/": {
+      "image": "summer",
+      "heading": "Augusta nogales vārda dienas",
+      "text": "24. augustā sveic Bērtuli un Boļeslavu. Ja ieplānota tikšanās pie jūras, salīdzini saulrietu piekrastē ar pēdējā autobusa atiešanas laiku.",
+      "link": "/saullekts-saulriets/jurmala/",
+      "label": "Saulriets Jūrmalā"
+    },
+    "/varda-dienas/septembris/": {
+      "image": "tradition-mikeli",
+      "heading": "Miķeļi un vārda dienas",
+      "text": "29. septembra sarakstā ir pieci vārdi. Tie ir Jumis, Mihails, Miķelis, Miks un Mikus. Ja apsveikumu gatavo Miķeļdienas tirgum, pārbaudi, vai tas notiek tieši šajā datumā.",
+      "link": "/svetki-un-tradicijas/mikeli/",
+      "label": "Par šo dienu"
+    },
+    "/varda-dienas/oktobris/": {
+      "image": "language",
+      "heading": "Daina, Dainida un Dainis",
+      "text": "Visus trīs vārdus atradīsi 23. oktobrī. Ja veido ģimenes vārda dienu sarakstu, atstāj katram savu rindu, lai kopīgajā datumā nepazustu neviena gaviļnieka vārds.",
+      "link": "/svetki-un-tradicijas/dzimtas-valodas-diena/",
+      "label": "Par šo dienu"
+    },
+    "/varda-dienas/novembris/": {
+      "image": "tradition-martindiena",
+      "heading": "Ko sveikt Mārtiņos?",
+      "text": "10. novembrī līdzās Mārtiņam vārda diena ir Mārcim, Markam un Markusam. Tirdziņu rīkotāji mēdz izvēlēties tuvējo nedēļas nogali, bet apsveikumu sūti pašā vārda dienā.",
+      "link": "/svetki-un-tradicijas/martindiena/",
+      "label": "Par šo dienu"
+    },
+    "/varda-dienas/decembris/": {
+      "image": "piparkukas",
+      "heading": "Ādama un Ievas vārda diena",
+      "text": "24. decembrī Ziemassvētku vakarā vārda dienu svin Ādams un Ieva. Ja ģimene pulcēsies tikai nākamajā dienā, apsveikumu vari nosūtīt jau pirms vakariņām.",
+      "link": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/",
+      "label": "Kā pārbaudīt retāku vārdu?"
+    },
+    "/skolas-brivlaiki/2027/": {
+      "image": "winter",
+      "heading": "Divi mācību gadi vienā kalendārā",
+      "text": "Janvāra stundas un rudens brīvlaiks pieder dažādiem mācību gadiem. Pirms rezervē ģimenes braucienu, atver konkrētās klases sarakstu.",
+      "link": "/blogs/skolas-brivlaiki-2027-gimenes-plans/",
+      "label": "Ģimenes plāns 2027. gadam"
+    },
+    "/skolas-brivlaiki/2027-28/": {
+      "image": "school",
+      "heading": "Ko nozīmē 2027./2028. mācību gads?",
+      "text": "Rudens brīvlaiku meklē 2027. gada mēnešos, bet pavasara brīvlaiku jau 2028. gada kalendārā. Ja ziema sadala vienu brīvlaiku starp diviem gadiem, pārbaudi arī atgriešanās datumu janvārī.",
+      "link": "/skolas-kalendars/",
+      "label": "Atvērt skolas kalendāru"
+    },
+    "/skolas-brivlaiki/2028/": {
+      "image": "summer",
+      "heading": "Ja brīvlaiks sākas nedēļas vidū",
+      "text": "Pirmo brīvo dienu skaiti pēc bērna pēdējās nodarbības. Īpaši izlaiduma klasē mācību stundu beigas un pēdējais eksāmens var būt dažādās nedēļās.",
+      "link": "/valsts-parbaudes-darbi/",
+      "label": "Pārbaudīt eksāmenu informāciju"
+    },
+    "/skolas-brivlaiki/2028-29/": {
+      "image": "school",
+      "heading": "Ko nozīmē 2028./2029. mācību gads?",
+      "text": "Rudens brīvlaiku meklē 2028. gada mēnešos, bet pavasara brīvlaiku jau 2029. gada kalendārā. Ja ziema sadala vienu brīvlaiku starp diviem gadiem, pārbaudi arī atgriešanās datumu janvārī.",
+      "link": "/skolas-kalendars/",
+      "label": "Atvērt skolas kalendāru"
+    },
+    "/skolas-brivlaiki/2029/": {
+      "image": "preili",
+      "heading": "Rudens brīvlaika izbrauciens",
+      "text": "Attēlā redzami Preiļi. Pirms izbrauciena atzīmē, cikos jāatgriežas no pastaigas, ja gribi paspēt gan līdz autobusa pieturai, gan atceļā paēst.",
+      "link": "/saullekts-saulriets/preili/",
+      "label": "Kad Preiļos riet saule?"
+    },
+    "/skolas-brivlaiki/2029-30/": {
+      "image": "school",
+      "heading": "Ko nozīmē 2029./2030. mācību gads?",
+      "text": "Rudens brīvlaiku meklē 2029. gada mēnešos, bet pavasara brīvlaiku jau 2030. gada kalendārā. Ja ziema sadala vienu brīvlaiku starp diviem gadiem, pārbaudi arī atgriešanās datumu janvārī.",
+      "link": "/skolas-kalendars/",
+      "label": "Atvērt skolas kalendāru"
+    },
+    "/skolas-brivlaiki/2030/": {
+      "image": "iecava",
+      "heading": "Pavasara dienas ārpus klases",
+      "text": "Skolas sarakstā atrodi pēdējo mācību dienu pirms brīvlaika un pirmo stundu pēc tā. Abām pieraksti laiku, jo nodarbības un treniņi var atsākties atšķirīgos datumos.",
+      "link": "/gimenes-kalendars/",
+      "label": "Ieplānot ģimenes braucienus"
+    },
+    "/skolas-brivlaiki/2030-31/": {
+      "image": "school",
+      "heading": "Ko nozīmē 2030./2031. mācību gads?",
+      "text": "Rudens brīvlaiku meklē 2030. gada mēnešos, bet pavasara brīvlaiku jau 2031. gada kalendārā. Ja ziema sadala vienu brīvlaiku starp diviem gadiem, pārbaudi arī atgriešanās datumu janvārī.",
+      "link": "/skolas-kalendars/",
+      "label": "Atvērt skolas kalendāru"
+    },
+    "/dzimsanas-dienu-kalendars/": {
+      "image": "kuka",
+      "heading": "Dzimšanas diena 29. februārī",
+      "text": "No 2027. līdz 2030. gadam 29. februāris ir tikai 2028. gadā. Pārējos gados pajautā gaviļniekam, vai labāk sūtīt sveicienu februāra beigās vai 1. martā.",
+      "link": "/blogs/garais-gads-2028-februaris/",
+      "label": "Kā pārbaudīt garo gadu?"
+    },
+    "/pulkstena-pargriesana/": {
+      "image": "pulkstenis",
+      "heading": "Divas reizes pusčetros",
+      "text": "2027. gada 31. oktobrī plkst. 03.30 Rīgā pienāks divreiz. Ja sarunāta nakts tikšanās, precizē, vai tā paredzēta pirms vai pēc pulksteņa pagriešanas.",
+      "link": "/blogs/pulkstena-pargriesana-2027-nakts/",
+      "label": "Brauciena aprēķins un abi ieraksti kalendāram"
+    },
+    "/gadalaiki/": {
+      "image": "rudens",
+      "heading": "Vai koki maina krāsu ekvinokcijā?",
+      "text": "Astronomisko rudeni nosaka Saules stāvoklis, bet lapu krāsošanās laiks katru gadu un katrā vietā var atšķirties. Atzīmē, kad pamani pirmās dzeltenās lapas vienam un tam pašam kokam.",
+      "link": "/blogs/rudens-latvija-gadalaiki-un-izbraucieni/",
+      "label": "Kā izvēlēties rudens izbrauciena dienu?"
+    },
+    "/astronomiskais-kalendars/": {
+      "image": "debesis",
+      "heading": "Kurā dienā meklēt nakts notikumu?",
+      "text": "Ja maksimums paredzēts plkst. 02.00 pēc Latvijas laika, izbraukšana vēlu vakarā jāplāno iepriekšējā datumā. Pirms brauciena salīdzini arī Mēness fāzi un rieta laiku.",
+      "link": "/meness-lekts-un-riets/",
+      "label": "Kad norietēs Mēness?"
+    },
+    "/saules-aptumsums/": {
+      "image": "saules-aptumsums",
+      "heading": "Vienu aptumsumu dažādās vietās redz atšķirīgi",
+      "text": "Attēlu virkne rāda 2008. gada aptumsumu Novosibirskā. Lai noskaidrotu, vai nākamo aptumsumu redzēsi savā pilsētā, pārbaudi redzamību Latvijā un salīdzini norises laiku ar saullēktu un saulrietu.",
+      "link": "/saullekts-saulriets/",
+      "label": "Saules laiki Latvijas pilsētās"
+    },
+    "/meness-aptumsums/": {
+      "image": "meness-aptumsums",
+      "heading": "Kad Mēness jau ir virs horizonta?",
+      "text": "Ja aptumsums sākas, pirms Mēness uzlēcis, novērojumu plāno no vietējā lēkta. Pilnā aptumsuma arhīva attēls no Kalifornijas rāda krāsu, kādu var iegūt Mēness disks.",
+      "link": "/meness-lekts-un-riets/",
+      "label": "Salīdzināt lēkta un rieta laiku"
+    },
+    "/perseidas/": {
+      "image": "perseidas",
+      "heading": "Ko var saskatīt vienā minūtē?",
+      "text": "Fotogrāfijā sakrātās meteoru pēdas grūti salīdzināt ar īsu skatienu debesīs. Pieraksti novērojuma sākumu un beigas, mākoņu daudzumu un meteoru skaitu. Salīdzini divus vienādi garus posmus.",
+      "link": "/blogs/perseidas-latvija-noverojumu-plans/",
+      "label": "Sagatavot novērojumu lapu"
+    }
+  }
+}

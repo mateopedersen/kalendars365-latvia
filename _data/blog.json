@@ -2,6 +2,256 @@
   "posts": [
     {
       "order": 1,
+      "slug": "kora-skates-diena-2027-laika-plans",
+      "title": "Koru skates 2027. Kā saplānot ceļu, mēģinājumu un uzstāšanos?",
+      "category": "Latvija",
+      "photoKey": "koru-estrade",
+      "description": "Koris uzstājas divos, bet no mājas jāiziet jau deviņos. Izrēķini izbraukšanu un pusdienu pauzi, lejupielādē skates dienas plānu un aizpildi to savam korim.",
+      "related": [
+        "/svetki-un-tradicijas/dziesmu-un-deju-svetki/",
+        "/dienas-planotajs/",
+        "/gimenes-kalendars/"
+      ],
+      "sourceIds": [
+        "koru-skates",
+        "dziesmu-likums"
+      ],
+      "author": "Silvis Balodis",
+      "date": "2026-12-16",
+      "editorial": {
+        "aiAssisted": true,
+        "nativeEditorReviewed": false
+      },
+      "url": "/blogs/kora-skates-diena-2027-laika-plans/",
+      "wordCount": 819,
+      "readingMinutes": 5,
+      "photo": {
+        "id": "koru-estrade",
+        "sourceSha256": "f7460debba0a0eba49bb50f21760228d4eab302a8219277e190e8827a1297635",
+        "author": "Ernests Dinka, Saeima",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dziesmu_un_deju_sv%C4%93tku_pas%C4%81kumi_2018_(43264700262).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Dziesmu_un_deju_sv%C4%93tku_pas%C4%81kumi_2018_%2843264700262%29.jpg",
+        "alt": "Dziedātāji un klausītāji sarkanā gaismā Mežaparka estrādē.",
+        "caption": "Dziesmu un deju svētku noslēguma koncerts “Zvaigžņu ceļā” 2018. gada 8. jūlijā. Foto: Ernests Dinka, Saeima.",
+        "src": "/assets/blog/koru-estrade-1200.webp",
+        "srcset": "/assets/blog/koru-estrade-640.webp 640w, /assets/blog/koru-estrade-1200.webp 1200w",
+        "width": 1200,
+        "height": 800,
+        "files": [
+          {
+            "src": "/assets/blog/koru-estrade-640.webp",
+            "width": 640,
+            "height": 426,
+            "bytes": 35272,
+            "sha256": "deeb172b2086abb5f181df2fd52eec4d991116a54f4bb0c6c16fc03e5c6e72f6"
+          },
+          {
+            "src": "/assets/blog/koru-estrade-1200.webp",
+            "width": 1200,
+            "height": 800,
+            "bytes": 105446,
+            "sha256": "5ff6b87f860331fc19ea8a3c6fe4e3eaa998635c76aaa8f4abbfd3a301203c87"
+          }
+        ],
+        "sourceFile": "/assets/blog/sources/koru-estrade.jpg",
+        "changes": "Samazināts izmērs un pārveidots WebP. Kartītēs attēls var būt apgriezts. Pielāgojumam saglabāta fotogrāfijas licence.",
+        "visualReview": {
+          "date": "2026-12-16",
+          "sourceSha256": "f7460debba0a0eba49bb50f21760228d4eab302a8219277e190e8827a1297635",
+          "observation": "Dziedātāji un klausītāji sarkanā gaismā Mežaparka estrādē.",
+          "method": "Actual-pixel review of photograph with Commons author and license verification."
+        }
+      },
+      "toc": [
+        {
+          "id": "section-1",
+          "title": "Kur meklēt informāciju par 2027. gada koru skatēm?"
+        },
+        {
+          "id": "section-2",
+          "title": "Ko īsti nozīmē vārds “sākums”?"
+        },
+        {
+          "id": "section-3",
+          "title": "Cikos jābūt pie autobusa?"
+        },
+        {
+          "id": "section-4",
+          "title": "Vai starp mēģinājumu un skati pietiks laika pusdienām?"
+        },
+        {
+          "id": "section-5",
+          "title": "Kā kalendārā ierakstīt mēģinājumus dažādās vietās?"
+        },
+        {
+          "id": "section-6",
+          "title": "Kuru informāciju aizsūtīt ģimenei?"
+        },
+        {
+          "id": "section-7",
+          "title": "Kad var solīt, ka būsi mājās?"
+        },
+        {
+          "id": "section-8",
+          "title": "Viena lapa kora somā"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Latvijas Nacionālais kultūras centrs. Koru skates un nozares dokumenti",
+          "url": "https://www.lnkc.gov.lv/lv/kori-nozares-dokumenti"
+        },
+        {
+          "title": "Dziesmu un deju svētku likums",
+          "url": "https://likumi.lv/ta/id/111203-dziesmu-un-deju-svetku-likums"
+        }
+      ],
+      "guide": {
+        "points": [
+          "Noskaidro pirmo tikšanās laiku un ieeju, pie kuras gaidīs tavu balsu grupu.",
+          "No mēģinājuma laika atskaiti gājienu, pārģērbšanos, braucienu un rezervi.",
+          "Atceļam pieskaiti laiku pēc dziedāšanas un kopīgu pulcēšanos pie autobusa."
+        ],
+        "action": {
+          "label": "Sastādīt savu dienas plānu",
+          "href": "/dienas-planotajs/"
+        },
+        "download": {
+          "label": "Lejupielādēt skates plānu (TXT)",
+          "src": "/assets/blog/kora-skates-plans.txt"
+        }
+      },
+      "contentSha256": "45988fb2c13170a70cdc10497f25eead15726fe55d2719457035b5898c0b43bb"
+    },
+    {
+      "order": 2,
+      "slug": "pulkstena-pargriesana-2027-nakts",
+      "title": "Pulksteņa pagriešana 2027. gadā. Cikos ir pusčetri naktī?",
+      "category": "Plānošana",
+      "photoKey": "doma-pulkstenis",
+      "description": "Rīgā 28. martā plkst. 03.30 nebūs, bet 31. oktobrī šis laiks pienāks divreiz. Aprēķini brauciena un maiņas ilgumu. Abiem vakariem pieejams ICS fails.",
+      "related": [
+        "/pulkstena-pargriesana/",
+        "/mainu-grafiks/",
+        "/saullekts-saulriets/riga/"
+      ],
+      "sourceIds": [
+        "pulksteni-lv",
+        "pulksteni-eu"
+      ],
+      "author": "Silvis Balodis",
+      "date": "2026-12-16",
+      "editorial": {
+        "aiAssisted": true,
+        "nativeEditorReviewed": false
+      },
+      "url": "/blogs/pulkstena-pargriesana-2027-nakts/",
+      "wordCount": 819,
+      "readingMinutes": 5,
+      "photo": {
+        "id": "doma-pulkstenis",
+        "sourceSha256": "8bae6023027a34ea38464cc948892f7887189c7210bde00a90ed142c428b5ba4",
+        "author": "Voytek S",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riga_-_Dome_Cathedral_-_Tower.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Riga_-_Dome_Cathedral_-_Tower.jpg",
+        "alt": "Rīgas Doma torņa divas pulksteņa ciparnīcas un zeltīts gailis virs jumta.",
+        "caption": "Rīgas Doma torņa pulkstenis. Fotogrāfijā redzama pilsēta 2006. gadā.",
+        "src": "/assets/blog/doma-pulkstenis-1200.webp",
+        "srcset": "/assets/blog/doma-pulkstenis-640.webp 640w, /assets/blog/doma-pulkstenis-1200.webp 1200w",
+        "width": 1200,
+        "height": 1800,
+        "files": [
+          {
+            "src": "/assets/blog/doma-pulkstenis-640.webp",
+            "width": 640,
+            "height": 960,
+            "bytes": 40704,
+            "sha256": "cbc25874706970cd013c5f0a338c1c4ee31de69c4de3ca33359859e34a85ef8d"
+          },
+          {
+            "src": "/assets/blog/doma-pulkstenis-1200.webp",
+            "width": 1200,
+            "height": 1800,
+            "bytes": 104578,
+            "sha256": "0cd0b094eada37b722bd8107e24ad8f4f519a877de41a30def0672f1bce92691"
+          }
+        ],
+        "sourceFile": "/assets/blog/sources/doma-pulkstenis.jpg",
+        "changes": "Samazināts izmērs un pārveidots WebP. Kartītēs attēls var būt apgriezts. Pielāgojumam saglabāta fotogrāfijas licence.",
+        "visualReview": {
+          "date": "2026-12-16",
+          "sourceSha256": "8bae6023027a34ea38464cc948892f7887189c7210bde00a90ed142c428b5ba4",
+          "observation": "Rīgas Doma torņa divas pulksteņa ciparnīcas un zeltīts gailis virs jumta.",
+          "method": "Actual-pixel review of photograph with Commons author and license verification."
+        }
+      },
+      "toc": [
+        {
+          "id": "section-1",
+          "title": "Kad Latvijā 2027. gadā jāpagriež pulkstenis?"
+        },
+        {
+          "id": "section-2",
+          "title": "Cik ilgi varēsi pagulēt pirms Lieldienu brokastīm?"
+        },
+        {
+          "id": "section-3",
+          "title": "Kā sarunāt tikšanos, ja 03.30 nav?"
+        },
+        {
+          "id": "section-4",
+          "title": "Kuri pusčetri domāti oktobrī?"
+        },
+        {
+          "id": "section-5",
+          "title": "Vai naktsmaiņa tiešām ilgst astoņas stundas?"
+        },
+        {
+          "id": "section-6",
+          "title": "Ko pārbaudīt kalendāra uzaicinājumā?"
+        },
+        {
+          "id": "section-7",
+          "title": "Kāpēc plkst. 19.00 pēkšņi ir tik gaišs?"
+        },
+        {
+          "id": "section-8",
+          "title": "Divi ieraksti sestdienas vakaram"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ministru kabineta noteikumi par pāreju uz vasaras laiku",
+          "url": "https://likumi.lv/ta/id/220215-noteikumi-par-pareju-uz-vasaras-laiku"
+        },
+        {
+          "title": "Eiropas Komisija. Vasaras laika grafiks no 2027. līdz 2031. gadam",
+          "url": "https://eur-lex.europa.eu/eli/C/2026/1660/oj/lav"
+        }
+      ],
+      "guide": {
+        "points": [
+          "28. martā Latvijā pēc plkst. 02.59 seko 04.00.",
+          "31. oktobrī stunda no trijiem līdz četriem sākas divreiz.",
+          "Pirms nakts brauciena vienojies, vai tikšanās paredzēta pirms vai pēc pulksteņa pagriešanas."
+        ],
+        "action": {
+          "label": "Salīdzināt pārejas datumus",
+          "href": "/pulkstena-pargriesana/"
+        },
+        "download": {
+          "label": "Lejupielādēt abus ierakstus (ICS)",
+          "src": "/assets/blog/pulkstena-maina-2027.ics"
+        }
+      },
+      "contentSha256": "5c968b883ce6a440215e9f0722904b43d79e6689e243461d90354aca799aaa57"
+    },
+    {
+      "order": 3,
       "slug": "latvijas-karoga-dienas-2027-seru-lente",
       "title": "Latvijas karoga dienas 2027. gadā. Kad vajag melno lenti?",
       "category": "Svētki",
@@ -161,10 +411,10 @@
           "mourning": true
         }
       ],
-      "contentSha256": "673d33fd50c21a837fd3a23540cbbcf47112e42568079aab5709adbcfa6aee41"
+      "contentSha256": "305206caf8bf7a0c1139f270cdcafccd00c4ac6c2459892a6e56cd41088de13c"
     },
     {
-      "order": 2,
+      "order": 4,
       "slug": "riga-jelgava-vilciens-dienas-gaisma",
       "title": "Ar vilcienu no Rīgas uz Jelgavu. Cik gara būs pastaiga gaismā?",
       "category": "Plānošana",
@@ -287,10 +537,10 @@
           "href": "/saullekts-saulriets/jelgava/"
         }
       },
-      "contentSha256": "418e805236678df8fea198ac50e735362d6fe48647a003011e68889b63b2914a"
+      "contentSha256": "1729ca7fb863023eb5063d777ed89bac78d177898313775d3aec70b4b98fcfee"
     },
     {
-      "order": 3,
+      "order": 5,
       "slug": "latvijas-svetku-dienas-2027-planosana",
       "title": "Kā plānot 2027. gada svētku brīvdienas Latvijā",
       "category": "Svētki",
@@ -408,10 +658,10 @@
           "href": "/svetku-dienas/2027/"
         }
       },
-      "contentSha256": "fcf33c8b6dd6157ded12a38a6782a7cbffea078709390a3a3b154eb10371363b"
+      "contentSha256": "aee7aafde0277ed051a12edf28bd184b32b343e7a3a36c246cf16028702429da"
     },
     {
-      "order": 4,
+      "order": 6,
       "slug": "iso-nedelu-numuri-kalendara",
       "title": "Kā noteikt ISO nedēļas numuru gadu mijā",
       "category": "Plānošana",
@@ -528,10 +778,10 @@
           "href": "/nedelas-kalendars/2027/"
         }
       },
-      "contentSha256": "d8963a242ec35fced7989ee53bc96be2ad2f4cbb00aa6eb253e66b6313aacd73"
+      "contentSha256": "eddf780297ed46395778dd200bdcd08c4e1d6fe241f3670122956b3c6fb1e5fd"
     },
     {
-      "order": 5,
+      "order": 7,
       "slug": "garais-gads-2028-februaris",
       "title": "Ko 2028. gada 29. februāris maina kalendārā",
       "category": "Plānošana",
@@ -649,10 +899,10 @@
           "href": "/kalendars/2028/februaris/"
         }
       },
-      "contentSha256": "9d63fb8c294df82be192c4322cfdd7006326f0d611bdb7410cffed89e78a4dc3"
+      "contentSha256": "aa791ad35cc62acdb2ff3d07336523cf3e38ab5ac23bbee9d7d72e4b59e489ff"
     },
     {
-      "order": 6,
+      "order": 8,
       "slug": "ligo-un-jani-planosana-latvija",
       "title": "Līgo vakara un Jāņu dienas plānošana",
       "category": "Svētki",
@@ -775,10 +1025,10 @@
           "href": "/svetki-un-tradicijas/ligo-diena/"
         }
       },
-      "contentSha256": "e492eb1395a746578821eda80b1486f70b8054bc60a12f89b7bb0d030900ba5b"
+      "contentSha256": "c41312606dd9ce3f971022ae432137586624249469ab61131aab20839b504607"
     },
     {
-      "order": 7,
+      "order": 9,
       "slug": "lieldienas-2027-datumi-un-plani",
       "title": "Kad ir Lieldienas 2027. gadā un kā plānot brīvdienas",
       "category": "Svētki",
@@ -900,10 +1150,10 @@
           "href": "/svetku-dienas/2027/marts/"
         }
       },
-      "contentSha256": "8e99c6538c72f765c69a019a29fe3334b8d949ad5834f2472781b091c0891ddd"
+      "contentSha256": "715119b0e79114372d0b4c0725d8f6bd59695889fc64a6cbf1b8f498670db62a"
     },
     {
-      "order": 8,
+      "order": 10,
       "slug": "varda-dienas-tradicionalais-paplasinatais-saraksts",
       "title": "Ar ko atšķiras tradicionālais un paplašinātais vārdadienu saraksts",
       "category": "Svētki",
@@ -1020,10 +1270,10 @@
           "href": "/varda-dienas/"
         }
       },
-      "contentSha256": "4bd304349754eddba47819fb22bb0b482c9e83a4eebe1d575b7d4d38e2f2ea3f"
+      "contentSha256": "90051635ecaa0a4731a4e0817ff8e1a9db6755b651d1e0958b23a69745e4ccd1"
     },
     {
-      "order": 9,
+      "order": 11,
       "slug": "skolas-brivlaiki-2027-gimenes-plans",
       "title": "Kā ģimenei plānot skolas brīvlaikus 2027. gadā",
       "category": "Plānošana",
@@ -1146,10 +1396,10 @@
           "href": "/skolas-brivlaiki/"
         }
       },
-      "contentSha256": "14a069f9572931536184e9335ec64f2eba7f3323c636b1b021988d0bb6eb4dc8"
+      "contentSha256": "6930a0363a5f93673efa0161ebc40dc5d9e1fb706aa7d25d7e2bef93032ca29f"
     },
     {
-      "order": 10,
+      "order": 12,
       "slug": "studiju-kalendars-sesija-un-brivlaiks",
       "title": "Kā augstskolas kalendārā atrast sesiju un brīvlaiku",
       "category": "Plānošana",
@@ -1271,10 +1521,10 @@
           "href": "/studiju-kalendars/"
         }
       },
-      "contentSha256": "3631b4df6810994ab2fce253bce97417f4177fe10165f44a4a0099502490c558"
+      "contentSha256": "4e401157b8ecfe9fc64ed572d8eaed079dcd59f4e12f5033615e4676e4dec2da"
     },
     {
-      "order": 11,
+      "order": 13,
       "slug": "gimenes-kalendars-nedelas-planosana",
       "title": "Kā izveidot ģimenes nedēļas kalendāru",
       "category": "Plānošana",
@@ -1387,10 +1637,10 @@
           "href": "/gimenes-kalendars/"
         }
       },
-      "contentSha256": "9587423117cd21582461b13ebfbe6aee6eb3029d01b9663b40287312faf52c67"
+      "contentSha256": "461c8dd164da38c297f591fe1ea3b20cbe410f20b25b8a0d624ac2edf226a52d"
     },
     {
-      "order": 12,
+      "order": 14,
       "slug": "darba-dienas-un-stundas-ka-skaitit",
       "title": "Kā aprēķināt darba dienas un stundas Latvijā",
       "category": "Plānošana",
@@ -1508,10 +1758,10 @@
           "href": "/darba-dienu-kalendars/"
         }
       },
-      "contentSha256": "d51e674f359e8479840bd84a61c3f20dd259a2ae7da8730ecef920069c9f5d3b"
+      "contentSha256": "807523ed286b048df6c2c2c2972630a9351dc3c953d37b3f12b98f124a24b56c"
     },
     {
-      "order": 13,
+      "order": 15,
       "slug": "atvalinajums-2027-garas-brivdienas",
       "title": "Kā izmantot garās brīvdienas atvaļinājumam 2027. gadā",
       "category": "Plānošana",
@@ -1629,10 +1879,10 @@
           "href": "/garas-brivdienas/2027/"
         }
       },
-      "contentSha256": "209d92c8532462589837858ddd15d1edb2ce5e68915d18851f8ffce7b3605917"
+      "contentSha256": "6ad960c30d1745fad33a76fd415c367065428dce304073f8266ee7d5bb393c84"
     },
     {
-      "order": 14,
+      "order": 16,
       "slug": "personigs-kalendars-fotografijas-druka",
       "title": "Kā sagatavot drukai kalendāru ar savām fotogrāfijām",
       "category": "Plānošana",
@@ -1745,10 +1995,10 @@
           "href": "/izveidot-kalendaru/"
         }
       },
-      "contentSha256": "f845d405639f4aa82623a61b1dd00ba5af240b591785ac41d0a934976a295028"
+      "contentSha256": "0ac16895204a744e8f12c106a70c4175fe865fa3ef05f8550e71e74427330877"
     },
     {
-      "order": 15,
+      "order": 17,
       "slug": "saullekts-saulriets-latvijas-pilsetas",
       "title": "Kāpēc saullēkts Rīgā un Liepājā nav vienā laikā?",
       "category": "Debesis",
@@ -1865,10 +2115,10 @@
           "href": "/saullekts-saulriets/"
         }
       },
-      "contentSha256": "51e53fe7dfdadd7bb1b89151e2be10e58759c0705176adc1eeb6a839d5da878d"
+      "contentSha256": "47e133a8ccbe53d66feecabca0266fc2dbfcb1e159c6389f34a4b9960a15e402"
     },
     {
-      "order": 16,
+      "order": 18,
       "slug": "meness-fazes-un-vietejais-laiks",
       "title": "Kā lasīt Mēness fāžu kalendāru Latvijas laikā",
       "category": "Debesis",
@@ -1984,10 +2234,10 @@
           "href": "/meness-kalendars/"
         }
       },
-      "contentSha256": "5ac7dffe317201c7935dac3d4e8b4170d5988f4e81a529eb15163f9070416ceb"
+      "contentSha256": "f33079f39fce75b6095eafd6077c1ea219fcb43fab8ab95811fcf2a828745785"
     },
     {
-      "order": 17,
+      "order": 19,
       "slug": "zelta-stunda-latvija-fotoplanosana",
       "title": "Kā ieplānot zeltaino stundu fotografēšanai Latvijā",
       "category": "Debesis",
@@ -2104,10 +2354,10 @@
           "href": "/saullekts-saulriets/"
         }
       },
-      "contentSha256": "97768d59027d268468c6a44845fba2cd2b3e96e2de334888aed76e2640698dcb"
+      "contentSha256": "9f7e2c090a6f14f27f7ca76e0dd8d8f6b80c40fc00b946366b9bab1beddc5244"
     },
     {
-      "order": 18,
+      "order": 20,
       "slug": "perseidas-latvija-noverojumu-plans",
       "title": "Kā izvēlēties nakti Perseīdu vērošanai Latvijā",
       "category": "Debesis",
@@ -2230,10 +2480,10 @@
           "href": "/perseidas/"
         }
       },
-      "contentSha256": "bd298470b6b0f190d18c5360cda739414567eadcc6938a06ce333e6695e32ec2"
+      "contentSha256": "41e7815920911ccfb78d45437daf1e19ca0fe0707681c1782f6b6d874a03ae29"
     },
     {
-      "order": 19,
+      "order": 21,
       "slug": "pavasara-seja-latvija-darza-plans",
       "title": "Kā plānot pavasara sēju Latvijas dārzā",
       "category": "Dārzs",
@@ -2350,10 +2600,10 @@
           "href": "/sejas-kalendars/"
         }
       },
-      "contentSha256": "5ca7ec27a43a27dd06b1647e741420960b7ba17c2f2e45b96c738fdd06c03e87"
+      "contentSha256": "a649623e32032d0c94ce902a2d7bfe97c50f8d267165537833db2e775aa34edc"
     },
     {
-      "order": 20,
+      "order": 22,
       "slug": "tomatu-seja-un-izstadisana-latvija",
       "title": "Kad sēt tomātus un izstādīt dēstus Latvijā",
       "category": "Dārzs",
@@ -2470,10 +2720,10 @@
           "href": "/sejas-kalendars/tomati/"
         }
       },
-      "contentSha256": "95a3d40a42a82df95d9767c4c9de43bb504c413e3e29e78b6d48b9fa7699dcc4"
+      "contentSha256": "ed77b0c603b30ff49aa1a0e2809f4424fe027a64bdc7dbd01222f8961c9dc317"
     },
     {
-      "order": 21,
+      "order": 23,
       "slug": "rudens-latvija-gadalaiki-un-izbraucieni",
       "title": "Rudens sākums Latvijā un izbraucienu plānošana",
       "category": "Latvija",
@@ -2586,10 +2836,10 @@
           "href": "/gadalaiki/"
         }
       },
-      "contentSha256": "aecc24bc45f7f6d56ede9915eb9826e03f56fb2bb2cd622cc0d4a87da6c04dcb"
+      "contentSha256": "ce512df8584eaac3a1ece7f6a8d6934169b4dd75d575dd9574b00a33634bf19a"
     },
     {
-      "order": 22,
+      "order": 24,
       "slug": "ziemas-dienas-garums-latvija",
       "title": "Kā ieplānot ziemas gaišās stundas Latvijā",
       "category": "Latvija",
@@ -2712,10 +2962,10 @@
           "href": "/dienas-garums/"
         }
       },
-      "contentSha256": "5b53e54b9ebf8c7921bd57047d70b2718e30217f1790c1a0af58650ef5674503"
+      "contentSha256": "a8764cd5dac8147b30f42f089a43474b10a9a363f676699003e2766d0a0d9ba5"
     }
   ],
-  "count": 22,
-  "wordCount": 19185,
-  "publishedAt": "2026-12-12"
+  "count": 24,
+  "wordCount": 20823,
+  "publishedAt": "2026-12-16"
 }

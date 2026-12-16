@@ -50855,6 +50855,26 @@
       "Izvēlētās pilsētas kalendārā pārbaudi dienas garumu abiem variantiem."
     ]
   },
+  "/blogs/kora-skates-diena-2027-laika-plans/": {
+    "kind": "check",
+    "kicker": "Izmēģini pats",
+    "title": "Ko mainīt, ja mēģinājums sākas agrāk?",
+    "lead": "Ja kora pulcēšanos pārceļ no plkst. 11.20 uz 11.05, bet brauciena ilgums paliek tāds pats, no pieturas jāizbrauc plkst. 09.10. Līdzšinējās desmit minūtes pie autobusa joprojām jāparedz.",
+    "items": [
+      "Pārraksti trīs laikus savā dienas lapā, sākot ar tikšanos zālē un beidzot ar iziešanu no mājām.",
+      "Salīdzini rezultātu ar šofera apstiprināto atiešanu. Ja izbraukšanu pārcelt nevar, pajautā kora vecākajam par iespējām ierasties atsevišķi."
+    ]
+  },
+  "/blogs/pulkstena-pargriesana-2027-nakts/": {
+    "kind": "check",
+    "kicker": "Izmēģini pats",
+    "title": "Cik gara ir stunda starp diviem vienādiem rādījumiem?",
+    "lead": "Svētdien, 31. oktobrī, viens kolēģis dežūru sāk plkst. 03.15 pēc vasaras laika. Otrs ierodas plkst. 03.15 pēc pārejas. Uz pulksteņa redzams tas pats, taču ir pagājušas 60 minūtes.",
+    "items": [
+      "Pieraksti abus laikus pēc UTC, atņemot pirmajam trīs stundas, bet otrajam divas.",
+      "Rezultāti ir plkst. 00.15 un 01.15. Ja abos ierakstos redzi vienu laiku, pārbaudi, kuru novirzi piemēroji katrā reizē."
+    ]
+  },
   "/blogs/latvijas-karoga-dienas-2027-seru-lente/": {
     "kind": "check",
     "kicker": "Izmēģini pats",

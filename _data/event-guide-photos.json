@@ -483,6 +483,96 @@
       "reviewEvidence": "contact-sheets/02.jpg",
       "objectPosition": "50% 50%",
       "locationCountry": "LV"
+    },
+    "new:melna-piektdiena": {
+      "id": "melna-piektdiena",
+      "sourceSha256": "3cf0246fd7fcfda6b5b779c4cd128f87353ff795e17da466f08ee2f60b048dd6",
+      "author": "Kippelboy",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_Friday_2015_Cerdanyola.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Black_Friday_2015_Cerdanyola.jpg",
+      "alt": "Veikala skatlogs ar Melnās piektdienas uzrakstu un divām atlaižu zīmēm.",
+      "caption": "Melnās piektdienas skatlogs Spānijā 2015. gadā. Arhīva piemērs.",
+      "src": "/assets/event-guides/melna-piektdiena-960.webp",
+      "srcset": "/assets/event-guides/melna-piektdiena-480.webp 480w, /assets/event-guides/melna-piektdiena-960.webp 960w, /assets/event-guides/melna-piektdiena-1280.webp 1280w",
+      "width": 960,
+      "height": 720,
+      "files": [
+        {
+          "src": "/assets/event-guides/melna-piektdiena-480.webp",
+          "width": 480,
+          "height": 360,
+          "bytes": 30210,
+          "sha256": "ddd286ed2fd9bbd6506e442562e795bc0ce44c6cb31f7a3b5d39eb886e2581a3"
+        },
+        {
+          "src": "/assets/event-guides/melna-piektdiena-960.webp",
+          "width": 960,
+          "height": 720,
+          "bytes": 94746,
+          "sha256": "3180b7f8ad86a717ce0b1dfaeb7f94c497f80b0fe04994a92291c2ac98534fad"
+        },
+        {
+          "src": "/assets/event-guides/melna-piektdiena-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 152112,
+          "sha256": "aa2161d0f154fbff585429d796c352b822c84d731d4cf2d9aea75f44371176e6"
+        }
+      ],
+      "sourceCopy": "docs/sources/event-guides-20261216/melna-piektdiena.jpg",
+      "sha256": "3180b7f8ad86a717ce0b1dfaeb7f94c497f80b0fe04994a92291c2ac98534fad",
+      "visualReview": {
+        "checkedAt": "2026-12-16",
+        "sourceSha256": "3cf0246fd7fcfda6b5b779c4cd128f87353ff795e17da466f08ee2f60b048dd6",
+        "observation": "Veikala skatlogs ar Melnās piektdienas uzrakstu un divām atlaižu zīmēm."
+      }
+    },
+    "new:kiberpirmdiena": {
+      "id": "kiberpirmdiena",
+      "sourceSha256": "ef4aa05c684d83b1df2da53b4e948490a2f4ce49eca515d77349f3a223bd3bf8",
+      "author": "© European Union, 2026 · Bogdan Hoyaux / European Commission",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shopping_online_with_bank_card.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Shopping_online_with_bank_card.jpg",
+      "alt": "Pircēja rokas ar maksājumu karti pie klēpjdatora.",
+      "caption": "Pirkuma apmaksa internetā. Ilustratīva fotogrāfija.",
+      "src": "/assets/event-guides/kiberpirmdiena-960.webp",
+      "srcset": "/assets/event-guides/kiberpirmdiena-480.webp 480w, /assets/event-guides/kiberpirmdiena-960.webp 960w, /assets/event-guides/kiberpirmdiena-1280.webp 1280w",
+      "width": 960,
+      "height": 640,
+      "files": [
+        {
+          "src": "/assets/event-guides/kiberpirmdiena-480.webp",
+          "width": 480,
+          "height": 320,
+          "bytes": 11770,
+          "sha256": "96149a980e300fd42fa281378e1806f627130f2acde20c6d66e5acaf184a5b6f"
+        },
+        {
+          "src": "/assets/event-guides/kiberpirmdiena-960.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 27654,
+          "sha256": "c54dc8ec71cd15f1d567a281e51dff98f67bdd1bbcb6a2fb153dc418d5ce35d4"
+        },
+        {
+          "src": "/assets/event-guides/kiberpirmdiena-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 42358,
+          "sha256": "f5c3c3c2f408a04465fbc050ac741a8d50b8d885bc40c103b8b32d40aa1e2720"
+        }
+      ],
+      "sourceCopy": "docs/sources/event-guides-20261216/kiberpirmdiena.jpg",
+      "sha256": "c54dc8ec71cd15f1d567a281e51dff98f67bdd1bbcb6a2fb153dc418d5ce35d4",
+      "visualReview": {
+        "checkedAt": "2026-12-16",
+        "sourceSha256": "ef4aa05c684d83b1df2da53b4e948490a2f4ce49eca515d77349f3a223bd3bf8",
+        "observation": "Pircēja rokas ar maksājumu karti pie klēpjdatora."
+      }
     }
   }
 }

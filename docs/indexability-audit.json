@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "contentPages": 935,
+  "contentPages": 939,
   "excludedPage": "/pilsetas-un-fotografijas/",
   "errorDocuments": [
     "/404.html",
     "/500.html"
   ],
-  "publicImageFiles": 9706,
-  "sitemapImages": 4492,
-  "imageReferences": 9259,
-  "imageSitemapBytes": 1302844,
+  "publicImageFiles": 9796,
+  "sitemapImages": 4651,
+  "imageReferences": 9846,
+  "imageSitemapBytes": 1378717,
   "pages": [
     {
       "url": "/",
@@ -41,75 +41,75 @@
     },
     {
       "url": "/astronomiskais-kalendars/",
-      "images": 2
+      "images": 5
     },
     {
       "url": "/atceres-dienas/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/atceres-dienas/2027/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/atceres-dienas/2028/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/atceres-dienas/2029/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/atceres-dienas/2030/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/atceres-dienas/aprilis/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/atceres-dienas/augusts/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/atceres-dienas/decembris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/atceres-dienas/februaris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/atceres-dienas/janvaris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/atceres-dienas/julijs/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/atceres-dienas/junijs/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/atceres-dienas/maijs/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/atceres-dienas/marts/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/atceres-dienas/novembris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/atceres-dienas/oktobris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/atceres-dienas/septembris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/atvalinajuma-planotajs/",
@@ -125,7 +125,7 @@
     },
     {
       "url": "/blogs/",
-      "images": 40
+      "images": 48
     },
     {
       "url": "/blogs/atvalinajums-2027-garas-brivdienas/",
@@ -145,6 +145,14 @@
     },
     {
       "url": "/blogs/iso-nedelu-numuri-kalendara/",
+      "images": 9
+    },
+    {
+      "url": "/blogs/kora-skates-diena-2027-laika-plans/",
+      "images": 9
+    },
+    {
+      "url": "/blogs/latvijas-karoga-dienas-2027-seru-lente/",
       "images": 9
     },
     {
@@ -176,12 +184,20 @@
       "images": 9
     },
     {
+      "url": "/blogs/pulkstena-pargriesana-2027-nakts/",
+      "images": 9
+    },
+    {
+      "url": "/blogs/riga-jelgava-vilciens-dienas-gaisma/",
+      "images": 9
+    },
+    {
       "url": "/blogs/rudens-latvija-gadalaiki-un-izbraucieni/",
       "images": 9
     },
     {
       "url": "/blogs/saullekts-saulriets-latvijas-pilsetas/",
-      "images": 8
+      "images": 9
     },
     {
       "url": "/blogs/skolas-brivlaiki-2027-gimenes-plans/",
@@ -449,7 +465,7 @@
     },
     {
       "url": "/dzimsanas-dienu-kalendars/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/gada-diena/",
@@ -457,7 +473,7 @@
     },
     {
       "url": "/gadalaiki/",
-      "images": 5
+      "images": 8
     },
     {
       "url": "/garais-gads/",
@@ -465,23 +481,23 @@
     },
     {
       "url": "/garas-brivdienas/",
-      "images": 1
+      "images": 3
     },
     {
       "url": "/garas-brivdienas/2027/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/garas-brivdienas/2028/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/garas-brivdienas/2029/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/garas-brivdienas/2030/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/gimenes-kalendars/",
@@ -889,7 +905,7 @@
     },
     {
       "url": "/meness-aptumsums/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/meness-fazes/",
@@ -2305,7 +2321,7 @@
     },
     {
       "url": "/nozimigas-dienas/",
-      "images": 68
+      "images": 169
     },
     {
       "url": "/pabalstu-izmaksas/",
@@ -2365,7 +2381,7 @@
     },
     {
       "url": "/pasakumi/kiberpirmdiena/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/pasakumi/ledus-skulpturu-festivals-jelgava/",
@@ -2385,7 +2401,7 @@
     },
     {
       "url": "/pasakumi/melna-piektdiena/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/pasakumi/muzeju-nakts/",
@@ -2433,211 +2449,211 @@
     },
     {
       "url": "/pdf-kalendari/2027/",
-      "images": 46
+      "images": 48
     },
     {
       "url": "/pdf-kalendari/2027/aprilis/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2027/augusts/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2027/decembris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2027/februaris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2027/janvaris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2027/julijs/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2027/junijs/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2027/maijs/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2027/marts/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2027/novembris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2027/oktobris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2027/septembris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2028/",
-      "images": 46
+      "images": 48
     },
     {
       "url": "/pdf-kalendari/2028/aprilis/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2028/augusts/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2028/decembris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2028/februaris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2028/janvaris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2028/julijs/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2028/junijs/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2028/maijs/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2028/marts/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2028/novembris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2028/oktobris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2028/septembris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2029/",
-      "images": 46
+      "images": 48
     },
     {
       "url": "/pdf-kalendari/2029/aprilis/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2029/augusts/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2029/decembris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2029/februaris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2029/janvaris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2029/julijs/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2029/junijs/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2029/maijs/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2029/marts/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2029/novembris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2029/oktobris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2029/septembris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2030/",
-      "images": 46
+      "images": 48
     },
     {
       "url": "/pdf-kalendari/2030/aprilis/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2030/augusts/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2030/decembris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2030/februaris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2030/janvaris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2030/julijs/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2030/junijs/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2030/maijs/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2030/marts/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2030/novembris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2030/oktobris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pdf-kalendari/2030/septembris/",
-      "images": 40
+      "images": 42
     },
     {
       "url": "/pensiju-izmaksas/",
@@ -2645,7 +2661,7 @@
     },
     {
       "url": "/perseidas/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/pieklustamiba/",
@@ -2661,7 +2677,7 @@
     },
     {
       "url": "/pulkstena-pargriesana/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/redakcijas-politika/",
@@ -2669,7 +2685,7 @@
     },
     {
       "url": "/saules-aptumsums/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/saullekts-saulriets/",
@@ -3129,35 +3145,35 @@
     },
     {
       "url": "/skolas-brivlaiki/2027-28/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/skolas-brivlaiki/2027/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/skolas-brivlaiki/2028-29/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/skolas-brivlaiki/2028/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/skolas-brivlaiki/2029-30/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/skolas-brivlaiki/2029/",
-      "images": 1
+      "images": 3
     },
     {
       "url": "/skolas-brivlaiki/2030-31/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/skolas-brivlaiki/2030/",
-      "images": 1
+      "images": 3
     },
     {
       "url": "/skolas-kalendars/",
@@ -3473,215 +3489,215 @@
     },
     {
       "url": "/svetku-dienas/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2027/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2027/aprilis/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2027/augusts/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2027/decembris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2027/februaris/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2027/janvaris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2027/julijs/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2027/junijs/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2027/maijs/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2027/marts/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2027/novembris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2027/oktobris/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2027/septembris/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2028/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2028/aprilis/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2028/augusts/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2028/decembris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2028/februaris/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2028/janvaris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2028/julijs/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2028/junijs/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2028/maijs/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2028/marts/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2028/novembris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2028/oktobris/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2028/septembris/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2029/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2029/aprilis/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2029/augusts/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2029/decembris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2029/februaris/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2029/janvaris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2029/julijs/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2029/junijs/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2029/maijs/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2029/marts/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2029/novembris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2029/oktobris/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2029/septembris/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2030/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2030/aprilis/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2030/augusts/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2030/decembris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2030/februaris/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2030/janvaris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2030/julijs/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2030/junijs/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2030/maijs/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2030/marts/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2030/novembris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/svetku-dienas/2030/oktobris/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/svetku-dienas/2030/septembris/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/tukss-kalendars/",
@@ -3693,55 +3709,55 @@
     },
     {
       "url": "/varda-dienas/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/varda-dienas/aprilis/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/varda-dienas/augusts/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/varda-dienas/decembris/",
-      "images": 1
+      "images": 3
     },
     {
       "url": "/varda-dienas/februaris/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/varda-dienas/janvaris/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/varda-dienas/julijs/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/varda-dienas/junijs/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/varda-dienas/maijs/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/varda-dienas/marts/",
-      "images": 1
+      "images": 4
     },
     {
       "url": "/varda-dienas/novembris/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/varda-dienas/oktobris/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/varda-dienas/septembris/",
-      "images": 1
+      "images": 5
     },
     {
       "url": "/visi-riki/",

@@ -269,11 +269,11 @@
       "place": "Latvijas e-veikali un klātienes veikali",
       "schedule": "Piektdiena; katram tirgotājam savs akcijas termiņš",
       "summary": "Melnā piektdiena 2027. gadā ir 26. novembrī. Pirms pirkuma pārbaudi preces modeli un kopējo cenu ar piegādi. Iepriekšējo gadu kampaņas šeit saglabātas salīdzināšanai.",
-      "image": "/assets/cities/riga-960.webp",
-      "imageAlt": "Rīgas vecpilsētas jumti un Daugava, skats no Svētā Pētera baznīcas",
-      "imageCaption": "Rīgas vecpilsētas jumti un Daugava, skats no Svētā Pētera baznīcas. Vietas ilustrācija; tā nerāda aprakstītā pasākuma programmu.",
+      "image": "/assets/event-guides/melna-piektdiena-960.webp",
+      "imageAlt": "Veikala skatlogs ar Melnās piektdienas uzrakstu un divām atlaižu zīmēm.",
+      "imageCaption": "Melnās piektdienas skatlogs Spānijā 2015. gadā. Arhīva piemērs.",
       "imageWidth": 960,
-      "imageHeight": 623,
+      "imageHeight": 720,
       "source": "https://www.euronics.lv/blackfriday"
     },
     {
@@ -286,15 +286,15 @@
       "place": "Latvijas interneta veikali un pārdevēji, kas piegādā Latvijā",
       "schedule": "Pirmdiena; piedāvājuma beigas pārbaudi pie tirgotāja",
       "summary": "Kiberpirmdiena 2027. gadā ir 29. novembrī. Pirms pirkuma pārbaudi preces modeli un kopējo cenu ar piegādi. Iepriekšējo gadu kampaņas šeit saglabātas salīdzināšanai.",
-      "image": "/assets/cities/riga-960.webp",
-      "imageAlt": "Rīgas vecpilsētas jumti un Daugava, skats no Svētā Pētera baznīcas",
-      "imageCaption": "Rīgas vecpilsētas jumti un Daugava, skats no Svētā Pētera baznīcas. Vietas ilustrācija; tā nerāda aprakstītā pasākuma programmu.",
+      "image": "/assets/event-guides/kiberpirmdiena-960.webp",
+      "imageAlt": "Pircēja rokas ar maksājumu karti pie klēpjdatora.",
+      "imageCaption": "Pirkuma apmaksa internetā. Ilustratīva fotogrāfija.",
       "imageWidth": 960,
-      "imageHeight": 623,
+      "imageHeight": 640,
       "source": "https://220.lv/lv/super/black-friday"
     }
   ],
-  "today": "2026-12-12",
+  "today": "2026-12-16",
   "initial": [
     {
       "id": "ziemassvetku-tirdzins-riga",

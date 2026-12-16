@@ -31,7 +31,7 @@ test('unannounced editions do not expose invented future dates or downloadable r
 });
 test('sources, image credits and internal targets resolve in the built site',()=>{
  const credits=html('/pilsetas-un-fotografijas/');assert(credits.includes('id="pasakumu-foto"'));
- for(const guide of guides){const page=html(guide.url);const picture=photos[guide.photo];assert(picture?.alt);if(!guide.shopping)assert(plain(page).includes(picture.caption));assert(credits.includes(picture.author));assert(credits.includes(picture.licenseUrl));
+ for(const guide of guides){const page=html(guide.url);const picture=photos[guide.photo];assert(picture?.alt);assert(plain(page).includes(picture.caption));assert(credits.includes(picture.author));assert(credits.includes(picture.licenseUrl));
   const local='_site'+picture.src;assert(fs.statSync(local).size>0);if(picture.sha256)assert.equal(crypto.createHash('sha256').update(fs.readFileSync(local)).digest('hex'),picture.sha256);
   assert(page.includes(guide.sources[0].url.replaceAll('&','&amp;')));assert(!page.includes('guide-reference-section'));
   for(const [,href] of page.matchAll(/<a\b[^>]*href="(\/(?!\/)[^"]*)"/g)){const path=href.split(/[?#]/)[0];if(!path)continue;assert(fs.existsSync('_site'+path+(path.endsWith('/')?'index.html':'')),guide.url+' broken link '+href);}

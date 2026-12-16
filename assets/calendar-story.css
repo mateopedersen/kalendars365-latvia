@@ -1,0 +1,30 @@
+.calendar-story {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(190px, 32%) minmax(0, 1fr);
+  gap: clamp(18px, 3vw, 38px);
+  align-items: center;
+  width: min(1120px, 100% - 32px);
+  margin: clamp(20px, 3vw, 40px) auto;
+  padding: clamp(14px, 2vw, 24px);
+  border: 1px solid #e2d8ce;
+  background: linear-gradient(105deg, #faf4eb, #fffdf9 64%);
+  border-radius: 20px;
+  text-align: left;
+  color: #34232b;
+}
+.calendar-story__view {display: grid; place-items: center; min-width: 0}
+.calendar-story__view img {display: block; width: auto; height: auto; max-width: 100%; max-height: 294px; border-radius: 12px}
+.calendar-story figcaption {min-width: 0; max-width: 72ch; overflow-wrap: anywhere}
+.calendar-story h2 {font-size: clamp(1.3rem, 2vw, 1.8rem); line-height: 1.22; margin: 0}
+.calendar-story p {font-size: 1rem; line-height: 1.65; color: #473941; margin: 10px 0 4px}
+.calendar-story a {color: #842440; text-decoration: underline; text-underline-offset: .18em; font-weight: 650}
+.calendar-story a:hover {color: #5d1228; text-decoration-thickness: 2px}
+.calendar-story a:focus-visible {outline: 3px solid #842440; outline-offset: 3px}
+.calendar-story__link {display: inline-block; padding: 10px 0; font-size: .96rem; line-height: 1.55}
+.calendar-story small {display: block; font-size: .82rem; color: #68545a; line-height: 1.52; margin-top: 4px}
+@media(max-width:680px) {
+  .calendar-story {grid-template-columns: minmax(0, 1fr);gap: 16px;width: min(550px, 100% - 24px)}
+  .calendar-story__view img {max-height: 260px}
+}
+@media print {.calendar-story {display: none}}

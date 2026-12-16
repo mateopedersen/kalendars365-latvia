@@ -13435,10 +13435,10 @@
       "scope": null,
       "minutes": null,
       "image": {
-        "src": "/assets/related-previews/e38f39d2c2b3b9e580cf2107-240.webp",
+        "src": "/assets/related-previews/338dcebc95325c8366396d03-240.webp",
         "width": 240,
         "height": 126,
-        "srcset": "/assets/related-previews/e38f39d2c2b3b9e580cf2107-240.webp 240w, /assets/related-previews/a2c9516e6088ff63f1ceab9e-480.webp 480w"
+        "srcset": "/assets/related-previews/338dcebc95325c8366396d03-240.webp 240w, /assets/related-previews/07140a8c72bb76aacc6462f6-480.webp 480w"
       }
     },
     "/pasakumi/kiberpirmdiena/": {
@@ -13450,10 +13450,10 @@
       "scope": null,
       "minutes": null,
       "image": {
-        "src": "/assets/related-previews/84c71216c905d329fe65a64a-240.webp",
+        "src": "/assets/related-previews/3f7c24db6fe327bf5716a49d-240.webp",
         "width": 240,
         "height": 126,
-        "srcset": "/assets/related-previews/84c71216c905d329fe65a64a-240.webp 240w, /assets/related-previews/631f85cad604dfe05617cd4a-480.webp 480w"
+        "srcset": "/assets/related-previews/3f7c24db6fe327bf5716a49d-240.webp 240w, /assets/related-previews/28e27a631acd0a20c2d1c704-480.webp 480w"
       }
     },
     "/pabalstu-izmaksas/gimenes-valsts-pabalsts/": {
@@ -13739,6 +13739,36 @@
         "width": 240,
         "height": 126,
         "srcset": "/assets/related-previews/ce91c801f70045cba8610b43-240.webp 240w, /assets/related-previews/3e62a89dd3b812a0c6c6392e-480.webp 480w"
+      }
+    },
+    "/blogs/kora-skates-diena-2027-laika-plans/": {
+      "title": "Koru skates 2027. Kā saplānot ceļu, mēģinājumu un uzstāšanos?",
+      "description": "Koris uzstājas divos, bet no mājas jāiziet jau deviņos. Izrēķini izbraukšanu un pusdienu pauzi, lejupielādē skates dienas plānu un aizpildi to savam korim.",
+      "type": "guide",
+      "kicker": "Praktisks ceļvedis",
+      "cta": "Lasīt rakstu",
+      "scope": "Latvija",
+      "minutes": 5,
+      "image": {
+        "src": "/assets/related-previews/126ff68dcc32e66658b26f98-240.webp",
+        "width": 240,
+        "height": 126,
+        "srcset": "/assets/related-previews/126ff68dcc32e66658b26f98-240.webp 240w, /assets/related-previews/4cfd19a301b63a2a439238aa-480.webp 480w"
+      }
+    },
+    "/blogs/pulkstena-pargriesana-2027-nakts/": {
+      "title": "Pulksteņa pagriešana 2027. gadā. Cikos ir pusčetri naktī?",
+      "description": "Rīgā 28. martā plkst. 03.30 nebūs, bet 31. oktobrī šis laiks pienāks divreiz. Aprēķini brauciena un maiņas ilgumu. Abiem vakariem pieejams ICS fails.",
+      "type": "guide",
+      "kicker": "Praktisks ceļvedis",
+      "cta": "Lasīt rakstu",
+      "scope": "Plānošana",
+      "minutes": 5,
+      "image": {
+        "src": "/assets/related-previews/b2c086f402c40b139e8fa7a5-240.webp",
+        "width": 240,
+        "height": 126,
+        "srcset": "/assets/related-previews/b2c086f402c40b139e8fa7a5-240.webp 240w, /assets/related-previews/1a71acdb36c993a0e38324ad-480.webp 480w"
       }
     },
     "/blogs/latvijas-karoga-dienas-2027-seru-lente/": {

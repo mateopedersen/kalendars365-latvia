@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "scope": "Inline links within explanatory paragraphs, excluding navigation and recommendations",
   "linkedPages": 914,
-  "linkOccurrences": 2298,
+  "linkOccurrences": 2300,
   "pages": {
     "/": {
       "family": "hub",
@@ -1401,6 +1401,11 @@
           "paragraph": 4,
           "text": "Dienas plānā",
           "url": "/dienas-planotajs/"
+        },
+        {
+          "paragraph": 4,
+          "text": "kora skates laika plānu",
+          "url": "/blogs/kora-skates-diena-2027-laika-plans/"
         }
       ]
     },
@@ -11171,6 +11176,11 @@
           "paragraph": 4,
           "text": "2027. gada 31. oktobrī",
           "url": "/kalendars/2027/oktobris/"
+        },
+        {
+          "paragraph": 4,
+          "text": "nakts brauciena piemēru",
+          "url": "/blogs/pulkstena-pargriesana-2027-nakts/"
         }
       ]
     },

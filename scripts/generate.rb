@@ -58,6 +58,10 @@ revision_date = Date.today.iso8601
 previous_revisions = File.exist?('_data/page-revisions.json') ? JSON.parse(File.read('_data/page-revisions.json')) : {}
 previous_prose = File.exist?('_data/page-guides.json') ? JSON.parse(File.read('_data/page-guides.json')).fetch('pages',{}) : {}
 page_revisions = {}
+photo_features = JSON.parse(File.read('_data/calendar-stories.json'))
+calendar_photos = photo_features.fetch('photos')
+calendar_entries = photo_features.fetch('entries')
+
 MONTHS = %w[janvāris februāris marts aprīlis maijs jūnijs jūlijs augusts septembris oktobris novembris decembris].freeze
 MONTHS_LOCATIVE = %w[janvārī februārī martā aprīlī maijā jūnijā jūlijā augustā septembrī oktobrī novembrī decembrī].freeze
 WEEKDAYS_LOCATIVE = %w[pirmdienā otrdienā trešdienā ceturtdienā piektdienā sestdienā svētdienā].freeze
@@ -787,6 +791,9 @@ ROUTES.each do |r|
  revision_content << CALENDAR_SNAPSHOTS[p]['contentFingerprint'] if CALENDAR_SNAPSHOTS[p]
  revision_content << Digest::SHA256.hexdigest(JSON.generate([CURRENT_NAMES['edition'],CURRENT_NAMES['records']])) if %w[name_calendar name_day_month].include?(f) || p=='/varda-dienas/'
  revision_content << day_photo if %w[occasion latvia_cultural].include?(f)
+ if (entry = calendar_entries[p])
+  revision_content << entry << calendar_photos.fetch(entry.fetch('image'))
+ end
  content_hash = Digest::SHA256.hexdigest(JSON.generate(revision_content))
  previous_revision = previous_revisions.fetch(p,{})
  lastmod = previous_revision['sha256']==content_hash ? previous_revision['lastmod'] : revision_date
@@ -811,7 +818,7 @@ photo_page_frontmatter = YAML.safe_load(File.read('pilsetas-un-fotografijas.html
 photo_page_indexable = !photo_page_frontmatter.fetch('noindex',false)
 CalendarIndexingPolicy.validate!('/pilsetas-un-fotografijas/',!photo_page_indexable)
 license_sources=['pilsetas-un-fotografijas.html']+Dir.glob('_includes/*credits.html').sort
-license_data=%w[cities occasions university-calendars astronomy-photos staro-riga event-guide-photos pension-guide fishing-guide].map { |key| JSON.parse(File.read("_data/#{key}.json")) }
+license_data=%w[cities occasions university-calendars astronomy-photos staro-riga event-guide-photos pension-guide fishing-guide calendar-photos blog-photos].map { |key| JSON.parse(File.read("_data/#{key}.json")) }
 license_hash=Digest::SHA256.hexdigest(JSON.generate([license_sources.map { |path| File.read(path) },license_data]))
 license_prior=previous_revisions.fetch('/pilsetas-un-fotografijas/',{})
 license_modified=CalendarSeoContract.revision_date(license_prior,license_hash,license_prior['lastmod'] || revision_date,revision_date)

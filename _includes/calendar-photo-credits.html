@@ -1,0 +1,16 @@
+<section class="content-card" id="kalendara-atteli">
+  <h2>Kalendāra fotoattēli un to izcelsme</h2>
+  <p>Fotogrāfijas saista kalendāra datumus ar vietām, svētku paražām un novērojumiem. Arhīva kadri uzņemti dažādos gados. Attēli samazināti un pārveidoti WebP formātā, saglabājot norādīto licenci.</p>
+  <div class="photo-catalog">
+  {% for pair in site.data.calendar-photos %}
+    {% assign pic = pair[1] %}
+    <article id="{{ pic.credit | escape }}">
+      <img src="{{ pic.src }}" srcset="{{ pic.srcset }}" sizes="(max-width:700px) 90vw, 340px" alt="{{ pic.alt | escape }}" width="{{ pic.width }}" height="{{ pic.height }}" loading="lazy" decoding="async" style="max-height:240px;object-fit:contain">
+      <div>
+        <h3>{{ pic.alt | escape }}</h3>
+        <p>{{ pic.author | escape }} · <a href="{{ pic.sourceUrl | escape }}">Oriģinālā fotogrāfija</a> · <a href="{{ pic.licenseUrl | escape }}" rel="license">{{ pic.license | escape }}</a></p>
+      </div>
+    </article>
+  {% endfor %}
+  </div>
+</section>

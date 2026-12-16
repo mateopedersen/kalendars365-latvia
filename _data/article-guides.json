@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-12",
+  "reviewedAt": "2026-12-16",
   "scope": "Concise summaries of the existing article body, not independent expert review.",
   "articles": {
     "latvijas-svetku-dienas-2027-planosana": {
@@ -243,6 +243,36 @@
       "action": {
         "label": "Skatīt saulrieta laiku Jelgavā",
         "href": "/saullekts-saulriets/jelgava/"
+      }
+    },
+    "kora-skates-diena-2027-laika-plans": {
+      "points": [
+        "Noskaidro pirmo tikšanās laiku un ieeju, pie kuras gaidīs tavu balsu grupu.",
+        "No mēģinājuma laika atskaiti gājienu, pārģērbšanos, braucienu un rezervi.",
+        "Atceļam pieskaiti laiku pēc dziedāšanas un kopīgu pulcēšanos pie autobusa."
+      ],
+      "action": {
+        "label": "Sastādīt savu dienas plānu",
+        "href": "/dienas-planotajs/"
+      },
+      "download": {
+        "label": "Lejupielādēt skates plānu (TXT)",
+        "src": "/assets/blog/kora-skates-plans.txt"
+      }
+    },
+    "pulkstena-pargriesana-2027-nakts": {
+      "points": [
+        "28. martā Latvijā pēc plkst. 02.59 seko 04.00.",
+        "31. oktobrī stunda no trijiem līdz četriem sākas divreiz.",
+        "Pirms nakts brauciena vienojies, vai tikšanās paredzēta pirms vai pēc pulksteņa pagriešanas."
+      ],
+      "action": {
+        "label": "Salīdzināt pārejas datumus",
+        "href": "/pulkstena-pargriesana/"
+      },
+      "download": {
+        "label": "Lejupielādēt abus ierakstus (ICS)",
+        "src": "/assets/blog/pulkstena-maina-2027.ics"
       }
     }
   }

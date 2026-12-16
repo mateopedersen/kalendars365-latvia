@@ -1,0 +1,12 @@
+{% assign picture = site.data.calendar-stories.photos[story.image] %}
+<figure class="calendar-story">
+  <div class="calendar-story__view">
+    <img src="{{ picture.src | escape }}" srcset="{{ picture.srcset | escape }}" sizes="(max-width: 680px) 92vw, 340px" width="{{ picture.width }}" height="{{ picture.height }}" alt="{{ picture.alt | escape }}" loading="lazy" decoding="async">
+  </div>
+  <figcaption>
+    <h2>{{ story.heading | escape }}</h2>
+    <p>{{ story.text | escape }}</p>
+    <a class="calendar-story__link" href="{{ story.link | escape }}">{{ story.label | escape }}</a>
+    <small>{{ picture.alt | escape }} <a href="/pilsetas-un-fotografijas/#{{ picture.credit | escape }}">Foto un licence</a></small>
+  </figcaption>
+</figure>
