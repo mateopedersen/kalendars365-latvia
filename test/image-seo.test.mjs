@@ -93,9 +93,15 @@ test('image metadata resolver distinguishes original compositions, known creator
  assert.deepEqual(new Set(Object.keys(coverCatalog)),expectedRoutes,'Every content and support route retains an individual social cover');
  assert.deepEqual(new Set(Object.keys(result)),expectedRoutes,'Image metadata covers the complete published route inventory');
  assert.equal(photos,expectedPhotoSources,'Every registered source photograph retains its own rights metadata');
- // GSC's four reported source photographs also appear on related pages.
+ // Reported and reviewed photographs also appear on related pages.
  // Check their actual rendered source nodes, not only the composed social cover.
  const reportedSources=new Map([
+  ['/assets/event-guides/melna-piektdiena-960.webp','Kippelboy'],
+  ['/assets/blog/koru-estrade-1200.webp','Ernests Dinka'],
+  ['/assets/blog/doma-pulkstenis-1200.webp','Voytek S'],
+  ['/assets/event-guides/kiberpirmdiena-960.webp','Bogdan Hoyaux'],
+  ['/assets/occasions/winter-960.webp','Lee Vilenski'],
+  ['/assets/tradition-covers/summer-5e9e22e6c3d2-960.webp','Zanna Sulojeva'],
   ['/assets/tradition-covers/police-ac9de63c462a-960.webp','Reinis Inkēns'],
   ['/assets/tradition-covers/november21-39fca328832d-960.webp','Olgerts V'],
   ['/assets/blog/flag-780.webp','Xil'],
