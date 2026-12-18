@@ -651,3 +651,73 @@ main p a:not([class*="button"]):not(.primary){text-decoration:underline;text-und
     :root main .g-intro-stats { grid-template-columns: 1fr; }
   }
 }
+@media screen {
+  main :is(.fish-export-row,.field-grid,.extra-tool-form,.v2-lunar-day-jump,.lunar-quick-jump form,.organizer-focus-controls,.category-inline-form,.v2-inline-tool,.v2-range-tool,.organizer-inline-form,.event-filters,.school-uni-toolbar) {
+    align-items: end;
+  }
+  main :is(.fish-export-row,.organizer-toolbar,.organizer-focus-controls,.sun-transport-buttons) label { margin-block: 0; }
+  main :is(.organizer-toolbar,.organizer-focus-controls,.sun-transport-buttons,.field-grid,.work-date-pair,.category-inline-form,.v2-inline-tool,.v2-range-tool,.organizer-inline-form,.school-uni-toolbar,.trust-faq-search,.category-filter-bar) :is(select,input:not([type=checkbox],[type=radio],[type=file],[type=hidden],[type=range]),button) {
+    box-sizing: border-box;
+    min-height: 48px;
+  }
+  main :is(.sun-transport-buttons,.organizer-toolbar) :is(input,select,button) { margin-block: 0; }
+  main .journal-search button { min-height: 42px; }
+  main .calendar-controls select { min-height: 44px; }
+  main .event-filters .event-button { min-height: 54px; }
+  main :is(.v2-lunar-day-jump,.lunar-quick-jump form,.extra-tool-form,.field-grid) button[type=submit] {
+    padding-block: 9px;
+    min-height: 48px;
+    line-height: 1.3;
+  }
+  main :is(.extra-tool-form,.lunar-quick-jump form) :is(input:not([type=checkbox],[type=hidden]),select) { min-height: 48px; }
+}
+@media screen {
+  main :is(.extra-tool-form,.garden-variety-tool form,.field-grid,.organizer-toolbar,.useful-panel form,.event-filters) > label { align-content: end; }
+  main :is(.extra-tool-form,.garden-variety-tool form,.field-grid,.organizer-toolbar,.event-filters) :is(select,input:not([type=hidden],[type=checkbox],[type=radio],[type=range]),button) {
+    box-sizing: border-box;
+    min-height: 54px;
+    line-height: 1.3;
+    padding-block: 8px;
+  }
+  main .useful-panel form :is(select,input:not([type=checkbox],[type=radio],[type=hidden],[type=file]),button) {
+    min-height: 52px;
+    padding-block: 7px;
+    box-sizing: border-box;
+  }
+  main .extra-tool-form > label { grid-template-rows: auto auto; align-items: end; }
+  main .extra-tool-form :is(input:not([type=hidden],[type=checkbox],[type=radio],[type=file]),button.primary) {
+    min-height: 54px !important;
+    box-sizing: border-box;
+    padding-block: 6px;
+  }
+  main .extra-tool-form > label:has(input[name=title]) { flex: 1 1 100%; }
+  main .organizer-toolbar .actions { align-items: end; }
+  main .organizer-toolbar .actions > :is(button,.organizer-file-button) { align-self: end; }
+  main .field-grid button.has-file-action-icon { padding-block: 4px; }
+  main .organizer-toolbar .actions > label:has([data-class-ics-scope]) {
+    flex: 1 1 100%;
+    grid-column: 1 / -1;
+  }
+}
+@media screen and (max-width: 1080px) {
+  main .extra-tool-form button.primary { flex: 1 1 100%; }
+  main .organizer-toolbar .actions > label:has(select) { grid-column: 1 / -1; flex-basis: 100%; }
+}
+@media screen {
+  main .useful-panel form > label > :is(input:not([type=hidden],[type=checkbox],[type=radio],[type=file]),select) {
+    min-height: 52px !important;
+  }
+  main .extra-tool-form:has(input[name=title]) :is(input[name=title],input[type=date],button.primary) {
+    min-height: 60px !important;
+  }
+}
+@media screen and (max-width: 1300px) {
+  main .lunar-quick-jump form { grid-template-columns: minmax(0,1fr); flex-wrap: wrap; }
+  main .lunar-quick-jump form > button { flex: 1 1 100%; grid-column: 1 / -1; }
+}
+@media screen and (max-width: 800px) {
+  main :is(.field-grid,.category-filter-bar) > button.has-file-action-icon {
+    grid-column: 1 / -1;
+    flex-basis: 100%;
+  }
+}
