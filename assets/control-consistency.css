@@ -739,3 +739,10 @@ main p a:not([class*="button"]):not(.primary){text-decoration:underline;text-und
 @media screen {
   main .tax-date-controls select { overflow: hidden; text-overflow: ellipsis; }
 }
+@media screen {
+  main .shift-cycle-row > :is(select,button) {
+    box-sizing: border-box;
+    min-height: 48px;
+    margin-block: 0;
+  }
+}
