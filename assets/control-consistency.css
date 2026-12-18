@@ -721,3 +721,21 @@ main p a:not([class*="button"]):not(.primary){text-decoration:underline;text-und
     flex-basis: 100%;
   }
 }
+@media screen {
+  main .tax-date-controls { grid-template-columns: minmax(0,1fr) minmax(0,1.7fr); align-items: end; }
+  main .tax-date-controls > label { min-width: 0; grid-template-columns: minmax(0,1fr); overflow-wrap: anywhere; }
+  main .tax-date-controls select { box-sizing: border-box; width: 100%; min-width: 0; max-width: 100%; }
+}
+@media screen and (max-width: 760px) {
+  main .tax-date-controls { grid-template-columns: minmax(0,1fr); }
+}
+@media screen {
+  main .tax-date-controls > label {
+    display: grid;
+    gap: 6px;
+    white-space: normal;
+  }
+}
+@media screen {
+  main .tax-date-controls select { overflow: hidden; text-overflow: ellipsis; }
+}
