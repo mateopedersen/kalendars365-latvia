@@ -24,11 +24,17 @@ test('the ten manual responsive units use the approved publisher and ads.txt',()
   assert.doesNotMatch(html,/<script [^>]*src="https:.*?adsbygoogle\.js/i,url);
   assert.equal(scripts.length,1,'all published routes including information and noindex credits: '+url);
   assert(tags.length>0,url);
+  const introduction=html.slice(0,tags[0].index).split('<main id="main">').pop().trimEnd();
+  assert.match(introduction,/<h1\b[^>]*>[\s\S]*?<\/h1>/,url);
+  const end=url==='/nedelas-kalendars/2031/01/'?'</h1>':['/', '/pdf-kalendari/'].includes(url)?'</section>':'</header>';
+  assert(introduction.endsWith(end),url);
+  assert.doesNotMatch(introduction,/<div class="dashboard"|<section class="page-reading"|<section class="fieldbook"/,url);
   assert.equal((html.match(/class="adsbygoogle"/g)||[]).length,tags.length,url);
   for(const [i,[,name,ins]] of tags.entries()){
    assert.equal(name==='continuation',i===1,url);
    assert(config.slots[name]);seen.add(name);
-   for(const attr of ['data-ad-client="'+client+'"','data-ad-slot="'+config.slots[name]+'"','data-ad-format="auto"','data-full-width-responsive="true"','style="display:block"'])assert(ins.includes(attr),url+' '+attr);
+   const format=i===0?'horizontal':'auto';
+   for(const attr of ['data-ad-client="'+client+'"','data-ad-slot="'+config.slots[name]+'"','data-ad-format="'+format+'"','data-full-width-responsive="true"','style="display:block"'])assert(ins.includes(attr),url+' '+attr);
   }
  }
  assert.deepEqual([...seen].sort(),Object.keys(config.slots).sort());

@@ -14,7 +14,13 @@ main .ad-placement {
   box-shadow: none;
   text-align: center;
 }
-main .calendar-column > .ad-placement { margin-block: 56px; }
+main .ad-placement:not([data-advertising-slot="continuation"]) {
+  margin-block: 32px 40px;
+  max-inline-size: 970px;
+}
+.home-page main > .ad-placement[data-advertising-slot="home"] {
+  inline-size: min(calc(100% - 2 * var(--gutter, 16px)), 970px);
+}
 main .ad-placement-label {
   display: block;
   color: #74676c;

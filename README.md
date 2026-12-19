@@ -54,7 +54,9 @@ Six information routes use `_data/trust-pages.json`, the storage inventory in `_
 
 The public unit IDs in `_data/advertising.json` map to sections in `lib/advertising_placement.rb`. The public page list and Pages route rules are regenerated after each Jekyll build. Keep the Cloudflare middleware and the deployed HTML in sync. Changing `enabled` to `false` and rebuilding disables these placements.
 
-The first-party preferences dialog controls loading. AdSense reads any applicable certified CMP signals independently. Configure the European regulations message in AdSense for this site. No code here sets a TCF string, changes account settings, refreshes impressions or sends analytics events for ad clicks. Run `node --test test/advertising*.test.mjs test/analytics.test.cjs test/trust-pages.test.mjs` after the production build. Use mocked ad responses for layout tests.
+The edge selects the published Google European regulations message in the EEA, UK and Switzerland. Keep that message published in AdSense. The AdSense bootstrap supplies the CMP. The site checks Google's vendor and purpose permissions before creating a manual unit. Missing decisions, pending messages, refusal and local opt-outs keep the slots closed. Other regions and requests with an unknown country use the site's explicit advertising choice. Analytics has a separate opt-in in all regions. No code here writes a TC string, refreshes impressions or tracks ad clicks.
+
+The lead unit loads without scrolling once eligible. Its empty container can move ahead of an unusually tall introduction before the unit is created. Only the continuation unit waits for proximity. Run `node --test test/advertising*.test.mjs test/analytics.test.cjs test/trust-pages.test.mjs` after the production build. Use simulated ad responses for layout tests.
 
 The 2026-11-12 legal-source review and local validation are recorded in `docs/trust-pages-review.json`. The official provider address is still unavailable and must be supplied through `ownerAddress`; no address was invented. These changes remain local, with no deployment performed.
 

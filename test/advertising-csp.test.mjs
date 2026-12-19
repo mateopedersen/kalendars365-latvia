@@ -39,6 +39,19 @@ test('a new response nonce covers only local scripts on public AdSense HTML',asy
  assert(output.includes('<script src="https://example.org/wrong.js">'));
  assert.equal(a.headers.get('ETag'),null);assert.match(a.headers.get('Cache-Control'),/no-store/);
 });
+test('only the trusted edge selects the Google message and it never leaks the country',async()=>{
+ const body='<script defer src="/assets/analytics.js"></script><script data-k365-ad-client="test" src="/assets/advertising.mjs?v=1"></script><aside data-advertising-slot="home"></aside>';
+ for(const country of ['LV','DE','SI','FI','LT','GB','IE','CH','IS','NO','LI','US','TR','XX',undefined]){
+  const request=new Request('https://'+host+'/',{headers:{'CF-IPCountry':'LV'}});
+  if(country)Object.defineProperty(request,'cf',{value:{country}});
+  const response=await advertisingResponse({request,next:async()=>new Response(body,{headers:{'Content-Type':'text/html','Content-Security-Policy':original}})},paths,hosts);
+  const text=await response.text();
+  const managed=!!country&&!['US','TR','XX'].includes(country);
+  assert.equal((text.match(/data-ad-cmp="google"/g)||[]).length,managed?1:0);
+  if(managed)assert.match(text,/data-ad-cmp="google" data-k365-ad-client=/);
+  assert(!text.includes('data-country'));assert.match(response.headers.get('cache-control'),/no-store/);
+ }
+});
 test('published HTML contains no old provider tags or scripts',()=>{
  assert.equal(productionAdPaths.length,JSON.parse(fs.readFileSync('docs/route-manifest.json','utf8')).length);
  const site=new URL('../_site/',import.meta.url);

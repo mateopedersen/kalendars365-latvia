@@ -154,7 +154,7 @@
         "kalendars365.advertising-consent.v1"
       ],
       "technology": "Lokālā krātuve",
-      "purpose": "Saglabā tavu izvēli par Google AdSense. No agrākā ieraksta ņemam vērā tikai spēkā esošu atteikumu.",
+      "purpose": "Atceras, vai šajā pārlūkā esi apturējis Google AdSense ielādi vai devis vietnei atļauju to ielādēt. Iepriekšēju atteikumu ievērojam. Google piekrišanas logs savas izvēles glabā atsevišķi.",
       "duration": "Līdz 180 dienām.",
       "sources": [
         "assets/analytics.js"

@@ -111,4 +111,11 @@ dialog.privacy-settings{font-family:var(--font-ui);max-height:88dvh;overflow:aut
 .privacy-settings [data-k365-ad-tools]{background:none;border:0;box-shadow:none;padding:0;white-space:normal;text-align:left}
 .privacy-settings .consent-dialog-actions button{white-space:normal;font-size:.91rem}
 @media(max-width:480px){dialog.privacy-settings{padding:16px!important}.privacy-settings label{padding:11px;gap:9px}.privacy-settings p,.privacy-settings label{font-size:.875rem}.privacy-settings .consent-dialog-actions button{padding-inline:6px}}
-@media print{dialog.privacy-settings,.privacy-settings::backdrop{display:none!important}}
+.footer-analytics-choice[hidden]{display:none!important}
+.footer-analytics-choice{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 20px;padding:16px 20px;margin:18px 0;background:#fffaf5;color:#492934;border:1px solid #e7d9d4;border-radius:14px;font:500 14px/1.5 var(--font-ui)}
+.footer-analytics-choice p{margin:0;color:inherit}
+.footer-analytics-choice p a{color:#772940;text-decoration:underline;text-underline-offset:3px}
+.footer-analytics-choice div{display:flex;gap:10px;flex-wrap:wrap}
+.footer-analytics-choice button{padding:9px 15px;min-height:44px;border:1px solid #b88993;border-radius:10px;background:white;color:#6a2239;font:700 14px var(--font-ui);cursor:pointer}
+.footer-analytics-choice button:hover{background:#faeced}
+@media print{dialog.privacy-settings,.privacy-settings::backdrop,.footer-analytics-choice{display:none!important}}
