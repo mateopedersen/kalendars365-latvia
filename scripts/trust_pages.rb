@@ -43,7 +43,7 @@ module TrustPages
 
   def trust_actions(actions)
     labels={'consent'=>'Privātuma izvēles','backup'=>'Dublēt pamata kalendāru','settings'=>'Kalendāra iestatījumi'}
-    '<div class="trust-actions">'+actions.map { |name| name=='advertising' ? %(<button type="button" data-cookie-preferences>Sīkdatņu izvēles</button>) : %(<button type="button" data-action="#{name}">#{trust_h(labels.fetch(name))}<span aria-hidden="true">↗</span></button>) }.join+'</div>'
+    '<div class="trust-actions">'+actions.map { |name| %(<button type="button" data-action="#{name}">#{trust_h(labels.fetch(name))}<span aria-hidden="true">↗</span></button>) }.join+'</div>'
   end
 
   def trust_faq_markup
@@ -69,7 +69,6 @@ module TrustPages
     address=DATA['ownerAddress']
     body+="<p class=\"trust-owner-address\"><strong>Saziņas adrese:</strong> #{trust_h(address)}</p>" if address && %w[parzinis sazina atbildiba].include?(section['id'])
     body+=trust_actions(section['actions']) if section['actions']
-    body+='<div class="actions"><button type="button" class="btn secondary" data-banner-choice="off">Paslēpt reklāmas</button><button type="button" class="btn secondary" data-banner-choice="on">Rādīt reklāmas</button></div><p role="status" data-banner-status></p>' if section['bannerControls']
     body+=trust_links(section['links'])
     %(<section class="trust-section" id="#{trust_h(section.fetch('id'))}" aria-labelledby="trust-#{trust_h(section.fetch('id'))}"><header><span class="trust-section-index" aria-hidden="true">#{format('%02d',i+1)}</span><h2 id="trust-#{trust_h(section.fetch('id'))}">#{trust_h(section.fetch('title'))}</h2></header>#{body}</section>)
   end
@@ -80,7 +79,7 @@ module TrustPages
       source=DATA.fetch('sources').fetch(id)
       %(<li><a href="#{trust_h(source.fetch('url'))}" target="_blank" rel="noopener noreferrer">#{trust_h(source.fetch('title'))} <span aria-hidden="true">↗</span></a><span>#{trust_h(source.fetch('note'))}</span></li>)
     end.join
-    %(<section class="trust-section trust-sources" id="avoti"><h2>Avoti un redakcijas datums</h2><p>Informācija pārskatīta #{trust_h(DATA.fetch('reviewedLabel').sub('novembris','novembrī').delete_suffix('.'))}. Norādītas izmantotās pirmavotu publikācijas; tās neaizstāj konkrētās situācijas juridisku izvērtējumu.</p><ul>#{rows}</ul></section>)
+    %(<section class="trust-section trust-sources" id="avoti"><h2>Avoti un redakcijas datums</h2><p>Informācija pārskatīta #{trust_h(page.fetch('reviewedLabel', DATA.fetch('reviewedLabel')).sub('novembris','novembrī').delete_suffix('.'))}. Norādītas izmantotās pirmavotu publikācijas; tās neaizstāj konkrētās situācijas juridisku izvērtējumu.</p><ul>#{rows}</ul></section>)
   end
 
   def trust_page_markup(url)
@@ -94,7 +93,7 @@ module TrustPages
     heading=if page.fetch('kind')=='about'
       File.read(File.expand_path('../_includes/owner-about.html',__dir__)).sub('</header>','</header>'+trust_navigation(url))
     else
-      %(<nav class="breadcrumbs" aria-label="Atrašanās vieta">#{breadcrumb_markup(url,page.fetch('heading'))}</nav><header class="trust-hero"><div><span class="trust-eyebrow">#{trust_h(page.fetch('eyebrow'))}</span><h1>#{trust_h(page.fetch('heading'))}</h1><p>#{trust_h(page.fetch('intro'))}</p><div class="trust-facts">#{page.fetch('facts').map{|fact|"<span>#{trust_h(fact)}</span>"}.join}</div><p class="trust-reviewed"><span aria-hidden="true">✓</span> Pēdējā pārskatīšana: <time datetime="#{DATA.fetch('reviewedAt')}">#{trust_h(DATA.fetch('reviewedLabel'))}</time></p></div><figure aria-hidden="true"><img src="/assets/trust/#{page.fetch('kind')}.svg" alt="" width="320" height="260" fetchpriority="high"><figcaption>Kalendārs365 <span>Informācija, uz kuru paļauties.</span></figcaption></figure></header>)
+      %(<nav class="breadcrumbs" aria-label="Atrašanās vieta">#{breadcrumb_markup(url,page.fetch('heading'))}</nav><header class="trust-hero"><div><span class="trust-eyebrow">#{trust_h(page.fetch('eyebrow'))}</span><h1>#{trust_h(page.fetch('heading'))}</h1><p>#{trust_h(page.fetch('intro'))}</p><div class="trust-facts">#{page.fetch('facts').map{|fact|"<span>#{trust_h(fact)}</span>"}.join}</div><p class="trust-reviewed"><span aria-hidden="true">✓</span> Pēdējā pārskatīšana: <time datetime="#{page.fetch('reviewedAt', DATA.fetch('reviewedAt'))}">#{trust_h(page.fetch('reviewedLabel', DATA.fetch('reviewedLabel')))}</time></p></div><figure aria-hidden="true"><img src="/assets/trust/#{page.fetch('kind')}.svg" alt="" width="320" height="260" fetchpriority="high"><figcaption>Kalendārs365 <span>Informācija, uz kuru paļauties.</span></figcaption></figure></header>)
     end
     body=page.fetch('kind')=='faq' ? trust_faq_markup : page.fetch('sections').each_with_index.map { |section,i| trust_section(section,i) }.join
     sidebar=%(<aside class="trust-sidebar"><div><p class="trust-eyebrow">ŠAJĀ LAPĀ</p><nav aria-label="Lapas sadaļas">#{outline}</nav><button type="button" data-trust-print>Drukāt šo lapu <span aria-hidden="true">↗</span></button></div><a class="trust-help-card" href="/kontakti/#zina"><strong>Neatradi atbildi?</strong><span>Apraksti savu jautājumu.</span><b aria-hidden="true">→</b></a></aside>)

@@ -20,7 +20,7 @@ test('all six requested information pages have their own complete Latvian conten
   assert(!html.includes('2027. gada kalendārs Latvijai'),url+' must not show an irrelevant calendar-year badge');
   assert.equal((html.match(/class="trust-directory"/g)||[]).length,page.kind==='contact'?0:1,url);
   for(const target of Object.keys(pages))assert(html.includes(`href="${target}"`),url+' -> '+target);
-  for(const section of page.sections){assert(html.includes(`id="${section.id}"`),url);for(const text of section.paragraphs||[])assert(html.includes(text.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll("'",'&#39;')),section.id);}
+  for(const section of page.sections){assert(html.includes(`id="${section.id}"`),url);for(const text of section.paragraphs||[])assert(html.replaceAll('<!--email_off-->','').replaceAll('<!--/email_off-->','').includes(text.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll("'",'&#39;')),section.id);}
  }
 });
 
@@ -83,7 +83,7 @@ test('privacy notice acknowledgement expires without authorizing trackers or tre
  assert.deepEqual(privacy.normalize(value,time),value);assert(privacy.normalize(value,time+180*86400000-1));assert.equal(privacy.normalize(value,time+180*86400000),null);
  for(const bad of [{...value,choice:'all'},{...value,advertising:true},{...value,analytics:true},{...value,version:1},{...value,date:'bad'},[],null])assert.equal(privacy.normalize(bad,time),null);
  assert.equal(privacy.normalize(value,time-1),null);
- const banner=read('_includes/consent-banner.html');assert(!banner.includes('data-consent="all"'));assert(!banner.includes('Piekrītu'));assert(banner.includes('Neatļaut analītiku'));assert(banner.includes('data-consent="analytics"'));assert(banner.includes('Atļaut analītiku'));
+ const banner=read('_includes/consent-banner.html');assert(!banner.includes('data-consent="all"'));assert(!banner.includes('Piekrītu'));assert(banner.includes('Neatļaut analītiku'));assert(banner.includes('data-consent="optional"'));assert(banner.includes('Noraidīt visu'));assert(banner.includes('Pielāgot izvēles'));assert(banner.includes('Atļaut analītiku'));
 });
 
 test('storage inventory is bound to real implementation keys and explains all storage mechanisms',()=>{

@@ -1,81 +1,93 @@
 # frozen_string_literal: true
-# Insert outside the heading/hero block, preserving the original HTML bytes.
+
+# Public editorial pages only. Never place units in editors, result cards,
+# download lists, individual calendar cells, navigation, forms or exports.
 module AdvertisingPlacement
-  VOIDS = %w[area base br col embed hr img input link meta param source track wbr].freeze
-  def self.after_intro(html, markup)
-    return html if markup.to_s.strip.empty?
-    stack = []
-    target = nil
-    fallback = nil
-    html.to_enum(:scan, /<!--[\s\S]*?-->|<\/?([a-z][a-z0-9:-]*)\b[^>]*>/i).each do
-      match = Regexp.last_match
-      next unless match[1]
-      tag = match[1].downcase
-      closing = match[0].start_with?('</')
-      unless closing
-        node = {tag: tag, start: match.begin(0)}
-        if tag == 'h1'
-          target = stack.reverse.find { |item| %w[header section].include?(item[:tag]) }
-          fallback = node unless target
-        end
-        stack << node unless VOIDS.include?(tag) || match[0].end_with?('/>')
-        next
-      end
-      index = stack.rindex { |item| item[:tag] == tag }
-      next unless index
-      node = stack[index]
-      stack = stack.take(index)
-      next unless (target && node.equal?(target)) || (fallback && node.equal?(fallback))
-      position = match.end(0)
-      if fallback
-        paragraph = html[position..].match(/\A\s*<p\b[^>]*>[\s\S]*?<\/p>/i)
-        position += paragraph.end(0) if paragraph
-      end
-      return html[0...position] + markup + html[position..]
-    end
-    raise 'A canonical advertising page has no complete heading block'
-  end
-  def self.word_count(html)
-    html.scan(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>|<[^>]+>|([\p{L}\p{N}]+)/iu).count { |_tag, word| word }
-  end
-  def self.secondary(html, markup)
-    return html if markup.to_s.strip.empty?
-    stack = []
-    nodes = []
-    html.to_enum(:scan, /<!--[\s\S]*?-->|<\/?([a-z][a-z0-9:-]*)\b[^>]*>/i).each do
-      match = Regexp.last_match
-      next unless match[1]
-      tag = match[1].downcase
-      unless match[0].start_with?('</')
-        node = {tag: tag, start: match.begin(0), attributes: match[0], parents: stack.dup}
-        stack << node unless VOIDS.include?(tag) || match[0].end_with?('/>')
-        next
-      end
-      index = stack.rindex { |item| item[:tag] == tag }
-      next unless index
-      node = stack[index]
-      stack = stack.take(index)
-      node[:end] = match.end(0)
-      nodes << node
-    end
-    article = nodes.select { |node| node[:tag] == 'article' && node[:attributes].match?(/\b(?:event-guide|benefit-guide|journal-article)\b/) }.min_by { |node| node[:parents].length }
-    return html unless article
-    total = word_count(html[article[:start]...article[:end]])
-    return html if total < 650
-    ratio = ->(node) { word_count(html[article[:start]...node[:end]]).to_f / total }
-    candidates = nodes.select do |node|
-      %w[section div].include?(node[:tag]) && node[:parents].last.equal?(article) &&
-        !node[:attributes].include?('data-advertising') && word_count(html[node[:start]...node[:end]]) >= 80 && ratio.call(node).between?(0.2, 0.8)
-    end
-    if candidates.empty?
-      candidates = nodes.select do |node|
-        node[:tag] == 'p' && node[:parents].include?(article) &&
-          node[:parents].none? { |parent| %w[header aside nav form table details].include?(parent[:tag]) || parent[:attributes].match?(/\b(?:[\w-]*(?:grid|card|controls|filters|actions|sidebar))\b/i) } && ratio.call(node).between?(0.3, 0.7)
-      end
-    end
-    target = candidates.min_by { |node| (ratio.call(node) - 0.45).abs }
-    return html unless target
-    html[0...target[:end]] + markup + html[target[:end]..]
+  GROUPS = {
+    'calendar' => %w[year calendar_month month_index print_index print_month],
+    'week' => %w[week_index iso_week],
+    'sky' => %w[lunar_year lunar_month moon_city sun_city sky_hub],
+    'holidays' => %w[holiday_year holiday_month long_weekends memorial_year occasion latvia_cultural],
+    'work' => %w[work_month work_year school_year_calendar school_academic],
+    'names' => %w[name_calendar name_day_month],
+    'guides' => %w[blog_article blog_index event_guide garden garden_month horoscope benefit_guide],
+    'directory' => %w[hub latvia_special city_photos]
+  }.freeze
+  # Only the public path chooses this mode. Never inspect inputs, birth data,
+  # benefit amounts, locally stored appointments or search terms.
+  CONTEXT_ONLY = %w[
+    atvalinajuma-planotajs datumu-kalkulators dienas-planotajs dienu-skaititajs
+    dzimsanas-dienu-kalendars gimenes-kalendars horoskopa-zimes-kalkulators
+    horoskops izveidot-kalendaru kontakti mainu-grafiks meklesana nodoklu-kalkulators
+    pabalstu-izmaksas pensiju-izmaksas stundu-saraksts
+  ].freeze
+
+  def self.position(url, family)
+    return unless url&.end_with?('/')
+    return 'home' if url == '/'
+    GROUPS.find { |_, families| families.include?(family) }&.first
   end
 
+  FIELD = '<section class="fieldbook"'
+  READING = '<section class="page-reading"'
+  PAGE_BREAKS = {
+    '/' => '<section class="card upcoming-card"',
+    '/meklesana/' => READING,
+    '/skolas-brivlaiki/' => '<section class="school-month-section"',
+    '/pabalstu-izmaksas/' => '<section class="benefit-hub-intro"',
+    '/pensiju-izmaksas/' => '<section class="pension-section"',
+    '/pilsetas-un-fotografijas/' => '<section class="city-photo-credits',
+    '/menesa-kalendars/' => '<section class="category-library"',
+    '/meness-fazes/' => '<div class="phase-event-grid"',
+    '/saullekts-saulriets/' => '<section class="sun-city-options',
+    '/svetku-dienas/' => '<section class="hub-section"',
+    '/varda-dienas/' => '<div class="category-result-bar"'
+  }.freeze
+  def self.breakpoint(url, family)
+    return PAGE_BREAKS[url] if PAGE_BREAKS.key?(url)
+    case family
+    when 'benefit_guide' then '<section class="benefit-chapter"'
+    when 'horoscope' then '<section class="sign-profile-lead"'
+    when 'iso_week' then '<section class="card upcoming-card"'
+    when 'week_index' then '<div class="week-results"'
+    when 'print_month', 'print_index' then '<div class="calendar-collection-layout"'
+    when 'holiday_year', 'memorial_year', 'holiday_month' then '<section class="content-card"'
+    when 'name_calendar' then '<section class="content-card print-section"'
+    when 'name_day_month' then '<div class="name-book-days"'
+    when 'blog_index' then '<div class="journal-grid"'
+    when 'calendar_month', 'year', 'lunar_year', 'lunar_month' then '<section class="calendar-period-content"'
+    when 'work_month', 'work_year' then '<section class="work-calculator"'
+    when 'sun_city', 'moon_city', 'sky_hub' then '<details class="sky-method"'
+    when 'occasion', 'latvia_cultural' then '<section class="occasion-practical"'
+    when 'event_guide' then '<div class="event-editorial"'
+    when 'blog_article' then '<h2 id="section-3">'
+    when 'garden', 'garden_month' then '<section class="g-overview"'
+    when 'school_year_calendar', 'school_academic' then READING
+    else FIELD
+    end
+  end
+
+  # Only split on the explicit start of a reviewed section. Do not reserialize
+  # document markup, which can alter embedded JSON and printable templates.
+  def self.insert(html, url, family, first, later)
+    return html if first.to_s.strip.empty? || !position(url, family)
+    point = [breakpoint(url, family), FIELD, READING].uniq.filter_map { |mark| html.index(mark) }.first
+    raise "Missing public advertising break on #{url}" unless point
+    tail = case
+           when url == '/' then html.index('<section class="home-useful')
+           when %w[/varda-dienas/ /meness-fazes/ /saullekts-saulriets/ /menesa-kalendars/].include?(url)
+             html.index(FIELD)
+           when family == 'blog_article' then html.index('<div class="journal-article-end"')
+           when %w[year lunar_year work_year work_month sun_city moon_city event_guide garden garden_month print_month print_index].include?(family)
+             html.index(READING) || html.index(FIELD)
+           end
+    if tail && tail > point
+      # Fewer placements for short pages. Never stack two units around a toolbar.
+      between = html[point...tail].gsub(/<(script|style|svg|template)\b.*?<\/\1>|<[^>]*>/mi, ' ')
+      tail = nil if between.scan(/[\p{L}\p{N}]+/u).length < (url == '/' ? 175 : 350)
+    end
+    output = html.dup
+    output.insert(tail, later) if tail && tail > point
+    output.insert(point, first)
+  end
 end

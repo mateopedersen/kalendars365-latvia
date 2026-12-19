@@ -1,5 +1,5 @@
 {
-  "reviewedAt": "2026-11-17",
+  "reviewedAt": "2026-12-19",
   "entries": [
     {
       "title": "Pamata kalendārs",
@@ -150,14 +150,14 @@
     {
       "title": "Reklāmas izvēle",
       "keys": [
+        "k365.adsense-consent.v1",
         "kalendars365.advertising-consent.v1"
       ],
       "technology": "Lokālā krātuve",
-      "purpose": "Saglabā manuāli izvēlēto reklāmu ieslēgšanu vai izslēgšanu. Iepriekš saglabāts atteikums tiek ievērots.",
+      "purpose": "Saglabā tavu izvēli par Google AdSense. No agrākā ieraksta ņemam vērā tikai spēkā esošu atteikumu.",
       "duration": "Līdz 180 dienām.",
       "sources": [
-        "_data/advertising.json",
-        "assets/display-runtime.mjs"
+        "assets/analytics.js"
       ]
     }
   ]

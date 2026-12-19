@@ -1,37 +1,16 @@
 {
-  "enabled": false,
-  "storageKey": "kalendars365.advertising-consent.v1",
-  "hosts": [
-    "kalendars365.lv",
-    "www.kalendars365.lv"
-  ],
-  "scriptHosts": [
-    "bauval.org"
-  ],
-  "desktop": {
-    "key": "19ab4b9545636dd27000bf358c11ae76",
-    "width": 728,
-    "height": 90,
-    "src": "https://bauval.org/22/19ab4b9545636dd27000bf358c11ae76"
-  },
-  "mobile": {
-    "key": "da1b76e9ea5ef1da1f1a2114ab96c67a",
-    "width": 300,
-    "height": 250,
-    "src": "https://bauval.org/22/da1b76e9ea5ef1da1f1a2114ab96c67a"
-  },
-  "privacy": "/privatuma-politika/#reklama",
-  "native": {
-    "enabled": false,
-    "key": "e2409a3f15eb164f6f723ed5ceff0fbb",
-    "src": "https://bauval.org/21/e2409a3f15eb164f6f723ed5ceff0fbb",
-    "containerId": "container-e2409a3f15eb164f6f723ed5ceff0fbb",
-    "minViewport": 900,
-    "minWidth": 728
-  },
-  "mode": "display-banner",
-  "displayLabels": {
-    "on": "Reklāmas ir ieslēgtas. Izmaiņas pilnībā stājas spēkā nākamajā lapas ielādē.",
-    "off": "Reklāmas ir izslēgtas. Saglabā iesākto un pārlādē lapu, lai apturētu jau ielādēto reklāmas kodu."
+  "enabled": true,
+  "client": "ca-pub-2597035827677267",
+  "slots": {
+    "home": "8805781924",
+    "calendar": "8478478864",
+    "week": "4866536916",
+    "sky": "5908155847",
+    "holidays": "6642332215",
+    "work": "2240373572",
+    "names": "4016168876",
+    "guides": "1577707799",
+    "directory": "4539233857",
+    "continuation": "9927291908"
   }
 }

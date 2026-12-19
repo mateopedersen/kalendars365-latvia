@@ -97,3 +97,18 @@ dialog.consent-dialog{max-width:590px;width:calc(100% - 32px);padding:28px;borde
  .consent-controls{grid-template-columns:repeat(3,minmax(0,1fr))}
  .consent-banner .consent-controls [data-action="consent"]{grid-column:auto}
 }
+
+dialog.privacy-settings{font-family:var(--font-ui);max-height:88dvh;overflow:auto;overscroll-behavior:contain}
+.privacy-settings h2{font:750 1.45rem/1.2 var(--font-ui);margin:0 0 12px;color:#502637}
+.privacy-settings p,.privacy-settings label{font:500 .94rem/1.5 var(--font-ui);margin:10px 0}
+.privacy-settings label{display:grid;grid-template-columns:22px minmax(0,1fr);align-items:start;gap:12px;padding:14px;border:1px solid #dec8bf;border-radius:14px;background:#fff;cursor:pointer}
+.privacy-settings label strong{display:block;margin:0 0 4px;color:#662036}
+.privacy-settings label input[type="checkbox"]{appearance:auto;accent-color:#7e2d48;width:21px;min-width:0;height:21px;min-height:0;margin:1px 0;padding:0}
+.privacy-settings :focus-visible{outline:3px solid #a36632;outline-offset:3px}
+.privacy-settings [hidden],.consent-copy [hidden]{display:none!important}
+.privacy-settings .privacy-note{font-size:.84rem;color:#61545b}
+.privacy-settings a,.privacy-settings [data-k365-ad-tools]{color:#75203d;text-decoration:underline;text-underline-offset:.16em;font-weight:700}
+.privacy-settings [data-k365-ad-tools]{background:none;border:0;box-shadow:none;padding:0;white-space:normal;text-align:left}
+.privacy-settings .consent-dialog-actions button{white-space:normal;font-size:.91rem}
+@media(max-width:480px){dialog.privacy-settings{padding:16px!important}.privacy-settings label{padding:11px;gap:9px}.privacy-settings p,.privacy-settings label{font-size:.875rem}.privacy-settings .consent-dialog-actions button{padding-inline:6px}}
+@media print{dialog.privacy-settings,.privacy-settings::backdrop{display:none!important}}

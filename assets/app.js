@@ -336,7 +336,7 @@ function backupDialog(){dialog('Kalendāra dublējums',`<p>Saglabā savus notiku
 let consentResizeObserver;
 function updateConsentBanner(){
  const banner=$('#consent-banner');if(!banner)return;
- banner.hidden=Boolean(window.K365Analytics?window.K365Analytics.choice():store.consent);document.documentElement.toggleAttribute('data-consent-saved',banner.hidden);document.body.classList.toggle('consent-open',!banner.hidden);
+ banner.hidden=Boolean(window.K365Analytics?window.K365Analytics.settled():store.consent);document.documentElement.toggleAttribute('data-consent-saved',banner.hidden);document.body.classList.toggle('consent-open',!banner.hidden);
  const reserve=height=>{const size=banner.hidden?'0px':Math.ceil(height+36)+'px';if(document.body.style.getPropertyValue('--consent-space')!==size)document.body.style.setProperty('--consent-space',size);};
  if(banner.hidden)reserve(0);
  if(!consentResizeObserver&&typeof ResizeObserver!=='undefined'){

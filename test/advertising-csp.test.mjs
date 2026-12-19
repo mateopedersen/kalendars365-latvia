@@ -7,8 +7,13 @@ import pdfCanonicalPaths from '../lib/pdf-canonical-paths.json' with { type: 'js
 import {advertisingCandidate,advertisingCsp,advertisingResponse} from '../lib/advertising-csp.mjs';
 const original="default-src 'self'; script-src 'self' 'sha256-abc' 'nonce-xyz'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; frame-src https://docs.google.com; object-src 'none'; form-action 'self'; frame-ancestors 'none'";
 const host='kalendars365.lv',hosts=[host],paths=new Set(['/']);
-test('official creative permissions retain base hashes, nonces and blocked event handlers',()=>{
- const p=advertisingCsp(original);assert.match(p,/https:\/\/bauval.org/);assert.match(p,/'nonce-xyz'/);assert.match(p,/'sha256-abc'/);assert.doesNotMatch(p,/(?:^|;)\s*script-src\s[^;]*unsafe-inline|asiafilm/);assert.match(p,/(?:^|;)\s*script-src\s[^;]*'unsafe-eval'/);const elements=p.split(';').find(v=>v.trim().startsWith('script-src-elem '));assert(elements.includes("'unsafe-inline'"));assert(elements.split(/\s+/).some(source=>source==='https://bauval.org'));assert.doesNotMatch(elements,/sha256-|nonce-|unsafe-eval/);assert.match(p,/script-src-attr 'none'/);assert.match(p,/object-src 'none'/);assert.equal(advertisingCsp(null),null);
+test('only nonce-authorized scripts and their descendants run on public ad pages',()=>{
+ const nonce='abcd1234abcd1234abcd1234';
+ const p=advertisingCsp(original,nonce);
+ for(const rule of ["'nonce-"+nonce+"'","'strict-dynamic'","script-src-attr 'none'","frame-ancestors 'none'","object-src 'none'","base-uri 'none'"])assert(p.includes(rule),rule);
+ assert.match(p,/frame-src [^;]*googlesyndication/); assert.match(p,/connect-src [^;]*doubleclick/);
+ assert.doesNotMatch(p,/script-src[^;]*'unsafe-|bauval|adsterra/);
+ assert.equal(advertisingCsp(null,nonce),null); assert.equal(advertisingCsp(original,'short'),null);
 });
 test('private/query/preview/method/error/download responses never gain a provider exception or require body buffering',async()=>{
  for(const [url,method,status,type]of [[`https://${host}/?q=private`,'GET',200,'text/html'],[`https://${host}/private/`,'GET',200,'text/html'],['https://preview.pages.dev/','GET',200,'text/html'],[`https://${host}/`,'POST',200,'text/html'],[`https://${host}/`,'GET',404,'text/html'],[`https://${host}/`,'GET',200,'application/pdf']]){
@@ -16,21 +21,31 @@ test('private/query/preview/method/error/download responses never gain a provide
   const result=await advertisingResponse({request:new Request(url,{method}),next:async()=>response},paths,hosts);assert.equal(result,response);assert.equal(result.headers.get('Content-Security-Policy'),original);
  }
 });
-test('only successful public HTML actually containing the display slot gains the provider exception',async()=>{
- for(const [body,expected]of [['plain content',false],['<section data-advertising-mode="display-banner" data-advertising-slot></section>',true]]){
-  const response=new Response(body,{headers:{'Content-Type':'text/html','Content-Security-Policy':original,'Cache-Control':'public,max-age=0'}});
-  const result=await advertisingResponse({request:new Request(`https://${host}/`),next:async()=>response},paths,hosts);assert.equal(result.headers.get('Content-Security-Policy').split(/[;\s]+/).some(source=>source==='https://bauval.org'),expected);assert.equal(await result.text(),body);assert.equal(result.headers.get('Cache-Control'),'public,max-age=0');
- }
+test('a new response nonce covers only local scripts on public AdSense HTML',async()=>{
+ const fixture='<script src="/assets/app.js?v=abc"></script><script data-k365-ad-client="test" src="/assets/advertising.mjs?v=abc"></script><script>alert(1)</script><script src="https://example.org/wrong.js"></script>';
+ const code=fixture+'<aside data-advertising-slot="home"></aside>';
+ const send=body=>advertisingResponse({
+  request:new Request('https://'+host+'/'),
+  next:async()=>new Response(body,{headers:{'Content-Type':'text/html','Content-Security-Policy':original,'ETag':'previous'}})
+ },paths,hosts);
+ const unchanged=await send(fixture);assert.equal(unchanged.headers.get('Content-Security-Policy'),original);
+ const a=await send(code), b=await send(code);
+ const csp=a.headers.get('Content-Security-Policy');
+ const nonce=csp.match(/'nonce-([a-zA-Z0-9+/]{24})'/)[1];
+ assert.notEqual(csp,b.headers.get('Content-Security-Policy'));
+ const output=await a.text();
+ assert.equal(output.split(' nonce="'+nonce+'"').length,3);
+ assert(output.includes('<script>alert(1)</script>'));
+ assert(output.includes('<script src="https://example.org/wrong.js">'));
+ assert.equal(a.headers.get('ETag'),null);assert.match(a.headers.get('Cache-Control'),/no-store/);
 });
-test('published HTML contains no Adsterra placement or configuration',()=>{
- assert.deepEqual(productionAdPaths,[]);
+test('published HTML contains no old provider tags or scripts',()=>{
+ assert.equal(productionAdPaths.length,JSON.parse(fs.readFileSync('docs/route-manifest.json','utf8')).length);
  const site=new URL('../_site/',import.meta.url);
  const pages=fs.readdirSync(site,{recursive:true}).filter(file=>file.endsWith('.html'));
- assert(pages.length>100,'all public HTML is available');
- for(const file of pages)assert.doesNotMatch(fs.readFileSync(new URL(encodeURI(file),site),'utf8'),/data-advertising-slot|id="advertising-config"|data-sponsored-link|data-banner-choice|adsterra\.com|bauval\.org/i,file);
+ assert(pages.length>900);
+ for(const file of pages)assert.doesNotMatch(fs.readFileSync(new URL(encodeURI(file),site),'utf8'),/display-banner|id="advertising-config"|data-sponsored-link|data-banner-choice|adsterra\.com|bauval\.org/i,file);
 });
-
-
 test('generated Functions routing preserves APIs, horoscope handlers and exact PDF routes',()=>{
  const routing=JSON.parse(fs.readFileSync(new URL('../_site/_routes.json',import.meta.url),'utf8'));
  assert.equal(routing.version,1);assert(routing.include.includes('/api/*'));assert(routing.include.includes('/horoskops/*'));
@@ -38,6 +53,7 @@ test('generated Functions routing preserves APIs, horoscope handlers and exact P
  assert(!routing.include.some(path=>path.startsWith('/assets')));
  assert.deepEqual(routing.include.filter(path=>path.startsWith('/downloads')).sort(), [...pdfCanonicalPaths].sort());
  const exact=new Set(productionAdPaths);
+ for(const url of exact)assert(routing.include.some(p=>p===url || (p.endsWith('*') && url.startsWith(p.slice(0,-1)))),url);
  const pages=fs.readdirSync(new URL('../_site/',import.meta.url),{recursive:true}).filter(file=>file.endsWith('/index.html')||file==='index.html');
  for(const file of pages){const html=fs.readFileSync(new URL('../_site/'+file,import.meta.url),'utf8');const path='/'+file.replace(/index\.html$/,'');assert.equal(exact.has(encodeURI(path)),html.includes('data-advertising-slot'),path);}
 });

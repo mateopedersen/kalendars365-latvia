@@ -80,10 +80,17 @@
 {% if site.data.practical[page.url] %}<script defer src="/assets/practical.js?v={{ site.data.build.asset_version }}"></script>{% endif %}
 {% assign story = site.data.calendar-stories.entries[page.url] %}
 {% if story %}<link rel="stylesheet" href="/assets/calendar-story.css?v={{ site.data.build.asset_version }}">{% endif %}
+{% assign ad_position = page | advertising_position %}
+{% if ad_position %}
+<style>{{ "advertising.css" | inline_styles }}</style>
+{% assign context_only = page.url | context_only_ads %}
+<script type="module" data-k365-ad-client="{{ site.data.advertising.client }}"{% if context_only %} data-context-only="true"{% endif %} src="/assets/advertising.mjs?v={{ site.data.build.asset_version }}"></script>
+{% endif %}
 </head>
 <body id="page-top" class="{% if page.url == '/' %}home-page{% else %}site-page{% endif %}" data-family="{{ page.family }}" data-category="{{ page.category }}" data-year="{{ page.year }}" data-month="{{ page.month }}" data-week="{{ page.week }}" data-name="{{ page.calendar_name | escape }}" data-view="{{ page.view }}">
 {% include header.html %}
-<main id="main">{{ content }}{% if story %}{% include calendar-story.html %}{% endif %}{% unless page.family == 'work_year' or page.family == 'work_month' %}{% unless page.url == '/' or page.family == 'iso_week' %}{% include practical.html %}{% endunless %}{% if page.reading_notes != false and page.family != 'iso_week' %}{% include page-guide.html %}{% endif %}{% endunless %}{% include internal-navigation.html %}</main>
+{% capture public_content %}{{ content }}{% if story %}{% include calendar-story.html %}{% endif %}{% unless page.family == 'work_year' or page.family == 'work_month' %}{% unless page.url == '/' or page.family == 'iso_week' %}{% include practical.html %}{% endunless %}{% if page.reading_notes != false and page.family != 'iso_week' %}{% include page-guide.html %}{% endif %}{% endunless %}{% include internal-navigation.html %}{% endcapture %}
+<main id="main">{% if ad_position %}{% capture first_unit %}{% include advertising.html position=ad_position %}{% endcapture %}{% capture later_unit %}{% include advertising.html position="continuation" %}{% endcapture %}{{ public_content | advertising_breaks: page, first_unit, later_unit }}{% else %}{{ public_content }}{% endif %}</main>
 {% include footer.html %}
 {% include sharing.html %}
 </body></html>

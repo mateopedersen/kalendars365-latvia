@@ -48,7 +48,13 @@ Zodiaka oriģinālās SVG skulptūras un to 360° modeļus vienādi atjauno ar `
 
 ## Latvian information and help pages
 
-Six information routes use `_data/trust-pages.json`, the actual nine-group storage inventory in `_data/privacy-storage.json` and 25 source-specific FAQ answers. FAQ filtering runs locally. The contact page embeds the published Google Form from `_data/contact.json`, with a direct form link and email fallback. Form submissions and new-response notifications are handled by Google Forms and Gmail; the privacy page describes that separate flow. The privacy banner acknowledges an information notice for 180 days and grants no future analytics/advertising consent.
+Six information routes use `_data/trust-pages.json`, the storage inventory in `_data/privacy-storage.json` and 25 source-specific FAQ answers. FAQ filtering runs locally. The contact page embeds the published Google Form from `_data/contact.json`, with a direct form link and email fallback. Form submissions and new-response notifications are handled by Google Forms and Gmail; the privacy page describes that separate flow. Google Analytics and Google AdSense have separate, optional 180-day choices. Previous notice acknowledgements do not grant permission.
+
+## Responsive AdSense
+
+The public unit IDs in `_data/advertising.json` map to sections in `lib/advertising_placement.rb`. The public page list and Pages route rules are regenerated after each Jekyll build. Keep the Cloudflare middleware and the deployed HTML in sync. Changing `enabled` to `false` and rebuilding disables these placements.
+
+The first-party preferences dialog controls loading. AdSense reads any applicable certified CMP signals independently. Configure the European regulations message in AdSense for this site. No code here sets a TCF string, changes account settings, refreshes impressions or sends analytics events for ad clicks. Run `node --test test/advertising*.test.mjs test/analytics.test.cjs test/trust-pages.test.mjs` after the production build. Use mocked ad responses for layout tests.
 
 The 2026-11-12 legal-source review and local validation are recorded in `docs/trust-pages-review.json`. The official provider address is still unavailable and must be supplied through `ownerAddress`; no address was invented. These changes remain local, with no deployment performed.
 

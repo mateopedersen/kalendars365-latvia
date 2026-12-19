@@ -1,5 +1,125 @@
-import {mountDisplayBanner} from './display-runtime.mjs';
-const node=document.getElementById('advertising-config');
-let bannerConfig;try{bannerConfig=JSON.parse(node?.textContent||'null');}catch{}
-if(bannerConfig)mountDisplayBanner(bannerConfig);
-document.addEventListener('click',event=>{const b=event.target.closest?.('[data-cookie-preferences],[data-cookie-open]');if(b){event.preventDefault();window.K365Analytics?.open();}});
+// Only insert the supplied Google tag after an independent advertising choice.
+// AdSense reads the site's Google/CMP consent signals itself. This code never
+// creates a TC string or converts an analytics choice into ad permission.
+export function mountAds(win) {
+  const doc = win.document;
+  const bootstrap = doc.querySelector('script[data-k365-ad-client]');
+  const choice = win.K365AdChoice;
+  const client = bootstrap?.dataset.k365AdClient;
+  const units = [...doc.querySelectorAll('[data-advertising-slot]')];
+  const canonical = doc.querySelector('link[rel="canonical"]')?.href;
+  function publicPage() {
+    const url = new URL(win.location.href);
+    return url.origin === 'https://kalendars365.lv' && !url.search &&
+      (!url.hash || (/^#[a-z][\w-]*$/i.test(url.hash) && !!doc.getElementById(url.hash.slice(1)))) &&
+      url.origin + url.pathname === canonical;
+  }
+  // A Pages preview, cached legacy HTML, an error response or a private URL
+  // cannot promote itself into an ad page without the response nonce.
+  if (!choice || !bootstrap?.nonce || !/^ca-pub-\d{16}$/.test(client) ||
+      !units.length || !publicPage() || bootstrap.dataset.mounted) return;
+  bootstrap.dataset.mounted = 'true';
+
+  const requested = new Set();
+  const media = win.matchMedia('print');
+  let loaded = false, failed = false, library, nearby, resize;
+  const ready = () => publicPage() && choice.allowed() && !failed &&
+    doc.visibilityState === 'visible' && !media.matches;
+  const hide = slot => { slot.hidden = true; slot.removeAttribute('data-reserve'); };
+
+  function enqueue(slot) {
+    if (!ready() || !loaded || slot.hidden || requested.has(slot)) return;
+    if (slot.clientWidth < 240) { resize?.observe(slot); return; }
+    // A tab or collapsed panel can shorten the article after rendering.
+    // Only request the follow-up unit when there is real separation on screen.
+    if (slot.dataset.advertisingSlot === 'continuation') {
+      const first = units[0];
+      const gap = slot.getBoundingClientRect().top - first.getBoundingClientRect().bottom;
+      if (!first.hidden && gap < Math.min(640, win.innerHeight * 0.7)) {
+        nearby?.unobserve(slot);
+        requested.add(slot);
+        hide(slot);
+        return;
+      }
+    }
+    const ins = slot.querySelector('template')?.content.querySelector('ins.adsbygoogle')?.cloneNode(true);
+    if (!ins || ins.dataset.adClient !== client || !/^\d{10}$/.test(ins.dataset.adSlot)) {
+      hide(slot); return;
+    }
+    requested.add(slot);
+    nearby?.unobserve(slot);
+    resize?.unobserve(slot);
+    const status = new win.MutationObserver(() => {
+      const state = ins.getAttribute('data-ad-status');
+      if (state === 'unfilled') hide(slot);
+      if (state === 'filled') slot.removeAttribute('data-reserve');
+      if (state === 'filled' || state === 'unfilled') status.disconnect();
+    });
+    status.observe(ins, { attributes: true, attributeFilter: ['data-ad-status'] });
+    slot.append(ins);
+    try {
+      (win.adsbygoogle = win.adsbygoogle || []).push({});
+    } catch {
+      status.disconnect();
+      ins.remove();
+      hide(slot);
+    }
+  }
+  if (win.IntersectionObserver) {
+    nearby = new win.IntersectionObserver(entries => {
+      for (const entry of entries) if (entry.isIntersecting) enqueue(entry.target);
+    }, { rootMargin: '480px 0px' });
+  }
+  if (win.ResizeObserver) {
+    resize = new win.ResizeObserver(entries => {
+      for (const {target} of entries) if (target.clientWidth >= 240) enqueue(target);
+    });
+  }
+
+  function update() {
+    if (!choice.allowed() || !publicPage() || failed) {
+      nearby?.disconnect();
+      resize?.disconnect();
+      for (const slot of units) {
+        hide(slot);
+        slot.querySelector('ins.adsbygoogle')?.remove();
+      }
+      return;
+    }
+    if (!ready()) return;
+    for (const slot of units) {
+      if (requested.has(slot)) continue;
+      slot.setAttribute('data-reserve','');
+      slot.hidden = false;
+      if (loaded) {
+        if (nearby) nearby.observe(slot);
+        else enqueue(slot);
+      }
+    }
+    if (library || units.every(slot => requested.has(slot))) return;
+    // Request contextual inventory before the first push on forms, search,
+    // personal planners and benefits pages. This never grants consent.
+    if (bootstrap.dataset.contextOnly === 'true') {
+      (win.adsbygoogle = win.adsbygoogle || []).requestNonPersonalizedAds = 1;
+    }
+    library = doc.createElement('script');
+    library.async = true;
+    library.crossOrigin = 'anonymous';
+    library.nonce = bootstrap.nonce;
+    library.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + client;
+    // Do not leave a reserved rectangle when the network never completes.
+    const timeout = win.setTimeout(() => { failed = true; update(); }, 15000);
+    library.onload = () => { win.clearTimeout(timeout); loaded = true; update(); };
+    library.onerror = () => { win.clearTimeout(timeout); failed = true; update(); };
+    doc.head.append(library);
+  }
+
+  choice.subscribe(update);
+  doc.addEventListener('visibilitychange', update);
+  win.addEventListener('pageshow', update);
+  win.addEventListener('hashchange', update);
+  win.addEventListener('popstate', update);
+  media.addEventListener?.('change', update);
+  update();
+}
+if (typeof window !== 'undefined') mountAds(window);

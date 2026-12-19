@@ -1,13 +1,51 @@
 (function(){
 'use strict';
 if(window.K365Analytics)return;
-const id='G-5E1KZEJCNR',key='k365.analytics-consent.v1',duration=180*86400000;
-let saved=null,loaded=false;
-try{const v=JSON.parse(localStorage.getItem(key));if(v&&v.version===1&&typeof v.analytics==='boolean'&&v.expiresAt>Date.now()&&v.expiresAt<=Date.now()+duration)saved=v;}catch{}
+const id='G-5E1KZEJCNR', key='k365.analytics-consent.v1', adKey='k365.adsense-consent.v1';
+const legacyKey='kalendars365.advertising-consent.v1', duration=180*86400000;
 const allowedHost=location.hostname==='kalendars365.lv'||location.hostname==='www.kalendars365.lv';
 const clean=value=>{try{const u=new URL(value);return /^https?:$/.test(u.protocol)?u.origin+u.pathname:'';}catch{return '';}};
 const banner=document.getElementById('consent-banner');
-function sync(){if(banner)banner.hidden=!!saved;document.documentElement.toggleAttribute('data-consent-saved',!!saved);document.body.classList.toggle('consent-open',!saved);if(saved)document.body.style.setProperty('--consent-space','0px');}
+const canAskAboutAds=Boolean(document.querySelector?.('script[data-k365-ad-client]')?.nonce) &&
+ allowedHost && !location.search && (!location.hash ||
+ (/^#[a-z][\w-]*$/i.test(location.hash) && !!document.getElementById(location.hash.slice(1))));
+function read(storageKey,field){
+ try{
+  const value=JSON.parse(localStorage.getItem(storageKey));
+  if(value?.version===1 && typeof value[field]==='boolean' && Number.isFinite(value.expiresAt) &&
+     value.expiresAt>Date.now() && value.expiresAt<=Date.now()+duration)return value;
+ }catch{}
+ return null;
+}
+function adRecord(){
+ const current=read(adKey,'advertising');
+ if(current)return current;
+ // An old opt-out remains valid. Permission for a different vendor never transfers.
+ const old=read(legacyKey,'advertising');
+ return old?.advertising===false ? old : null;
+}
+let saved=read(key,'analytics'), ads=adRecord(), loaded=false;
+const adListeners=new Set();
+function adAllowed(){return Boolean(ads?.advertising && ads.expiresAt>Date.now());}
+function settled(){return Boolean(saved && (!canAskAboutAds || ads));}
+function sync(){
+ const hidden=settled();
+ if(banner){
+  banner.hidden=hidden;
+  const metric=banner.querySelector?.('[data-notice-analytics]');
+  const notice=banner.querySelector?.('[data-notice-ads]');
+  if(metric && notice){
+   metric.hidden=!!saved;
+   notice.hidden=!canAskAboutAds || !!ads;
+   const both=!metric.hidden && !notice.hidden;
+   banner.querySelector('[data-consent="necessary"]').textContent=both?'Noraidīt visu':metric.hidden?'Neatļaut reklāmas':'Neatļaut analītiku';
+   banner.querySelector('[data-consent="optional"]').textContent=both?'Atļaut visu':metric.hidden?'Atļaut reklāmas':'Atļaut analītiku';
+  }
+ }
+ document.documentElement.toggleAttribute('data-consent-saved',hidden);
+ document.body.classList.toggle('consent-open',!hidden);
+ if(hidden)document.body.style.setProperty('--consent-space','0px');
+}
 function apply(){
  window['ga-disable-'+id]=!saved?.analytics;
  if(!saved?.analytics||!allowedHost){
@@ -24,11 +62,87 @@ function apply(){
  gtag('config',id,settings);
  const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.append(s);
 }
-function forgetCookies(){for(const c of document.cookie.split(';')){const name=c.trim().split('=')[0];if(!/^_ga(?:_|$)/.test(name))continue;for(const domain of ['',location.hostname,'.kalendars365.lv'])document.cookie=name+'=;Max-Age=0;Path=/'+(domain?';Domain='+domain:'')+';SameSite=Lax;Secure';}}
-const modal=document.createElement('dialog');modal.className='consent-dialog';modal.setAttribute('aria-labelledby','analytics-choice-title');modal.innerHTML='<h2 id="analytics-choice-title">Privātuma izvēles</h2><p>Google Analytics palīdz saprast apmeklējumu un lapu lietojumu. Tas tiek ielādēts tikai ar tavu piekrišanu. Personīgos plānus, formu ievaddatus un meklēšanas frāzes tam nesūtām. Google Analytics reklāmu personalizācija ir izslēgta. Šīs pogas attiecas uz Google Analytics.</p><p>Vari jebkurā brīdī mainīt izvēli šeit. Atteikšanās neierobežo kalendāra darbību.</p><div class="actions"><button type="button" data-analytics-choice="no">Neatļaut analītiku</button><button type="button" data-analytics-choice="yes">Atļaut analītiku</button><button type="button" data-analytics-close>Aizvērt</button></div><p><a href="/privatuma-politika/#analitika">Privātuma politika</a></p>';document.body.append(modal);
-function choose(analytics){saved={version:1,analytics,expiresAt:Date.now()+duration};try{localStorage.setItem(key,JSON.stringify(saved));}catch{}sync();if(!analytics)forgetCookies();apply();modal.close();}
-window.K365Analytics={choose,choice:()=>saved,open:()=>{if(!modal.open)modal.showModal();}};
-document.addEventListener('click',e=>{const b=e.target.closest?.('[data-consent],[data-analytics-choice],[data-analytics-close],[data-action="consent"]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();if(b.hasAttribute('data-analytics-close'))modal.close();else if(b.dataset.action==='consent')window.K365Analytics.open();else choose(b.dataset.analyticsChoice==='yes'||b.dataset.consent==='analytics');},true);
-window.addEventListener('storage',e=>{if(e.key!==key&&e.key!==null)return;try{const v=JSON.parse(e.newValue||'null');saved=v&&v.version===1&&typeof v.analytics==='boolean'&&v.expiresAt>Date.now()&&v.expiresAt<=Date.now()+duration?v:null;}catch{saved=null;}sync();if(!saved?.analytics)forgetCookies();apply();});
+function forgetCookies(pattern){
+ for(const c of document.cookie.split(';')){
+  const name=c.trim().split('=')[0];if(!pattern.test(name))continue;
+  for(const domain of ['',location.hostname,'.kalendars365.lv'])document.cookie=name+'=;Max-Age=0;Path=/'+(domain?';Domain='+domain:'')+';SameSite=Lax;Secure';
+ }
+}
+const modal=document.createElement('dialog');
+modal.className='consent-dialog privacy-settings';
+modal.setAttribute('aria-labelledby','analytics-choice-title');
+modal.innerHTML=[
+ '<h2 id="analytics-choice-title">Privātuma izvēles</h2>',
+ '<p>Kalendārs darbojas arī bez analītikas un reklāmām. Savu izvēli vari mainīt jebkurā laikā.</p>',
+ '<label><input type="checkbox" name="analytics"><span><strong>Atļaut analītiku</strong>Google Analytics apkopo apmeklējumu statistiku. Google Signals un reklāmu personalizācija pakalpojumā Analytics ir izslēgta.</span></label>',
+ '<label><input type="checkbox" name="advertising"><span><strong>Atļaut reklāmas</strong>Google AdSense un tā partneri var izmantot sīkdatnes un ierīces informāciju, lai rādītu un mērītu reklāmas. Personalizēšanu nosaka arī tavas izvēles Google piekrišanas logā.</span></label>',
+ '<p><a href="/privatuma-politika/#reklama">Kā darbojas reklāmas</a> · <a href="/sikdatnu-politika/">Sīkdatnes</a></p>',
+ '<button type="button" data-k365-ad-tools hidden>Google reklāmu privātuma iestatījumi</button>',
+ '<p class="privacy-note">Kad atsauc atļauju, jaunus reklāmu pieprasījumus apturam. Lai apturētu jau ielādēto kodu, saglabā iesākto un pārlādē lapu.</p>',
+ '<div class="consent-dialog-actions"><button type="button" data-analytics-close>Aizvērt</button><button class="consent-accept" type="button" data-privacy-save>Saglabāt izvēles</button></div>'
+].join('');
+document.body.append(modal);
+function write(storageKey,field,value){
+ const record={version:1,[field]:value,expiresAt:Date.now()+duration};
+ try{localStorage.setItem(storageKey,JSON.stringify(record));}catch{}
+ return record;
+}
+function choose(analytics,advertising){
+ if(typeof analytics==='boolean'){
+  saved=write(key,'analytics',analytics);
+  if(!analytics)forgetCookies(/^_ga(?:_|$)/);
+  apply();
+ }
+ if(typeof advertising==='boolean'){
+  ads=write(adKey,'advertising',advertising);
+  if(!advertising)forgetCookies(/^__(?:gads|gpi|eoi)$/);
+ }
+ sync();
+ modal.close();
+ if(typeof advertising==='boolean')for(const fn of adListeners)fn(adAllowed());
+}
+function open(){
+ if(modal.open)return;
+ const ga=modal.querySelector?.('[name="analytics"]'), ad=modal.querySelector?.('[name="advertising"]');
+ if(ga && ad){
+  ga.checked=!!saved?.analytics;
+  ad.checked=adAllowed();
+  modal.querySelector('[data-k365-ad-tools]').hidden=typeof window.googlefc?.showRevocationMessage!=='function';
+ }
+ modal.showModal();
+}
+window.K365Analytics={choose:value=>choose(value),choice:()=>saved,settled,open};
+window.K365AdChoice={allowed:adAllowed,subscribe:fn=>adListeners.add(fn)};
+document.addEventListener('click',e=>{
+ const b=e.target.closest?.('[data-consent],[data-analytics-choice],[data-analytics-close],[data-action="consent"],[data-privacy-save],[data-k365-ad-tools]');
+ if(!b)return;
+ e.preventDefault();e.stopImmediatePropagation();
+ if(b.hasAttribute('data-analytics-close'))modal.close();
+ else if(b.dataset.action==='consent')open();
+ else if(b.hasAttribute('data-k365-ad-tools')){
+  modal.close();
+  window.googlefc?.showRevocationMessage?.();
+ }else if(b.hasAttribute('data-privacy-save')){
+  choose(modal.querySelector('[name="analytics"]').checked,modal.querySelector('[name="advertising"]').checked);
+ }else if(b.dataset.analyticsChoice || b.dataset.consent==='analytics'){
+  choose(b.dataset.analyticsChoice==='yes'||b.dataset.consent==='analytics');
+ }else{
+  const granted=b.dataset.consent==='optional';
+  // A returning visitor may have already answered one of the two questions.
+  choose(saved ? undefined : granted, canAskAboutAds && !ads ? granted : undefined);
+ }
+},true);
+window.addEventListener('storage',e=>{
+ if(e.key===key||e.key===null){
+  saved=read(key,'analytics');
+  if(!saved?.analytics)forgetCookies(/^_ga(?:_|$)/);
+  apply();
+ }
+ if(e.key===adKey || e.key===legacyKey || e.key===null){
+  ads=adRecord();
+  for(const fn of adListeners)fn(adAllowed());
+ }
+ sync();
+});
 sync();apply();
 })();
