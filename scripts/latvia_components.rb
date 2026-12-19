@@ -30,7 +30,7 @@ def memorial_month_markup(month)
     type = { 'commemoration' => 'Atceres diena', 'observance' => 'Atzīmējama diena', 'holiday' => 'Svētku diena' }.fetch(item['type'], item['type'])
     %(<tr><td><time datetime="#{date.iso8601}">#{date.strftime('%d.%m.%Y.')}</time></td><td>#{day}</td><td>#{h(item['title'] || item['name'])}</td><td>#{type}</td></tr>)
   end.join
-  %(<section class="content-card"><p>Datumi uzskaitīti tikai pēc publicētajiem ierakstiem par 2027.–2030. gadu. Šajā lapā atceres un atzīmējamās dienas netiek pasniegtas kā brīvdienas.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Datums</th><th>Diena</th><th>Notikums</th><th>Kategorija</th></tr></thead><tbody>#{rows}</tbody></table></div></section>)
+  %(<section class="content-card"><p>Datumi uzskaitīti tikai pēc publicētajiem ierakstiem par 2027.–2030. gadu. Šajā lapā atceres un atzīmējamās dienas netiek pasniegtas kā brīvdienas.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Atceres un atzīmējamās dienas"><table class="data-table"><thead><tr><th>Datums</th><th>Diena</th><th>Notikums</th><th>Kategorija</th></tr></thead><tbody>#{rows}</tbody></table></div></section>)
 end
 
 def day_of_year_markup
@@ -153,12 +153,17 @@ def lunar_month_markup(year, month)
   end
   phase_by_date = all_phases.select { |event| event['date'].start_with?(format('%04d-%02d', year, month)) }.to_h { |event| [event['date'], event] }
   blanks = Array.new(start_date.cwday - 1) { '<span class="lunar-day-empty" aria-hidden="true"></span>' }
+  lunar_notes = []
   days = (1..end_date.day).map do |day|
     date = Date.new(year, month, day)
     key = date.iso8601
     event = phase_by_date[key]
     holiday = HOLIDAYS.find { |item| item['date'] == key && item['dayOff'] }
     phase_short = event && { 'Jaunmēness' => 'Jaunmēness', 'Pirmais ceturksnis' => '1. ceturksnis', 'Pilnmēness' => 'Pilnmēness', 'Pēdējais ceturksnis' => 'Pēd. ceturksnis' }.fetch(event['phase'], event['phase'])
+    notes = [event && "#{event.fetch('phase')} · #{event.fetch('time')}", holiday && (holiday['title'] || holiday['name'] || 'Brīvdiena')].compact
+    unless notes.empty?
+      lunar_notes << %(<li><time datetime="#{key}">#{date.strftime('%d.%m.')}</time><span>#{h(notes.join(' · '))}</span></li>)
+    end
     phase_mark = event ? %(<span class="lunar-phase-mark" title="#{h(event['phase'])} · #{h(event['time'])}">#{h(phase_short)}</span>) : ''
     holiday_mark = holiday ? %(<span class="lunar-holiday-mark" title="#{h(holiday['title'] || holiday['name'])}">Brīvdiena</span>) : ''
     label = "#{day}. #{MONTHS[month - 1]} #{year}."
@@ -183,6 +188,7 @@ def lunar_month_markup(year, month)
         <header class="lunar-calendar-heading"><div><span class="eyebrow">MĒNESS CIKLS · EUROPE/RIGA</span><h2>#{h(MONTHS[month - 1].capitalize)} #{year}</h2></div><span class="lunar-calendar-clock" data-lunar-local-label>Plkst. 12.00 · Rīga</span></header>
         <div class="lunar-weekdays" aria-hidden="true">#{day_names}</div>
         <div class="lunar-day-grid" role="group" aria-label="#{h(MONTHS[month - 1])} kalendāra dienas">#{(blanks + days).join}</div>
+        <ul class="calendar-cell-notes" aria-label="Mēness fāzes un brīvdienas">#{lunar_notes.join}</ul>
         <div class="lunar-legend"><span><i class="lunar-legend-phase"></i> Precīzs fāzes brīdis</span><span><i class="lunar-legend-holiday"></i> Latvijas brīvdiena</span></div>
       </section>
       <aside class="lunar-detail-card" data-lunar-detail aria-live="polite" aria-label="Izvēlētās dienas Mēness fāze">

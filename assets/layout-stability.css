@@ -417,3 +417,230 @@ main .worked-example > p > a:hover { text-decoration-thickness: .14em; }
 @media screen and (min-width:38rem) and (max-width:57.99rem) {
   main .name-book .name-book-days:not(:has(details[open])) { grid-auto-rows: 1fr }
 }
+
+/* Keep navigation, dates and actions in separate tracks on small phones. */
+@media screen and (max-width: 600px) {
+  main #calendar-app .calendar-heading:has(> .calendar-heading-actions) {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 10px;
+    align-items: center;
+  }
+  main #calendar-app .calendar-heading > .calendar-arrows { display: flex; gap: 5px; }
+  main #calendar-app .calendar-heading > .calendar-arrows > button {
+    width: 40px; height: 44px; padding: 0;
+  }
+  main #calendar-app .calendar-heading:has(> .calendar-heading-actions) > h2 {
+    margin: 0;
+    min-width: 0;
+    text-align: left;
+    line-height: 1.25;
+    text-wrap: balance;
+  }
+  main #calendar-app .calendar-heading > .calendar-heading-actions {
+    grid-column: 1 / -1;
+    margin: 0;
+    display: grid;
+    width: 100%;
+    grid-template-columns: minmax(max-content, 1fr) minmax(0, 1.8fr);
+    gap: 8px;
+  }
+  main #calendar-app .calendar-heading > .calendar-heading-actions > button {
+    display: inline-flex;
+    width: auto;
+    min-width: 0;
+    min-height: 44px;
+    height: auto;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 6px;
+    gap: 5px;
+    font-size: 13px;
+    overflow-wrap: normal;
+  }
+  main #calendar-app .calendar-heading-actions > button[data-action="today"] { white-space: nowrap; }
+  main #calendar-app .calendar-heading > .calendar-heading-actions > button.add-event > span { display: inline; }
+  main #calendar-app .calendar-heading > .calendar-heading-actions > button > .icon { width: 18px; height: 18px; flex: none; }
+}
+@media screen {
+  main .work-result-actions { grid-template-columns: repeat(auto-fit,minmax(min(100%, 190px),1fr)); }
+  #calendar-studio .studio-project-actions > #studio-download { min-width: min(100%, 175px); }
+}
+@media screen and (max-width: 410px) {
+  #main .category-v2 .organizer-toolbar > .actions {
+    grid-template-columns: minmax(0,1fr);
+  }
+  #main .category-v2 .organizer-toolbar > .actions > * { grid-column: 1 / -1; }
+}
+/* When seven columns are too narrow, pair date markers with full labels below. */
+.calendar-cell-notes { display: none; }
+@media screen {
+  #calendar-view:has(> .calendar-table) { container: month-cells / inline-size; }
+  .lunar-calendar-card:has(> .lunar-day-grid) { container: moon-cells / inline-size; }
+}
+@container month-cells (max-width: 60rem) {
+  #calendar-view > .calendar-table:has(+ .calendar-cell-notes) .day-event {
+    width: auto;
+    min-height: 6px;
+    margin-top: 4px;
+    justify-content: center;
+  }
+  #calendar-view > .calendar-table:has(+ .calendar-cell-notes) .day-event .dot {
+    display: block;
+    width: 6px;
+    height: 6px;
+    margin: 0;
+  }
+  #calendar-view > .calendar-table:has(+ .calendar-cell-notes) .event-label { display: none; }
+  #calendar-view > .calendar-cell-notes { display: grid; }
+}
+@container moon-cells (max-width: 32rem) {
+  .lunar-day-grid:has(+ .calendar-cell-notes) :is(.lunar-phase-mark, .lunar-holiday-mark) { display: none; }
+  .lunar-day:has(.lunar-holiday-mark) .lunar-day-number { text-decoration: underline; text-underline-offset: 2px; }
+  .lunar-calendar-card > .calendar-cell-notes { display: grid; }
+}
+@media screen {
+  main .calendar-cell-notes {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    align-items: start;
+    list-style: none;
+    margin: 12px 0 0;
+    padding: 0;
+    gap: 6px 16px;
+  }
+  main .calendar-cell-notes > li {
+    display: grid;
+    grid-template-columns: max-content minmax(0,1fr);
+    align-items: baseline;
+    margin: 0;
+    padding: 6px 0;
+    border-top: 1px solid var(--line);
+    gap: 9px;
+    color: var(--ink);
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  main .calendar-cell-notes time { font-weight: 800; color: var(--brand); font-variant-numeric: tabular-nums; }
+}
+@media screen {
+  #main .journal-sources li > a.has-file-action-icon { gap: 6px; min-width: 0; max-width: 100%; }
+  #main .fish-species-body > .fish-text-button {
+    width: 100%;
+    height: auto;
+    white-space: normal;
+    text-align: left;
+    line-height: 1.4;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  #main .fish-text-button > svg { flex: none; }
+  #main .g-plan-actions { grid-template-columns: repeat(auto-fit, minmax(min(100%, 174px),1fr)); }
+}
+@media screen and (max-width: 740px) {
+  main #calendar-studio .studio-previewbar .studio-preview-actions {
+    grid-template-columns: 44px 44px minmax(0,1fr) 44px;
+  }
+  main #calendar-studio .studio-preview-actions #studio-zoom {
+    padding-inline: 7px 25px;
+    background-position: right 7px center;
+  }
+  main #calendar-studio .studio-preview-actions .studio-icon-button {
+    width: 44px;
+    min-width: 44px;
+  }
+}
+@media screen and (max-width: 400px) {
+  #main .names-result-grid { grid-template-columns: minmax(0,1fr); }
+  main .category-v2 .organizer-toolbar > .actions { grid-auto-rows: auto; }
+}
+
+/* Muted captions and step numbers on the pale work surfaces. */
+@media screen {
+  #main .event-guide .event-chapter-number,
+  #main :is(.event-editions,.event-shopping) :is(caption,thead),
+  #main .hub-month-table tbody th span,
+  #main .garden-source-links,
+  #main .g-season-table thead th,
+  #main .g-reminders p.g-plan-empty,
+  #main .benefit-process b,
+  #main .benefit-comparison thead,
+  #main .pension-steps li:nth-child(3) > span,
+  #main .tax-hero-check,
+  #main .tax-net-label { color: #734459; }
+  #main .garden-source-links { font-size: 12px; }
+  #main .journal-sources li > a.has-file-action-icon > span[aria-hidden="true"] {
+    flex: 0 0 1.2em;
+    text-align: center;
+  }
+  #main :is(.event-editions-table,.benefit-table-scroll,.table-scroll)[tabindex="0"]:focus-visible {
+    outline: 3px solid #77233d;
+    outline-offset: 2px;
+  }
+}
+
+/* Side panels can narrow even on laptops with a wide screen. */
+@media screen {
+  #main .category-day-panel .layer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+    gap: 6px 14px;
+    padding: 12px;
+  }
+  #main .category-day-panel .layer-grid label {
+    min-height: 34px;
+    font-size: 13px;
+    line-height: 1.35;
+    overflow-wrap: normal;
+    hyphens: none;
+  }
+  #main .category-day-panel .layer-grid label :is(input,svg) { flex-shrink: 0; }
+}
+@media screen and (min-width: 901px) {
+  #calendar-view:has(> .week-view) { container: week-cells / inline-size; }
+  #main #calendar-view .week-day :is(.empty-state,.plan-event strong,.plan-event small,.plan-event time) {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  #main #calendar-view .week-day .text-button[data-add-date] { font-size: 13px; }
+}
+@container week-cells (max-width: 72rem) {
+  #main #calendar-view .week-view {
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 9px;
+    border: 0;
+    overflow: visible;
+  }
+  #main #calendar-view .week-view > .week-day {
+    min-width: 0;
+    min-height: 156px;
+    border: 1px solid #e6d8d0;
+    border-radius: 10px;
+  }
+  #main #calendar-view .week-day > button { padding: 9px 5px; font-size: 13px; }
+  #main #calendar-view .week-day > div { padding: 7px; }
+  #main #calendar-view .week-day .plan-event { padding-inline: 1px; }
+}
+@container week-cells (max-width: 42rem) {
+  #main #calendar-view .week-view { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media screen and (max-width: 1200px) {
+  #main .contact-hero-actions { flex-wrap: wrap; }
+  #main .contact-hero-actions .contact-email { flex: 0 1 auto; width: fit-content; max-width: 100%; }
+}
+@media screen and (max-width: 560px) {
+  #main .sun-player .sun-stage-caption { max-width: 55%; }
+  #main .sun-stage-caption strong { font-size: 16px; }
+  #main .v2-hero--sun .v2-hero-facts > div { grid-template-columns: minmax(115px,1fr) minmax(0,1fr); }
+  #main .v2-hero--names .v2-name-letter { width: 58%; padding: 14px; }
+  #main .v2-hero--names .v2-name-letter > strong { font-size: clamp(23px,6vw,30px); }
+  #main .benefit-comparison .benefit-table-scroll table { min-width: 425px; }
+}
+@media screen and (max-width: 380px) {
+  #main .internal-discover-links { grid-template-columns: 1fr; }
+  #main .weekend-summary { grid-template-columns: 1fr; gap: 14px; }
+  #main .weekend-summary > div { border: 0; }
+}
+@media screen and (min-width: 561px) and (max-width: 820px) {
+  #main .v2-hero--names .v2-name-letter > strong { font-size: 26px; }
+  #main .daylight-selected-month > strong { font-size: 19px; }
+}
