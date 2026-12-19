@@ -23,4 +23,24 @@
 
 .trust-contact-fields{border:0;margin:0;padding:0;min-inline-size:0}.trust-contact-fields:disabled{opacity:.65}
 
+.trust-page [data-analytics-setting] label {
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  min-height:44px;
+  padding-block:8px;
+  cursor:pointer;
+}
+.trust-page [data-analytics-setting] input[type="checkbox"] {
+  flex:0 0 18px;
+  width:18px;
+  height:18px;
+  min-height:0;
+  margin:5px 0 0;
+  accent-color:#751d2d;
+}
+@media print {
+  .trust-page [data-analytics-setting] { display:none!important; }
+}
+
 @media print{body:has([data-trust-page])::after{display:none!important;content:none!important}.trust-page::after{content:"Kalendārs365 · kalendars365.lv";display:block;text-align:center;font-size:9pt;margin-top:14pt;color:#57434b}.trust-page .trust-facts,.trust-page .trust-faq-item summary>span{display:none!important}}
