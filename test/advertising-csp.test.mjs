@@ -51,6 +51,11 @@ test('generated Functions routing preserves APIs, horoscope handlers and exact P
  assert.equal(routing.version,1);assert(routing.include.includes('/api/*'));assert(routing.include.includes('/horoskops/*'));
  assert(!routing.include.includes('/*'));assert(routing.include.length<=100);
  assert(!routing.include.some(path=>path.startsWith('/assets')));
+ for(const path of routing.include){
+  assert(path.length<=100);
+  const matching=routing.include.filter(p=>p===path || (p.endsWith('/*') && path.startsWith(p.slice(0,-1))));
+  assert.deepEqual(matching,[path],'Cloudflare rejects overlapping rules for '+path);
+ }
  assert.deepEqual(routing.include.filter(path=>path.startsWith('/downloads')).sort(), [...pdfCanonicalPaths].sort());
  const exact=new Set(productionAdPaths);
  for(const url of exact)assert(routing.include.some(p=>p===url || (p.endsWith('*') && url.startsWith(p.slice(0,-1)))),url);

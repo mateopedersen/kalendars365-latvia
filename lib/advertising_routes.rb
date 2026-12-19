@@ -10,8 +10,17 @@ module AdvertisingRoutes
       URI::DEFAULT_PARSER.escape('/' + relative)
     end.uniq.sort
     File.write(File.join(root, 'functions/advertising-routes.js'), "// Generated from public HTML containing an advertising slot.\nexport default " + JSON.generate(paths) + ";\n")
-    includes = (existing_routes + paths.map { |path| path.count('/') <= 2 ? path : '/' + path.split('/')[1] + '/*' }).uniq.sort
+    candidates = (existing_routes + paths.map do |path|
+      path.count('/') <= 2 ? path : '/' + path.split('/')[1] + '/*'
+    end).uniq.sort
+    # Cloudflare's /topic/* includes /topic/ itself. An exact rule for
+    # the directory as well as its wildcard fails deployment (8000057).
+    wildcards = candidates.select { |rule| rule.end_with?('/*') }
+    includes = candidates.reject do |path|
+      wildcards.any? { |rule| rule != path && path.start_with?(rule.delete_suffix('*')) }
+    end
     raise 'Cloudflare advertising route limit exceeded' if includes.size > 100
+    raise 'Cloudflare advertising rule too long' if includes.any? { |rule| rule.bytesize > 100 }
     File.write(output.join('_routes.json'), JSON.generate({version: 1, include: includes, exclude: []}) + "\n")
   end
 end
