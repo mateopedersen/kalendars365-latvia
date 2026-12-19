@@ -36,4 +36,22 @@ assert.ok(moonYear.commands.some(c=>c.text==='Mēness fāzes · USNO · Europe/R
 const workYear=P.buildScene({type:'work-year',year:2028},data);
 assert.equal(workYear.commands.filter(c=>/ d\.d\.$/.test(c.text||'')).length,12);
 assert.throws(()=>P.buildScene({name:'Test 😀'}));
+// A quick-print tile must use the scene that its buttons will download.
+// The previous sample gallery showed week 9 of 2028 in every other year.
+{
+  const app=require('node:fs').readFileSync(require.resolve('../assets/app.js'),'utf8');
+  assert.ok(!app.includes("assetURL('/downloads/manifest.json')"));
+  assert.match(app,/buildScene\(quickPrintOptions\(button\),calendar\)/);
+  assert.match(app,/generatePrint\(quickPrintOptions\(b\),b\)/);
+  const {printDateFor}=require('../assets/app.js');
+  for(const year of [2027,2028,2029,2030])for(let week=1;week<=52;week++){
+    const date=printDateFor({type:'weekly',year,isoYear:year,isoWeek:week},'2028-02-29');
+    const scene=P.buildScene({type:'weekly',year,date,design:week%15+1});
+    assert.ok(scene.filename.startsWith(year+'-gada-'+week+'-nedela-'),scene.filename);
+  }
+  const ctx={setTransform(){}},canvas={getContext:()=>ctx};
+  const sheet={width:210,height:297,commands:[]};
+  assert.deepEqual(P.canvasPaint(sheet,canvas,{},40),{width:331,height:468});
+  assert.deepEqual(P.canvasPaint(sheet,canvas),{width:4961,height:7016});
+}
 console.log(`PASS ${count} print scenes, 15 designs, ${P.types.length} families, 4 years, 48 months; invalid-input, ISO boundary, leap-day, lunar and work-year checks.`);

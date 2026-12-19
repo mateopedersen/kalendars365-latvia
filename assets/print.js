@@ -156,8 +156,8 @@
     const width=widthAtSize(c.text,c.size);
     return width>maxWidth?c.size*maxWidth/width:c.size;
   }
-  function canvasPaint(scene,canvas,images={}) {
-    const width=Math.round(scene.width/25.4*600),height=Math.round(scene.height/25.4*600);canvas.width=width;canvas.height=height;
+  function canvasPaint(scene,canvas,images={},ppi=600) {
+    const width=Math.round(scene.width/25.4*ppi),height=Math.round(scene.height/25.4*ppi);canvas.width=width;canvas.height=height;
     const ctx=canvas.getContext('2d');if(!ctx)throw Error('Šajā ierīcē attēlu nevar izveidot. Izvēlieties PDF.');ctx.setTransform(width/scene.width,0,0,height/scene.height,0,0);
     for(const c of scene.commands){ctx.fillStyle=c.fill||c.color||'#000000';ctx.strokeStyle=c.stroke||c.color||'#000000';ctx.lineWidth=c.lw||.2;
       if(c.op==='rect'){if(c.fill)ctx.fillRect(c.x,c.y,c.w,c.h);if(c.stroke)ctx.strokeRect(c.x,c.y,c.w,c.h);}
@@ -182,13 +182,26 @@
     }
     return doc.save();
   }
+  // Thumbnails and downloads use the same embedded typefaces. A gallery
+  // must not load the PDF libraries or allocate a full print-size canvas.
+  let fontPromise;
+  function loadPrintFonts(){
+    if(fontPromise)return fontPromise;
+    fontPromise=(async()=>{
+      const version=document.querySelector('meta[name=asset-version]')?.content;
+      const assetURL=src=>version?src+'?v='+encodeURIComponent(version):src;
+      const [regular,bold]=await Promise.all(['Regular','Bold'].map(async style=>{const r=await fetch(assetURL(`/assets/fonts/DM-Sans-${style}.ttf`));if(!r.ok)throw Error('Neizdevās ielādēt drukas fontu.');return new Uint8Array(await r.arrayBuffer());}));
+      await Promise.all([[regular,'normal'],[bold,'bold']].map(async([bytes,weight])=>{const f=new FontFace('K365 DM Sans',bytes,{weight});await f.load();document.fonts.add(f);}));
+      return {regular,bold};
+    })().catch(error=>{fontPromise=null;throw error;});
+    return fontPromise;
+  }
   let loadPromise;
   async function loadBrowser(){
     if(loadPromise)return loadPromise;
     loadPromise=(async()=>{const version=document.querySelector('meta[name=asset-version]')?.content;const assetURL=src=>version?src+'?v='+encodeURIComponent(version):src;const load=src=>new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=assetURL(src);s.onload=resolve;s.onerror=()=>reject(Error('Neizdevās ielādēt drukas moduli.'));document.head.appendChild(s);});
       if(!globalThis.PDFLib)await load('/assets/vendor/pdf-lib.min.js');if(!globalThis.fontkit)await load('/assets/vendor/fontkit.umd.min.js');
-      const [regular,bold]=await Promise.all(['Regular','Bold'].map(async style=>{const r=await fetch(assetURL(`/assets/fonts/DM-Sans-${style}.ttf`));if(!r.ok)throw Error('Neizdevās ielādēt drukas fontu.');return new Uint8Array(await r.arrayBuffer());}));
-      await Promise.all([[regular,'normal'],[bold,'bold']].map(async([bytes,weight])=>{const f=new FontFace('K365 DM Sans',bytes,{weight});await f.load();document.fonts.add(f);}));
+      const {regular,bold}=await loadPrintFonts();
       const r=await fetch(assetURL('/assets/calendar-data.json'));let data=r.ok?await r.json():{};return {regular,bold,data};
     })().catch(e=>{loadPromise=null;throw e;});return loadPromise;
   }
@@ -202,5 +215,5 @@
     if(o.download!==false){const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(url),60000);}
     return {filename,blob,width,height,scene,photoPpi,warning:photoPpi!==null&&photoPpi<600?`Fotoattēla faktiskā izšķirtspēja pēc izgriešanas: ${photoPpi} ppi (zem 600 ppi).`:null};
   }
-  return {designs,types,labels,options,buildScene,fittedTextSize,canvasPaint,pdfBytes,generate};
+  return {designs,types,labels,options,buildScene,fittedTextSize,canvasPaint,pdfBytes,loadPrintFonts,generate};
 });
