@@ -310,8 +310,11 @@ def page_heading_markup(family,url,heading,description,year,month,slug)
  visual=visual_family(family,url)
  symbol=visual_icon(visual)
  context=hero_context(family,url,year,month,slug)
+ shortcut=if CALENDAR_COLLECTION_FAMILIES.include?(family)
+            %(<a class="sheet-shortcut" href="#veidnes-prieksskatijums">#{ui_icon('print')}<span>Veidnes un lejupielāde</span><span aria-hidden="true">↓</span></a>)
+          end
  art_name=family=='calendar_month' && year && month ? "month-#{year}-#{month}" : visual
- %(<header class="page-heading page-heading--#{h(visual)}"><div class="page-heading-copy"><span class="eyebrow">LATVIJA · KALENDĀRS365</span><h1><span class="page-heading-mark">#{ui_icon(icon_for(url))}</span><span>#{h(heading)}</span></h1><p class="page-heading-deck">#{h(description)}</p><span class="page-heading-context">#{ui_icon(symbol)}<span>#{h(context)}</span></span></div><div class="page-heading-art" aria-hidden="true"><img class="page-heading-art-icon" src="/assets/#{PHOTOGRAPHIC_ART.include?(visual) ? 'category-vector' : 'category-art'}/#{h(art_name)}.svg?v={{ site.data.build.asset_version }}" alt="" width="320" height="260" loading="eager" decoding="async"><span class="page-heading-art-chip">#{h(context)}</span></div></header>)
+ %(<header class="page-heading page-heading--#{h(visual)}"><div class="page-heading-copy"><span class="eyebrow">LATVIJA · KALENDĀRS365</span><h1><span class="page-heading-mark">#{ui_icon(icon_for(url))}</span><span>#{h(heading)}</span></h1><p class="page-heading-deck">#{h(description)}</p>#{shortcut}<span class="page-heading-context">#{ui_icon(symbol)}<span>#{h(context)}</span></span></div><div class="page-heading-art" aria-hidden="true"><img class="page-heading-art-icon" src="/assets/#{PHOTOGRAPHIC_ART.include?(visual) ? 'category-vector' : 'category-art'}/#{h(art_name)}.svg?v={{ site.data.build.asset_version }}" alt="" width="320" height="260" loading="eager" decoding="async"><span class="page-heading-art-chip">#{h(context)}</span></div></header>)
 end
 
 def phase_svg(name, date, index)
@@ -381,31 +384,31 @@ end
 def print_panel(type, y, m=nil, name=nil)
  "<section class=\"content-card print-section\" data-print-type=\"#{type}\" data-print-year=\"#{y}\" data-print-month=\"#{m}\" data-print-name=\"#{h(name)}\"><h2>Kalendārs uz papīra. Tavā stilā.</h2><p>Izvēlies vienu no 15 kompozīcijām. PDF ar vektoru tekstu vai atbilstošs A4 attēls 600 ppi izšķirtspējā. Faila veidošana notiek tavā ierīcē.</p>#{widget('print')}</section>"
 end
-def a3_year_gallery(year, printing: false)
+def a3_year_gallery(year)
   return '' unless (2027..2030).cover?(year)
   items=JSON.parse(File.read('downloads/gada-a3/manifest.json')).fetch('items').select{|item|item['year']==year}.sort_by{|item|item['design']}
   raise "A3 year #{year} missing designs" unless items.length==15
   arrow='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>'
-  cards=items.each_with_index.map do |item,index|
+  cards=items.map do |item|
     orientation=item['orientation']=='portrait' ? 'Vertikāli' : 'Horizontāli'
     holiday=item['holidays'] ? 'Ar svētku dienām' : 'Bez svētku atzīmēm'
-    %(<article class="a3-design-card"><a class="a3-design-preview" id="veidne-#{item.fetch('design')}" data-sheet-format="#{h(item.fetch('orientation'))}" data-sheet-holidays="#{item.fetch('holidays') ? 'yes' : 'no'}" href="#{h(item['image'])}" target="_blank" rel="noopener">#{preview_image(item, alt: "#{year}. gada kalendārs: #{item['title']}", loading: printing && index<3 ? 'eager' : 'lazy', priority: printing && index==0)}<span>#{format('%02d',item['design'])} / 15</span></a><div class="a3-design-copy"><h3>#{h(item['title'])}</h3><p>A3 · #{orientation} · #{holiday}</p><div class="a3-design-actions"><a href="#{h(item['pdf'])}" download><img src="/assets/file-pdf.svg" alt="" width="24" height="24"><span>PDF</span>#{arrow}</a><a href="#{h(item['image'])}" download><img src="/assets/file-image.svg" alt="" width="24" height="24"><span>Attēls</span>#{arrow}</a></div></div></article>)
+    %(<article class="a3-design-card"><a class="a3-design-preview" id="veidne-#{item.fetch('design')}" data-sheet-format="#{h(item.fetch('orientation'))}" data-sheet-holidays="#{item.fetch('holidays') ? 'yes' : 'no'}" href="#{h(item['image'])}" target="_blank" rel="noopener">#{preview_image(item, alt: "#{year}. gada kalendārs: #{item['title']}")}<span>#{format('%02d',item['design'])} / 15</span></a><div class="a3-design-copy"><h3>#{h(item['title'])}</h3><p>A3 · #{orientation} · #{holiday}</p><div class="a3-design-actions"><a href="#{h(item['pdf'])}" download><img src="/assets/file-pdf.svg" alt="" width="24" height="24"><span>PDF</span>#{arrow}</a><a href="#{h(item['image'])}" download><img src="/assets/file-image.svg" alt="" width="24" height="24"><span>Attēls</span>#{arrow}</a></div></div></article>)
   end.join
-  catalog=%(<div class="a3-gallery-heading"><div><span class="eyebrow">#{year} · LATVIJAS KALENDĀRS</span><h2>15 kalendāri A3 drukai</h2><p>Izvēlies dizainu un saglabā PDF vai attēlu 600 dpi izšķirtspējā.</p></div><span class="a3-gallery-badge">15 dizaini · A3</span></div>#{sheet_tools(items, year, nil)}<div class="a3-design-grid">#{cards}</div><p class="a3-gallery-note">Katrs kalendārs ietver visu #{year}. gadu. Dizainiem bez svētku atzīmēm datumi paliek redzami. <a href="/avoti-un-metodika/">Datumu avoti un metodika</a>.</p>)
-  %(<section class="a3-year-gallery" id="gada-a3-kalendari">#{printing ? catalog : sheet_drawer(items, year, nil) { catalog }}</section>)
+  catalog=%(<div class="a3-gallery-heading"><div><span class="eyebrow">#{year} · LATVIJAS KALENDĀRS</span><h2>15 kalendāri A3 drukai</h2><p>Izvēlies dizainu un saglabā PDF vai attēlu 600 dpi izšķirtspējā.</p></div><span class="a3-gallery-badge">15 dizaini · A3</span></div>#{sheet_showcase(items, year, nil)}#{sheet_tools(items, year, nil)}<div class="a3-design-grid">#{cards}</div><p class="a3-gallery-note">Katrs kalendārs ietver visu #{year}. gadu. Dizainiem bez svētku atzīmēm datumi paliek redzami. <a href="/avoti-un-metodika/">Datumu avoti un metodika</a>.</p>)
+  %(<section class="a3-year-gallery" id="gada-a3-kalendari">#{catalog}</section>)
 end
-def a3_month_gallery(year,month,printing: false)
+def a3_month_gallery(year,month)
   return '' unless (2027..2030).cover?(year) && month
   items=JSON.parse(File.read('downloads/menesa-a3/manifest.json')).fetch('items').select{|item|item['year']==year && item['month']==month}.sort_by{|item|item['design']}
   raise "A3 month #{year}-#{month} missing designs" unless items.length==15
   arrow='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>'
-  cards=items.each_with_index.map do |item,index|
+  cards=items.map do |item|
     orientation=item['orientation']=='portrait' ? 'Vertikāli' : 'Horizontāli'
     holiday=item['holidays'] ? 'Ar svētku dienām' : 'Bez svētku atzīmēm'
-    %(<article class="a3-design-card"><a class="a3-design-preview" id="veidne-#{item.fetch('design')}" data-sheet-format="#{h(item.fetch('orientation'))}" data-sheet-holidays="#{item.fetch('holidays') ? 'yes' : 'no'}" href="#{h(item['image'])}" target="_blank" rel="noopener">#{preview_image(item, alt: "#{year}. gada #{GEN[month-1]} kalendārs: #{item['title']}", loading: printing && index<3 ? 'eager' : 'lazy', priority: printing && index==0)}<span>#{format('%02d',item['design'])} / 15</span></a><div class="a3-design-copy"><h3>#{h(item['title'])}</h3><p>A3 · #{orientation} · #{holiday}</p><div class="a3-design-actions"><a href="#{h(item['pdf'])}" download><img src="/assets/file-pdf.svg" alt="" width="24" height="24"><span>PDF</span>#{arrow}</a><a href="#{h(item['image'])}" download><img src="/assets/file-image.svg" alt="" width="24" height="24"><span>Attēls</span>#{arrow}</a></div></div></article>)
+    %(<article class="a3-design-card"><a class="a3-design-preview" id="veidne-#{item.fetch('design')}" data-sheet-format="#{h(item.fetch('orientation'))}" data-sheet-holidays="#{item.fetch('holidays') ? 'yes' : 'no'}" href="#{h(item['image'])}" target="_blank" rel="noopener">#{preview_image(item, alt: "#{year}. gada #{GEN[month-1]} kalendārs: #{item['title']}")}<span>#{format('%02d',item['design'])} / 15</span></a><div class="a3-design-copy"><h3>#{h(item['title'])}</h3><p>A3 · #{orientation} · #{holiday}</p><div class="a3-design-actions"><a href="#{h(item['pdf'])}" download><img src="/assets/file-pdf.svg" alt="" width="24" height="24"><span>PDF</span>#{arrow}</a><a href="#{h(item['image'])}" download><img src="/assets/file-image.svg" alt="" width="24" height="24"><span>Attēls</span>#{arrow}</a></div></div></article>)
   end.join
-  catalog=%(<div class="a3-gallery-heading"><div><span class="eyebrow">#{year} · #{MONTHS[month-1].upcase} · LATVIJA</span><h2>15 #{GEN[month-1]} kalendāri A3 drukai</h2><p>Izvēlies dizainu un saglabā PDF vai attēlu 600 dpi izšķirtspējā.</p></div><span class="a3-gallery-badge">15 dizaini · A3</span></div>#{sheet_tools(items, year, month)}<div class="a3-design-grid">#{cards}</div><p class="a3-gallery-note">Katrs fails rāda tikai #{year}. gada #{GEN[month-1]} mēnesi. Daļā dizainu svētku dienas nav atzīmētas. <a href="/avoti-un-metodika/">Datumu avoti un metodika</a>.</p>)
-  %(<section class="a3-year-gallery a3-month-gallery" id="menesa-a3-kalendari">#{printing ? catalog : sheet_drawer(items, year, month) { catalog }}</section>)
+  catalog=%(<div class="a3-gallery-heading"><div><span class="eyebrow">#{year} · #{MONTHS[month-1].upcase} · LATVIJA</span><h2>15 #{GEN[month-1]} kalendāri A3 drukai</h2><p>Izvēlies dizainu un saglabā PDF vai attēlu 600 dpi izšķirtspējā.</p></div><span class="a3-gallery-badge">15 dizaini · A3</span></div>#{sheet_showcase(items, year, month)}#{sheet_tools(items, year, month)}<div class="a3-design-grid">#{cards}</div><p class="a3-gallery-note">Katrs fails rāda tikai #{year}. gada #{GEN[month-1]} mēnesi. Daļā dizainu svētku dienas nav atzīmētas. <a href="/avoti-un-metodika/">Datumu avoti un metodika</a>.</p>)
+  %(<section class="a3-year-gallery a3-month-gallery" id="menesa-a3-kalendari">#{catalog}</section>)
 end
 def metrics(y,m=nil)
  first=Date.new(y,m||1,1); last=m ? Date.new(y,m,-1) : Date.new(y,12,31)
@@ -535,7 +538,7 @@ ROUTES.each do |r|
   body=year_links('nedelas-kalendars')+week_finder(y)
  elsif %w[print_index print_month].include?(f)
   printable=m ? calendar(y,m) : "<section class=\"collection-print-year\"><h2>#{y}. gada kalendārs</h2><div class=\"year-calendar-grid\">#{(1..12).map{|n|calendar(y,n,true)}.join}</div></section>"
-  body=calendar_collection(y,m,f,m ? a3_month_gallery(y,m,printing:true) : a3_year_gallery(y,printing:true),metrics(y,m)+printable)
+  body=calendar_collection(y,m,f,m ? a3_month_gallery(y,m) : a3_year_gallery(y),metrics(y,m)+printable)
  elsif %w[holiday_month holiday_year memorial_year].include?(f)
   body=year_links(f=='memorial_year' ? 'atceres-dienas' : 'svetku-dienas')+metrics(y,m)+card('Datumi un dienu veidi',holiday_table(y,m,f=='memorial_year'))+month_links(y,'svetku-dienas')
  elsif %w[work_year work_month].include?(f)

@@ -24,11 +24,70 @@
 
 if(typeof window==='object'&&typeof document==='object')(()=>{'use strict';
  const root=document.querySelector('[data-calendar-collection]');if(!root)return;
- const drawer=root.querySelector('[data-sheet-drawer]'),filters=root.querySelector('[data-sheet-controls]');
- // Plain links and native details still work if scripting is unavailable.
+ const filters=root.querySelector('[data-sheet-controls]');
  const sheets=filters?[...root.querySelectorAll('[data-sheet-format]')]:[];
  const paper=filters?.querySelector('[data-sheet-orientation]'),marks=filters?.querySelector('[data-sheet-marks]');
  const sheetMatches=link=>(!paper.value||link.dataset.sheetFormat===paper.value)&&(!marks.value||link.dataset.sheetHolidays===marks.value);
+ const feature=root.querySelector('[data-sheet-showcase]');
+ const picker=feature?.querySelector('[data-sheet-select]');
+ const cards=picker?[...root.querySelectorAll('.a3-design-card,.moon-print-card')]:[];
+ // Use the same links and preview variants as the server-rendered cards.
+ // If the grid is incomplete, leave the static downloads intact.
+ if(picker&&cards.length===picker.options.length&&cards.length){
+  const photo=feature.querySelector('[data-sheet-image]');
+  const full=feature.querySelector('[data-sheet-original]');
+  const pdf=feature.querySelector('[data-sheet-pdf]');
+  const image=feature.querySelector('[data-sheet-file]');
+  const print=feature.querySelector('[data-sheet-print]');
+  const stepper=feature.querySelector('[data-sheet-stepper]');
+  const entries=cards.map((card,index)=>({
+   card,option:picker.options[index],title:card.querySelector('h3').textContent,
+   preview:card.querySelector('.a3-design-preview img,.moon-print-preview img'),
+   pdf:card.querySelector('a[download][href$=".pdf"]'),
+   image:card.querySelector('a[download][href$=".webp"]')
+  }));
+  function showDesign(index){
+   const entry=entries[index];
+   if(!entry)return;
+   const {preview,option}=entry;
+   picker.selectedIndex=index;
+   for(const attr of ['alt','width','height','srcset','src']){
+    const value=preview.getAttribute(attr);
+    if(value!==null&&photo.getAttribute(attr)!==value)photo.setAttribute(attr,value);
+   }
+   full.href=image.href=entry.image.href;
+   print.href=pdf.href=entry.pdf.href;
+   feature.querySelector('[data-sheet-name]').textContent=entry.title;
+   feature.querySelector('[data-sheet-meta]').textContent=option.dataset.sheetSpecs;
+   feature.querySelector('[data-sheet-index]').textContent=String(index+1)+' / '+entries.length;
+   entries.forEach(({card},i)=>card.toggleAttribute('data-sheet-current',i===index));
+  }
+  if(entries.every(row=>row.preview&&row.image&&row.pdf)){
+   // The design picker always covers the complete collection. The two
+   // filters below it only narrow the comparison grid.
+   picker.addEventListener('change',()=>showDesign(picker.selectedIndex));
+   stepper.addEventListener('click',event=>{
+    const move=event.target.closest('[data-sheet-move]');
+    if(move)showDesign((picker.selectedIndex+Number(move.dataset.sheetMove)+entries.length)%entries.length);
+   });
+   for(const [index,entry]of entries.entries()){
+    const button=document.createElement('button');
+    button.type='button';button.className='sheet-view';button.textContent='Skatīt priekšskatījumu';
+    button.setAttribute('aria-label','Skatīt priekšskatījumu: '+entry.title);
+    button.addEventListener('click',()=>{
+     showDesign(index);
+     picker.focus({preventScroll:true});
+     feature.scrollIntoView({block:'start'});
+    });
+    entry.pdf.parentElement.before(button);
+   }
+   picker.closest('label').hidden=false;
+   stepper.hidden=false;
+   const sync=()=>showDesign(Math.max(0,picker.selectedIndex));
+   sync();window.addEventListener('pageshow',sync);
+  }
+ }
+
  function narrowSheets(){
   let found=0;
   for(const link of sheets){
@@ -46,7 +105,6 @@ if(typeof window==='object'&&typeof document==='object')(()=>{'use strict';
   if(!target||!root.contains(target))return;
   const gallery=target.closest('.a3-year-gallery,.moon-print-section');
   if(!gallery)return;
-  if(drawer)drawer.open=true;
   if(filters&&target.hasAttribute('data-sheet-format')&&!sheetMatches(target))clearFilters();
  }
  if(filters&&sheets.length){
@@ -55,7 +113,7 @@ if(typeof window==='object'&&typeof document==='object')(()=>{'use strict';
   filters.hidden=false;narrowSheets();
   window.addEventListener('pageshow',narrowSheets);
  }
- if(drawer||filters)root.addEventListener('click',event=>{
+ if(filters)root.addEventListener('click',event=>{
   const jump=event.target.closest('a[href^="#"]');
   if(jump&&!event.defaultPrevented&&!event.metaKey&&!event.ctrlKey&&!event.shiftKey&&!event.altKey)openPrintTarget(jump.hash);
  });

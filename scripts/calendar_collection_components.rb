@@ -1,6 +1,5 @@
 # frozen_string_literal: true
-# Keep all accepted files in the HTML. Only dedicated print pages lead with
-# the full grid; a date or moon lookup starts with the calendar in view.
+# Every year, month and lunar collection starts with visible downloads.
 CALENDAR_COLLECTION_FAMILIES = %w[year calendar_month print_index print_month lunar_year lunar_month].freeze
 
 def collection_prefix(family)
@@ -27,7 +26,7 @@ def sheet_tools(items, year, month)
  chosen=items.find { |art| art['design']==pick.fetch(:design).to_i } || raise('Missing print recommendation')
  format_keyword=chosen['orientation']=='landscape' ? 'Horizontāli' : 'Vertikāli'
  marked_label=chosen['holidays'] ? 'ar svētku dienām' : 'bez svētku atzīmēm'
- %(<div class="sheet-tools">
+ %(<div class="sheet-tools" id="visas-veidnes">
    <div class="sheet-filters" data-sheet-controls hidden>
      <label>Lapas novietojums<select data-sheet-orientation><option value="">Visi</option><option value="landscape">Horizontāli</option><option value="portrait">Vertikāli</option></select></label>
      <label>Svētku atzīmes<select data-sheet-marks><option value="">Visas veidnes</option><option value="yes">Ar svētkiem</option><option value="no">Bez svētkiem</option></select></label>
@@ -41,21 +40,66 @@ def sheet_tools(items, year, month)
  </div>)
 end
 
-def sheet_drawer(items, year, month, lunar: false)
- sample=items.first
- image=PreviewComponents::PREVIEWS.fetch(sample.fetch('preview'))
- name=lunar ? 'Mēness kalendāri drukai' : month ? 'Mēneša kalendāri drukai' : 'Gada kalendāri drukai'
- amount=lunar ? '4 veidnes' : '15 veidnes'
- title=month ? "#{MONTHS[month-1].capitalize} #{year}" : "#{year}. gads"
- %(<details class="sheet-drawer" data-sheet-drawer>
-    <summary><img src="#{h(image.fetch('src'))}" srcset="#{h(image.fetch('srcset'))}" sizes="60px" width="#{image.fetch('width')}" height="#{image.fetch('height')}" alt="" decoding="async">
-      <span><strong>#{name}</strong><small>#{amount} · PDF un attēli</small></span>
-      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
-    </summary>
-    #{yield}
-    <a class="sheet-to-period" href="#calendar-period-content">Atgriezties pie datumiem · #{h(title)}</a>
-  </details>)
+# Render the first download and the full grid as ordinary links. The picker
+# enhances the grid in place, so every design also works without JavaScript.
+def sheet_showcase(items, year, month, lunar: false)
+  first = items.fetch(0)
+  image = PreviewComponents::PREVIEWS.fetch(first.fetch('preview'))
+  label = lunar ? 'name' : 'title'
+  period = month ? "#{year}. gada #{GEN.fetch(month - 1)}" : "#{year}. gada"
+  alt = "#{period} #{lunar ? 'Mēness ' : ''}kalendārs · #{first.fetch(label)}"
+  jump = if lunar
+           'Skatīt Mēness fāzes'
+         elsif month
+           'Skatīt mēneša kalendāru'
+         else
+           'Skatīt gada kalendāru'
+         end
+  options = items.map do |item|
+    %(<option value="#{item.fetch('design')}" data-sheet-specs="#{h(sheet_specs(item, lunar))}">#{format('%02d', item.fetch('design'))}. #{h(item.fetch(label))}</option>)
+  end.join
+  <<~HTML
+    <div class="sheet-showcase" id="veidnes-prieksskatijums" data-sheet-showcase>
+      <div class="sheet-cover">
+        <a class="sheet-cover-link" data-sheet-original href="#{h(first.fetch('image'))}" target="_blank" rel="noopener">
+          <img data-sheet-image src="#{h(image.fetch('src'))}" srcset="#{h(image.fetch('srcset'))}" sizes="(max-width: 680px) 86vw, (max-width: 1100px) 48vw, 540px" width="#{image.fetch('width')}" height="#{image.fetch('height')}" alt="#{h(alt)}" decoding="async" loading="eager" fetchpriority="high">
+        </a>
+        <div class="sheet-stepper" data-sheet-stepper hidden>
+          <button type="button" data-sheet-move="-1" aria-label="Iepriekšējais dizains">#{sheet_chevron(-1)}</button>
+          <span data-sheet-index>1 / #{items.size}</span>
+          <button type="button" data-sheet-move="1" aria-label="Nākamais dizains">#{sheet_chevron(1)}</button>
+        </div>
+      </div>
+      <div class="sheet-download">
+        <div class="sheet-download-title">Lejupielādēt kalendāru</div>
+        <label class="sheet-choice" hidden>Dizains<select data-sheet-select autocomplete="off">#{options}</select></label>
+        <div class="sheet-selection" aria-live="polite" aria-atomic="true">
+          <strong data-sheet-name>#{h(first.fetch(label))}</strong>
+          <span data-sheet-meta>#{h(sheet_specs(first, lunar))}</span>
+        </div>
+        <div class="sheet-links">
+          <a class="sheet-pdf" data-sheet-pdf download href="#{h(first.fetch('pdf'))}"><img src="/assets/file-pdf.svg" alt="" width="28" height="28">Lejupielādēt PDF</a>
+          <a class="sheet-image" data-sheet-file download href="#{h(first.fetch('image'))}"><img src="/assets/file-image.svg" alt="" width="28" height="28">Lejupielādēt attēlu</a>
+        </div>
+        <a class="sheet-print" data-sheet-print href="#{h(first.fetch('pdf'))}" target="_blank" rel="noopener">#{ui_icon('print')}Atvērt PDF drukāšanai</a>
+        <div class="sheet-jumps"><a href="#visas-veidnes">Visas veidnes (#{items.size})</a><a href="#calendar-period-content">#{jump}</a></div>
+      </div>
+    </div>
+  HTML
 end
+
+def sheet_specs(item, lunar)
+  orientation = item.fetch('orientation') == 'landscape' ? 'Horizontāli' : 'Vertikāli'
+  parts = [item.fetch('paper', 'A3'), orientation, "#{item.fetch('dpi')} dpi"]
+  parts << (item['holidays'] ? 'Ar svētku dienām' : 'Bez svētku atzīmēm') unless lunar
+  parts.join(' · ')
+end
+
+def sheet_chevron(direction)
+  line = direction < 0 ? 'm15 6-6 6 6 6' : 'm9 6 6 6-6 6'
+  %(<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="#{line}"/></svg>)
+end
+
 
 def calendar_collection(year, month, family, gallery, content)
  prefix=collection_prefix(family)

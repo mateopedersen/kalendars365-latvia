@@ -903,365 +903,365 @@
     "practicalSha256": "13152699b9f91137ec1818f0227b1a5062caf0760efe529445057d2d53bee4c2"
   },
   "/kalendars/2027/": {
-    "sha256": "c0b5dc7ea7201699ef7c1b5953d85fb17a813401488b8e7ba33a56b9ad6fc53d",
-    "lastmod": "2026-12-12",
+    "sha256": "da34623b444710aaca3f9aa1c0dc69012e942cb5c7002039e245b02fadcf8b43",
+    "lastmod": "2026-12-19",
     "navigationSha256": "787e953a5a4ff491c4c6b33d4d45bd0418916486d758ab20565503dfeeea890d",
     "proseLinksSha256": "2181a3f35ac426de38ab1fbdfe194cf586b3bfe38156bc6c0033f8080aa2c67c",
     "practicalSha256": "2b47a0110867535c48d7049ad3dbc55b73db8639a4125fcd785f1cba3428491b"
   },
   "/kalendars/2027/aprilis/": {
-    "sha256": "b74e59d4a19585d135dd2bac9e70a331bb30c6d30feb75657f4e9e55fad5095c",
-    "lastmod": "2026-12-12",
+    "sha256": "abfb4ebd8ad0ae220187befa2afd62a5e46ab2f9b16b3ecda64a60f090145ab9",
+    "lastmod": "2026-12-19",
     "navigationSha256": "7d2ae5b08b44ff51a85f9a0f22b4f27477ffe50c1eb752b897590ffbacf5b79c",
     "proseLinksSha256": "9c8186705cf31aceba4b74b2d0a3cfc7f223bf268bebaf1e3b18b4670e065cf7",
     "practicalSha256": "5eb66162a796b6fe23d36f639323a56aa1615057b187e75274b99e73d27a78c4"
   },
   "/kalendars/2027/augusts/": {
-    "sha256": "b4207452cfb0dca4970d7030d11f8663a4eab9d49ac9a2c4bbe142164ac8dd51",
-    "lastmod": "2026-12-12",
+    "sha256": "93b9500178f9927efe6a7dd8f4f61b703946da2b4a1ad28c9e610cf21475b659",
+    "lastmod": "2026-12-19",
     "navigationSha256": "5c73ffc4251de4767574eb088c6d1aeb34aaf17017c461d4a6deac0e33641796",
     "proseLinksSha256": "26c46079626312c15a3f128ecca51c3b8aca7af01aeca29ac828c4372da3b5e9",
     "practicalSha256": "6cb3ff119a16611b7d7114242c2377998ff71df3151c299ad02e4a0d1044b472"
   },
   "/kalendars/2027/decembris/": {
-    "sha256": "721bc0078c2e8f26de7fd70dce801b9d2b925eebddaa4f398a25001d17fb2e4f",
-    "lastmod": "2026-12-12",
+    "sha256": "9179066b3d76b8d2222787e1fa539fb7153e615b21f7bef2c8dc7956c924e0f4",
+    "lastmod": "2026-12-19",
     "navigationSha256": "3efdb4624f809b9b4634dcc57fe9621dd1fa8fb0275460a1a5614907885ff5fb",
     "proseLinksSha256": "acb7b05bc3f57739fea235c220fce85e13975db4b1797c4a8f16b60f34f16c90",
     "practicalSha256": "63817e23c4364484d43d8b6dbd5f03083cd94d77dae8f870566ef9501b45e996"
   },
   "/kalendars/2027/februaris/": {
-    "sha256": "a342a69e5fdb1968b20fd2665312b1e9c6f3e9c76f78e03d3f9876e74071c438",
-    "lastmod": "2026-12-12",
+    "sha256": "acc0eed8eab395a5debfc27e38348039f2ff31ea86ef3ad52373b628cfd1d305",
+    "lastmod": "2026-12-19",
     "navigationSha256": "b8fac19b969842dc971ecbc7dd9d08b177f94bc0f7f495e7c55359574ef1ae45",
     "proseLinksSha256": "2211bbfab3093e45de49745be4ff15efc93b451ae5def568f4b9273d0f9d7656",
     "practicalSha256": "8f09727d106ec34570326b0eb063baf1f33b75c97268c1a85cc751ce21f0dae6"
   },
   "/kalendars/2027/janvaris/": {
-    "sha256": "8324045280725ee3b6afe5f6307ed5a4879ac9cb6c83e49d8bba233a1988aed5",
-    "lastmod": "2026-12-12",
+    "sha256": "c7cf80261f7a58878b8425284f8a6e8ebf1a0fc005912f8d348f1b660211845f",
+    "lastmod": "2026-12-19",
     "navigationSha256": "d20be363f204e76f8c3c41b7c63d5b5e4a6ad9c14e55f17199b901a0c61262c1",
     "proseLinksSha256": "fc646afac8aca79ad58f47636607cdafbfbb305ef41287c6fc095f66d4746bb5",
     "practicalSha256": "e7ade98dcdfd91e76ce7060b82777748b2d4eec51104ffbbf970b94026e1ec28"
   },
   "/kalendars/2027/julijs/": {
-    "sha256": "e025a45439d8d48024d402e7e6f62739e39b76e603b5c0e823dc1aeb2817400e",
-    "lastmod": "2026-12-12",
+    "sha256": "c153716ad2040a03877e42df5a0d0c6e0a07f9ee4d48cd74da98ea58cbb80003",
+    "lastmod": "2026-12-19",
     "navigationSha256": "db3a637ad22503eb68d6d2da867536429188bb78a7e2bd5512f1ea7d930c4485",
     "proseLinksSha256": "cc6b77dd70c245e831ee7b48fac53443dd772847d2b03d526f4bf1d817a9ba71",
     "practicalSha256": "23d222d29c9654343fa8ce8c04e0f135ba23dbccde4d9583017500c4652000fe"
   },
   "/kalendars/2027/junijs/": {
-    "sha256": "bbc5d10978249f7ea65246a1df708dd335182e0ea32cf1bb92d7dce0bb5a64f9",
-    "lastmod": "2026-12-12",
+    "sha256": "dd9b04eccbce6778a80f3e10b6f97118ca762f08f3206cdb16b95a83c72495a5",
+    "lastmod": "2026-12-19",
     "navigationSha256": "447f99793b8df9b26339577c7d879d65759ed36779c8fa42328fbdd1ae23a5ec",
     "proseLinksSha256": "a4496dfa9a92570c45a07141fb08aceb41ad668ecf079d3974796c1c975f70f4",
     "practicalSha256": "e9808d03ce4850d44bbd5e30c9f1fca2da2c668b55419d3a0b0a87626d7b95cb"
   },
   "/kalendars/2027/maijs/": {
-    "sha256": "3f25a090b6410265c86f0d150514f2110048028e9552aa6a7844be3608be9dab",
-    "lastmod": "2026-12-12",
+    "sha256": "a0ef657dd014017e03c356b3935cdb90c008be6a245f571be93cc28e0b05ab6a",
+    "lastmod": "2026-12-19",
     "navigationSha256": "415f3b7b4f155d6a1fd15e4773d30f607c59171770415065eeb3bf7057300198",
     "proseLinksSha256": "8696fb11cf0b3bcd23078ac74d58259abdaec15860f8360c0f73de12b3f451c2",
     "practicalSha256": "ebf9560dd774b9732116c604d1712b70187bc08198e4fad17bb68d02b2a103e9"
   },
   "/kalendars/2027/marts/": {
-    "sha256": "545ef937de9f9d47a2fed92e27b37643e5e74997edb63e337f496fc65ead7856",
-    "lastmod": "2026-12-12",
+    "sha256": "820b51fcf28619eec3fb795314d40b01bf90b359123ab4273806053dff5fc1b0",
+    "lastmod": "2026-12-19",
     "navigationSha256": "d4ad75af05e5388c0cf0ee6fffb45fc937305b2cf654edad87dc3de7754f9aa7",
     "proseLinksSha256": "cd083d5bf05e0dd4680f8b36876eb3b8bf7b4c260baa18eae237167703deb95f",
     "practicalSha256": "bc1ecc9ed006f9d6ba4dafa12fb5096ca898363d92d17a93c77d1157e9d95f00"
   },
   "/kalendars/2027/novembris/": {
-    "sha256": "b9e0a278314f7f5bf25e8999f1025d2a6ea286fc1c52255496753a0ef88ace1e",
-    "lastmod": "2026-12-12",
+    "sha256": "e59b416e5c679c331481ef995a824b127515924fa0f02fbed51cb0fe9fab25b5",
+    "lastmod": "2026-12-19",
     "navigationSha256": "6a7533a694eb4a77aa3258a87ed4ee6c871b80ba3f774de942d90d285e2a0379",
     "proseLinksSha256": "c5fa569714b4935335cf3a9b788201754d04aba110934e2b1a847770f05bf96c",
     "practicalSha256": "891f118773c68cb9687ab930acfbbdf45d80101d2a7a7aac25f358674583a710"
   },
   "/kalendars/2027/oktobris/": {
-    "sha256": "9f5f3634fba3488c34852aa31d8ddfd33857decf9a63a4ee7ec295752a2c26cb",
-    "lastmod": "2026-12-12",
+    "sha256": "9ce15345374c915f2e7b83d9d791c3e8917745b1961516db509b3c2665d88839",
+    "lastmod": "2026-12-19",
     "navigationSha256": "1b6634483ab03ea1c866ac06aa551bc3260fa9ba8a5f7b7d372d515a0088c81c",
     "proseLinksSha256": "deaaf109e022d6c21321c5bd4c24a8523aae58d17d0051bdf2b105d5759d02df",
     "practicalSha256": "85e40acfdc61b2ea21a93fdffa302dd5133845a02987b8fa2fca919849d1b5a0"
   },
   "/kalendars/2027/septembris/": {
-    "sha256": "824e432ca787140e4b6b8bb4f012cde510030db53cb8963f909494f826b1a2b9",
-    "lastmod": "2026-12-12",
+    "sha256": "54af7cc7d4f4497f78984e21c286e9d2941761d23bb48332ec1b457728bc0ea9",
+    "lastmod": "2026-12-19",
     "navigationSha256": "1269c69cd244e5ef7c128f82aaa24cce67d94252b606c39e81768db876d55bb1",
     "proseLinksSha256": "c2a1911df712cd0a3edbd01185945e52890547553d4bd64aa8752615b67270ea",
     "practicalSha256": "4e310956b9f49786702ed46fb29e2a16b219a3950a06d95ed4fdc97744bf0658"
   },
   "/kalendars/2028/": {
-    "sha256": "75f2ed62ea131ccf9a40735d3af3cfae77044fd718354c4ef35c9e0fa77ef203",
-    "lastmod": "2026-12-12",
+    "sha256": "7a55fb83350cce8dbb222b95f8c981cb0012a8d9f54a8072fd2196fe496d120d",
+    "lastmod": "2026-12-19",
     "navigationSha256": "f3971ac3fb034f0467c019aa66d438932ce49d9a1507caaca1fa6ac0078a5238",
     "proseLinksSha256": "df2eb24d372cb4f76e72cbc401fc855e960fb9d76ddda0ff6426e1ebaa575d1d",
     "practicalSha256": "16bbe1a13577711be3d1f15f67316c25337ed79ec89e61f7b71b33ff751a55da"
   },
   "/kalendars/2028/aprilis/": {
-    "sha256": "155171cd160593551ce408412974d27343f69ef392afd03eedcef3a1c688f32e",
-    "lastmod": "2026-12-12",
+    "sha256": "7ec43eeede08aaca8775f43c6c441ca2c2b053179be89510e1097d2ba45570be",
+    "lastmod": "2026-12-19",
     "navigationSha256": "ec03faa9f13f5e1d78d4f1343a2ef1825d3287c24ab472a1216f1fc7f62d37b9",
     "proseLinksSha256": "1b3028ea6e33c78129b4283837608a844dc9d245770ab3a1f3c1a3a4903c1c77",
     "practicalSha256": "a2e27f3fa2a9db48c4145fb7457a1ce4a091abd23999aa54d44e34b01bacef41"
   },
   "/kalendars/2028/augusts/": {
-    "sha256": "94c7523319aa5d339ef44d9f0e0bf7ee4de6a2d54410871b49bc56a14c7a3bd6",
-    "lastmod": "2026-12-12",
+    "sha256": "01ee4a2bf569613f3f2653e1a4900ef4f65e06a4a860c08b4fccf049761bb2fb",
+    "lastmod": "2026-12-19",
     "navigationSha256": "70c6505eb94bb1eba1581f9e61bc7d0bb28bb68e745714b7166ea2c67eb41fd4",
     "proseLinksSha256": "808a7c28d780be3a4da5158eca6c6ee24750f76ce2696cca2ce6d12ef23960ae",
     "practicalSha256": "0c13551872c231b87f2a2565a9870f76bc4548a8d29edad85e16f4f3a9847eb0"
   },
   "/kalendars/2028/decembris/": {
-    "sha256": "7eabce19f8be99db1998e609811088692ca41d900c045b4bfc51ee432e09beed",
-    "lastmod": "2026-12-12",
+    "sha256": "c5cf4b25bbdd6786776ac77dbd5651fa3f1607b42d93494186df19e427f57b71",
+    "lastmod": "2026-12-19",
     "navigationSha256": "1f1b40601dcf9d1822af5988a929f3a492ed89d8372fad4d26b0c266c3171540",
     "proseLinksSha256": "5b5d96de6f114b2f123b567e86e37f6a2a0b9ac4ddaf1224484e9b0bfa53932d",
     "practicalSha256": "adeb6ba0810b08c9099abdeb9e8daa8e0074fe6a2b4e49f1c2e3abf57d684732"
   },
   "/kalendars/2028/februaris/": {
-    "sha256": "4e1a5c5cf055e55d6e5f468a4e697c2da7fad5a95f8d44ed3bc35ca6859a2993",
-    "lastmod": "2026-12-12",
+    "sha256": "df6d100b9394adfd1cc126b6119e43351faf41d9ef9c002656c2f727ac6fcea8",
+    "lastmod": "2026-12-19",
     "navigationSha256": "62a7cddb8d7b8dfef5591962b9a4f167c4f1dc7ec9f2b52476948af5b764e682",
     "proseLinksSha256": "8ce73e9fa4b95b329d97216652e4e6b998db6dc8c34d9d91fa067087d0536743",
     "practicalSha256": "d4a779e6cecb3151e10427ca1599c5b2a1217617d9c79edac5dadd2f48095930"
   },
   "/kalendars/2028/janvaris/": {
-    "sha256": "85af7d0094de77cae64d2e00e592cbd601fa24e73bb870a04f1f2abc594f3517",
-    "lastmod": "2026-12-12",
+    "sha256": "93cb3d56036826f6db2a3d96010eac02d59f988c70f16cfc56082635ca3a452c",
+    "lastmod": "2026-12-19",
     "navigationSha256": "80c300399fe8ea84c81c46c2c8ca58eeb24c76fbf66b183a7f11dd9dfa024a59",
     "proseLinksSha256": "718285201fb2a5d50028ce4c209adb9729c3cea8d76757688dc199e47b1311a7",
     "practicalSha256": "2de1f1fed09e6fcd2c476cbb190fe68751755b34b6a5a9e883941f2a2928a04b"
   },
   "/kalendars/2028/julijs/": {
-    "sha256": "227b7bc8e7a91fec2b300e79c134f3c6e7c4eb5dd0271ab184bc199d38ada951",
-    "lastmod": "2026-12-12",
+    "sha256": "3c9e0e2816f3494f273184c308ebb742f1b7a9fcfee2685a684e971ecf797e93",
+    "lastmod": "2026-12-19",
     "navigationSha256": "b22d0bb8900974a6d7e2659a2633d50610340f2975d99d9ade286b4c1b0eb213",
     "proseLinksSha256": "c04d8d05a3c5cef7d1c8d2a32cfe17355d0cbab47dc3e5921764f4003b06f371",
     "practicalSha256": "3fea476180f4110365e791df4fc7c553e5eb2892009fc34ddb6d1c608c901c5e"
   },
   "/kalendars/2028/junijs/": {
-    "sha256": "7d01e61ccdbf74b17b5a89202074bf53648ada6ca7665683e4591b74245a0e16",
-    "lastmod": "2026-12-12",
+    "sha256": "1538884fe6d1c394baa0a60277386c16f43cfd9f1686a26f2041d89b073c757b",
+    "lastmod": "2026-12-19",
     "navigationSha256": "e2de46e91d7957eed29fc78f45c7c4034580bf4bbe596f7c5cf22296dec5c4ef",
     "proseLinksSha256": "4a110497d30c6ca35ba7f9a08d23e3c560614ed039ce98e5e8230f2f3cf27495",
     "practicalSha256": "546c1c717cc8080ba6d1d3df65e74dfc62accb8d475543a39625e25ff24c8500"
   },
   "/kalendars/2028/maijs/": {
-    "sha256": "676748df9c6b35faf42dae87155bf16306aa1c68a7e9c7a408f9dbf9eb432aaf",
-    "lastmod": "2026-12-12",
+    "sha256": "451810d830ad99413ad6d5d97ce09deed8ae0a811db5616c671014c01d9d1c55",
+    "lastmod": "2026-12-19",
     "navigationSha256": "7760830da690b8f5c0bc9c9fa3e620f0dd3ad60012c7c7bc16c15c2efd680c45",
     "proseLinksSha256": "e03fc193dfceab907397fb8b3e28ff4e1635ac4d314b41ba225f759ec0a305cd",
     "practicalSha256": "3fa0314a5d803d3d228972ee2cdb9effe8e85f1424f8759c4c62c79fc843be06"
   },
   "/kalendars/2028/marts/": {
-    "sha256": "d834b8ae4320facd6564f6b498cbf59581ca9972bec3e4da72a4fd56b08b058e",
-    "lastmod": "2026-12-12",
+    "sha256": "6f0390c82ad041748c0adc26c322d56661027192312e3d969e873f1e0b010dd8",
+    "lastmod": "2026-12-19",
     "navigationSha256": "bd31e38cf7753ebf1442bdefaf6dc7792131800cb704ab38c1aa4723409e4539",
     "proseLinksSha256": "52f364294b50d23bbc20531da924905511d4971ce91a91be9ed74b0215ef184e",
     "practicalSha256": "4cdc050694f91eeb511435cd348ea6b16b85ddf58d16b39af8bd28f944fc4458"
   },
   "/kalendars/2028/novembris/": {
-    "sha256": "b59ce64885ee84f2f9b1b6498017eaba63012f02be837425385f2b8a4ab0a4ef",
-    "lastmod": "2026-12-12",
+    "sha256": "e7465448ed7f7f3f94b7fd0aa9321d9d418c9cd85d38bb4cb4b15eef79c23a51",
+    "lastmod": "2026-12-19",
     "navigationSha256": "97ee02673971f24d0ddc2515b68b6cb395b5162e76a899db8c6a3146acb496ec",
     "proseLinksSha256": "9f416b6dab1ae04d3793661e341826b524b4fd42895c6175bac4894555c45e3c",
     "practicalSha256": "09809faab9bf598b95a59b30b86d287ad9398edfe269ef6b5181106d348f07ed"
   },
   "/kalendars/2028/oktobris/": {
-    "sha256": "ab0694c4f455f276bb9579b9f521cb7e6208aa5f2b48e4c9385d73dc927ab257",
-    "lastmod": "2026-12-12",
+    "sha256": "6985f03b34af5fa4283e58431ad54ad6effa981d72c592de837d61a7014a984b",
+    "lastmod": "2026-12-19",
     "navigationSha256": "f012991c96e320bf4fdeb24420517f2f86a3ceaa99f6459fc1955f487ec4454a",
     "proseLinksSha256": "a5f98f8149cd3bcdee0062d7bcf00709b1031f5988f81efcaa3295fe2e11f750",
     "practicalSha256": "84331f3d7aae6d948ebaafc8a7a2808356e7785c0cd2bde0a30f233ba897f016"
   },
   "/kalendars/2028/septembris/": {
-    "sha256": "dee61a59b7c4f1f964d161073a6c5e29f4d38f4bec8ea5ab6000e7162413f692",
-    "lastmod": "2026-12-12",
+    "sha256": "e3c09a8b671395e72e95dd8278a1270ef176b9a9a49a1edd02ce54e7549341b5",
+    "lastmod": "2026-12-19",
     "navigationSha256": "88945dec9d3738b8c8a29cbfa438d0e46bc176a62acc89487c91b310dc649d28",
     "proseLinksSha256": "eb02154eacd755577a216d5276aa520a338f26c43344be91f3f7292a5a885ef5",
     "practicalSha256": "f1447896e8afaad0f3b1c5c1b9f518399b43fb5a967c73390891450250b5e213"
   },
   "/kalendars/2029/": {
-    "sha256": "cd00a6bc92cb2db47cf145dfeec0e31b4787f65eb82509c3476e2740d9e1b926",
-    "lastmod": "2026-12-12",
+    "sha256": "fa11c6aab6c10ac12c4b044920b9e57f007b2cb1990ce08a36e9bcb2da7ec145",
+    "lastmod": "2026-12-19",
     "navigationSha256": "37b8367aeb7e9171c88f7bf6fa084ebcf565eded1b4396b269b0a215543dfe7c",
     "proseLinksSha256": "3d972143789b52987fdb27ce52e75521d4302029e45f0efd19730767bedc9d8b",
     "practicalSha256": "137522a83aa46a162ac6c053d9c3327714bee713113879d40bbab07f27006e12"
   },
   "/kalendars/2029/aprilis/": {
-    "sha256": "bb26ceaca26190f8f10850fa2c2126a11083c4b4ba099852489682f0f6b7f059",
-    "lastmod": "2026-12-12",
+    "sha256": "e6177672f06c9816e58361023b17aca494f778823dfd9892952731b4d1d66c8a",
+    "lastmod": "2026-12-19",
     "navigationSha256": "519797bdf3fcded27f8578f937c698106fca731f8326b1a1538763ff5df3df25",
     "proseLinksSha256": "e32c465659c3f6f69083de69d79bdf219c41675382a760d7e82877fb7b3e2320",
     "practicalSha256": "61a8c949337819a0918f802aa32f16c2eedb5d471a797a3d076ab23c96f23589"
   },
   "/kalendars/2029/augusts/": {
-    "sha256": "451563cdafbf7c5838f31c71db651b0583cb0a6ee1c9ddefb330bbe30249f2bf",
-    "lastmod": "2026-12-12",
+    "sha256": "8d4eea260ff1f0e5cad038418c282d6dff784ed4262739edf1f45241a0aa5568",
+    "lastmod": "2026-12-19",
     "navigationSha256": "0bde7b5e5bddc91a7376acece0db52e1f45a1860d1672b8b465e836a881fb13b",
     "proseLinksSha256": "67600a96d2afbea2a2d5e2318bd337a680ca30a002046f7cb62486fd8c224860",
     "practicalSha256": "1c19c3a2535cef5fcd08e2697c94acc9a97b9005b26c5dff77e3d10ab3c1703e"
   },
   "/kalendars/2029/decembris/": {
-    "sha256": "e3206ab6decc26772321665954274ed40ee9e92c4982e4491fbe48aa8e8f1cee",
-    "lastmod": "2026-12-12",
+    "sha256": "77d774a5e32931be42c29315b94f7496ab21c4e1d012d24df762e7db046bb6e2",
+    "lastmod": "2026-12-19",
     "navigationSha256": "f595fdd69fec701b111b4d4b2f405d958095341738a3ba27959ba5c1cd68f3aa",
     "proseLinksSha256": "69c8c9aec42e8353814036b1287c84bdb8c295f53475ecfd9dac86dde0e5a539",
     "practicalSha256": "1e88e1ba78e399b21af96ba87e840eb24b6124f90f8fe7a44df3497e403ff918"
   },
   "/kalendars/2029/februaris/": {
-    "sha256": "15273648624c024b78dbb0aa5e14e7a9e877abcf1a365c4f5fbe2609ce50e3cc",
-    "lastmod": "2026-12-12",
+    "sha256": "4361376628c5b2de0a729d269f00e56b74bd7e8f468ba4c18a974bb115533722",
+    "lastmod": "2026-12-19",
     "navigationSha256": "1e312a9dc3ce37d299bc387dcaeb74fe1d4caa37a8a7a6995d20b94fc06b30de",
     "proseLinksSha256": "6174baa4eb84efa7320ccf2c3b7709589390a3b3db9257b3af1d8917cb6689fe",
     "practicalSha256": "4936e1003f8e245b7a9b272154a7cf71b06631aedcfda43cb8bdf1e78682b793"
   },
   "/kalendars/2029/janvaris/": {
-    "sha256": "3502845c8e4b03aea50ed0b361149d06cfcd092b6576a2240c50dd8eb426f97d",
-    "lastmod": "2026-12-12",
+    "sha256": "1c9c6db27fde3fbe0cc263c29262a8dbf467cd481c03758a04ecac401b339328",
+    "lastmod": "2026-12-19",
     "navigationSha256": "67c2029028cee4a2f65a7d00cb5b9eb9a44cba99a1f15af0de9648149964a6b5",
     "proseLinksSha256": "970f5a4d62a784236aa0f39765dd11f0bee72d4bc434146f6384e4fed8b16b19",
     "practicalSha256": "21c22a020e18118dc33e65988111a867917824eab0aaa242b852f43ccf7e5f8a"
   },
   "/kalendars/2029/julijs/": {
-    "sha256": "8935e2259d332ce9fc5507a1007cd47f25c108223ebb68fa21abe33733275457",
-    "lastmod": "2026-12-12",
+    "sha256": "a2db3341cd9f965fdbaea7403183a01f8cc7613ee53d9ef47eacf57c2ed5eb8f",
+    "lastmod": "2026-12-19",
     "navigationSha256": "20d4aa1b6629885fe0868494a996f39ba8090bf40a48b97302307b1545357890",
     "proseLinksSha256": "5a40c5adfbd5f147c7797fbe2c66fff3742fa7593ecbfcc7f23d5ca04475b077",
     "practicalSha256": "2cbf12deb3ff71b3df4c05d8b8b1bf340ca31f8afe0c7dae2df1ee4e52663468"
   },
   "/kalendars/2029/junijs/": {
-    "sha256": "fade0f51b4cbc7064c8d5ff08e838319418f44756d24071bdd0ed799bbc083ba",
-    "lastmod": "2026-12-12",
+    "sha256": "475c890798a9d45590b39510cf28cb68dcac4e85b14dbc37b2694fe71c426736",
+    "lastmod": "2026-12-19",
     "navigationSha256": "7fb931e9dac6162962f70bdaeead29af862d59d81fb604124fa7a6b251c5f738",
     "proseLinksSha256": "4a49a3824b603c7c43eddc6923b93f81303fbb865d5239033c06974023b041c0",
     "practicalSha256": "c22bfbaea7dea8e46e0cb4dadced21347f85a7529eaf32e4262352509d1a0426"
   },
   "/kalendars/2029/maijs/": {
-    "sha256": "af135a4a58d78b8a1a5cc0d88f436cea30d38d1dfef0d10c0ace3bd35e222ef5",
-    "lastmod": "2026-12-12",
+    "sha256": "83f485405617e08c97f174be319458431c1cee085881e099de45f03d591a8d21",
+    "lastmod": "2026-12-19",
     "navigationSha256": "490ab7d8bf15a81ab962ca7d8715d9372e3814b34daf3ab9a88468a1042dcbcb",
     "proseLinksSha256": "0fbb85a8145326198bb4c7accfeb513ec8f792bdb107e825e2786d89e190e019",
     "practicalSha256": "65b6fe705966eee74c5645f8988a289fa38d118220088f6dfef4a058b594bad5"
   },
   "/kalendars/2029/marts/": {
-    "sha256": "696af435738961cf86ebbd7a1cea1ec70218251d0dbc23c60f123857e13a3f87",
-    "lastmod": "2026-12-12",
+    "sha256": "67a87f9ca8dd197d0a5343d3353a2d3ea5d85b5fd5391cc35ed19a3afb6fcdf7",
+    "lastmod": "2026-12-19",
     "navigationSha256": "eedd0481470d44f3735cb93679bdc6cda2a2dafe81c3aa19d13e0d24d56c1042",
     "proseLinksSha256": "024064fae7f4b697ac7c8c1eaa9ebcf9481aaca9e5c3cb1eb30ae17368ab1a10",
     "practicalSha256": "aa8135e3f3371e389d3295fa9ae8ae9420a50b01856a62584585b727397973ce"
   },
   "/kalendars/2029/novembris/": {
-    "sha256": "85dd4a3f4bf96112ce77b1e20cf594aad9ab6e0ad2531bf604370f85451e1856",
-    "lastmod": "2026-12-12",
+    "sha256": "c1a2d0d33659c800eb6b18f614d1297e1309f7cffb4c298ee3fda1ad029d794a",
+    "lastmod": "2026-12-19",
     "navigationSha256": "ca8b7273f38bbcd040b61c01b7c0bdc12c5e1a4155b521dcd99a03279d46baae",
     "proseLinksSha256": "5e3f9d523a01e16c4b714aa8aeca14b7c00069a29f7a041b6afba8ef689b2d51",
     "practicalSha256": "ff7c29da8e0f5dbb7b5031096d6551aece0940a7562d6c7d4ac5fcfaf16ce1b9"
   },
   "/kalendars/2029/oktobris/": {
-    "sha256": "d9efd3d1a66d68a4c049f8c4eb7abf8980f6e993e5cf818b0a3a31582a7767ba",
-    "lastmod": "2026-12-12",
+    "sha256": "8cbc0acbc4f20f3570dc2a3f2ed2c5381ac0a8c7937790423395f344dea5cff7",
+    "lastmod": "2026-12-19",
     "navigationSha256": "7f34475f18aa3ab3287415c20180699e568745fd725019eced593edf1d357ca1",
     "proseLinksSha256": "a28d614a0bbb1d36c6dc5c9c56bc527c9172b0054f7c2ffa08dea1563f546d48",
     "practicalSha256": "bf9d3f3f368ec3448a8a471a4bb928192780b5d543043186049392f84d7b1f7a"
   },
   "/kalendars/2029/septembris/": {
-    "sha256": "dd5d25299424a82c3b151fcb588a1562e036f2cadf9a1c28f167f8eacfd6eefb",
-    "lastmod": "2026-12-12",
+    "sha256": "93d2a627e022d6a7e3ffa0928f7acfe0760bc75450b989dc56f8b47fac7bf8b3",
+    "lastmod": "2026-12-19",
     "navigationSha256": "33181ca602dfcee853358bc71b552cd45563017fe358a0d9b96f9c7ebb57074b",
     "proseLinksSha256": "590f7a6043cee1b0415cdbf2f85be19bccbc696e8ea12d5f18241e978f113a71",
     "practicalSha256": "21bcdc8a0d135b02573a4efbd2d3dcc4a577585e83b9a5d060d8899501d53281"
   },
   "/kalendars/2030/": {
-    "sha256": "dc635a0d8aa8ee49175d8e7d46c8fd8b7632fb9e1f83a2c9db08536dce23e89b",
-    "lastmod": "2026-12-12",
+    "sha256": "495d93bf9710435c298075725e27c46070ea2015e75a51d7ae2a786ee4889871",
+    "lastmod": "2026-12-19",
     "navigationSha256": "7ab3cbd69d70c2fdc7dfc8e55e567312b142e667bb7d66c73e93682d864cf20d",
     "proseLinksSha256": "fcb477f04017688ac32d129b935d395850d0e5fb5e93285cff8410c9639cc3f2",
     "practicalSha256": "785b71cbba84d780b48a53d3030999a44d284d137836e4750fb4f0b66a679a06"
   },
   "/kalendars/2030/aprilis/": {
-    "sha256": "0a2963cce74ea58e2103d0787b7d2e590238eb496f6de74914db05024f9696f2",
-    "lastmod": "2026-12-12",
+    "sha256": "3a5dd28a6669ec340c0b680b24b487dce5becf9f868993b41eff30b4acba06b1",
+    "lastmod": "2026-12-19",
     "navigationSha256": "8665ddea4c5dc682911d8b5fddc91a780cce8e58c6d737042369dacaf10ba256",
     "proseLinksSha256": "4ca97333626cf76b8a580881ff837c1356e0521f7cd68d00e8e4ab8e2948bfe2",
     "practicalSha256": "c6ec0f5169ddb0e6b7a3ded9900e9e9ce97b23429412b6ffe6900a65b798323b"
   },
   "/kalendars/2030/augusts/": {
-    "sha256": "cc0af717b1b0b5becf97de1ef2424940cba60d97d6ecdb59eb4d833c45eae595",
-    "lastmod": "2026-12-12",
+    "sha256": "fd38ed268acae891726157681e6012d24aac0f4684b264e04c8b6659a4c34c2f",
+    "lastmod": "2026-12-19",
     "navigationSha256": "d6d9a214a4384cb08527649d1a8b20fb7b5de7915c1f01ede32d99fa4c35b956",
     "proseLinksSha256": "6979c7c9dce2decdf5834a3758530cefa2a3d1057c77ff5c8f43aec5d7f1ac84",
     "practicalSha256": "db145b305e4a5edf8703556169324a897b125263de0aa96c626375d610ecf786"
   },
   "/kalendars/2030/decembris/": {
-    "sha256": "ea8dfa248deabec9eaf7f1ad9c609479163851f9532e9263303c0091aee53377",
-    "lastmod": "2026-12-12",
+    "sha256": "958425bbd5f68121a193f231b3e3f01b50c8f8c60fe9cac2de111e9d4ac74aca",
+    "lastmod": "2026-12-19",
     "navigationSha256": "c3da877faa85465f53aa70af69398b29f2819849bc8d23dc7eafda8d371e5849",
     "proseLinksSha256": "ea48cdd62a5b40498721cfcd00491710cbcea239588840260bb44a3cbfef2598",
     "practicalSha256": "80dfc05be9ac08b91f7106df60a885be691369568ea9a5d238545a74d4ed6cca"
   },
   "/kalendars/2030/februaris/": {
-    "sha256": "ecdf2b328699c25fa443b72ec7b50d98a23b48ec1698cd738d1aa64edbe51f5b",
-    "lastmod": "2026-12-12",
+    "sha256": "65fce334171ae32fca691b8ee6313880d369acb3f9a6183937bb599d1461ea5f",
+    "lastmod": "2026-12-19",
     "navigationSha256": "b163dc1bfe10126a132f3555f74b06780e1a4f3a12c7a8a362245cd00ca1e649",
     "proseLinksSha256": "e313f2d0fd184d1fac9c3edecf70a5f090b2478a477b2c436e9a88cd23051fb5",
     "practicalSha256": "0e44ba24c0fe4590a8ad982f1891c0a6b46e0389ffda577627e62814ce26aadd"
   },
   "/kalendars/2030/janvaris/": {
-    "sha256": "e74196c4d809839629e08e985b23f7ea5f6acc7d9b05824e686e02ae4eda3cf9",
-    "lastmod": "2026-12-12",
+    "sha256": "e65d5170768aaad4b767b324447e76047d08f7f72cbd3447304d8f35ea57304b",
+    "lastmod": "2026-12-19",
     "navigationSha256": "e9b097c24a7e4fc52bae602f8aeb6db5ab32b2cb923202d70ef57a002dbbbfaa",
     "proseLinksSha256": "6ca549393cb222f9193ed4c9792fffb09e742e2d9ceb9e6f4ad5728115838f96",
     "practicalSha256": "0df6a0cde807ed084be70706cd826cfb12fd90787f4f262475881bf6af046d50"
   },
   "/kalendars/2030/julijs/": {
-    "sha256": "96848efc480b30a7d4cf7ad5f525d9e6e20c4e689dbce23373bcef7123d97f34",
-    "lastmod": "2026-12-12",
+    "sha256": "06c0848ccf4b08ef47259e3f7011f42781254dbb5c1b42b9ece04f26fe8087b6",
+    "lastmod": "2026-12-19",
     "navigationSha256": "bfbf93c1842f762a5d6efda120ccdb8c60f054dfcfc08d0c8272ff2ee53c1aaf",
     "proseLinksSha256": "23fe1a4d47187f154fa315bb8e77de113876c89c323cfeab21504357b44ea59d",
     "practicalSha256": "6db8ddc19008f66b383b4474c867ab19e182b783c940bfb21f1c78596ddd0e0f"
   },
   "/kalendars/2030/junijs/": {
-    "sha256": "08200cdd3781e07e3f88b9c1da7b7418403551bd6b6b35afe120aa3612118313",
-    "lastmod": "2026-12-12",
+    "sha256": "fb8faa9214f7e8029dec32ec911b8cfcc724f57d119a7e25103af5771e8306f5",
+    "lastmod": "2026-12-19",
     "navigationSha256": "47adc4eed512d04a61c2358b4933fffab10bb0ff0402b06690434e963ec186e4",
     "proseLinksSha256": "dae272354432cbc73280d2bbed1b7c23481135e7151e4b03a9c60ad0fd5022a4",
     "practicalSha256": "1e3b1fe6825335f05245240212f97d45a5b305df2cb4217aeca8fb016860d0e4"
   },
   "/kalendars/2030/maijs/": {
-    "sha256": "a45763e7ba43ad0442de3b5b19c23aa580db7a9179775a7477a2d6b73ce90f36",
-    "lastmod": "2026-12-12",
+    "sha256": "e304e4c0c089e48747326e8c538eb3d2444796493acca433170428ba613a5321",
+    "lastmod": "2026-12-19",
     "navigationSha256": "81923da8ef4e7860f49d68b54eabe7808e4ef5bd3ad48b608d1b523aa5bca85c",
     "proseLinksSha256": "631d5852da6f5343985771dff1cbd5eed307894beb1e468a9061d5208ab0aa6d",
     "practicalSha256": "00f4e95719f7f100d9857801019b88870c0442f7cc498689333fded3de5a5170"
   },
   "/kalendars/2030/marts/": {
-    "sha256": "9e82c35cafeabe5d7eed2bc20292ffbec728c5ea754412798fb89960557a4804",
-    "lastmod": "2026-12-12",
+    "sha256": "6422fa62fc4b2792964b97eaf9c9ce80385e0c991e5ea96a2d2da1755952b357",
+    "lastmod": "2026-12-19",
     "navigationSha256": "2015e0427f2b7921e7eb62df53e26affd370d44a86d2f479bbc4409a7f2cf541",
     "proseLinksSha256": "7534b9d79659dfa51d79fab2bf7b1ce32d1ec2ba2874835ef4dd158fffe626dc",
     "practicalSha256": "330b3f22b02be3ec1bc6bbe00246b82f9670c0f2f7d55bd7914358f3bb94fd42"
   },
   "/kalendars/2030/novembris/": {
-    "sha256": "f3180c32ee052d0e675e39334a059ad3c823c22174ad88a598b12762ef824100",
-    "lastmod": "2026-12-12",
+    "sha256": "3d74a0702d0bf04975391502fdd959700f63fec5666c36b402572659e282ceac",
+    "lastmod": "2026-12-19",
     "navigationSha256": "eb16241ef24c2fcbf06a0fda0ce8778609905af8d5b9a4aca94a219a35de8b59",
     "proseLinksSha256": "1bcdc1ad94b38df9aa12751452e6bcdcc5f28c3b0c71765e5dcb13af2f751de2",
     "practicalSha256": "84e6ab64ba78eb6868e9ff0a109653e5e6a775b2c1a54350db39658febc9aa0c"
   },
   "/kalendars/2030/oktobris/": {
-    "sha256": "1795f62b952e93551bbbb0503fe7cae5bfe49426fea6da889871922deb34368e",
-    "lastmod": "2026-12-12",
+    "sha256": "f3dce9c62f2a80b33f61b2fe9d8cc2928872c0e262854f0f63101ea31f2b1431",
+    "lastmod": "2026-12-19",
     "navigationSha256": "7ce7a592b02f7d25b547445eb3249c361253e962da01256f0a1b7768d245d5cc",
     "proseLinksSha256": "58ef5bdffa1899277c28bd4e43a48d2d14e16149aa7e24c1fee8d935d91b8b33",
     "practicalSha256": "a232fdd61e509846f4c12be07b2fd68bb4e2aec880a50630bef833cf3954b9e9"
   },
   "/kalendars/2030/septembris/": {
-    "sha256": "d0adb41311a325063d7be460421f5c1f0e8c6f41b01bba879d813365c112fb60",
-    "lastmod": "2026-12-12",
+    "sha256": "1f62ece74bb648eb174536e3df49f8f575c054e90cb6ad37099a247904e4153c",
+    "lastmod": "2026-12-19",
     "navigationSha256": "627d5029885b232806ac3021563cc5eab4c60a4548226f776b748f40015c6216",
     "proseLinksSha256": "7ea13b7a031230b2f476a3e917cb7138dcc7d566671bae1aeb26d160ef44f59f",
     "practicalSha256": "1fd92fcfd5fb1a975472dbf766d56288e58eabec630e39b58ab103f2d2085c91"
@@ -1358,365 +1358,365 @@
     "practicalSha256": "b1090807035b2addf6007d3aee119efc205e1e4acf1e851f6a14f5453034e14e"
   },
   "/meness-kalendars/2027/": {
-    "sha256": "e8208153fb8be93cf62fc1ac73b1a05de994886bc7fb1ac5e5f812ab286dcea0",
-    "lastmod": "2026-12-12",
+    "sha256": "02a3ff4a274107b9b408d7555f11b2aa273a18481a896ca1baaa9acfffdfa136",
+    "lastmod": "2026-12-19",
     "navigationSha256": "d65c53312e94e4169f36ce45783bab61a54f2ce1df67af76189344d7413ac82e",
     "proseLinksSha256": "d2e466d6a48e7df49687cbdcbde8d48f350a819659e55044ee61a53e4ce29079",
     "practicalSha256": "c69cea72f875b0e044d5a778a0f94fb7d26ef66c6c561fbea1bb36e3e6ae92b4"
   },
   "/meness-kalendars/2027/aprilis/": {
-    "sha256": "be0acdc6a1901fd565a501ab98531ba79011918cdb473d00aeef356d9b5b2e76",
-    "lastmod": "2026-12-12",
+    "sha256": "563c773a08fdf8690e9b875855d55c566c3208302608566c1557d5e1e8aa4fc6",
+    "lastmod": "2026-12-19",
     "navigationSha256": "933e46cc004e34ee19a42cd32ef0531e4f2909d9b18de22d07d615fa68ba82a2",
     "proseLinksSha256": "9d493f39609db9cebc437ea0a6b1d2d89f051fb154acd3065e7dba42ebc6b861",
     "practicalSha256": "e433cbe5a8c1d7d03da24436d6ed2d70c94348ce6aecc6e188924a8e677ff296"
   },
   "/meness-kalendars/2027/augusts/": {
-    "sha256": "e3ca353fd206ca4373baa6201601f934981e8ac523fc3773b244eb6ed2c08db8",
-    "lastmod": "2026-12-12",
+    "sha256": "53724549f75d25e05160362c04b6d414e0bec888508ccbbb5975e30d16ad7a9f",
+    "lastmod": "2026-12-19",
     "navigationSha256": "a1675cadfe887c1aa37e0b325e1df18b662ad083e8c666bc11b8f2aafdfc9b8a",
     "proseLinksSha256": "bdf220b0487aad0f75c79c3f8562a6f04f3d8be1ff634ea5b73a155f22ebaf8e",
     "practicalSha256": "b39075b5d9e2f4eb052d9cdbf1f74fd934a7e8f59e325beb34ff0cf012d19de3"
   },
   "/meness-kalendars/2027/decembris/": {
-    "sha256": "d7f0442bf3827f04fd354770e97977be066fdfdf75e5f51c3e20d7d364839772",
-    "lastmod": "2026-12-12",
+    "sha256": "6dcb4b39520e626cb5fee0553eb08b6d79ecab6e251bc8c97d76b766610f14bb",
+    "lastmod": "2026-12-19",
     "navigationSha256": "e9cab71444dc5b6cb16e360445e3a07e9f964b1c8d3e4b1e6bb654d199ecb584",
     "proseLinksSha256": "e42e6734cb73673507212930d331beeb95d1cddfe6d30cae4dd36f609766c108",
     "practicalSha256": "d15996fb2f671141344a95de1a8b8e4d751f0177d08d6a408131417766833403"
   },
   "/meness-kalendars/2027/februaris/": {
-    "sha256": "b80ce0e5d1f9d639098e9e2a184279a48909005d66d420caae3a05a33c6a4a4c",
-    "lastmod": "2026-12-12",
+    "sha256": "b0f83dbfe2aa1eb9e638448df9e99a1320d48e2bf0fb472dad3a062d65ebd145",
+    "lastmod": "2026-12-19",
     "navigationSha256": "a740f6ac5a9008df9ebf493cfcc4d7960025733c5f7ba22df73349c1faa0808b",
     "proseLinksSha256": "2af8e85cca021da675776cf19a2366bc31c19dd2f4f021163e155b6e29921011",
     "practicalSha256": "f25f971c149dcf51ff0ca6dd0c9589da6c2caf49cc224a8d428a6a81de7183df"
   },
   "/meness-kalendars/2027/janvaris/": {
-    "sha256": "f7f716c6a9d373628428cfb09c7da714edf6194311c09e00c91bafc5e274e9a1",
-    "lastmod": "2026-12-12",
+    "sha256": "af2081e268bef1c9ff87160fdc1b4b4456c1614327984d5f67a738377b9666ca",
+    "lastmod": "2026-12-19",
     "navigationSha256": "e21edf273a6bca77c6bf6e7effde8da422bf5cc234e3d3e9dda7974cf9823352",
     "proseLinksSha256": "73e95cc8222abaedcc8311e1868a8177a9b6979a30a1f5a4784023ab2796131a",
     "practicalSha256": "1c7aa66e1d769ebcee1434af2d6a824e3f36a1e151748d07e2c0b6471090eaa2"
   },
   "/meness-kalendars/2027/julijs/": {
-    "sha256": "7c54b718904cad68e23076a407b2939641971c9c1e898382afe371db38f5a566",
-    "lastmod": "2026-12-12",
+    "sha256": "4ddf561f891f5b0fa0adf1a6207149d388900a7e05075c7409edd7f009f588e3",
+    "lastmod": "2026-12-19",
     "navigationSha256": "64666f7f3b3613bfe5e4ee92c53e827506b7f2138915a4f00e25f51eca65068f",
     "proseLinksSha256": "c20b46eec083a80489ff7d30bb3494f4ab1e62aba5a52cf1251d7de889f7fd59",
     "practicalSha256": "3374d43c059e4f5f6e8e06fc606cf2072027eb08aa22a00e997422984f606783"
   },
   "/meness-kalendars/2027/junijs/": {
-    "sha256": "deb1ec3509f170975bbb9504c9561ab1754265d578af8383b2d4e8bf50699887",
-    "lastmod": "2026-12-12",
+    "sha256": "7aa7a82da3c163dd47fe94d9d9430ccb4cd529c1cbcfbe33d9f54e5a2d89f93d",
+    "lastmod": "2026-12-19",
     "navigationSha256": "4a8bc722c03bb61f6432003ff4bd37660ea7ed4780fbefff2ab0fbf53a36e0e5",
     "proseLinksSha256": "bb4025667ba4e67a00f16e1bcc4cb8336d666a8e41812a1a6e9857efbbded7a3",
     "practicalSha256": "a73ac32875b52e91c9c81ef083ef701ed4ab629374d49b2cb281cbee2956ace7"
   },
   "/meness-kalendars/2027/maijs/": {
-    "sha256": "3a01e99ec5802e8e2334f6ea4e5050c49f1ae27be014c413ee8529be11da355a",
-    "lastmod": "2026-12-12",
+    "sha256": "7aa17fc36030112cd9d23398b3bb816859fe3bf674b95f042a7d456273a2fe4e",
+    "lastmod": "2026-12-19",
     "navigationSha256": "3d189427c7463ac976fc7e03893f300c314b987f2652333c41d627ceeffcc81a",
     "proseLinksSha256": "7d06e44901871689bacaf283c1c84340cac2bbd7099ae8d8bc6ea67b100d5dc1",
     "practicalSha256": "9d978b9b5d28200d4dd2c922f9df04b7b3ca8d549877e513e561444033866a69"
   },
   "/meness-kalendars/2027/marts/": {
-    "sha256": "b494129229ce4ef4c3c20523b93458c6a2dafd5c4f2aa287fab0de15583808e8",
-    "lastmod": "2026-12-12",
+    "sha256": "075e0e2bfb25ba0fc7595d00918f5879787e437a7d99c4818b5c03e76f6aedaa",
+    "lastmod": "2026-12-19",
     "navigationSha256": "903664cab0366cdb4d613ab28696cbed5561582471c815100167bffde1eeba2b",
     "proseLinksSha256": "c889c28d45347b4ee6d3dad9808781cffbb20cb9eb7cc9c2fdbac139d72f8007",
     "practicalSha256": "f6baeebde697873541ba603750ef6160c0008df22edefad398790ad28f08f98d"
   },
   "/meness-kalendars/2027/novembris/": {
-    "sha256": "e6aa73753dc46173569067541a3068e1fb535d81c27134314606159d317353a4",
-    "lastmod": "2026-12-12",
+    "sha256": "c4d36b146d604aede73b833d80ace8b9f00a9059dbca17a7774191e4b6840264",
+    "lastmod": "2026-12-19",
     "navigationSha256": "7d4ac52dc547c3ab518bb5e07150c5d53b96a0df72b6b09689f32bdeaff87a15",
     "proseLinksSha256": "213ebeb327e3c24b3f03fc07f374ea52c6eb9e8694ae95eaa31c5304948c2ec7",
     "practicalSha256": "f85359f104b95f07daa078ac8e9ea4c759f473854c08af1c80fc54c8e9a22085"
   },
   "/meness-kalendars/2027/oktobris/": {
-    "sha256": "2d5b3223d6a66a2755b281ac666f406f2e6c26059624d715b4d0c81a4d542220",
-    "lastmod": "2026-12-12",
+    "sha256": "1554640e2d17475a545bed50c1dbe0787915d79282ff11d7f4ccf405e51197ee",
+    "lastmod": "2026-12-19",
     "navigationSha256": "b632d0112b8ca609ab55506480f37776c58e52d5d72fabed54b9c87398b501f3",
     "proseLinksSha256": "38a24dcfba394f06c56a21ed387debc62485743e3b23ee050164094d5e3d9e64",
     "practicalSha256": "f6a8e00e756f079979e721ee175d49aff2e2b9753816b9ad4917f0f73fe03892"
   },
   "/meness-kalendars/2027/septembris/": {
-    "sha256": "b35646f6c5f8f485b2d14f23563c846230868f3ddc1ee6d7fb48c3e337dbbf97",
-    "lastmod": "2026-12-12",
+    "sha256": "b265e0a93fbc79fd94fc961427a9427051629ac59c21ed46c83961ba563d91b1",
+    "lastmod": "2026-12-19",
     "navigationSha256": "aba2688eab9d545aa2ec7fddd54d859e8300bd513a076fbba05d9780aa4b0d11",
     "proseLinksSha256": "6baa5f6eee7af3d781a2c7d8ae282768377b3dd419a3de3e56db0b68216686ce",
     "practicalSha256": "5f8685e8af61c9b5cc6dbc74d0bb0e859b9f1915adbc9b81a0e1646d23c262d1"
   },
   "/meness-kalendars/2028/": {
-    "sha256": "3bb3e4cf575eb08e1c66130bf392557647ea1683ca92da00a08c37df5801e5b0",
-    "lastmod": "2026-12-12",
+    "sha256": "50920137d8b2ec158cde6bc4710c8287adfc915019ddff85d28f628f23a7655d",
+    "lastmod": "2026-12-19",
     "navigationSha256": "c0f3eb0b26ccf4b52f56051b012ba812aa22edbadb2c139cc881ecd70c0ec471",
     "proseLinksSha256": "35265ffaebdafdd7ae06fdbe9c426b32a7fb95fa6af5fdd4df4cdad83b7d14dc",
     "practicalSha256": "a1832f1d42b0aed6f2e2280d8a0fe53b316dd685ad63fdd5a6047531010d2cae"
   },
   "/meness-kalendars/2028/aprilis/": {
-    "sha256": "356aa4ed25e10654fc47bdf85454c35faf011d06e366938c3224e2e34933f83a",
-    "lastmod": "2026-12-12",
+    "sha256": "52e1304ae0f75f49c79e9770233940104b6864aa217878c3a8a3e2b1483cda76",
+    "lastmod": "2026-12-19",
     "navigationSha256": "0ffb4966be0706beb978f71edce3027218f17926d3cb505db299772805391659",
     "proseLinksSha256": "b6f079a99d978a02188adf159488b669cc3f71339927752a76cc098e5d34ad68",
     "practicalSha256": "baba43e47c4aab173e543503febe0d4b815e58fdcaaf8123d8fecd23b30d7661"
   },
   "/meness-kalendars/2028/augusts/": {
-    "sha256": "92f08ba8fe0180b0cdb415e078e9d5db073da6943ce827a7bcef2c849a99fdc8",
-    "lastmod": "2026-12-12",
+    "sha256": "ee993246d034b75d5f3385ccbef9c219aa417e783ec42aeeb8e966bdf93655b9",
+    "lastmod": "2026-12-19",
     "navigationSha256": "0a6910205dbfabb7a890e9beb7c2d3d9ad42c15c78f2467696afa52e0c3d6a43",
     "proseLinksSha256": "c731781ffeb5c3559729f43a823eceb3464a761a081c2c37422fc38df3afbb84",
     "practicalSha256": "fab124385016aee39794fd2fcf193d71a04382a790e3cc60f5c4e08eab1ab380"
   },
   "/meness-kalendars/2028/decembris/": {
-    "sha256": "511d507852f0be25115eed5f9de64b6fddd37c87e73f6212bca29bec8a69864a",
-    "lastmod": "2026-12-12",
+    "sha256": "9d5d094b90c2841a9b0220e701fd6a05036b04090f527db91b74bc62b4d1a37f",
+    "lastmod": "2026-12-19",
     "navigationSha256": "f13154329eb0a942e7419c84a36a69518af823c03259ddb620d7118046493a6e",
     "proseLinksSha256": "f045bb465d6859aa9894015b57a2c63aa0a1d3b6a756d6234d69a78b820138cb",
     "practicalSha256": "0efdf61e63514a71acf389a07d6bd239589b82b4dc46a6f9a2559026c77d990c"
   },
   "/meness-kalendars/2028/februaris/": {
-    "sha256": "19cefa63a6bada13bb55f013b3673d4079d356316a3ac11650e439fc39abd7a0",
-    "lastmod": "2026-12-12",
+    "sha256": "246d897adf790a8becf56daf7296cb3d0a26ef6ef525d1ff7118e2146adf74bc",
+    "lastmod": "2026-12-19",
     "navigationSha256": "8a0ecdef082222b8656912fe610771485871d2406223c2a40b81f8967b8ae8a4",
     "proseLinksSha256": "884b81da3748a2f8d9d03e4c4b5b119aa3321b14134ee634b5a6cdedab08f0cc",
     "practicalSha256": "dee2e28502fc31dac917a14c5482fd2d6b647d27313859b1b0fc64047c9a7746"
   },
   "/meness-kalendars/2028/janvaris/": {
-    "sha256": "dc486a4a72d773bdf474e071ed0ac763b9b6631ddc457c908c10653896d8e3f5",
-    "lastmod": "2026-12-12",
+    "sha256": "13b4b800c814f869367652ac0928ff093c43e87a0eb657ea1558f5cda477396f",
+    "lastmod": "2026-12-19",
     "navigationSha256": "180ed559188d63c3feaaf7533aeda68282ecb39f5edbbf33360b842c25c0cf9d",
     "proseLinksSha256": "abf7b01ae5e178e4c7cba08757c35b2c2ff4c74cb71d157c11c8afcb997bc90f",
     "practicalSha256": "08afa05a2ae38d23c0b2dab78f096a0587c07a571d3a68725ac9f66dd1ac9ee0"
   },
   "/meness-kalendars/2028/julijs/": {
-    "sha256": "ce50bf13793c7c2a00520765c8c87792c70d5b79ab7e4dd02c873130a94ac582",
-    "lastmod": "2026-12-12",
+    "sha256": "c906d6b270b377261b6a13ab8cb01cf3ba43d054b753c1d35023caa04e57c30c",
+    "lastmod": "2026-12-19",
     "navigationSha256": "ce9a1719c93c90b919fafb9633244555f46326f093bc16895eb044da9b8cbc2e",
     "proseLinksSha256": "5dceda1d55e092deb0e3fddae7c429436de3ceee0f157fee738887d328c899ed",
     "practicalSha256": "9b9c3a9e55468ed6b3fa0797114c59c77724804bce5c98c3a034ac22fe32fd9d"
   },
   "/meness-kalendars/2028/junijs/": {
-    "sha256": "79dd79e7bf3fcec6fa8bfb5591e076ba02c4f3e41bf623671281dc500a3b201b",
-    "lastmod": "2026-12-12",
+    "sha256": "a83a8e27420ed3665b2e26bbe95eeb5d7571b62e608d74971febc8d441b545d5",
+    "lastmod": "2026-12-19",
     "navigationSha256": "34ca95cbf1b3018a56594f0f3e1b8ca6f28d90d5bb41163d2486b5c60fafdabf",
     "proseLinksSha256": "92e2fb42f561542b8ef5817332103d39f956766130c19d9e7d30368cd88f16d0",
     "practicalSha256": "174a72a325e6205b16c6427b2d2b6eed7f5afbb7cbe8a3d7b41bf80832666c12"
   },
   "/meness-kalendars/2028/maijs/": {
-    "sha256": "d11345d39e75b1f312e3634f343c3f73b7061005cba6ad38dab60080ec22b45c",
-    "lastmod": "2026-12-12",
+    "sha256": "fe8ca3835f3317ff4162079443016a5c2f6d9e64570b0301c7e849f494e5b730",
+    "lastmod": "2026-12-19",
     "navigationSha256": "fbb1d4b1008c4a455622a48d6a2cf4041e573d6f122032f2c455fa9bf9fc5a73",
     "proseLinksSha256": "7d003ba2ef62a183186f7ca972523b9a2e9590ea40fd371922a7dc68eb527f8e",
     "practicalSha256": "532a31b34618cb1ac178c24521f87a264fa386ace9df86e8877d06c818b8eb0e"
   },
   "/meness-kalendars/2028/marts/": {
-    "sha256": "5f2781548dbb324b26b849a2a31809eb57e7475cb0e8f77c46d8919cf6029e0e",
-    "lastmod": "2026-12-12",
+    "sha256": "56cd946ec78b575e921e7f3d695655df98213fda78c4decbbc6709697cd0a8da",
+    "lastmod": "2026-12-19",
     "navigationSha256": "69f11b841dc7786df4249de685e0b089db12a9f1e073f37fb225502c1cc285b2",
     "proseLinksSha256": "135f778a7b1775252cf658702cc0a5f63a5d8d9843e801fce0ab78b895fc9720",
     "practicalSha256": "314a9587778cf26b37e071b32f29a7f28798f2237a6910f0e6953ac5648a0b23"
   },
   "/meness-kalendars/2028/novembris/": {
-    "sha256": "40de518ba98fda0608abab9740f11125f59b8ae6c08c270896a3985f49dccf78",
-    "lastmod": "2026-12-12",
+    "sha256": "9980d7d57e60c8d1b0f78a5ee906d59f935a16b419c3d72a4cb5a9e1666524e8",
+    "lastmod": "2026-12-19",
     "navigationSha256": "a94857caaaffe2cbb59647005c46bacadaecfb35bbff05c62f192fd57d987b6e",
     "proseLinksSha256": "81054963cac7fb4c53c7f54c2fa96aabf7e51f3abb3da18e0ee50a53734d12c2",
     "practicalSha256": "6005c723ab032c31917d967bad4af8259df052c997a921cec638a7927f27e500"
   },
   "/meness-kalendars/2028/oktobris/": {
-    "sha256": "5097c66f88c96a28d0b8fe8c45bf6cae7abb81d2dd129d24167d1e07e1469172",
-    "lastmod": "2026-12-12",
+    "sha256": "e231d3cea14a61cd10e9c7b3cf84123dfe4404b1c6cf57b4bd4a4ec5665f0e3a",
+    "lastmod": "2026-12-19",
     "navigationSha256": "f1513e6327da5ed8092bd5ad9f17ca62284f1d9b4e1fa4e2bd3bd4d182b10490",
     "proseLinksSha256": "7455cf37599a94ccc268d81eacfc66820ca1c468fed55bd67df07d564039d348",
     "practicalSha256": "9c668ca0936921ae44d2fb128d21030ea3bf0c0b4e36ca1eef666ff4d6880363"
   },
   "/meness-kalendars/2028/septembris/": {
-    "sha256": "794e43e5102f0470b3fda6eb3eefd030bfd58c8dd60065f640195aa51c49c1ec",
-    "lastmod": "2026-12-12",
+    "sha256": "d7e858df0ae8fd8b4969d31bd8cc759a82ae7d3f9b52f80e4717256c7a192ec8",
+    "lastmod": "2026-12-19",
     "navigationSha256": "86718abe078fed58ac313696f0f1e13caafb5a7d40151429756f446bd9a353f9",
     "proseLinksSha256": "e7e32dde0d397b481ddcc8fc08f6acb46deed829416f0d7612e16839e75c821f",
     "practicalSha256": "5e477e090470d5f23aef24937d38683489a468eebd3f9bf1e74574ba6b66048d"
   },
   "/meness-kalendars/2029/": {
-    "sha256": "eb2c72c17cf58cdd8d7a41ad42bc3c3e407fae7c761c39ce01a93699fd70ed46",
-    "lastmod": "2026-12-12",
+    "sha256": "bd7e5d01d69320c1cf44a442f1c736f0c688737102c4b1d60a3b027fe7c7d226",
+    "lastmod": "2026-12-19",
     "navigationSha256": "1425c44f8c1ae71582be80b2bf0d6aaf6193322e672e4efbd061762dab455484",
     "proseLinksSha256": "46729cfe3ff11f85d55a84bdb74f141bfb9b2c854148466421cbf3b5d0576b1d",
     "practicalSha256": "bb65b7de5b1cedcb934b0224534d56b513c91087e1a0cc81ece94fbad75a5570"
   },
   "/meness-kalendars/2029/aprilis/": {
-    "sha256": "08bdce83ff8ab27b9aa0651633f1cc92f2ac4da8313ff3194a1a109af24028a0",
-    "lastmod": "2026-12-12",
+    "sha256": "a4ee23ef6d9564d58b62cf1b7624f71aa5d45c4ecd490eb315c31713c698eb91",
+    "lastmod": "2026-12-19",
     "navigationSha256": "259a6128bf6feb15f0a896deccfdd3e0ebdc83ac3e067bfc51adaaa79315cda4",
     "proseLinksSha256": "f4cc863ebac0662f2bd3cfe9b4ca480805d4059e19ddd79c34c78700837de116",
     "practicalSha256": "08cdad819c2f7069d3b865a0a86159c915545c3117597ca00f4510a9a3cd57da"
   },
   "/meness-kalendars/2029/augusts/": {
-    "sha256": "daa9dedf98e09dd49117a47c7f1eb94858e016f030cf3a55186d295fa6d23cd0",
-    "lastmod": "2026-12-12",
+    "sha256": "b6e3945a606b270a3617c31e0a850b7e30bf144946f6acc932a6cad92853a54a",
+    "lastmod": "2026-12-19",
     "navigationSha256": "3675fcae1a60041cf0a533a1f5cb75c6e3dfea33f612f5e186dfb1f9cd23f05d",
     "proseLinksSha256": "92d98e91fddac3346f697118fd8c3b4941ebd1750b592019fd4fd483333f8300",
     "practicalSha256": "8c7a19d311586b56b0d2fb9023e7a186905720a39f80ce9be9cca06153638f4c"
   },
   "/meness-kalendars/2029/decembris/": {
-    "sha256": "3acdb686b46fa72bce675621d838b485026af5473d3a3af53aa9de3e0c40eb06",
-    "lastmod": "2026-12-12",
+    "sha256": "6d46ca6b3735288d49b345db95af2d392bf9d2113b5413c285d927b453c84b5d",
+    "lastmod": "2026-12-19",
     "navigationSha256": "c7dc76a4037cfa63f3262429f0555223f4561ea5584eb6a2fd4439fe3073d569",
     "proseLinksSha256": "413be065240ff2433998b148c47e2705a4cc7fbcab06f948c3debdeeee17deba",
     "practicalSha256": "7c5b4d1ddca6314bcd50caf68bd014c18624e1925f19abc9e243c713eca3784b"
   },
   "/meness-kalendars/2029/februaris/": {
-    "sha256": "7884c775f3e3fb3f3de115900a9324795b9065ca630936c90cab63da74e8c723",
-    "lastmod": "2026-12-12",
+    "sha256": "29f56b655a11c1a2c367792a9742ddfc693ba7fa256cb4ad5e22aa5c9074ea27",
+    "lastmod": "2026-12-19",
     "navigationSha256": "9ddb4f8bb588abf6fe82e1ac6eafde26848b2a6abc151a9c46dbf7900289461b",
     "proseLinksSha256": "3ad4309eb50e240ca114b18e5ec5d890509b23a3b1b9bef6f2b490314f6b66da",
     "practicalSha256": "65f819c3e4295c05c92fb7e5c771d1d8d61ee1db0b38a2e52624871c0e84c932"
   },
   "/meness-kalendars/2029/janvaris/": {
-    "sha256": "af2ecb72c5cfc93f052d815b2c54e25100bcb5ef36ddfcd0005bacde39e7da5b",
-    "lastmod": "2026-12-12",
+    "sha256": "638f12adaa067685ef1b3d06ad594419b951bc34efe569fd0ac4a58888d355fd",
+    "lastmod": "2026-12-19",
     "navigationSha256": "b2acb1ee46d422ea568c61d8d9267a841135519e7df63df40ee606b2732d7971",
     "proseLinksSha256": "83c7f518493f85512b7272ebe0ed225796fb4ff7015b3e617ec8bc52ae05c25c",
     "practicalSha256": "58eec75f9e745e5d9a9fafd8bc30c4ea2abc8dd96d37685a3803057932725b12"
   },
   "/meness-kalendars/2029/julijs/": {
-    "sha256": "bdfd723b34c13a9b9be574ad3dfd323515cbc56813a005612f363a222e769a45",
-    "lastmod": "2026-12-12",
+    "sha256": "c55e2ea4e3fd2bfe6917205bdc5485d324717279e31a1b2c297f248ec383cd65",
+    "lastmod": "2026-12-19",
     "navigationSha256": "2c43e249ee4b7e11fdb79d7c28be7cc9fe0ffeea17940baf03e31c32d375087f",
     "proseLinksSha256": "740fbe25a443e6ea50db4d7244ed88eb7c565ff0dea7027630fc2641b1b25305",
     "practicalSha256": "6ad72206344a9ab6845a49ef7c2e7471f5fae43502e5a13892ae9b8475af258b"
   },
   "/meness-kalendars/2029/junijs/": {
-    "sha256": "360c3ab67434c68280fff5fde1c45d70af00bc6624f833fa0172a01962152aa6",
-    "lastmod": "2026-12-12",
+    "sha256": "50e838f83535caefc3bff9b5ad1e84c75c79d2e0919dc6b160003059fd295f5f",
+    "lastmod": "2026-12-19",
     "navigationSha256": "e84284dfb17163f06ac94c0a45bd09f1dd6b14ed0cb440a24e947edefa7b68e2",
     "proseLinksSha256": "4805ba755cbf3b2bd4ff9462c1d9458e828bddf224f65be8ac40147d31b42aaf",
     "practicalSha256": "adca95d81eecdc05c6174842239e6b3734df951a95cf87b836fa7e1adedb0a61"
   },
   "/meness-kalendars/2029/maijs/": {
-    "sha256": "d4c715682df45daaedff354f8234d5be3d61de92244f18f79f607d7a7fae1823",
-    "lastmod": "2026-12-12",
+    "sha256": "4d5c2abbbf3f6a7b5fdd68b18008e9260ea5d9d23b71b9dc98afe002530f7b1a",
+    "lastmod": "2026-12-19",
     "navigationSha256": "b3d2aa0b22ccb2226390b9f8d1c5b842aba7c571f811c9353c43840b13c3e4e7",
     "proseLinksSha256": "906c5be002213b0278c2a12621c655042f099c46089af2e26016e335a5237f5f",
     "practicalSha256": "47edb7aae122b26078a345d6d51cb6f5f4e8c5b86677b453620b8443ed7d5006"
   },
   "/meness-kalendars/2029/marts/": {
-    "sha256": "14b39f7d890bb565a27c344977a38d97c434aa8a8de174da6661bc58d348d0f9",
-    "lastmod": "2026-12-12",
+    "sha256": "1f43921977b7632cceaf4a24250b7fa4e6f50f4db4fd2b3889ac916196f3ca3d",
+    "lastmod": "2026-12-19",
     "navigationSha256": "51576d5f53f5c10e0cf1773589546055a0df90596169f8e5980ea3c8f9a79693",
     "proseLinksSha256": "07e58b20fcbc64902de1aa96e57994e90aa8a9d74d795963aa58cde268dedaae",
     "practicalSha256": "e68210b1f207c0e926b54b3bc3c0c9d1bce2ebedbb02e53a80b4087f52ce4657"
   },
   "/meness-kalendars/2029/novembris/": {
-    "sha256": "e1d63e42da890dd5660d69a4eb9a53ebb2126ff0e0f8cb48d57c80ceb929d248",
-    "lastmod": "2026-12-12",
+    "sha256": "3244136ddd1bbbc760f1fc748ed99e199ccba3eb028c08c9704ca54c698c39c3",
+    "lastmod": "2026-12-19",
     "navigationSha256": "855d166d40b9db260a8cd5660fc67c8702390449ade0cdf8f3beb7d5c185eaa5",
     "proseLinksSha256": "455bc71184e0b50302d967c9769d93977d327b7e2539c24512324a4f9c3abce4",
     "practicalSha256": "7f720a42c5cc53adfece1b9a669c84986e512ef1e91ba193d3c3e53a9b28f476"
   },
   "/meness-kalendars/2029/oktobris/": {
-    "sha256": "0defba76612a19a36b1c818d725f23e80ee97e2cf7883a74858a3842e945cb30",
-    "lastmod": "2026-12-12",
+    "sha256": "23efd7a01d39c683500996568e77795b1fcde79daa30577233fb461033ce583e",
+    "lastmod": "2026-12-19",
     "navigationSha256": "f095a28adf0be18e46150005306c1a4d6dd233fec39960b4901c1b2c3d52a017",
     "proseLinksSha256": "93a3a5392a6c0998a8258ad76ab793ddb4175d53d21ddfbfdac354431a7cc780",
     "practicalSha256": "eb8f37a77f875408f96a160279aa4939466b3210c2ba730e2eb3338cd0ad85c4"
   },
   "/meness-kalendars/2029/septembris/": {
-    "sha256": "688b6f3654e3d72ca57832cc031eb530aa1200fc411c8fb100f93a850075dcd8",
-    "lastmod": "2026-12-12",
+    "sha256": "87494d519347d395ed3551e8e8ff7a75c27cb37327eff9e381ebe45382681bf2",
+    "lastmod": "2026-12-19",
     "navigationSha256": "0459cee807a9fca9aa5d5a801578087a18cc2753ce8ff055da39dd42ebcb513c",
     "proseLinksSha256": "979f12b26781de483e9df9f64f6372c5a32fb82104ea38c33e82a50b09c38473",
     "practicalSha256": "4dce3115529ae09c22e6486d1cd3c0f86c973047ca7cfbc6bbddfb392867110a"
   },
   "/meness-kalendars/2030/": {
-    "sha256": "d7045b9ac8cd456bc612685c569d6bcce89517ffc7b8c3e376906a1f3928a56b",
-    "lastmod": "2026-12-12",
+    "sha256": "a20d1dc3dd3d5e9eea44a88b1d76de918e245477733cffe14f9970201d858f56",
+    "lastmod": "2026-12-19",
     "navigationSha256": "037827b6578e526578d2b61994f40efa0042f4339a1f2e81c319727a8117d2fe",
     "proseLinksSha256": "fb125b317305eeb2f6cc2c9b514114693c50af5194b854c64bd1e046b4139bc8",
     "practicalSha256": "d87b6d1d3d6ff168a6444d3a61c4361ea43c6464e5ef343e8eb508998afebdb3"
   },
   "/meness-kalendars/2030/aprilis/": {
-    "sha256": "036eae77900a058a2a0a5f8ecfac082ca5097aaf6fc26507b83d80032584ec38",
-    "lastmod": "2026-12-12",
+    "sha256": "87ee20d0937fff7c1829a7971c29fa2eae7a266860e4757e5667b95aeb0f66a6",
+    "lastmod": "2026-12-19",
     "navigationSha256": "b1cc951c01b83dd1ae6b1851dbf36d38a4a868565bdec41fc7c35dd2410cac79",
     "proseLinksSha256": "d44503374d93c17d93b39faa7b11be0742a3fb4ab2caaf89f60bba77eddf7244",
     "practicalSha256": "a52afac2d99fa2538d4ca59f898ee5844c0ae8a638a839062f0a6d7ebcdc31d5"
   },
   "/meness-kalendars/2030/augusts/": {
-    "sha256": "5353fc62e5cc67b31ebe9c2cee8761e95b55bcd0b6e2ec4f3478ebeb302eb9ba",
-    "lastmod": "2026-12-12",
+    "sha256": "af4cec23678d0189906630288f46fa2fb2e8bdf02fb56463f5afd6691dacc943",
+    "lastmod": "2026-12-19",
     "navigationSha256": "e1e4e5b9609d95a5260aa4d55cff203e8f8f6aefbbcb74acda9b88fdba52356a",
     "proseLinksSha256": "eaac56d278bdf161c66f8a8ef8209606a43ffd13fb2be6db006c7bb1de8e6737",
     "practicalSha256": "4673174865def19a1b1a13aec141b999f4c8bc9a65f0cb2ac53af62cc21d9213"
   },
   "/meness-kalendars/2030/decembris/": {
-    "sha256": "4f1da0a2fdead1c71464e078fa24b3670ae76050b00ba15963d9b71190202244",
-    "lastmod": "2026-12-12",
+    "sha256": "35d4df6ab1e78e200672b19b185ce394d1cdd3e78235dcd0c16a57dad711ea1b",
+    "lastmod": "2026-12-19",
     "navigationSha256": "aeae36b8b02b7e5227221087a5e7d986836a8cc682d8f8f4d096a5a760242993",
     "proseLinksSha256": "e65a4e608010baf1ee713108097c3453d2720e7b50a776c7917b0676e82aa497",
     "practicalSha256": "09188acb4c1e8186267d62650aef28702fa4bf2f30e61a7231f236fa0bbbf67a"
   },
   "/meness-kalendars/2030/februaris/": {
-    "sha256": "901cedb80271625620c7dd9b669eb1ae98b834d0acca089a3b2f011fa6bb6486",
-    "lastmod": "2026-12-12",
+    "sha256": "d04dd9c2e80d8ac9a5a0b71a9a450c91bce2f3b7521d00270c3e0fc4e5d2ecba",
+    "lastmod": "2026-12-19",
     "navigationSha256": "fa68e8c0bfd03832d8e00b47a77be5f71555aaa591c2a1c175b67f4638bb6728",
     "proseLinksSha256": "f462520cdb0d20b03928d3304cc04c4656020d2c38e2b76e5b95dd2327db0cc9",
     "practicalSha256": "80fefc1015b70f8edec8af64c65cc97215da8bd92874668655ca2953d6d54bfd"
   },
   "/meness-kalendars/2030/janvaris/": {
-    "sha256": "2647ffc69e69334e74bcfd6fb286c467246dbb94372b784e2cefd1931b055c99",
-    "lastmod": "2026-12-12",
+    "sha256": "ee9760400897168aa68f08fc66e4acbeed44cdf44ab11d25dbacdc6896466091",
+    "lastmod": "2026-12-19",
     "navigationSha256": "0f18967ffb59041a391db8f0015f7e453b6625641729ad53c7c94aa345ba6d8b",
     "proseLinksSha256": "5f2f5c644201ea0845557bbdb737ce9515b217056d05888f019b28fb26689b22",
     "practicalSha256": "dc31e25b5246df638a93a18b98d605ae89bb0c058eda4d4f72132d956d2ac430"
   },
   "/meness-kalendars/2030/julijs/": {
-    "sha256": "1169011959d33c3bc5c77f8e4807535e3e132709a867c18e2d057e57aba0d749",
-    "lastmod": "2026-12-12",
+    "sha256": "0fe7f23faf7e28acfdcdb6e1265fc68e737fcc5e5bb5dfc3e75466d58c7172c0",
+    "lastmod": "2026-12-19",
     "navigationSha256": "9eaac032c817c7927c4a441c79554a98aaa4a5fff4685cf68736f24c8acbf954",
     "proseLinksSha256": "29cae926f7c81f56b3acb505063539ebcc5ebd42104d41ba18fcf60b861a9cab",
     "practicalSha256": "dd57f13606fa74126492ebb99d6ad47d0b39f0e64dba41f4899e0fd040fb1293"
   },
   "/meness-kalendars/2030/junijs/": {
-    "sha256": "df8d9785bab8a3e3d091eb7ae9028b1ec258c98b48361ccb80b2796f0015d843",
-    "lastmod": "2026-12-12",
+    "sha256": "3514962bb8c6839940d6c308b957fdb5a3cabe9bb6bc78a794d4b5cceb028ebe",
+    "lastmod": "2026-12-19",
     "navigationSha256": "5db9edc9e037edb2a58ee85b55e591791e89030ab14819aa60201c5ff6afebae",
     "proseLinksSha256": "cb1de3823d01f727f587cb845913d6f0c84ae9a79d4bb25fb6ec3abaeb2bd0b3",
     "practicalSha256": "88d09fc09d844132145ba9d163c2f3cc65d899db0082eb761d57dcf126e938bb"
   },
   "/meness-kalendars/2030/maijs/": {
-    "sha256": "c249fdf42ef28f5392a5427a6ea0ef469379bc7a1693a67a3269d46b3e51e240",
-    "lastmod": "2026-12-12",
+    "sha256": "22531fcf7d26ac85d2a43e1a218b2f8b70fda5090d39dce71b3bcdbccce2174b",
+    "lastmod": "2026-12-19",
     "navigationSha256": "6a6834f435c0e116e26895d0a3968acc856e0fdc8238d391c8f08a808189c8e9",
     "proseLinksSha256": "69454cf4555860794dc80b8d3b22a4c6092688f858038d4f9c4dcfdc0a382378",
     "practicalSha256": "5f06e747e86a595e03373e06adc85ab36a52b86c694890ccd653ef152b5cc842"
   },
   "/meness-kalendars/2030/marts/": {
-    "sha256": "9952c314ca97da3a356ce3272f1d8e8ca0f7d57612c75a8ba0aaed75f6dad02e",
-    "lastmod": "2026-12-12",
+    "sha256": "39d30453599ff2cb2f3fc725c0e2104ab90f8a02007e11df0d804e9504138ac0",
+    "lastmod": "2026-12-19",
     "navigationSha256": "3c58ccd80acb652bd3b9c2b8b15b34a5500e38e21a2314b5c783ecdc34bc06b4",
     "proseLinksSha256": "4cffcf26f31b8060e6357fcda68e2199ad5098d09b510cc728026f4285b0fc20",
     "practicalSha256": "b6ede61a43dd8a699b7ccf179fabae148c78976feb99a4a6866f78fd7d10c2b6"
   },
   "/meness-kalendars/2030/novembris/": {
-    "sha256": "11737f8a44afc5fea5914671ac36239959c74fb94dfba16636830b54ca19c8dc",
-    "lastmod": "2026-12-12",
+    "sha256": "f85563946a1786f444e8198d4a62865753e4fa16815dd7f22b9ff6f3cc78c805",
+    "lastmod": "2026-12-19",
     "navigationSha256": "92d16104520032e793d11a853f342f7ab1e90f5cd602dfd1a7ab8a10f85e2c62",
     "proseLinksSha256": "93ddb45f22819f0ce71a8797857e1d01d246772e72551092b0a53ffad5c0f78a",
     "practicalSha256": "bea77a991c04ad1a9a838b1d35d1e322eb3227a468f1ec3a2d63f6096f88ab66"
   },
   "/meness-kalendars/2030/oktobris/": {
-    "sha256": "9397d2885a175386e4369b403c3c7d6f25d950a47b1439a4c22353d521035075",
-    "lastmod": "2026-12-12",
+    "sha256": "e4171e894b6af300cbb74ed7364f0b1d61a93b7bdbc1cbe6a1c0de4200cca7ec",
+    "lastmod": "2026-12-19",
     "navigationSha256": "a7e12b322de6987fa9f7979c99737203813e1b0310eba3f6cab9f666d9b568ef",
     "proseLinksSha256": "91d8a5060fb3a382cea814110c1ae7cbe72adc11e57b6253c6e9d18a01364194",
     "practicalSha256": "f18b8eda858e98ecdc75c132cdf64a48b87eb8e220929241309c655ecf5d8975"
   },
   "/meness-kalendars/2030/septembris/": {
-    "sha256": "012e683f027dc6a44acaae04e602982c75b4fb8307dc5432aa6a6d2dd952675c",
-    "lastmod": "2026-12-12",
+    "sha256": "c6bedc40104c9c01b690c8833fe6e231721d71730dab87010d5fd605fec6dc29",
+    "lastmod": "2026-12-19",
     "navigationSha256": "982de02bdb678373a5fe35cc0b2fb9f66b56b0ef05270c0d19c40c92b2a212f4",
     "proseLinksSha256": "e54135fb91e08544a7ad90dd5fec85f42bcff820a29207596942384cc65afa63",
     "practicalSha256": "42caf0cbe2551c8ad884deb706b8e2072eb788b4485a738f86b86676762940cb"
@@ -3829,365 +3829,365 @@
     "practicalSha256": "6f4ffc394618e04215447a4486d185caf57e9588b0065843978f212a20bce1e3"
   },
   "/pdf-kalendari/2027/": {
-    "sha256": "0eb9ce3e6926e5e733467a23c2958005da928130831d6be3f3f91087c235f6bf",
-    "lastmod": "2026-12-12",
+    "sha256": "d76b600de91c8110efc71ac830f1527b04d5bd79cc2aeaee62271066d3fc523d",
+    "lastmod": "2026-12-19",
     "navigationSha256": "28bca0f6ba0606b84dc45c85504d49b48151dd008d3afa09b2f2c6ca35f1a44c",
     "proseLinksSha256": "35e023304f59ae67942c9a7775ddfd79c08d8fc1fa4a8499ce7ebf19cb1bf13e",
     "practicalSha256": "17d10ccd00c129a6a7a1387a7198b68f23ba392301b5f48045eca0783eaa410a"
   },
   "/pdf-kalendari/2027/aprilis/": {
-    "sha256": "bdd5cac5f0e36a5b5b2247a6d3fe4706f927eddcf7b609f61d7aa553b434f74e",
-    "lastmod": "2026-12-12",
+    "sha256": "0c2a9c86592655bfa1f0500ece17d7bbfaeb60b10c03b7b2f2ca952686f37aea",
+    "lastmod": "2026-12-19",
     "navigationSha256": "b72d131e1dad4a3bbd96f98fcd3c1f7d9a7d54bc78df9f49b79edee4558b1bbc",
     "proseLinksSha256": "3e7857f79748d329bd5b51913c6d0ac7f95316f9c04b9dcc052be550afcbb061",
     "practicalSha256": "e106732b49f9ad74a70f12c2a4861cf396eeb756d9d05ed3885b20b5cf4ab03f"
   },
   "/pdf-kalendari/2027/augusts/": {
-    "sha256": "2f42cb001587b3f269dd64ed3d01a74fe5bd361a81dffd8df9c8a97756a71892",
-    "lastmod": "2026-12-12",
+    "sha256": "771b9c3c2c698cc711fae5a087e088fbf5ba4dfb38b89f3c1db04427ec19b50e",
+    "lastmod": "2026-12-19",
     "navigationSha256": "3a7ff58d0558892288f86509d448f4c72da7bdc073cbe66558f5fd593cf59b8f",
     "proseLinksSha256": "8f473670c3ba5e6776a37512e9b2b339d94ae030548c9cf674a79cc424b11e28",
     "practicalSha256": "89b3f951c2e8825838693115bd11b2dbea64c72a66ba302e8a3883f68e1d7170"
   },
   "/pdf-kalendari/2027/decembris/": {
-    "sha256": "e4d7abc440af33a797a98372fa64778620e48945f582117e8b4c6d2c88d58997",
-    "lastmod": "2026-12-12",
+    "sha256": "373e8d31924de4b8e6f6c6e285e7231ccf452f0e61980a5dcd4e49daa3f66a10",
+    "lastmod": "2026-12-19",
     "navigationSha256": "13ad4a5cda3160a907166723837000a75c38dc85fe326957565003ff7834eaba",
     "proseLinksSha256": "760ae6dc81803a348e5dd747c2dfe0691fdc949448f99b2693e7cd2f3ec73a36",
     "practicalSha256": "f0fb46157aeb85aaa3f9dc13cc269c0a883010cb1d96a743b6e71f708310b2cc"
   },
   "/pdf-kalendari/2027/februaris/": {
-    "sha256": "23be6082407ffa519bd3559919d192cc2fb1cdadaccc1836642babba46c53034",
-    "lastmod": "2026-12-12",
+    "sha256": "7855e8af7b6370ca038c20ebe655f6c1071777be4d4d97d93020866b32a01e99",
+    "lastmod": "2026-12-19",
     "navigationSha256": "f515ffeb05b4ef70e67ccaa92981e46d87de1c158a74a7c65762e28b2a215fc4",
     "proseLinksSha256": "ece6935d4cabf07366b77301bd8417dbcdba1e5f99d25ec3fd976678e16b669e",
     "practicalSha256": "966415f3cd9f2c36da50bf27836fc245cc718fb5644a93eeba385061038fb109"
   },
   "/pdf-kalendari/2027/janvaris/": {
-    "sha256": "032c8bd870aed7190798ea043a362d6439098d0d5ae07e56c2adf545d52ddcd9",
-    "lastmod": "2026-12-12",
+    "sha256": "110797f373579e73a825094cff0854d5329b22998dc317b3e42f38e80bc6dca2",
+    "lastmod": "2026-12-19",
     "navigationSha256": "267a565f5e34f36ee6e6dd3d38e1c6515da62bbba6f1ee9d322c86c127769f7b",
     "proseLinksSha256": "eb842daee36d466184c7c3c1e1c5979c0fb715456279d23fdfff296a5c82d2ba",
     "practicalSha256": "756ad7d6b6ad8b9941a7e6878cc47e8416ac4403a911b97dae3d742a5dec9c91"
   },
   "/pdf-kalendari/2027/julijs/": {
-    "sha256": "10bd8a262d0af4d2cb5b018a7a25b1139fc03a9f4e523ffa6b7021f8f14e6800",
-    "lastmod": "2026-12-12",
+    "sha256": "9d88910dd5c86fe48762cc484fdde812be14b1f7f9bc2b303bc7a382f45d554e",
+    "lastmod": "2026-12-19",
     "navigationSha256": "78fd319c2e9ad723535595c2a35869edef55b3c68d6f68bd9f87d7787cef23a4",
     "proseLinksSha256": "5dd5b8d46ec2e192a696cf7b2d8b44c97d007f91dca8988379760fcee432ea10",
     "practicalSha256": "ae0b98c7824e213d3f942eb5e75b890e0069aed171b6068188e9d5a303998691"
   },
   "/pdf-kalendari/2027/junijs/": {
-    "sha256": "4ef48743388096c5732ad2025a1589c95ec632555b46bb3695ad7539a7832634",
-    "lastmod": "2026-12-12",
+    "sha256": "64674877fc8e453677c3491b2606a2e8e68999f0ab17c660682ab8bd7fefa240",
+    "lastmod": "2026-12-19",
     "navigationSha256": "5eb978dae36e74b3ddd881c9ff93ea6122afa8f79aaab1bebd8ab7903dcf03ef",
     "proseLinksSha256": "5bafd91c8f49a3563bad9ca15bb9037f9cafd93ff18940afeda65a5093e897c6",
     "practicalSha256": "836be0c9d76d7ad03e4d764c7da2628c14fd414191612bac92ca8b6c190df38b"
   },
   "/pdf-kalendari/2027/maijs/": {
-    "sha256": "2aeeb0da732e337b5ca32c31f6b62a1ec8819a788192d6d544fb149500734b13",
-    "lastmod": "2026-12-12",
+    "sha256": "65e2cfdd8c40bb809c0a431485e81ba82fc7c7b0f52679d8b454f1453798f8b9",
+    "lastmod": "2026-12-19",
     "navigationSha256": "71d09a8a62017cdcccad8c1f8ecb0a4ae394caccf49221f2ac4bd54422c7316c",
     "proseLinksSha256": "b0cdb9b6b4ab3a70942555daa6541adfb5791cedbe4960153baf3a5ecc5bacd6",
     "practicalSha256": "2c045ef1551d81cf574ac7af032ed9154b4fe7b64c317da751215da3c6f72f63"
   },
   "/pdf-kalendari/2027/marts/": {
-    "sha256": "10dc797df1031606ebd6ba94355e302f3c1784062eea52c59962d092245f2dcd",
-    "lastmod": "2026-12-12",
+    "sha256": "0701aec3fc9b2a8a43945c1daf76f11eef3ddd4358a42474e4635ae4623dc614",
+    "lastmod": "2026-12-19",
     "navigationSha256": "f6eec2434d22bfd73c3b157599aded465be881878d0cc0f5e36b58aec8966d91",
     "proseLinksSha256": "69a17b03f83334bba9388fc4e4f98f0855ad57a99af43285477d5bb41d203599",
     "practicalSha256": "8c29e77ecb15d971cad4c9b898894a4b32a83fb11af6b560a503bbb4a65b0f5c"
   },
   "/pdf-kalendari/2027/novembris/": {
-    "sha256": "4b19c3380b2c78c98e500e5988a444138797c8dab262557ec5d548d39fec01fd",
-    "lastmod": "2026-12-12",
+    "sha256": "3aad55e455dbdee7e6b4805e18002bd9ed532071ab2973e78423e2802db10102",
+    "lastmod": "2026-12-19",
     "navigationSha256": "0f573334cfe759e8bd0cd3d3993903a6094b096a91c188b9bbf697eae8f0c704",
     "proseLinksSha256": "2b949fcf3ba5bdb2bba10ebae31df532e9a1bbb8eef609c8a5ec996414c57569",
     "practicalSha256": "393b6975a3fbca80ee6edb989fd0a3e23bb0c2e19f4fb8e0d11ccee4e3987635"
   },
   "/pdf-kalendari/2027/oktobris/": {
-    "sha256": "a1a9186cfda6a9bd1a1032125c67572af427f0ef4883abc554cfcc0731595075",
-    "lastmod": "2026-12-12",
+    "sha256": "f79e7299cf544a04f2b400d9347d4583ce3535c4190a4817921ad5d11c6e3c64",
+    "lastmod": "2026-12-19",
     "navigationSha256": "98f7638c0bc682c7e7fc3b26f7ac7c9111cec4da1db232986b869360a4bf285d",
     "proseLinksSha256": "43a8c394aa8d9d6b80dee087377dbbc2290461698ea4ee1ee6573e7025093fd4",
     "practicalSha256": "3a06885a0f2326f34d59e0d6d63350c9f77ff91dea30609b2ff1f0aa388d64c3"
   },
   "/pdf-kalendari/2027/septembris/": {
-    "sha256": "e04354946116ed51fe533b67b42c84dac266b360eb168990284f1239fd979c84",
-    "lastmod": "2026-12-12",
+    "sha256": "ff07b308c82dcb270862787b601e93dd5d33ce6abea02a641c4119b92df433fc",
+    "lastmod": "2026-12-19",
     "navigationSha256": "75b17bf18cbedcd4cf8638ca147f7136b6bb6d2d255a3f9120fe62128fa704cd",
     "proseLinksSha256": "9ccb697d6e0ab4e2ac793eccf2022934a084840a14b13d4cf0d3647fc37e2af7",
     "practicalSha256": "d178797b76806033eb2c754f8ce2d45eb507a62206dafbca7b2ac893d020f3b3"
   },
   "/pdf-kalendari/2028/": {
-    "sha256": "ea2fb67430dd90b5466b42d8e98a7c1d96c5e44a658bebb4467899f607b9a3c1",
-    "lastmod": "2026-12-12",
+    "sha256": "afd5619b8fd54e2a417ce61f73317b63c590df2fa6ab370994238a4953eb2cec",
+    "lastmod": "2026-12-19",
     "navigationSha256": "8f522ef23efc736f754196758ee64b2a7c0fd7922bb28af5c917cb9cedac9b25",
     "proseLinksSha256": "ea5a3208ad8ca7a625fe97fd2e838eaf450367f284eba2d392036955ee563297",
     "practicalSha256": "27ed0612daeae576730f3586a6b4ed186220fd707126abfee300d11f6d03157f"
   },
   "/pdf-kalendari/2028/aprilis/": {
-    "sha256": "98015d5a94923a67ca95b157019ac4f00a7186b5505a6b11765013f2fff624ac",
-    "lastmod": "2026-12-12",
+    "sha256": "6990a15ab2e1218ac0f76f6171f634d229d4cc5b4d7d9d2f8d6dd94098d0e1a9",
+    "lastmod": "2026-12-19",
     "navigationSha256": "24424420c20fefd035895c7ea6c5ddfae9551cc21d6d20e2de2d9cbe03c99a2e",
     "proseLinksSha256": "8c5c67f2b2d968c9bee7f422777bbda3619be813767aeff971cb4a829af2e601",
     "practicalSha256": "c32db467f3026e796d7883811e9b103896ab6015a29698643910ccd60a393a72"
   },
   "/pdf-kalendari/2028/augusts/": {
-    "sha256": "3d50f77a10704bb61517b0b5a15b269032cdd770cc805820f3d841a3b34c2630",
-    "lastmod": "2026-12-12",
+    "sha256": "a250f99de65abcddc72bceb675a74e0668725c81d8b23bad582a78c5695b506e",
+    "lastmod": "2026-12-19",
     "navigationSha256": "dd74675dbb6c3c64cd994547073553befa868d76785c48870e8792f28cede6bb",
     "proseLinksSha256": "ba7623003413ed3acb15c3437454c91408c965f23c7fa3b4c016dac5356d2d0b",
     "practicalSha256": "f8e2821486181da0c84d786e9b2b5a1b724cc01aa35b1902ebf819f2de88af32"
   },
   "/pdf-kalendari/2028/decembris/": {
-    "sha256": "d5b72f58388789583c9cf6a4949ac4b832daf18d1eb68b461cd92a58b3ebbd9a",
-    "lastmod": "2026-12-12",
+    "sha256": "b5b3987e593f557d74b0ab99f5148db13ef391b522e208adca60b87fba20f028",
+    "lastmod": "2026-12-19",
     "navigationSha256": "2877c84b7ab4b37f53b27337388619710742ad5f1af4bb7408ed216a602326a0",
     "proseLinksSha256": "e7309a148a36474a39d2b91604018c3d9f9278f4db83e7e8ac3247676268dc34",
     "practicalSha256": "d0d141aba4f543ed0b76d620a992c11241f7db66916997d720a0af1b800798c1"
   },
   "/pdf-kalendari/2028/februaris/": {
-    "sha256": "30544554a5ee386d5bc2d371678ea2491855f0ed401d55d54ff7fe2203303f99",
-    "lastmod": "2026-12-12",
+    "sha256": "be1ffe4170d55df5342bb3de308a52c7094f744ebcf218cf5d20ba0f0857945e",
+    "lastmod": "2026-12-19",
     "navigationSha256": "950b8f08d9e366baf89a1a6512d30578f03fc7b2e9beadc5f80e543ad6e7c0a3",
     "proseLinksSha256": "e92e89acc2687d0687f6487c0e78ae2752ac72454553cea9a88d799fae174f0c",
     "practicalSha256": "e81abbb3a14af8f38d1d1dd5f2e17506d0fee82e5fd47a532ef5243fb045feff"
   },
   "/pdf-kalendari/2028/janvaris/": {
-    "sha256": "4e73751484777f775878b679bc875b347cdac0917fe30c0167dc4b126d09d386",
-    "lastmod": "2026-12-12",
+    "sha256": "afef19a9b6e18776649d22a5df4cd1414a12b9e6b1cf5e6b76a67d6851059fc9",
+    "lastmod": "2026-12-19",
     "navigationSha256": "bd88421d74e8e451ba8b7d5b042582046fa54b99062e48f18577190b01fc8bc0",
     "proseLinksSha256": "2fd6bbb8d640f3ef8ce41896111c6609c0904945a39f2549a38da8a95042ca44",
     "practicalSha256": "8b5560c6657e33736f668a31d83af01e4bc6ccfabf0e7fec9542b14f875c95f4"
   },
   "/pdf-kalendari/2028/julijs/": {
-    "sha256": "40aa19da2c503828f99075317319cc31125caae9362fc0060a86110e87951517",
-    "lastmod": "2026-12-12",
+    "sha256": "cf09a6460a50dd20da8d370ead91a9462fc803fc3172fe34984bedd9c599fb8d",
+    "lastmod": "2026-12-19",
     "navigationSha256": "2e59af222f71164ea1b7be9495cdc87f8a44129fb2f149694cf0c02464f91fbd",
     "proseLinksSha256": "0081c71c38305344e1c07af87620f13b9381c6e353e7dd84864f8db9e6b53d39",
     "practicalSha256": "fc7ef1641bbc49d28861ea64af535863bc7eade764e3fbbde543611c9871ae09"
   },
   "/pdf-kalendari/2028/junijs/": {
-    "sha256": "ae331c2299a430a62adae747133d09d5756b24b46966f00afc992d3997b73534",
-    "lastmod": "2026-12-12",
+    "sha256": "8729ed97249db325c8157f9963480bff16b7bfb92030870803bf3eef603e8bc1",
+    "lastmod": "2026-12-19",
     "navigationSha256": "0bb69e30eede45cdffa80851c3d0fe092eb80e47308e544c91ecbd63f6dd6162",
     "proseLinksSha256": "692608aae1eae52a02f99901cc96efd89e004c270db4e970be71b34848762251",
     "practicalSha256": "a2b78f2f3e68e28209806fce4e06989771678b5dd09466dd7653aa91044546c2"
   },
   "/pdf-kalendari/2028/maijs/": {
-    "sha256": "408b43d1fac3f7e1f93ddac4e8faa2f431b62d02952d189f59653d1ef3bda9b5",
-    "lastmod": "2026-12-12",
+    "sha256": "18355a9012a28bfa868be06a5a52bdeadf1f68a17b8e5ab2e1b09d1d115fa5f3",
+    "lastmod": "2026-12-19",
     "navigationSha256": "7eecf133685249ca57a4ac32003ff2915198b380da226ed52b4df052dd04cc94",
     "proseLinksSha256": "05f5cbcb674fefebc733def495a1ec0c2e41a82cf01522177de948f7c9090f20",
     "practicalSha256": "ea683db16d4761414db0b0c2dd4d6f4fdfe6aca145457436bf14de5ffcc95599"
   },
   "/pdf-kalendari/2028/marts/": {
-    "sha256": "09a7dd73463a739c180bd2d608dfe027bf7d716f362d5421d9baeb7c272f1125",
-    "lastmod": "2026-12-12",
+    "sha256": "d01f8cbc5867169262d51c4f78b4db52de0248595cfaa14e03e2211a7e237629",
+    "lastmod": "2026-12-19",
     "navigationSha256": "623004a63e14ef1bd96d2a32f5b59c8597a617bea1c726c02d09599a4ef73a51",
     "proseLinksSha256": "f14a93e64e24fc0858913961c3f50c9fca8486b1203c03c2b401db0e9de2a28a",
     "practicalSha256": "867fdaee49adbec6877f5b97a4194cf71fd4c348bd8d69226ae96510b1f7a3c1"
   },
   "/pdf-kalendari/2028/novembris/": {
-    "sha256": "29cb31308fd63dc952b3f67b1928f839d0f3082118913b1ec9cb61ba38064505",
-    "lastmod": "2026-12-12",
+    "sha256": "dad2e2647acdb98de57b050dac98d639d87ee8bce13fb6c5e65e8771cf23d309",
+    "lastmod": "2026-12-19",
     "navigationSha256": "c73add788bdd05e777583edb50488ca063f330c9cb1899650afd370ea92faa4a",
     "proseLinksSha256": "b4b96051d16a3b13c82710c51411d84710861fb314c37d3d46a5600870c34b61",
     "practicalSha256": "5345c694d56ec24c5ad5eb142a638a8accb9fee0279ae1ec9d05993af0e11eb9"
   },
   "/pdf-kalendari/2028/oktobris/": {
-    "sha256": "96fb74524d3732b5d877c1865e7436a40cc255ebd30026330e610e0775a17e4e",
-    "lastmod": "2026-12-12",
+    "sha256": "c3a158eafc1a667c2ea6d06c375249833fb1604dd008ff7cc8bba2fb24edd2e8",
+    "lastmod": "2026-12-19",
     "navigationSha256": "e212833c1fb68f4a909832e40c716a5ce501f462ce26a88b5c068b43a906788f",
     "proseLinksSha256": "4e099517f55be1efbad2c014595c152dc26a8b56f87a3fad8a221059ac04acd0",
     "practicalSha256": "abb9211e0703e0ceac377e2a5bf61a081b55e6ac7f62ad693430b1eebfc32fc9"
   },
   "/pdf-kalendari/2028/septembris/": {
-    "sha256": "d729d2fe349ec7334a65c484b9cc072b7c7de10af31d7da5d04ee45aaf446340",
-    "lastmod": "2026-12-12",
+    "sha256": "0153b9544ed1d73aeabdb0087ab8cfaac82818346fd252839c1ce8c2f9a8d5c0",
+    "lastmod": "2026-12-19",
     "navigationSha256": "ade2ccef6e014487e1725081851ff00f7f01cec702c0dd8f60eff2a1a700eef5",
     "proseLinksSha256": "fb8764db90d5e1cbb7fd2f3d245fbb0ce076263ba6087dc271b43c1273626de5",
     "practicalSha256": "23fb5f8d04e870a03fff04e63fd008c7c714039ad74d2dfe2347f7589e951b72"
   },
   "/pdf-kalendari/2029/": {
-    "sha256": "ce0324d2511eb2eb6252ddd74addc854cc1ba52e6c63895b9ac454e7b27f075a",
-    "lastmod": "2026-12-12",
+    "sha256": "dec35b211433feb61e699b46095b3a13c40b91cec9e002b56677cf06d48a7c4c",
+    "lastmod": "2026-12-19",
     "navigationSha256": "a38e8a35365a0d6b6b3b719724fe6e2a6f1c155760925c3d511d8c3c1952a4ca",
     "proseLinksSha256": "d1bb0d7e4caf2fc54670ec603605e1023c674c2dce91a9236066f12b179f0b67",
     "practicalSha256": "fc101bfa915be403ba680080552a10322dde753c521ff5c8eec16e974e8f4754"
   },
   "/pdf-kalendari/2029/aprilis/": {
-    "sha256": "7a4b2ab2f3f76021b9a4fbb36b7291e9dd7469f867269d5b0557bba86387487b",
-    "lastmod": "2026-12-12",
+    "sha256": "966721c5ae609efaf3bdee98f36d5ec8d3637abaa5bd2412ec5be8f9d6a209de",
+    "lastmod": "2026-12-19",
     "navigationSha256": "d2f015310ceb276d61f582fbf1556c91c8b80482edc88d22bf1782a79f7b58b4",
     "proseLinksSha256": "d7353753e9793f4220bf7753b872f7d381011b5f018be53371aca217a63f9083",
     "practicalSha256": "2db6131154d1fb30500ed01eaa7ffc8f5a91ec51bbcb81584d6a516f26244541"
   },
   "/pdf-kalendari/2029/augusts/": {
-    "sha256": "3dcdbe001106073c419f32829cf6d9956ad942c1a1be9a7d062379ec3e7a5c7f",
-    "lastmod": "2026-12-12",
+    "sha256": "3a2ed48d0367eadd79bfd986466ac9bec44541cbd50b48133f9739b69d110fc9",
+    "lastmod": "2026-12-19",
     "navigationSha256": "c8c9678447a64407ff7e0536d6f54a1126cc4d7bce5f6f9c1ec45831b44959e2",
     "proseLinksSha256": "233fde82f122ae2a93e89b4e603d61e58cfc6935e660a58272cbc1e8679619a2",
     "practicalSha256": "959d74e7d1c85bbc2671a146abcf4e404dc75376b696d0fd2daf898676ec867f"
   },
   "/pdf-kalendari/2029/decembris/": {
-    "sha256": "c3bcf51c48ddfc893b01a2f28380371ac6048a783d27482ca45d700329d1fee8",
-    "lastmod": "2026-12-12",
+    "sha256": "c7f27ccd0c0a5bf9914e6880f45940662be230a65c9b6ca38db9f730ace0ba13",
+    "lastmod": "2026-12-19",
     "navigationSha256": "301d8385597ce103b13c8d6d83af484c6eba88d17fbc3de0a16249a884651230",
     "proseLinksSha256": "e174b64bdabc1f6c1092936c01c9cee60b360e2b88b54561fbe1077efe1f5871",
     "practicalSha256": "973d203bd817eec115b0e3868cdfa5d63c970f23c5e6190f1ab29c80d994fdd4"
   },
   "/pdf-kalendari/2029/februaris/": {
-    "sha256": "3ba6886e44cd326843199e1c37d2c4ac788e47f5bc95d019098193c22e50db91",
-    "lastmod": "2026-12-12",
+    "sha256": "528e8b903cc7bdad314ca59c7daccbdc9bbd61cdbef025516ddd23fb62a2c406",
+    "lastmod": "2026-12-19",
     "navigationSha256": "7b9d8e3018516f66bbac39b22c55d9d76d50d3a84ff3effd18a83736e944c8b2",
     "proseLinksSha256": "c78915a4c6549576cb3263503505fd34b4aa31541393684593bc6fc6d10ee2d7",
     "practicalSha256": "440a7ba1b79a7ad9f73e19eb68b3b8e5930febba8d61b6cd586cd185c1e617f0"
   },
   "/pdf-kalendari/2029/janvaris/": {
-    "sha256": "c63aa5641feab3d71c01bd5f44a6c36dae9fdf82790f279eb869af3bde794478",
-    "lastmod": "2026-12-12",
+    "sha256": "1e2bedf7a6f6f5a2bb7ef8bb021ae2fc60c77e11513a99ac0186e718b3df7b72",
+    "lastmod": "2026-12-19",
     "navigationSha256": "565d0fd47c9a19edce3fb1898ac8414c501d368888e790ce35b293241c39f3af",
     "proseLinksSha256": "307a14500deb22c04f4dae8f703c392f7dd6b6f8a61cd22b3db6c132864694d9",
     "practicalSha256": "fa2e7fd2377c0a99f993332025849b7d0746319e543b8d976b1b7c43e79ba4c1"
   },
   "/pdf-kalendari/2029/julijs/": {
-    "sha256": "e1c7d52fd1affea4afa34e3074f6075c2ba3fc27aececa2267b9281f6c2a9259",
-    "lastmod": "2026-12-12",
+    "sha256": "186a4eb6831f9dce72dfe582be1152912661f98f348e23be0546beafb78d78bb",
+    "lastmod": "2026-12-19",
     "navigationSha256": "f5e990db90d267f76838f6b57e44f9f41ccd8692eb0834aa41db2640904c1614",
     "proseLinksSha256": "19dd598056865ba9ebe06ceb9b97e4133c98ae514d4cb23d84c518cf75ada714",
     "practicalSha256": "725337bd98dc32776ed07dfb99109d6d51b552207b7e74a00eb20368c84151bf"
   },
   "/pdf-kalendari/2029/junijs/": {
-    "sha256": "4a49c5327c9792f589809b2cd2e836e553a2442480edb9f5293bbbf255b2ef54",
-    "lastmod": "2026-12-12",
+    "sha256": "5c45510b99413b71b5f20d024a3077fdda21973f84d24ca2224cd71eb0bcbb11",
+    "lastmod": "2026-12-19",
     "navigationSha256": "2f608f03088bdb3eb18160c5561a1277f53d89a6f4db10168bf58f4d8ffe65df",
     "proseLinksSha256": "14d99b3a77a1db899af74c6a6749c55f4253d43b9b6400156759907b66ec3d30",
     "practicalSha256": "052552d7d54e44bb1867dbea6042fc0b66f9784ad1e6e8b76aaba63db0899e69"
   },
   "/pdf-kalendari/2029/maijs/": {
-    "sha256": "c5c41ffd7e74c98a52125cce830095de20cc6a9b19606af8e5117f5941d77c33",
-    "lastmod": "2026-12-12",
+    "sha256": "e8a10c8f8eec015156f2e90db85c700f650014e7f058df36a7c8b4fd621eb3d0",
+    "lastmod": "2026-12-19",
     "navigationSha256": "a466eb5bd8dadce4b5c92c9a180f39cdcd8cc214b7a1df6047dddaad14177c0f",
     "proseLinksSha256": "ad699d1058ef3c80f7de9c6756cab58f9d59c8ce0f69f37c66686e081e503fe6",
     "practicalSha256": "c614f461890e35db84eb4e25fbb8e54bd1104a0408bb9cdcd86f80f6bd5d6f24"
   },
   "/pdf-kalendari/2029/marts/": {
-    "sha256": "2d656722a08a87cf82f17bfe9472fc93ef17113fe61321d431d7310a9aae75a1",
-    "lastmod": "2026-12-12",
+    "sha256": "2c248c7d5eabf4e5171ce824dc34079a4e3db6974f15be144d9c55aa3126f8b2",
+    "lastmod": "2026-12-19",
     "navigationSha256": "443178aa6169664a062c49562b74b622a8d8b735793c562c263bf144622758dc",
     "proseLinksSha256": "5b492f12af968950ef351449f60666d470118fa927a17f45f5b8ae2c3732b60f",
     "practicalSha256": "6c2ff68a57e55c1a2bcb98f9df0652e6b6b0abba8acad9fcc92efb6860b7c5bd"
   },
   "/pdf-kalendari/2029/novembris/": {
-    "sha256": "4fa57a5e4991b485b1d8690bb027c30bf859ad212d3d755040358d8295aefce1",
-    "lastmod": "2026-12-12",
+    "sha256": "94f5d8d29045d55e593dd0a59d5b35e9e557f65947b257b33644279ba25a5152",
+    "lastmod": "2026-12-19",
     "navigationSha256": "9f6f78ae5923af2bd02c71cc4c60cc998a36c00f55d60891ae1214e8fc99abd7",
     "proseLinksSha256": "3d6f486d5e21c64cec2c51c878527bd1f3edb0360f6e58b8e9c5f19bdaa75c11",
     "practicalSha256": "cc4937c0008689e4233954b4a551114eb4a8f379729cb8bc459755f79f16f97b"
   },
   "/pdf-kalendari/2029/oktobris/": {
-    "sha256": "aa13fd8190d5826f40f7e6cc498cc9ee2c15c53e34ccf59e6b524187e1af394f",
-    "lastmod": "2026-12-12",
+    "sha256": "f2c63eefd6b34fc3ba14248170ac218f4d753c17f502818833ac59ca37d59fed",
+    "lastmod": "2026-12-19",
     "navigationSha256": "078558af1b09088dd5811135b8e6bdeac56a77456acf250039dd45e273da0bff",
     "proseLinksSha256": "34ca1d8f6946c675869cd3de8226e5a6279f8b057560071a597ef132df21604d",
     "practicalSha256": "704d1d7e4e005bc0e79230168fd5f1e2804decac7a9f658d2356a51c30ac75ae"
   },
   "/pdf-kalendari/2029/septembris/": {
-    "sha256": "7ebcd6cd2074c148658ecf728c11ef693290a99ae7fb8e51dbfa02b5b80bf47c",
-    "lastmod": "2026-12-12",
+    "sha256": "207c9a5cad5e61d231a0242cfaaa2dc7971122d00ad865d53b64f542b4463a98",
+    "lastmod": "2026-12-19",
     "navigationSha256": "4eb92b1ce1595232babd0c2495b35a633317126312c94927f283c0815239f8fc",
     "proseLinksSha256": "10a43e14e3188a22e4757b66558d1b1e9835bd6e75f01573872cd7050a4f2a50",
     "practicalSha256": "975253e1b73eb7dba63df8aa3cb13abebb5e3ff51c3706e3be82a92c26d6d522"
   },
   "/pdf-kalendari/2030/": {
-    "sha256": "ed0b50359b85b8a4e4c079fd3808fdb92a4d0f0bd0898c06e7e207a2bee8c6ea",
-    "lastmod": "2026-12-12",
+    "sha256": "a7d14808a6bc58dfd0e60888de948bc0116069bc6e792879a8284ab8888cd8f7",
+    "lastmod": "2026-12-19",
     "navigationSha256": "affb0e1242e63069c6de5824b7ae4b33848dad1eedb15120ac06e3ad5453c09b",
     "proseLinksSha256": "52b5b5062b7dcceb966ae94a8f854e4b70ec8cc178859b84004ad455c18075c6",
     "practicalSha256": "9ca15d772056f92f69f6c193fc142b951890f01d98c81f1e24484d33bcc1cc8c"
   },
   "/pdf-kalendari/2030/aprilis/": {
-    "sha256": "53e2a7d23bd68ec4d49b8598421fc55865d0242eba3090684a60fef646d98842",
-    "lastmod": "2026-12-12",
+    "sha256": "854ace43a9c92a41f821c2f7bd175748a1f5a67d3072e4533d487bb4fd400515",
+    "lastmod": "2026-12-19",
     "navigationSha256": "20ba0375c43492b37dd702f0fe5093497119b6292b355f32c7b4415ef7a943bc",
     "proseLinksSha256": "7fc7a90e82cd1e90fba26ed95a6de38888d498f8bdb875eae13687bcea217feb",
     "practicalSha256": "7ae8919e41f930a065d972013433f3d520b02e19a61c03e3d15663a3368c4c27"
   },
   "/pdf-kalendari/2030/augusts/": {
-    "sha256": "b09953728e3bd5862beec167153c2e6b6123832d85784f2d34f715dcffbf07f2",
-    "lastmod": "2026-12-12",
+    "sha256": "e604c68afadd0f2b14394b481db7e6bfa11b927876791fd0f6736ff03dcae7a6",
+    "lastmod": "2026-12-19",
     "navigationSha256": "6afa9006cd4367a28a313242e9ee6195c8edc70afd6bcf2adc8f6d4196e13f96",
     "proseLinksSha256": "46d5de973f06737e7e2e5cffedede36788d5ceb874fb55ba2918664349266e3a",
     "practicalSha256": "335866344b2088c3b8b4bc0376b23c87f840e1b6751fef74f7fd8beb24ee76fc"
   },
   "/pdf-kalendari/2030/decembris/": {
-    "sha256": "86e1a5abd499312fc8ebca79d2b3f20fb63351499c586d9edd2663786daea2ae",
-    "lastmod": "2026-12-12",
+    "sha256": "664157dbfed21fb47aa5006641a40f32b89967551f8eed137e47e6d39e83e4e9",
+    "lastmod": "2026-12-19",
     "navigationSha256": "a0f8b3ae24ad791e9bf1da9354ac87718213687a5a68e34d8530420cd7df45f6",
     "proseLinksSha256": "a5e859c96facaef9dd8bca190f12812c17fdf7614cb6f86da02ab94fe96ceb9b",
     "practicalSha256": "d45b52693ae1dfee75bd7977d3dbee89057e25ef8f8c7d0125e909abe487258a"
   },
   "/pdf-kalendari/2030/februaris/": {
-    "sha256": "39e3490617ccc07adda00fd4183669a8311404c61e045c87f3f5df7999ce2845",
-    "lastmod": "2026-12-12",
+    "sha256": "8162e0852d143c86f5c4fb34c043d8b82651259368021f8366ec4af6fbf68035",
+    "lastmod": "2026-12-19",
     "navigationSha256": "687dc10be563bcf4959e2909f77a40bee1dd837b08491d96e9ddba4ba57b37b0",
     "proseLinksSha256": "521c4f5d909bbf1f84ef7006f5fef02921b8cf0bd8537e67668120a34239ad87",
     "practicalSha256": "653ef47a0898a66e7de8633e9915babb1cea67fc24f6ffa47fd9919a876ed82d"
   },
   "/pdf-kalendari/2030/janvaris/": {
-    "sha256": "6194d73db36e008399c0896d1c989f232f54c6897bd0507be6cee038aa0ec2e1",
-    "lastmod": "2026-12-12",
+    "sha256": "a6c5a3995bc9d07c7bc040622d514947e2fd217b8921224f396e60f7f137789d",
+    "lastmod": "2026-12-19",
     "navigationSha256": "a2bcb6d2ec2661db7ff618a27a69ff0230175238e3d3f9efe276f648c67a24a9",
     "proseLinksSha256": "7dd9f552d2072d19ff61d0be81ecd850ccaf0800811554d678c7c54d82558b21",
     "practicalSha256": "0154a2cf60dc5d66e640297dbf5bea359da1d14e9a4433e8fdb298fd344fc3fb"
   },
   "/pdf-kalendari/2030/julijs/": {
-    "sha256": "7dfdf01454e6fd9edad20bf1017754fd29c8bb5496168a1983a8803fc0ecfe08",
-    "lastmod": "2026-12-12",
+    "sha256": "9803c6fb2211c5eaff27a470fc579738c277731a507fd657611a2c10457d1361",
+    "lastmod": "2026-12-19",
     "navigationSha256": "b2e6e9bc52564c724ef0f614ec7c972439d939a1a63507acccdf764d782e93f9",
     "proseLinksSha256": "e3a362a284fe47007fba357c111632bdf1b632c6a3eae57c6037f5ef744209ec",
     "practicalSha256": "03282e38d993cd8e825ec3baf2af9032af215474e490f66202221730d7dd1d9a"
   },
   "/pdf-kalendari/2030/junijs/": {
-    "sha256": "365382b29410757400ebb9b1dbb2218e2308c7d17c6dc6ab6fb0aa1c9123127e",
-    "lastmod": "2026-12-12",
+    "sha256": "f610cf87a520fb742fc2537f7d9606a135fc9e2aff8d2885c14e8a1dc82f97f3",
+    "lastmod": "2026-12-19",
     "navigationSha256": "648ca4e263c0a94d4c4e9595c601e5aaa010be8532b6b17264d7119b4b7ca59e",
     "proseLinksSha256": "6966115ad682636e2b10e22fe3c3592bf191abb06ae0f958572ad60395777b24",
     "practicalSha256": "8ae91bfa7da9de25c8a5cfe2570ca151cc975b592d338eb030d5b05d1eba0472"
   },
   "/pdf-kalendari/2030/maijs/": {
-    "sha256": "f83af01746ad25a4e644b57c511223263602605c7c4de1bbaf390900effe557b",
-    "lastmod": "2026-12-12",
+    "sha256": "9f5e1403107ad28de23d23112eabaaf9044d1883ec50cebac5d46ab5a64cf23b",
+    "lastmod": "2026-12-19",
     "navigationSha256": "6157394cdf402604b2cb3996487d5395a733edda1e9eb54446dd65815bce028a",
     "proseLinksSha256": "57c0f09fe13e6b89c5cff0ee46150b5f7c197a9d5591162a62f7f37a5bfe4e7f",
     "practicalSha256": "138f22cc13f4d2586bd462093149b09c0f9a5f6e08dc8ff83f29bb6407daea88"
   },
   "/pdf-kalendari/2030/marts/": {
-    "sha256": "a254717e9aa4ec2d65c752c9584a0557eafad0035b4cb96d0f5159632e601267",
-    "lastmod": "2026-12-12",
+    "sha256": "ed76419c69c842520b7fda9cdce22902526b7a43a8c06a0b6645fabaff035c09",
+    "lastmod": "2026-12-19",
     "navigationSha256": "8573a4959671b1fe7fb5c06d8f4d824b9987691431970c826ccd85fc95bd388d",
     "proseLinksSha256": "943178b72ed80601e06f0157feec226a0d5405014aebe313a6143914f9788342",
     "practicalSha256": "d386d54c5e4598b12a36e88a9faf143d2b822aa53df7d4b362e303ecaa67ee73"
   },
   "/pdf-kalendari/2030/novembris/": {
-    "sha256": "d84c6f3bd0337aaee61c6ba9ad2a0b24378bd3abd738635b65edb57f0479bc0f",
-    "lastmod": "2026-12-12",
+    "sha256": "86d19737c6161a29f872a7145443438ceb01b1d12cb69da71a7eb124f5208bdd",
+    "lastmod": "2026-12-19",
     "navigationSha256": "e7da77d5cb6e3384909e2be36dec82b22a9316c812d6dd0b0bc7ca791e20a0fb",
     "proseLinksSha256": "cb54ff0b4eeaa1daa98b245befc582e8eb7abf67edb98c57e8a30363192d40e8",
     "practicalSha256": "ac955e2cb7713a311ba4190cb57cef9b603c15a538dbcef205858befecae1789"
   },
   "/pdf-kalendari/2030/oktobris/": {
-    "sha256": "854e96993338f3537f20adfa26f8af4c3461eb2e0398b00d1faef86ea8fb80f7",
-    "lastmod": "2026-12-12",
+    "sha256": "7c844c80fe518c656c9ae4b69038e056590d96b1e3b5e66815173f298b2b5b2b",
+    "lastmod": "2026-12-19",
     "navigationSha256": "1bb0cd9ea9f1586c052c7e6cb4efb0a55290f7b2f0081a8a57974dc20ceaa57e",
     "proseLinksSha256": "1de27caa6f5ff965d1a43c250a59a6446256f12303dc0f1ae3483f4bfa33134b",
     "practicalSha256": "08399e538fb9ecfa388203b46592f5b1d66f9d93d6dac2cc71538a41a826f3c3"
   },
   "/pdf-kalendari/2030/septembris/": {
-    "sha256": "413d20d2b777f4b8eba0506e11a0872edcf26e70c7cea46fd397e766330096fd",
-    "lastmod": "2026-12-12",
+    "sha256": "efae0463b477608fd869790d27ca3886703136d991225d653e8f86533d5f57f5",
+    "lastmod": "2026-12-19",
     "navigationSha256": "16a9ac9d6aa9507e566d4d6f6f0d35d6de125f1fc4fe377127fd9c687e19fbbe",
     "proseLinksSha256": "18c4ebebaebbc22d66da5c1246aa2e1725167d919eafcff2a071f01e2532945c",
     "practicalSha256": "0a0c517844baaea5298e97d520126a23e8ec7069da2fead6e0a1d14e808946dc"

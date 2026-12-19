@@ -13,7 +13,7 @@ test('all 156 year/month pages put the correct downloads first and expose every 
   const main=html.slice(html.indexOf('<div class="calendar-collection-main">'));
   const gallery=kind==='meness-kalendars'?'moon-print-section':'a3-year-gallery';
   assert.match(main,new RegExp('^<div class="calendar-collection-main"><section class="'+gallery));
-  assert(main.indexOf('calendar-period-content')>main.indexOf(kind==='meness-kalendars'?'moon-print-card':'a3-design-card'));
+  assert(main.indexOf('<section class="calendar-period-content"')>main.indexOf(kind==='meness-kalendars'?'moon-print-card':'a3-design-card'),url);
   assert.equal((html.match(/class="collection-month-link/g)||[]).length,12,url);
   assert.equal((html.match(/<article class="(?:a3-design-card|moon-print-card)"/g)||[]).length,kind==='meness-kalendars'?4:15,url);
   assert.equal((html.match(/class="calendar-collection-layout"/g)||[]).length,1,url);
@@ -59,14 +59,31 @@ test('print shells keep the full annual calendar while navigation stays outside 
  }
 });
 
-test('all three collections keep their original files accessible; print-only routes show previews immediately',()=>{
+test('all collections expose a visible first preview, direct downloads and the full grid without expanding anything',()=>{
   for(const year of [2027,2028,2029,2030])for(const month of [null,...Array.from({length:12},(_,i)=>i+1)]){
     const groups=month?'menesa-a3':'gada-a3';
     const sheets=JSON.parse(fs.readFileSync(`downloads/${groups}/manifest.json`)).items.filter(art=>art.year===year&&(art.month||null)===month);
     for(const k of kinds){
       const url=core.path(k,year,month);
       const doc=fs.readFileSync('_site'+url+'index.html','utf8');
-      assert.equal(doc.includes('<details class="sheet-drawer" data-sheet-drawer>'),k!=='pdf-kalendari',url);
+      assert(!doc.includes('data-sheet-drawer'),url);
+      assert(doc.includes('href="#veidnes-prieksskatijums"'),url);
+      assert.equal(doc.split('id="veidnes-prieksskatijums"').length,2,url);
+      const gallery=doc.split('<div class="calendar-collection-main">')[1].split('<section class="calendar-period-content"')[0];
+      assert(!gallery.includes('<details'),url);
+      const files=k==='meness-kalendars'
+        ? JSON.parse(fs.readFileSync('downloads/meness/manifest.json')).items.filter(art=>art.year===year&&art.month===month)
+        : sheets;
+      const selected=files.find(art=>art.design===1);
+      assert(gallery.includes('data-sheet-showcase'),url);
+      assert(gallery.includes('data-sheet-image src="'+previews[selected.preview].src+'"'),url);
+      assert.match(gallery,/<img data-sheet-image[^>]*loading="eager"[^>]*fetchpriority="high"/,url);
+      assert(gallery.includes('data-sheet-pdf download href="'+selected.pdf+'"'),url);
+      assert(gallery.includes('data-sheet-print href="'+selected.pdf+'"'),url);
+      assert(gallery.includes('data-sheet-file download href="'+selected.image+'"'),url);
+      assert.equal((gallery.match(/data-sheet-specs=/g)||[]).length,files.length,url);
+      assert.equal((gallery.match(/id="visas-veidnes"/g)||[]).length,1,url);
+      assert(gallery.indexOf('data-sheet-showcase')<gallery.indexOf('id="visas-veidnes"'),url);
       assert.equal(doc.includes('data-sheet-controls'),k!=='meness-kalendars',url);
       if(k==='meness-kalendars')continue;
       for(const art of sheets){
