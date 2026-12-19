@@ -135,7 +135,7 @@
 :root{--muted:#596170}
 #city-daylight,.calendar-table th,.calendar-table .week-number,.calendar-table .week-number a,.calendar-table .week-num,.calendar-table .week-num a,.eyebrow{color:#536071}
 .calendar-table .other-month .date-number,.calendar-table .outside .date-number{color:#596170;opacity:1}
-.consent-banner a,.cookie-banner a,#consent-banner a,.page-content p a,.tool-panel p a{text-decoration:underline;text-underline-offset:.18em}
+.page-content p a,.tool-panel p a{text-decoration:underline;text-underline-offset:.18em}
 :focus-visible{outline:3px solid #751d2d;outline-offset:3px}
 .station-observation{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 14px;margin:0 0 16px;padding:15px 16px;border:1px solid #d8d5d3;border-radius:16px;background:linear-gradient(135deg,#fff,#f4f1ec);color:#29343b;overflow-wrap:anywhere}
 .station-observation>div{min-width:0}.station-observation strong{display:block;font-size:14px}.station-observation>#station-observation-value{font-size:22px;font-variant-numeric:tabular-nums;white-space:nowrap;align-self:center}.station-eyebrow{display:block;margin-bottom:5px;font-size:9px;font-weight:800;letter-spacing:.13em;color:#536071}.station-observation p,.station-observation small{grid-column:1/-1;margin:0;color:#4f5a65;font-size:11px;line-height:1.6}.station-observation a{text-decoration:underline;text-underline-offset:2px}.station-observation[data-state=unavailable]{background:#f5f3ef}

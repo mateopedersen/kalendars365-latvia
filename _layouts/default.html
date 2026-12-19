@@ -7,8 +7,12 @@
 {% assign has_generic_category = false %}{% if page.category and page.url != '/skolas-brivlaiki/' and page.url != '/atvalinajuma-planotajs/' and page.url != '/svetki-un-tradicijas/' and page.url != '/visi-riki/' %}{% assign has_generic_category = true %}{% endif %}
 {% assign needs_city_catalog = false %}{% if has_city_card or has_sky_tool or page.calendar_collection or page.family == 'lunar_month' or has_generic_category or page.useful.kind == 'city' %}{% assign needs_city_catalog = true %}{% endif %}
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+{% assign ad_position = page | advertising_position %}
+{% if ad_position %}
+{% assign context_only = page.url | context_only_ads %}
+<script type="module" data-k365-ad-client="{{ site.data.advertising.client }}"{% if context_only %} data-context-only="true"{% endif %} src="/assets/advertising.mjs?v={{ site.data.build.asset_version }}"></script>
+{% endif %}
 <script defer src="/assets/analytics.js?v={{ site.data.build.asset_version }}"></script>
-<script defer src="/assets/privacy-choice.js?v={{ site.data.build.asset_version }}"></script><script defer src="/assets/consent-state.js?v={{ site.data.build.asset_version }}"></script>
 
 {% assign seo = page.seo %}
 <title>{{ seo.title | escape }}</title>
@@ -42,7 +46,6 @@
 {% if page.url == '/svetki-un-tradicijas/' %}<script defer src="/assets/category-core.js?v={{ site.data.build.asset_version }}"></script><script type="module" src="/assets/traditions-guide.mjs?v={{ site.data.build.asset_version }}"></script>{% endif %}
 {% if page.useful %}<link rel="stylesheet" href="/assets/useful-pages.css?v={{ site.data.build.asset_version }}">{% unless page.category %}<script defer src="/assets/category-core.js?v={{ site.data.build.asset_version }}"></script>{% endunless %}<script type="module" src="/assets/useful-pages.mjs?v={{ site.data.build.asset_version }}"></script>{% endif %}
 {% if page.family == 'not_found' or page.family == 'temporary_error' %}<script defer src="/assets/recovery-tools.js?v={{ site.data.build.asset_version }}"></script>{% endif %}
-<style>{{ "consent.css" | inline_styles }}</style>
 <style>{{ "share-entry.css" | inline_styles }}</style>
 <style>{{ "layout-stability.css" | inline_styles }}</style>
 {% if page.family == 'week_index' or page.family == 'month_index' %}<style>{{ "period-finder.css" | inline_styles }}</style><script defer src="/assets/period-finder.js?v={{ site.data.build.asset_version }}"></script>{% endif %}
@@ -80,12 +83,7 @@
 {% if site.data.practical[page.url] %}<script defer src="/assets/practical.js?v={{ site.data.build.asset_version }}"></script>{% endif %}
 {% assign story = site.data.calendar-stories.entries[page.url] %}
 {% if story %}<link rel="stylesheet" href="/assets/calendar-story.css?v={{ site.data.build.asset_version }}">{% endif %}
-{% assign ad_position = page | advertising_position %}
-{% if ad_position %}
-<style>{{ "advertising.css" | inline_styles }}</style>
-{% assign context_only = page.url | context_only_ads %}
-<script type="module" data-k365-ad-client="{{ site.data.advertising.client }}"{% if context_only %} data-context-only="true"{% endif %} src="/assets/advertising.mjs?v={{ site.data.build.asset_version }}"></script>
-{% endif %}
+{% if ad_position %}<style>{{ "advertising.css" | inline_styles }}</style>{% endif %}
 </head>
 <body id="page-top" class="{% if page.url == '/' %}home-page{% else %}site-page{% endif %}" data-family="{{ page.family }}" data-category="{{ page.category }}" data-year="{{ page.year }}" data-month="{{ page.month }}" data-week="{{ page.week }}" data-name="{{ page.calendar_name | escape }}" data-view="{{ page.view }}">
 {% include header.html %}

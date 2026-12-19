@@ -42,7 +42,7 @@ module TrustPages
   end
 
   def trust_actions(actions)
-    labels={'consent'=>'Privātuma izvēles','backup'=>'Dublēt pamata kalendāru','settings'=>'Kalendāra iestatījumi'}
+    labels={'backup'=>'Dublēt pamata kalendāru','settings'=>'Kalendāra iestatījumi'}
     '<div class="trust-actions">'+actions.map { |name| %(<button type="button" data-action="#{name}">#{trust_h(labels.fetch(name))}<span aria-hidden="true">↗</span></button>) }.join+'</div>'
   end
 
@@ -65,6 +65,9 @@ module TrustPages
     body+='<ol class="trust-steps">'+section['steps'].map { |text| "<li>#{trust_h(text)}</li>" }.join+'</ol>' if section['steps']
     body+=trust_table(section['table'].fetch('columns'),section['table'].fetch('rows')) if section['table']
     body+=trust_storage_table if section['storageTable']
+    if section['id']=='analitika'
+      body+='<p hidden data-analytics-setting><label><input type="checkbox" data-measure-visits> Google Analytics apmeklējumu statistika šajā pārlūkā</label></p>'
+    end
     body+=%(<a class="trust-email" href="mailto:kalendars365@gmail.com">kalendars365@gmail.com <span aria-hidden="true">↗</span></a>) if section['email']
     address=DATA['ownerAddress']
     body+="<p class=\"trust-owner-address\"><strong>Saziņas adrese:</strong> #{trust_h(address)}</p>" if address && %w[parzinis sazina atbildiba].include?(section['id'])

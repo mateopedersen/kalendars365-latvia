@@ -7,11 +7,10 @@
         "kalendars365.v1"
       ],
       "technology": "Lokālā krātuve",
-      "purpose": "Tavi notikumi, uzdevumi, piezīmes un kalendāra iestatījumi. Šeit glabājas arī privātuma paziņojuma apstiprinājums.",
-      "duration": "Plāni līdz dzēšanai. Paziņojuma apstiprinājums derīgs 180 dienas.",
+      "purpose": "Tavi notikumi, uzdevumi, piezīmes un kalendāra iestatījumi.",
+      "duration": "Līdz brīdim, kad izdzēs ierakstus vai vietnes datus.",
       "sources": [
-        "assets/app.js",
-        "assets/consent-state.js"
+        "assets/app.js"
       ]
     },
     {
@@ -129,8 +128,8 @@
         "k365.analytics-consent.v1"
       ],
       "technology": "Lokālā krātuve",
-      "purpose": "Atceras atsevišķu atļauju vai atteikumu Google Analytics. Vecā paziņojuma apstiprinājums to neaizstāj.",
-      "duration": "180 dienas; izvēli var mainīt kājenes sadaļā “Privātuma izvēles”.",
+      "purpose": "Atceras, vai esi atļāvis Google Analytics apkopot apmeklējumu statistiku šajā pārlūkā.",
+      "duration": "Līdz 180 dienām. Izvēli vari mainīt privātuma politikas sadaļā par Google Analytics.",
       "sources": [
         "assets/analytics.js"
       ]
@@ -143,19 +142,6 @@
       "technology": "Sīkdatnes",
       "purpose": "Google Analytics apmeklējuma un sesijas identifikatori: _ga un _ga_5E1KZEJCNR. Netiek iestatīti pirms piekrišanas; atsaucot piekrišanu, vietnes GA sīkdatnes tiek dzēstas.",
       "duration": "Līdz 180 dienām; sīkdatņu termiņu automātiski nepagarinām.",
-      "sources": [
-        "assets/analytics.js"
-      ]
-    },
-    {
-      "title": "Reklāmas izvēle",
-      "keys": [
-        "k365.adsense-consent.v1",
-        "kalendars365.advertising-consent.v1"
-      ],
-      "technology": "Lokālā krātuve",
-      "purpose": "Atceras, vai šajā pārlūkā esi apturējis Google AdSense ielādi vai devis vietnei atļauju to ielādēt. Iepriekšēju atteikumu ievērojam. Google piekrišanas logs savas izvēles glabā atsevišķi.",
-      "duration": "Līdz 180 dienām.",
       "sources": [
         "assets/analytics.js"
       ]

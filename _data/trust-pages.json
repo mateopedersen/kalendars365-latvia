@@ -143,9 +143,9 @@
           "id": "analitika",
           "title": "Google Analytics ar tavu piekrišanu",
           "paragraphs": [
-            "Google Analytics 4 izmantojam apmeklējumu statistikai tikai ar tavu piekrišanu. Līdz atļaujas saņemšanai šo pakalpojumu neielādējam. Savu izvēli vari mainīt lapas apakšā, atverot “Privātuma izvēles”.",
+            "Google Analytics 4 mēra apmeklējumus tikai tad, ja esi to atļāvis. Šajā sadaļā vari ieslēgt vai izslēgt statistiku savā pārlūkā. Tava izvēle neietekmē reklāmu iestatījumus.",
             "Google saņem apmeklējuma tehnisko informāciju un pārlūka identifikatoru. Lapu adreses nosūtām bez vaicājuma parametriem un fragmentiem. Personīgos plānus, ievadītās summas, dzimšanas datus un meklēšanas frāzes Analytics nesūtām. Pakalpojumā Google Analytics reklāmu personalizācija un Google Signals ir izslēgti. Google var apstrādāt datus ārpus EEZ.",
-            "Tavas analītikas un reklāmu izvēles ir neatkarīgas. Izmaiņas attiecas uz šo pārlūku un neizdzēš tavus plānus."
+            "Izslēdzot statistiku, vietne dzēš savas Google Analytics sīkdatnes. Tavi kalendāra ieraksti saglabājas."
           ],
           "links": [
             {
@@ -162,13 +162,10 @@
           "id": "reklama",
           "title": "Google AdSense un tavas reklāmu izvēles",
           "paragraphs": [
-            "Vietni palīdz uzturēt Google AdSense reklāmas. Latvijā un pārējā Eiropas Ekonomikas zonā, Apvienotajā Karalistē un Šveicē reklāmu privātuma izvēles pārvalda Google piekrišanas logs. Izmantojam Cloudflare noteikto savienojuma valsti, lai izvēlētos atbilstošo logu. Google kods ielādējas, lai parādītu šo logu vai pārbaudītu saglabāto izvēli. Citviet izmantojam vietnes atsevišķo atļauju reklāmām.",
+            "Kalendārs365 uzturēšanu palīdz finansēt Google AdSense. Atverot publisku lapu, pārlūks ielādē Google reklāmu kodu. Latvijā, pārējā Eiropas Ekonomikas zonā, Apvienotajā Karalistē un Šveicē Google noskaidro tavas izvēles savā piekrišanas logā vai izmanto saglabātās izvēles.",
             "Google var saņemt lapas adresi, IP adresi un tehnisku informāciju par ierīci un pārlūku. Google logā vari iepazīties ar partneriem un datu izmantošanas nolūkiem. Ja piekrīti personalizēšanai, reklāmu atlasē var izmantot informāciju par taviem iepriekšējiem vietņu apmeklējumiem.",
-            "Reklāmu laukus aktivizējam tikai pēc atļaujas saņemšanas. Ja reklāmu sīkdatnēm nepiekrīti, šos laukus nerādām. Arī bez piekrišanas vari lietot kalendāru, to izdrukāt un lejupielādēt failus. Kalendāra ierakstus, meklēšanas frāzes un veidlapu atbildes reklāmu atlasei nenododam. Personīgajos plānotājos, meklēšanas lapā, nodokļu kalkulatorā un pabalstu aprakstos papildus izslēdzam personalizēšanu.",
-            "Lapas apakšā atver “Privātuma izvēles”. Lai pārskatītu Google izvēles vai atsauktu piekrišanu, izmanto “Google reklāmu privātuma iestatījumi”, ja šī saite ir pieejama. Lai apturētu jaunus reklāmu pieprasījumus šajā pārlūkā, atzīmē “Neielādēt Google AdSense” vai noņem atzīmi “Atļaut reklāmas” un saglabā izvēli. Saglabā iesākto darbu un pārlādē lapu, lai apturētu jau ielādēto kodu."
-          ],
-          "actions": [
-            "consent"
+            "Google nosaka, vai un kādas reklāmas rādīt, ņemot vērā tavas izvēles un piemērojamās prasības. Kalendāru vari lietot, drukāt un lejupielādēt arī tad, ja nepiekrīti personalizētām reklāmām. Vietne reklāmu atlasei nenodod tavus kalendāra ierakstus, meklēšanas frāzes vai veidlapu atbildes.",
+            "Ja Google parāda piekrišanas logu, savas izvēles vari pārskatīt vai atsaukt, izmantojot Google privātuma un sīkdatņu iestatījumu saiti lapas apakšā."
           ],
           "links": [
             {
@@ -250,7 +247,7 @@
           "title": "Cik ilgi dati glabājas",
           "list": [
             "Pārlūkā saglabātie plāni un projekti paliek līdz brīdim, kad tos izdzēs rīkā vai pārlūka vietnes datu iestatījumos. Pārlūks var tos dzēst arī pats, piemēram, privātā režīma beigās vai atbrīvojot krātuvi. Automātiska sinhronizācija un servera rezerves kopija netiek veidota.",
-            "Vietnes analītikas un reklāmu ielādes izvēles glabājam atsevišķi līdz 180 dienām. Google piekrišanas ierakstiem un partneru sīkdatnēm ir savi termiņi, kurus vari pārbaudīt pārlūkā un pakalpojumu sniedzēju aprakstos.",
+            "Tavu izvēli par apmeklējumu statistiku glabājam šajā pārlūkā līdz 180 dienām. Google un tā partneru sīkdatņu glabāšanas termiņi ir atšķirīgi. Tos vari pārbaudīt pārlūka iestatījumos.",
             "Laikapstākļu pagaidu kešatmiņas derīgums ir piecas minūtes, staciju novērojumu kešatmiņai trīs minūtes. Šie dati glabājas sesijas krātuvē; novecojušas vērtības netiek uzskatītas par aktuālu mērījumu.",
             "Parastu e-pasta saraksti glabājam ne ilgāk kā 12 mēnešus pēc jautājuma atrisināšanas. Ja sarakste ir nepieciešama tiesību pieprasījuma, sūdzības vai konkrēta strīda izskatīšanai, saglabājam tikai vajadzīgo daļu līdz lietas pabeigšanai un piemērojamā prasījuma termiņa beigām. Pārējo dzēšam.",
             "Vietnes lietojumprogramma neveido pastāvīgus individuālu apmeklējumu žurnālus. Piegādes un drošības infrastruktūras tehnisko datu glabāšana ir atkarīga no izmantotā pakalpojuma un konkrēta drošības incidenta. Pakalpojumu sniedzēju nosacījumi ir norādīti avotos; precizējumu par konkrēta pieprasījuma datiem vari lūgt uzturētājam."
@@ -282,7 +279,7 @@
           "id": "izmainas",
           "title": "Politikas atjauninājumi",
           "paragraphs": [
-            "2026. gada 19. decembrī precizējām, kā darbojas Google piekrišanas logs un kā vari mainīt savas izvēles. Atļauja analītikai nedod atļauju personalizēt reklāmas."
+            "2026. gada 19. decembrī precizējām, kā Google pārvalda reklāmu izvēles un kur vari mainīt apmeklējumu statistikas iestatījumu."
           ]
         }
       ],
@@ -322,19 +319,16 @@
           "title": "Kad piekrišana ir vajadzīga",
           "paragraphs": [
             "Informācijas sabiedrības pakalpojumu likuma 7.¹ pants paredz iepriekšēju informētu piekrišanu glabāšanai vai piekļuvei galiekārtas informācijai, izņemot sakaru nodrošināšanai vai lietotāja pieprasīta pakalpojuma sniegšanai nepieciešamos gadījumus. Atšķirīgs jautājums ir personas datu apstrādes pamats saskaņā ar VDAR.",
-            "Lapas apakšā atver “Privātuma izvēles”. Reklāmu un analītikas iestatījumus vari mainīt atsevišķi. Atteikšanās neierobežo kalendāra lietošanu."
+            "Reklāmu izvēles vari mainīt Google piedāvātajos privātuma iestatījumos, ja tie tavā reģionā ir pieejami. Apmeklējumu statistiku vari pārvaldīt atsevišķi privātuma politikā. Kalendārs darbojas arī tad, ja nepiekrīti."
           ]
         },
         {
           "id": "reklama",
           "title": "Google AdSense reklāmu sīkdatnes",
           "paragraphs": [
-            "Latvijā, pārējā Eiropas Ekonomikas zonā, Apvienotajā Karalistē un Šveicē Google AdSense kods palīdz parādīt Google piekrišanas logu. Google var glabāt tavu izvēli sīkdatnē FCCDCF. To vari pārskatīt sadaļā “Privātuma izvēles”. Citviet Google AdSense ielādējam pēc atļaujas vietnes logā.",
+            "Atverot publisku lapu, Google AdSense pārbauda, vai jāparāda Google piekrišanas logs. Latvijā, pārējā Eiropas Ekonomikas zonā, Apvienotajā Karalistē un Šveicē Google var saglabāt tavu izvēli pārlūkā. Ja saņēmi šo paziņojumu, Google iestatījumu saiti atradīsi lapas apakšā.",
             "Arī nepersonalizētām reklāmām var būt vajadzīgas sīkdatnes, piemēram, lai ierobežotu atkārtošanos, mērītu rezultātus vai novērstu krāpšanu. Reklāmu sīkdatnes vari noraidīt. Ja atļauj personalizēšanu, reklāmu atlasi var ietekmēt iepriekšēji vietņu apmeklējumi.",
-            "Vietnes izvēli par reklāmu ielādi glabājam līdz 180 dienām. Google un partneru krātuves termiņi atšķiras. Pārlūkā vari apskatīt un dzēst atsevišķas sīkdatnes. Pirms visu vietnes datu dzēšanas saglabā sava kalendāra kopiju."
-          ],
-          "actions": [
-            "consent"
+            "Google un tā partneru sīkdatņu glabāšanas laiks atšķiras. Atsevišķas sīkdatnes vari apskatīt un dzēst pārlūkā. Pirms visu vietnes datu dzēšanas saglabā sava kalendāra kopiju."
           ],
           "links": [
             {
@@ -366,10 +360,9 @@
             "Pirms dzēšanas izveido sev vajadzīgo dublējumu. Pamata kalendāra JSON dublējums satur tā notikumus, uzdevumus un piezīmes; citiem plānotājiem izmanto attiecīgā rīka eksportu. Kalendāra veidotāja projekti ir atsevišķi.",
             "Atsevišķu notikumu, plānu vai projektu vari izdzēst pašā rīkā. Pamata kalendāra atiestatīšana nedzēš visu pārējo plānotāju krātuves.",
             "Lai noņemtu visus šīs vietnes vietējos ierakstus, atver pārlūka privātuma iestatījumus un izdzēs kalendars365.lv vietnes datus, tostarp lokālo krātuvi un IndexedDB. Dzēšana var būt neatgriezeniska.",
-            "Lai mainītu analītikas vai reklāmu atļauju, lapas apakšā nospied “Privātuma izvēles”. Izvēles termiņš neattiecas uz tavām kalendāra piezīmēm."
+            "Apmeklējumu statistiku vari izslēgt privātuma politikas sadaļā par Google Analytics. Lai mainītu reklāmu izvēles, izmanto Google piedāvāto iestatījumu saiti, ja tā ir pieejama."
           ],
           "actions": [
-            "consent",
             "backup",
             "settings"
           ]
@@ -604,7 +597,7 @@
           "title": "Kā finansējam kalendāru",
           "paragraphs": [
             "Kalendārs365 vari izmantot bez maksas. Google AdSense reklāmu ieņēmumi palīdz segt vietnes uzturēšanas izmaksas. Reklāmu laukus atzīmējam ar uzrakstu “Reklāmas”. Drukas skatā un lejupielādētajos kalendāros reklāmu nav.",
-            "Reklāmdevēji nenosaka kalendāra datumus vai redakcijas izvēlētos avotus. Reklāmu iestatījumus vari mainīt lapas apakšā, atverot “Privātuma izvēles”."
+            "Reklāmdevēji nenosaka kalendāra datumus vai redakcijas izvēlētos avotus. Reklāmu privātuma izvēles pārvalda Google."
           ],
           "links": [
             {

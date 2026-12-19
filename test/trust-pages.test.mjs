@@ -2,9 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
-import {createRequire} from 'node:module';
 import {normalizeSearch,matchesQuestion} from '../assets/trust-core.mjs';
-const require=createRequire(import.meta.url),privacy=require('../assets/privacy-choice.js');
 const read=name=>fs.readFileSync(name,'utf8'),json=name=>JSON.parse(read(name));
 const data=json('_data/trust-pages.json'),pages=data.pages,manifest=json('docs/route-manifest.json'),faq=json('_data/site-faq.json');
 const htmlFor=url=>read('_site'+url+'index.html');
@@ -77,17 +75,19 @@ test('weather proxies do not forward visitor identifiers, cookies, authorization
  }finally{globalThis.fetch=originalFetch;}
 });
 
-test('privacy notice acknowledgement expires without authorizing trackers or treating legacy all as fresh consent',()=>{
- const time=Date.parse('2026-11-12T10:00:00Z'),value=privacy.acknowledge(time);
- assert.equal(Date.parse(value.expiresAt)-time,180*86400000);assert.equal(value.choice,'necessary');assert.equal(value.analytics,false);assert.equal(value.advertising,false);
- assert.deepEqual(privacy.normalize(value,time),value);assert(privacy.normalize(value,time+180*86400000-1));assert.equal(privacy.normalize(value,time+180*86400000),null);
- for(const bad of [{...value,choice:'all'},{...value,advertising:true},{...value,analytics:true},{...value,version:1},{...value,date:'bad'},[],null])assert.equal(privacy.normalize(bad,time),null);
- assert.equal(privacy.normalize(value,time-1),null);
- const banner=read('_includes/consent-banner.html');assert(!banner.includes('data-consent="all"'));assert(!banner.includes('Piekrītu'));assert(banner.includes('Neatļaut analītiku'));assert(banner.includes('data-consent="optional"'));assert(banner.includes('Noraidīt visu'));assert(banner.includes('Pielāgot izvēles'));assert(banner.includes('Atļaut analītiku'));
+test('the information pages stay available without a site advertising prompt or obsolete settings links',()=>{
+ for(const url of Object.keys(pages)){
+  const html=htmlFor(url);
+  assert.doesNotMatch(html,/data-action="consent"|class="consent-banner"|data-cookie-preferences|Pielāgot izvēles|Atļaut visu|Noraidīt visu|“Privātuma izvēles”/);
+  assert(html.includes('href="/privatuma-politika/"'));
+  assert(html.includes('href="/sikdatnu-politika/"'));
+ }
+ assert(htmlFor('/privatuma-politika/').includes('data-measure-visits'));
+ assert.doesNotMatch(read('assets/advertising.mjs'),/localStorage|K365AdChoice|__tcfapi|pauseAdRequests/);
 });
 
 test('storage inventory is bound to real implementation keys and explains all storage mechanisms',()=>{
- const entries=json('_data/privacy-storage.json').entries;assert.equal(entries.length,12);
+ const entries=json('_data/privacy-storage.json').entries;assert.equal(entries.length,11);assert(!entries.some(e=>e.keys.some(k=>/adsense-consent|advertising-consent/.test(k))));
  for(const entry of entries){const code=entry.sources.map(read).join('\n');for(const key of entry.keys)assert(code.includes(key)||(key.startsWith('_ga_')&&code.includes('G-'+key.slice(4))),key);assert(entry.duration);}
  const mechanisms=new Set(entries.map(entry=>entry.technology));assert.deepEqual(mechanisms,new Set(['Lokālā krātuve','Sesijas krātuve','IndexedDB','Sīkdatnes']));
  const html=htmlFor('/sikdatnu-politika/');for(const entry of entries)for(const key of entry.keys)assert(html.includes(key),key);

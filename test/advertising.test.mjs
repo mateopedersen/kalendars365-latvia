@@ -22,6 +22,8 @@ test('the ten manual responsive units use the approved publisher and ads.txt',()
   assert(tags.length<=2,url);
   assert.equal(new Set(tags.map(row=>row[1])).size,tags.length,url);
   assert.doesNotMatch(html,/<script [^>]*src="https:.*?adsbygoogle\.js/i,url);
+  assert.doesNotMatch(html,/id="consent-banner"|data-consent=|data-action="consent"|data-cookie-preferences|data-inline-analytics|consent-state\.js|privacy-choice\.js|data-ad-cmp/,url);
+  assert.equal(html.includes('data-measure-visits'),url==='/privatuma-politika/',url);
   assert.equal(scripts.length,1,'all published routes including information and noindex credits: '+url);
   assert(tags.length>0,url);
   const introduction=html.slice(0,tags[0].index).split('<main id="main">').pop().trimEnd();
@@ -33,8 +35,7 @@ test('the ten manual responsive units use the approved publisher and ads.txt',()
   for(const [i,[,name,ins]] of tags.entries()){
    assert.equal(name==='continuation',i===1,url);
    assert(config.slots[name]);seen.add(name);
-   const format=i===0?'horizontal':'auto';
-   for(const attr of ['data-ad-client="'+client+'"','data-ad-slot="'+config.slots[name]+'"','data-ad-format="'+format+'"','data-full-width-responsive="true"','style="display:block"'])assert(ins.includes(attr),url+' '+attr);
+   for(const attr of ['data-ad-client="'+client+'"','data-ad-slot="'+config.slots[name]+'"','data-ad-format="auto"','data-full-width-responsive="true"','style="display:block"'])assert(ins.includes(attr),url+' '+attr);
   }
  }
  assert.deepEqual([...seen].sort(),Object.keys(config.slots).sort());

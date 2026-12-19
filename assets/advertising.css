@@ -1,4 +1,4 @@
-/* Reserve room only on opted-in screens. AdSense chooses the creative size. */
+/* Reserve room while the requested unit loads. AdSense chooses the creative size. */
 main .ad-placement {
   box-sizing: border-box;
   display: block;
@@ -31,9 +31,6 @@ main .ad-placement-label {
 main .ad-placement[hidden] { display: none !important; }
 main .ad-placement[data-reserve] { min-block-size: 276px; }
 main .ad-placement .adsbygoogle { background: transparent; text-decoration: none; }
-@media (min-width: 1000px) {
-  main .ad-placement[data-reserve] { min-block-size: 116px; }
-}
 @media print {
   main .ad-placement, .adsbygoogle, [data-k365-ad-tools] { display: none !important; }
 }

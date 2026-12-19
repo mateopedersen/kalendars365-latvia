@@ -48,15 +48,15 @@ Zodiaka oriģinālās SVG skulptūras un to 360° modeļus vienādi atjauno ar `
 
 ## Latvian information and help pages
 
-Six information routes use `_data/trust-pages.json`, the storage inventory in `_data/privacy-storage.json` and 25 source-specific FAQ answers. FAQ filtering runs locally. The contact page embeds the published Google Form from `_data/contact.json`, with a direct form link and email fallback. Form submissions and new-response notifications are handled by Google Forms and Gmail; the privacy page describes that separate flow. Google Analytics and Google AdSense have separate, optional 180-day choices. Previous notice acknowledgements do not grant permission.
+Six information routes use `_data/trust-pages.json`, the storage inventory in `_data/privacy-storage.json` and 25 source-specific FAQ answers. FAQ filtering runs locally. The contact page embeds the published Google Form from `_data/contact.json`, with a direct form link and email fallback. Form submissions and new-response notifications are handled by Google Forms and Gmail; the privacy page describes that separate flow. Visitors can adjust the independent Google Analytics preference in the privacy policy. The preference lasts up to 180 days and never controls AdSense.
 
 ## Responsive AdSense
 
 The public unit IDs in `_data/advertising.json` map to sections in `lib/advertising_placement.rb`. The public page list and Pages route rules are regenerated after each Jekyll build. Keep the Cloudflare middleware and the deployed HTML in sync. Changing `enabled` to `false` and rebuilding disables these placements.
 
-The edge selects the published Google European regulations message in the EEA, UK and Switzerland. Keep that message published in AdSense. The AdSense bootstrap supplies the CMP. The site checks Google's vendor and purpose permissions before creating a manual unit. Missing decisions, pending messages, refusal and local opt-outs keep the slots closed. Other regions and requests with an unknown country use the site's explicit advertising choice. Analytics has a separate opt-in in all regions. No code here writes a TC string, refreshes impressions or tracks ad clicks.
+Keep the Google European regulations message published in AdSense. A single asynchronous AdSense tag supplies Google’s Privacy & messaging interface and controls serving under the publisher’s configuration. The site has no separate advertising banner, region switch or consent parser. It does not set a consent string or override Google’s decision. The optional GA4 setting in the privacy policy only controls measurement.
 
-The lead unit loads without scrolling once eligible. Its empty container can move ahead of an unusually tall introduction before the unit is created. Only the continuation unit waits for proximity. Run `node --test test/advertising*.test.mjs test/analytics.test.cjs test/trust-pages.test.mjs` after the production build. Use simulated ad responses for layout tests.
+The first responsive unit starts without a click or scroll on a visible public page. Both units use automatic sizing. Only the continuation unit waits for proximity. The site hides unfilled units without retrying. Run `node --test test/advertising*.test.mjs test/analytics.test.cjs test/trust-pages.test.mjs` after the production build. Use simulated ad responses for layout tests.
 
 The 2026-11-12 legal-source review and local validation are recorded in `docs/trust-pages-review.json`. The official provider address is still unavailable and must be supplied through `ownerAddress`; no address was invented. These changes remain local, with no deployment performed.
 
