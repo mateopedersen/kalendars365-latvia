@@ -58,7 +58,7 @@ def school_period_markup(year, academic, breaks)
     term = DATA.fetch('schoolYears').find { |s| s['academicYear']=="#{end_year-1}-#{end_year}" }
     ends = term.fetch('endByGrade')
     lead = if academic
-      "Mācības sākas 1. septembrī. Pirmais semestris noslēdzas 17. decembrī, otrais sākas 3. janvārī. Otrajā semestrī 1. klases papildu brīvdienu nedēļu nosaka skola."
+      "Mācības sākas 1. septembrī. Pirmais semestris noslēdzas 17. decembrī, otrais sākas 3. janvārī."
     elsif year == 2027
       'Ziemas brīvdienu pēdējā diena ir <time datetime="2027-01-01">1. janvāris</time>. Mācības atsākas pirmdien, <time datetime="2027-01-04">4. janvārī</time>. Pavasarī un vasarā beidzas viens mācību gads, bet 1. septembrī sākas nākamais.'
     else
@@ -69,7 +69,7 @@ def school_period_markup(year, academic, breaks)
       a("##{SchoolTerms.anchor(item)}", "#{season} brīvlaiks")
     end.join
     grades = %(<section class="content-card"><h2>Kad beidzas mācību gads?</h2><ul><li>1.–8. un 10.–11. klasei — #{SchoolTerms.date(ends.fetch('1-8,10-11'))}.</li><li>9. klasei — #{SchoolTerms.date(ends.fetch('9'))}.</li><li>12. klasei — #{SchoolTerms.date(ends.fetch('12'))}.</li></ul><p>Izlaiduma datumu nosaka skola. Pārbaudi arī #{a('/valsts-parbaudes-darbi/', 'eksāmenu grafiku')}.</p></section>)
-    confirmed_markup = %(<section class="content-card" data-school-confirmed><h2>Apstiprinātie datumi</h2><p>#{lead}</p><nav aria-label="Skolas brīvlaiki pa sezonām">#{jump}</nav></section>) + SchoolTerms.seasonal_cards(selected) + grades
+    confirmed_markup = %(<section class="content-card" data-school-confirmed><h2>Apstiprinātie datumi</h2><p>#{lead}</p><nav aria-label="Skolas brīvlaiki pa sezonām">#{jump}</nav></section>) + SchoolTerms.seasonal_cards(selected, school_years: DATA.fetch('schoolYears')) + grades
   else
     confirmed_markup = ''
   end

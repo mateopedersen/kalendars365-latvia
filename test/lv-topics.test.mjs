@@ -79,7 +79,14 @@ test('school seasons and class-specific exams follow the correct calendar and ac
     for(const day of [from,end])assert.ok(cal.includes('datetime="2027-'+day+'"'));
   }
   for(const date of ['2027-10-18','2027-12-20','2028-03-13','2028-06-01','2028-06-09','2028-06-16'])assert(term.includes(date),date);
-  for(const date of ['2027-06-11','2027-06-18'])assert(cal.includes(date));
+  for (const [year,markup,ends] of [[2027,cal,['11','18']],[2028,term,['09','16']],[2028,render('/skolas-brivlaiki/2028/'),['09','16']]]) {
+    const season=id=>findAll(e=>e.attribs.id===id+'-brivlaiks-'+year,parseDocument(markup).children)[0];
+    const dates=findAll(e=>e.name==='time',season('vasaras').children).map(e=>e.attribs.datetime);
+    for(const day of ends)assert.ok(dates.includes(year+'-06-'+day));
+    assert.match(textContent(season('pavasara')),/1\.–12\. klasei/);
+    assert.match(textContent(season('pavasara')),/papildu brīvdienu nedēļu 1\. klasei/);
+  }
+  assert.match(textContent(parseDocument(render(pages.school.url))),/visām klasēm, arī pirmklasniekiem/);
   for(const [id,all,count] of [['grade9',7,7],['grade12',49,45],['monitor',30,30]]){
     const rows=findAll(e=>Object.hasOwn(e.attribs,'data-exam-row'),page(id));
     assert.equal(rows.length,all);

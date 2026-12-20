@@ -270,7 +270,11 @@ module LatviaTopics
     else '' end
     extra+=select_input('subject','Priekšmets',[['','Visi priekšmeti']]+records.map { |r| r['subject'] }.uniq.sort)
     extra+=select_input('session','Norise',[['','Visas norises']]+records.map { |r| r['session'] }.uniq)
-    rows=records.sort_by { |v| [(v['dates']||v['dateOptions']||[v['start']]).first,v['subject'],v['part'].to_s] }.map do |e|
+    # Keep the official order for sessions and levels sharing the same date and subject.
+    ordered=records.each_with_index.sort_by do |v,index|
+      [(v['dates']||v['dateOptions']||[v['start']]).first,v['subject'],v['part'].to_s,index]
+    end
+    rows=ordered.map do |e,_|
       dates=e['dates']||e['dateOptions']||[e.fetch('start')]
       end_date=e['end']||(e['dates'] && dates.size>1 ? dates.last : nil)
       if !e['dateOptions'] && e['dates']

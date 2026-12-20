@@ -59,7 +59,7 @@ end
 
 def school_calendar_markup
   %(<section class="content-card"><h2>Kad sākas un beidzas semestri?</h2><p>Pēc ziemas brīvlaika skolēni klasēs atgriežas 4. janvārī. Otrā semestra pēdējā mācību diena 1.–8. un 10.–11. klasei ir 31. maijs. 9. klase mācās līdz 11. jūnijam, bet 12. klase līdz 18. jūnijam.</p><p>Jaunais mācību gads sākas trešdien, 1. septembrī. Pirmais semestris beidzas 17. decembrī. Mācības pēc ziemas brīvlaika atsākas 2028. gada 3. janvārī.</p><p>#{a('/skolas-brivlaiki/2027/', 'Visi skolēnu brīvlaiki 2027. gadā')} · #{a('/skolas-brivlaiki/2027-28/', '2027./2028. mācību gada brīvlaiki')}</p></section>) +
-    SchoolTerms.seasonal_cards(DATA['school'].select { |s| s['start'].start_with?('2027-') }) +
+    SchoolTerms.seasonal_cards(DATA['school'].select { |s| s['start'].start_with?('2027-') }, school_years: DATA.fetch('schoolYears')) +
     %(<section class="content-card"><h2>Kas jānoskaidro savā skolā?</h2><p>1. klases papildu brīvlaika laiks var atšķirties. Pārbaudi konkrētās skolas paziņojumu. 9. un 12. klasei atsevišķi ieplāno #{a('/valsts-parbaudes-darbi/','eksāmenus')} un konsultācijas.</p><p>Avoti. #{a(SchoolTerms::SPRING, 'IZM pavasara semestra datumi')} · #{a(SchoolTerms::DECISION,'IZM lēmums par jauno mācību gadu')}</p></section>)
 end
 

@@ -129,7 +129,7 @@ if(root){
     ['.school-month-section','.school-planner','.school-universities'].forEach(selector=>$(root,selector).hidden=!valid);
     $(root,'[data-school-end]').textContent=valid?D.dateLabel(C.gradeEnd(school,currentGrade())):'Datumi vēl nav publicēti';
     const note=$(root,'[data-school-grade-note]');
-    note.textContent=currentGrade()===1?'1. klasei skola nosaka vēl vienu papildu brīvdienu nedēļu otrajā semestrī. Tā nav iekļauta šajā valsts pamatgrafikā.':[9,12].includes(currentGrade())?'Izlaiduma klase: 1. jūnijs nav šīs klases oficiālais vasaras brīvlaika sākums. Eksāmenus pārbaudi atsevišķi.':'Vienots Latvijas pamatgrafiks. Reģionu izvēle nav vajadzīga; skolas īpašos paziņojumus pārbaudi atsevišķi.';
+    note.textContent=currentGrade()===1?'Arī 1. klasei ir pavasara brīvlaiks. Par papildu brīvdienu nedēļu otrajā semestrī lemj skola, tāpēc tās datumus pārbaudi skolas paziņojumā.':[9,12].includes(currentGrade())?'Izlaiduma klase: 1. jūnijs nav šīs klases oficiālais vasaras brīvlaika sākums. Eksāmenus pārbaudi atsevišķi.':'Vienots Latvijas pamatgrafiks. Reģionu izvēle nav vajadzīga; skolas īpašos paziņojumus pārbaudi atsevišķi.';
     let visible=0;
     $$ (root,'[data-school-break]').forEach(card=>{const id=card.dataset.schoolBreak;card.hidden=!valid||!ids.has(id)||(onlySaved.checked&&!saved.has(id));if(!card.hidden)visible++;const button=$(card,'[data-school-save]');button.setAttribute('aria-pressed',String(saved.has(id)));button.setAttribute('aria-label',`${saved.has(id)?'Noņemt no saglabātajiem':'Saglabāt'}: ${school.breaks.find(item=>item.id===id).label}`);});
     $(root,'[data-school-empty]').hidden=!valid||visible>0;

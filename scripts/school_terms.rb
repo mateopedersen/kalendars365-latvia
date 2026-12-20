@@ -57,9 +57,10 @@ module SchoolTerms
      'restart'=>(academic ? nil : '2027-09-01'),'carryEnd'=>(academic ? nil : '2027-01-01')}
   end
 
-  def date(iso)
+  def date(iso, with_year: true)
     d=Date.iso8601(iso)
-    %(<time datetime="#{iso}">#{d.year}. gada #{d.day}. #{MONTHS[d.month-1]}</time>)
+    year = with_year ? "#{d.year}. gada " : ''
+    %(<time datetime="#{iso}">#{year}#{d.day}. #{MONTHS[d.month-1]}</time>)
   end
 
   ANCHORS = {'autumn'=>'rudens','winter'=>'ziemas','spring'=>'pavasara','summer'=>'vasaras'}.freeze
@@ -95,14 +96,19 @@ module SchoolTerms
     %(<section class="lv-connections lv-school-month"><h2><a href="/skolas-brivlaiki/#{year}/##{anchor(item)}">#{title}</a></h2><p>#{range_label(item)}#{extra}</p></section>)
   end
 
-  def seasonal_cards(rows)
+  def seasonal_cards(rows, school_years:)
     rows.map do |item|
       year=item['start'][0,4]
       season=SEASONS.fetch(LABELS.index(item['title'].split.first))
       back=RETURNS[item['end']]
       note=back ? "Skolā jāatgriežas #{date(back)}." : 'Nākamā mācību gada sākumu pārbaudi skolas paziņojumā.'
       if season=='summer'
-        note = "9. un 12. klases skolēniem mācības beidzas vēlāk. #{note}"
+        ends=school_years.find { |term| term['academicYear']==item.fetch('academicYear') }.fetch('endByGrade')
+        ninth=date(ends.fetch('9'), with_year: false)
+        twelfth=date(ends.fetch('12'), with_year: false)
+        note = "9. klasei mācību gads beidzas #{ninth}, bet 12. klasei #{twelfth}. #{note}"
+      elsif season=='spring'
+        note += ' Par papildu brīvdienu nedēļu 1. klasei otrajā semestrī lemj skola.'
       end
       start=Date.iso8601(item['start'])
       study_year=year=='2027' ? '2027' : '2027-28'
