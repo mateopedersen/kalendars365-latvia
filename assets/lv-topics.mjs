@@ -148,6 +148,33 @@ function calculations(form,d,sky){
   form.addEventListener('reset',()=>setTimeout(render,0));
   if(id==='age'||id==='golden')today();else render();
 }
+// The reminder date is a calendar day, independent of the device time zone.
+function reminderWeek(input,week){
+  const heading=one('time',week),days=one('div',week);
+  const format=new Intl.DateTimeFormat('lv-LV',{timeZone:'UTC',weekday:'long',year:'numeric',month:'long',day:'numeric'});
+  const render=()=>{
+    week.hidden=!input.validity.valid;
+    if(week.hidden)return;
+    const date=new Date(input.value+'T12:00:00Z');
+    const index=(date.getUTCDay()+6)%7;
+    const full=format.format(date);
+    heading.dateTime=input.value;
+    heading.textContent=full[0].toLocaleUpperCase('lv')+full.slice(1);
+    date.setUTCDate(date.getUTCDate()-index);
+    days.replaceChildren(...['Pr','Ot','Tr','Ce','Pk','Se','Sv'].map((name,i)=>{
+      const day=document.createElement('span'),num=document.createElement('b');
+      if(i===index)day.className='lv-selected-date';
+      num.textContent=date.getUTCDate();
+      day.append(name,num);
+      date.setUTCDate(date.getUTCDate()+1);
+      return day;
+    }));
+  };
+  input.addEventListener('input',render);
+  input.addEventListener('change',render);
+  render();
+}
+
 function calendar(button,d){
   const status=one('[data-lv-status]'),filters=one('[data-lv-filters]'),reminder=one('[data-reminder]');
   const events=()=>all('tr[data-lv-event]:not([hidden])').map(r=>JSON.parse(r.dataset.lvEvent));
@@ -170,6 +197,8 @@ function calendar(button,d){
   }
   if(reminder){
     reminder.hidden=false;
+    const week=one('[data-lv-week]');
+    if(week)reminderWeek(one('[name=day]',reminder),week);
     reminder.addEventListener('input',()=>{status.textContent='';});
   }
   button.hidden=false;
@@ -180,6 +209,7 @@ function calendar(button,d){
         const inputs=all('input',reminder);
         if(!inputs.every(x=>x.reportValidity()))return;
         const entry=Object.fromEntries(inputs.map(x=>[x.name,x.value.trim()]));
+        if(!entry.title)throw Error('Ieraksti atgādinājuma nosaukumu.');
         if(entry.place==='')throw Error('Norādi kapsētu un pagastu.');
         items=[entry];
       }
@@ -190,6 +220,14 @@ function calendar(button,d){
   });
 }
 gallery();
+if(id==='advent'){
+  // Jump links should reveal the tasks even after the reader has closed the list.
+  const list=one('#kartites').closest('details');
+  const reveal=()=>{list.open=true;};
+  one('a[href="#kartites"]').addEventListener('click',reveal);
+  if(location.hash==='#kartites')reveal();
+  addEventListener('hashchange',()=>{if(location.hash==='#kartites')reveal();});
+}
 const calc=one('[data-lv-calc]'),ics=one('[data-lv-ics]'),q=one('[data-lv-quarters]'),card=one('.lv-greeting');
 if(q)quarters(q);
 if(calc||ics){

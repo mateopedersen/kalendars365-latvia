@@ -14,7 +14,10 @@
 .lv-workbench li{margin:.65em 0;break-inside:avoid}
 .lv-workbench ol{padding-left:22px}
 .lv-download .lv-top{margin:0 0 20px}
-.lv-top,.lv-controls,.lv-buttons{display:flex;flex-wrap:wrap;align-items:center;gap:10px;min-width:0}
+.lv-top,.lv-controls,.lv-buttons{display:flex;flex-wrap:wrap;align-items:center;gap:14px;min-width:0}
+.lv-fields + .lv-buttons,.lv-fields + button{margin-block-start:20px}
+.lv-topic [data-lv-status]:empty{display:none}
+.lv-topic [data-lv-status]:not(:empty){flex-basis:100%;overflow-wrap:anywhere}
 .lv-top{justify-content:space-between;gap:14px}
 .lv-top h2{margin:0}
 .lv-topic :is(button,.button){display:inline-flex;align-items:center;justify-content:center;min-height:44px;height:auto;max-width:100%;white-space:normal;text-align:center;border:1px solid #d6c5c7;background:#fff;color:var(--brand);border-radius:10px;box-shadow:none;font:700 15px/1.28 "DM Sans",var(--font-ui);padding:11px 16px;cursor:pointer;text-decoration:none}
@@ -67,7 +70,7 @@
 .lv-table a,.lv-workbench p a{color:var(--brand);text-underline-offset:3px}
 .lv-greeting{display:grid;grid-template-columns:1fr minmax(0,1.13fr);gap:28px;align-items:center;scroll-margin:100px 0}
 .lv-greeting canvas{max-width:100%;height:auto;aspect-ratio:1;display:block;border-radius:5px}
-.lv-greeting .lv-fields{display:flex;flex-direction:column;align-items:stretch;min-width:0;gap:11px}
+.lv-greeting .lv-fields{display:flex;flex-direction:column;align-items:stretch;min-width:0;gap:16px}
 .lv-wishes li::marker{font-weight:700;color:var(--brand)}
 .lv-wishes p{margin:0 0 10px}
 .lv-wishes li{padding:8px 0 14px;border-bottom:1px solid var(--lv-rule)}
@@ -83,12 +86,12 @@
  .lv-topic .lv-table :is(th,td){padding:11px 9px;min-width:6.2em}
  .lv-topic .lv-table{font-size:14px}
  .lv-top label{flex-wrap:wrap;gap:5px 10px}
- .lv-controls{gap:7px}
+ .lv-controls{gap:12px}
  .lv-controls button{padding:9px 12px}
  .lv-workbench{border-radius:13px}
  .lv-result{padding:14px}
  .lv-label{flex-wrap:wrap;gap:4px 8px;font-size:12px}
- .lv-fields{gap:12px}
+ .lv-fields{gap:16px}
 }
  .lv-mobile-label{display:none}
 @media(max-width:540px){

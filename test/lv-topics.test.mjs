@@ -49,6 +49,80 @@ test('all Latvian planning topics are discoverable, with their own source conten
   }
 });
 
+test('40 topic pages keep a useful outline, working jump links and relevant, unique answers',()=>{
+  const detail=json('_data/lv-answers.json');
+  const known=new Set(Object.values({...json('_data/lv-topics.json').sources,...detail.sources}).map(v=>v[1]));
+  const paths=new Set(json('docs/route-manifest.json').filter(r=>r.indexable).map(r=>r.url));
+  const questions=new Set(), answers=new Set();
+  const members=catalog.filter(t=>t.kind!=='hub');
+  assert.deepEqual(Object.keys(detail.topics).sort(),members.map(t=>t.id).sort());
+  const cls=(e,name)=>e.attribs.class?.split(/\s+/).includes(name);
+  const inside=(nodes,name)=>findAll(e=>cls(e,name),nodes);
+  for(const t of members){
+    const nodes=page(t.id), data=detail.topics[t.id];
+    const headings=findAll(e=>/^h[1-6]$/.test(e.name),nodes);
+    assert.equal(headings[0].name,'h1',t.url);
+    let level=0;
+    for(const e of headings){
+      const next=Number(e.name[1]);
+      assert(next<=3&&next<=level+1&&textContent(e).trim(),t.url+' '+e.name);
+      level=next;
+    }
+    assert.equal(inside(nodes,'lv-topic-art').length,1,t.url);
+    assert(fs.existsSync('_site/assets/'+data.art+'.svg'),t.url);
+    assert.equal(inside(nodes,'fieldbook').length,1,t.url);
+    assert.equal(inside(nodes,'page-reading').length,1,t.url);
+    const nav=inside(nodes,'lv-topic-nav');
+    assert.equal(nav.length,1,t.url);
+    const jumps=findAll(e=>e.name==='a',nav);
+    assert(jumps.length>=3,t.url);
+    for(const link of jumps){
+      const id=link.attribs.href.slice(1);
+      assert.equal(findAll(e=>e.attribs.id===id,nodes).length,1,t.url+' #'+id);
+    }
+    const section=inside(nodes,'lv-faq');
+    assert.equal(section.length,1,t.url);
+    const items=findAll(e=>e.name==='details',section);
+    assert.equal(items.length,3,t.url);
+    for(const [i,item] of items.entries()){
+      const summary=findAll(e=>e.name==='summary',[item]);
+      assert.equal(summary.length,1,t.url);
+      const headings=findAll(e=>e.name==='h3',summary);
+      assert.equal(headings.length,1,t.url);
+      const question=textContent(headings[0]).trim();
+      const paragraphs=findAll(e=>e.name==='p',[item]);
+      assert.equal(paragraphs.length,1,t.url);
+      const answer=textContent(paragraphs[0]).trim();
+      assert.equal(question,data.faq[i].question);
+      assert.equal(answer,data.faq[i].answer.replace(/\[([^\]]+)\]\([^)]+\)/g,'$1'));
+      assert(!questions.has(question)&&!answers.has(answer),t.url);
+      assert.doesNotMatch(question+' '+answer,/\b2026\b/);
+      questions.add(question);answers.add(answer);
+    }
+    const prose=[...inside(nodes,'lv-context'),...inside(nodes,'lv-lookup')];
+    assert.equal(prose.length,1,t.url);
+    const external=findAll(e=>e.name==='a'&&e.attribs.href?.startsWith('https://'),prose);
+    assert(external.length,t.url);
+    for(const a of external)assert(known.has(a.attribs.href),t.url+' '+a.attribs.href);
+    const links=findAll(e=>e.name==='a'&&e.attribs.href?.startsWith('/'),prose.concat(section));
+    assert(new Set(links.map(l=>l.attribs.href)).size>=2,t.url);
+    for(const link of links){
+      const destination=link.attribs.href;
+      assert(paths.has(destination)&&destination!==t.url&&textContent(link).trim(),t.url+' -> '+destination);
+    }
+  }
+  assert.equal(questions.size,120);
+});
+
+test('the Advent shortcut leads to all 24 activities in the same order as the printable',()=>{
+  const pageNodes=page('advent');
+  const [summary]=findAll(e=>e.name==='summary'&&e.attribs.id==='kartites',pageNodes);
+  assert.equal(summary.parent.name,'details');
+  const entries=findAll(e=>e.name==='li',[summary.parent]);
+  assert.equal(entries.length,24);
+  assert.deepEqual(entries.map(e=>textContent(e)),json('_data/lv-activities.json').tasks);
+});
+
 test('A4 files and web previews correspond to accepted pages, and the annual workbook is served',()=>{
   const files=json('downloads/veidnes/manifest.json');
   assert.equal(Object.values(files).flat().length,49);

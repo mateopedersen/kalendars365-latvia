@@ -10,7 +10,7 @@
       <section class="footer-discover" aria-labelledby="footer-compass-title">
         <div class="footer-discover-intro">
           <span class="footer-discover-art" aria-hidden="true"><img src="/assets/footer-compass.svg?v={{ site.data.build.asset_version }}" width="360" height="300" alt="" loading="lazy" decoding="async"></span>
-          <div class="footer-discover-copy">{% if page.url == "/" %}<small>VIETA SVARĪGAJAM</small><h2 id="footer-compass-title">Kas vēl tavā kalendārā?</h2><p>Ieplāno ikdienu, atceries dzimšanas dienas un iepazīsti nozīmīgus datumus.</p>{% else %}<small>BRĪVDIENU KOMPASS</small><h2 id="footer-compass-title">Kur aizvedīs brīvdiena?</h2><p>Atpūtai, saulrietam vai svētku tradīcijām. Izvēlies, ar ko sākt.</p>{% endif %}</div>
+          <div class="footer-discover-copy">{% if page.url == "/" %}<small>VIETA SVARĪGAJAM</small><{{ chrome_heading | default: "h2" }}{% if lv_detail %} class="lv-ui-title"{% endif %} id="footer-compass-title">Kas vēl tavā kalendārā?</{{ chrome_heading | default: "h2" }}><p>Ieplāno ikdienu, atceries dzimšanas dienas un iepazīsti nozīmīgus datumus.</p>{% else %}<small>BRĪVDIENU KOMPASS</small><{{ chrome_heading | default: "h2" }}{% if lv_detail %} class="lv-ui-title"{% endif %} id="footer-compass-title">Kur aizvedīs brīvdiena?</{{ chrome_heading | default: "h2" }}><p>Atpūtai, saulrietam vai svētku tradīcijām. Izvēlies, ar ko sākt.</p>{% endif %}</div>
         </div>
         <nav class="footer-discover-routes" aria-label="{% if page.url == "/" %}Papildu plānošanas rīki{% else %}Idejas tavai brīvdienai{% endif %}">{% if page.url == "/" %}
           <a href="/dienas-planotajs/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5ZM8 7h8m-8 5h8m-8 5h5"/></svg><span>Dienas plānotājs</span><b aria-hidden="true">↗</b></a>
@@ -31,14 +31,14 @@
     {% endunless %}{% assign footer_groups = site.data.footer.groups %}{% if page.url == "/" %}{% assign footer_groups = site.data.footer.home_groups %}{% endif %}
     <div class="footer-directory">
       {% for group in footer_groups %}<nav class="footer-link-group" aria-labelledby="footer-group-{{ forloop.index }}">
-        <h2 id="footer-group-{{ forloop.index }}"><span class="footer-category-art" aria-hidden="true"><img src="/assets/category-vector/{{ group.icon }}.svg?v={{ site.data.build.asset_version }}" alt="" width="320" height="260" loading="lazy"></span>{{ group.title }}</h2>
+        <{{ chrome_heading | default: "h2" }}{% if lv_detail %} class="lv-ui-title"{% endif %} id="footer-group-{{ forloop.index }}"><span class="footer-category-art" aria-hidden="true"><img src="/assets/category-vector/{{ group.icon }}.svg?v={{ site.data.build.asset_version }}" alt="" width="320" height="260" loading="lazy"></span>{{ group.title }}</{{ chrome_heading | default: "h2" }}>
         <ul>{% for link in group.links %}<li><a href="{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></a></li>{% endfor %}</ul>
       </nav>{% endfor %}
     </div>
     <section id="footer-connect" class="footer-about-row" aria-labelledby="footer-connect-title">
       <div class="footer-connect-intro">
         <img class="footer-connect-art" src="/assets/footer-links/planning.svg?v={{ site.data.build.asset_version }}" width="128" height="128" alt="" loading="lazy" decoding="async">
-        <div class="footer-connect-copy"><p class="footer-connect-eyebrow">TAVAI IKDIENAI</p><h2 id="footer-connect-title">Ieplāno dienu.<br><strong>Atrodi laiku sev.</strong></h2></div>
+        <div class="footer-connect-copy"><p class="footer-connect-eyebrow">TAVAI IKDIENAI</p><{{ chrome_heading | default: "h2" }}{% if lv_detail %} class="lv-ui-title"{% endif %} id="footer-connect-title">Ieplāno dienu.<br><strong>Atrodi laiku sev.</strong></{{ chrome_heading | default: "h2" }}></div>
       </div>
       <nav class="footer-about-links" aria-label="Par vietni">{% for link in site.data.footer.about %}{% unless page.url == "/" and link.url == "/avoti-un-metodika/" %}<a href="{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}><span class="footer-route-art" aria-hidden="true"><img src="/assets/footer-links/{{ link.icon }}.svg?v={{ site.data.build.asset_version }}" width="48" height="48" alt="" loading="lazy" decoding="async"></span><span class="footer-route-label">{{ link.title }}</span><svg class="footer-route-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>{% endunless %}{% endfor %}</nav>
     </section>
@@ -51,5 +51,5 @@
   </div>
 </footer>
 <div id="toast" role="status" aria-live="polite" hidden></div>
-<dialog id="universal-dialog" aria-labelledby="dialog-title"><div class="dialog-heading"><h2 id="dialog-title"></h2><button class="icon-button" data-action="close-dialog" aria-label="Aizvērt">×</button></div><div id="dialog-content"></div></dialog>
+<dialog id="universal-dialog" aria-labelledby="dialog-title"><div class="dialog-heading"><{{ chrome_heading | default: "h2" }}{% if lv_detail %} class="lv-ui-title"{% endif %} id="dialog-title"></{{ chrome_heading | default: "h2" }}><button class="icon-button" data-action="close-dialog" aria-label="Aizvērt">×</button></div><div id="dialog-content"></div></dialog>
 <input type="file" id="ics-file" accept=".ics,text/calendar" hidden><input type="file" id="backup-file" accept=".json,application/json" hidden>

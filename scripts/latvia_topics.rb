@@ -7,6 +7,9 @@ require 'digest'
 module LatviaTopics
   module_function
   CONFIG = JSON.parse(File.read('_data/lv-topics.json')).freeze
+  INFORMATION = JSON.parse(File.read('_data/lv-answers.json')).freeze
+  DETAILS = INFORMATION.fetch('topics').freeze
+  REFERENCES = CONFIG.fetch('sources').merge(INFORMATION.fetch('sources')).freeze
   ITEMS = CONFIG.fetch('pages')
   PAGES = ITEMS.values.to_h { |item| [item.fetch('url'),item] }.freeze
   FILES = JSON.parse(File.read('downloads/veidnes/manifest.json')).freeze
@@ -92,6 +95,66 @@ module LatviaTopics
     %(<section class="lv-connections"><h2>#{h(label)}</h2><div class="lv-link-grid">#{cards}</div></section>)
   end
 
+  # Only local, published pages and reviewed reference IDs can be used in copy.
+  def linked_copy(text)
+    text.split(/(\[[^\]]+\]\([^)]+\))/).map do |part|
+      link = part.match(/\A\[([^\]]+)\]\(([^)]+)\)\z/)
+      next h(part) unless link
+      label, target = link.captures
+      if target.start_with?('@')
+        _, url = REFERENCES.fetch(target.delete_prefix('@'))
+        raise "Reference needs HTTPS: #{url}" unless url.start_with?('https://')
+      else
+        raise "Unknown internal page: #{target}" unless target.start_with?('/') && ROUTES.any? { |row| row['URL path']==target }
+        url = target
+      end
+      %(<a href="#{h(url)}">#{h(label)}</a>)
+    end.join
+  end
+
+  def topic_intro(t, detail)
+    art = detail.fetch('art')
+    raise "Missing topic art #{art}" unless File.file?("assets/#{art}.svg")
+    links = [['darbs',detail.fetch('jump')]]
+    links << ['drukat','Rezultātu lapa'] if t['id']=='hockey'
+    links << ['atlikums','Aprēķināt atlikumu'] if t['id']=='budget'
+    links << ['velejumi','Vēlējumi'] if %w[nameday birthday].include?(t['id'])
+    links << ['kartites','24 uzdevumi'] if t['id']=='advent'
+    links << ['fieldbook-title','Piemērs'] if links.size == 1
+    links << ['jautajumi','Jautājumi']
+    navigation = links.map { |target,title| %(<a href="##{target}">#{h(title)}</a>) }.join
+    %(<header class="lv-intro">
+      <div class="lv-label">#{h(t['group'])} <span aria-hidden="true">/</span> #{h(t['stat'])}</div>
+      <h1>#{h(t['title'])}</h1>
+      <p>#{h(t['intro'])}</p>
+      <img class="lv-topic-art" width="320" height="#{art.start_with?('tools-art/') ? 280 : 260}" alt="" src="/assets/#{art}.svg?v={{ site.data.build.asset_version }}">
+      <nav class="lv-topic-nav" aria-label="Šajā lapā">#{navigation}</nav>
+    </header>)
+  end
+
+  def answers(detail)
+    items = detail.fetch('faq').map do |q|
+      %(<details><summary><h3>#{h(q.fetch('question'))}</h3></summary><p>#{linked_copy(q.fetch('answer'))}</p></details>)
+    end.join
+    %(<section class="lv-faq" id="jautajumi" aria-labelledby="lv-faq-title"><h2 id="lv-faq-title">Biežāk uzdotie jautājumi</h2><div>#{items}</div></section>)
+  end
+
+  def reading_tip(detail)
+    %(<section class="lv-context" aria-labelledby="lv-context-title"><h2 id="lv-context-title">#{h(detail.fetch('title'))}</h2><p>#{linked_copy(detail.fetch('tip'))}</p></section>)
+  end
+
+  def topic_body(t,content)
+    id = t.fetch('id')
+    detail = DETAILS.fetch(id)
+    section = %(<div class="lv-action-area" id="darbs">#{content}</div>)
+    section += reading_tip(detail) unless %w[surname unlisted].include?(id)
+    %(<article class="lv-topic" data-lv-topic="#{id}">
+      #{topic_intro(t,detail)}#{section}</article>
+      {% include practical.html %}
+      {% include page-guide.html %}
+      #{answers(detail)})
+  end
+
   def render(t)
     id=t['id']
     content = case id
@@ -113,6 +176,7 @@ module LatviaTopics
       content+=advent if id=='advent'
     end
     raise "Missing activity #{id}" if content.empty?
+    return topic_body(t,content) unless id=='hub'
     %(<article class="lv-topic" data-lv-topic="#{id}">
       <header class="lv-intro"><div class="lv-label">#{h(t['group'])} <span aria-hidden="true">/</span> #{h(t['stat'])}</div>
       <h1>#{h(t['title'])}</h1><p>#{h(t['intro'])}</p></header>#{content}
@@ -131,6 +195,17 @@ module LatviaTopics
     groups=ITEMS.values.select { |t| t['kind']=='print' }.map { |t| t['group'] }.uniq
     %(<div class="lv-controls" data-lv-groups hidden>#{(['Visas']+groups).map.with_index{|v,i| %(<button type="button" aria-pressed="#{i.zero?}" data-group-button="#{h(v)}">#{h(v)}</button>)}.join}</div><div class="lv-gallery">#{cards}</div>)
   end
+  PRINT_TITLES = {
+    'annual'=>'Gada pārskats vienā lapā', 'timesheet'=>'Darba laika tabele PDF un Excel formātā',
+    'leave'=>'Komandas atvaļinājumi pa dienām', 'study'=>'Semestra lapa deviņiem kursiem',
+    'ab'=>'Abu nedēļu saraksts vienā lapā', 'books'=>'Viena lapa katrai grāmatai',
+    'homework'=>'Nedēļas uzdevumi un termiņi', 'budget'=>'Plānotie un faktiskie izdevumi',
+    'meals'=>'Ēdienreizes un pirkumi septiņām dienām', 'habits'=>'Mēneša lapa paradumu uzskaitei',
+    'garden'=>'Pieraksti no sējas līdz ražai', 'chores'=>'Darbu sadalījums pa nedēļas dienām',
+    'advent'=>'Izgriežamas kartītes divās A4 lapās', 'school'=>'Abi semestri vienā lapā',
+    'hockey'=>'Spēļu lapa rezultātiem'
+  }.freeze
+
   def prints(t)
     all=FILES.fetch(t['id'])
     selector=all.size==1 ? '' : select_input('sheet',all.size==12 ? 'Mēnesis' : 'Lapas virziens',all.map.with_index { |f,i| [i.to_s, f['label']] })
@@ -141,15 +216,15 @@ module LatviaTopics
       note=file['width']>file['height'] ? 'Horizontāli' : 'Vertikāli'
       %(<div class="lv-sheet" data-sheet="#{i}" #{'hidden' if i>0}>
         <a class="lv-paper" href="#{h(file['pdf'])}" aria-label="Atvērt PDF, #{h(name)}" target="_blank" rel="noopener">#{visual}</a>
-        <div class="lv-sheet-actions"><h3>#{h(name)}</h3><p>A4 · #{note} · #{file['pages']==1 ? '1 lapa' : '2 lapas'} · #{(file['bytes']/1024.0).ceil} KB</p>
+        <div class="lv-sheet-actions"><p class="lv-file-title">#{h(name)}</p><p class="lv-file-meta">A4 · #{note} · #{file['pages']==1 ? '1 lapa' : '2 lapas'} · #{(file['bytes']/1024.0).ceil} KB</p>
         <div class="lv-buttons"><a class="button primary" href="#{h(file['pdf'])}" download>Lejupielādēt PDF</a><a class="button" href="#{h(file['pdf'])}" target="_blank" rel="noopener">Atvērt drukāšanai</a>#{extra}</div>
         <p class="lv-sub">#{t['id']=='hockey' ? 'Rezultātu ailēs pirmais ir Latvijas izlases vārtu skaits.' : 'Drukājot izvēlies A4 formātu. Ja trūkst malas, pielāgo mērogu lapai.'}</p></div></div>)
     end.join
     fallback=all.size==1 ? '' : '<noscript>'+all.map{|v|%(<a href="#{v['pdf']}">#{v['label']} · PDF</a>)}.join(' · ')+'</noscript>'
-    %(<section class="lv-workbench lv-download"><div class="lv-top"><h2>#{t['id']=='hockey' ? 'Spēļu lapa rezultātiem' : 'Veidne drukāšanai'}</h2>#{selector}</div>#{files}#{fallback}</section>)
+    %(<section class="lv-workbench lv-download" id="drukat"><div class="lv-top"><h2>#{h(PRINT_TITLES.fetch(t['id']))}</h2>#{selector}</div>#{files}#{fallback}</section>)
   end
   def advent
-    %(<details class="lv-workbench"><summary>Visi 24 uzdevumi</summary><ol>#{ACTIVITIES['tasks'].map{|line|"<li>#{h(line)}</li>"}.join}</ol></details>)
+    %(<details class="lv-workbench"><summary id="kartites">Visi 24 uzdevumi</summary><ol>#{ACTIVITIES['tasks'].map{|line|"<li>#{h(line)}</li>"}.join}</ol></details>)
   end
   def select_input(name,label,choices)
     %(<label>#{h(label)}<select name="#{h(name)}">#{choices.map { |key,value| %(<option value="#{h(key)}">#{h(value||key)}</option>) }.join}</select></label>)
@@ -195,7 +270,7 @@ module LatviaTopics
       initial,delay,caption=CROPS.fetch(id)
       [day('target',caption,initial)+number('days','Dienu skaits dēstiem',delay,1,365),'Sējas datuma aprēķins',"No izstādīšanas datuma atskaiti #{delay} dienas. Tas ir orientieris, nevis salnu prognoze."]
     end
-    %(<section class="lv-workbench"><h2>#{heading}</h2><form data-lv-calc method="dialog" autocomplete="off"><div class="lv-fields">#{fields}</div>
+    %(<section class="lv-workbench lv-calculation"#{' id="atlikums"' if id=='budget'}><h2>#{heading}</h2><form data-lv-calc method="dialog" autocomplete="off"><div class="lv-fields">#{fields}</div>
       #{output(example)}<div class="lv-buttons"><button type="submit" class="primary">Aprēķināt</button><button type="reset">Atjaunot piemēru</button></div></form></section>)
   end
 
@@ -344,17 +419,22 @@ module LatviaTopics
     #{table('Paziņojumi un arhīvi. 2027. gada datumi vēl jāapstiprina',['Novads','Avots','Pārbaude'],rows.map{|name,ref,desc|cells([name,source(ref),desc])}.join)}</section>)
   end
   def names(id)
-    if id=='surname'
-      %(<section class="lv-workbench"><h2>Kur meklēt savu uzvārdu?</h2><p>Atver izdevēja #{source('surname','uzvārdu kalendāru')}. Ja ģimene svin citā dienā, zemāk izvēlies savu datumu.</p></section>)
+    detail = DETAILS.fetch(id)
+    search = if id=='unlisted'
+      %(<form class="lv-fields" action="/varda-dienas/" method="get"><label>Vārds<input type="search" name="q" required maxlength="60" placeholder="Piemēram, Aleksa"></label><button type="submit" class="primary">Meklēt vārdu</button></form>)
     else
-      %(<section class="lv-workbench"><h2>Pārbaudi vārdu sarakstā</h2><p>#{source('vvc22','VVC skaidrojums par 22. maiju')} · <a href="/varda-dienas/">Visi vārdi</a></p><form class="lv-fields" action="/varda-dienas/" method="get"><label>Vārds<input type="search" name="q" required maxlength="60" placeholder="Piemēram, Aleksa"></label><button type="submit" class="primary">Meklēt vārdu</button></form></section>)
+      ''
     end
+    %(<section class="lv-lookup"><h2>#{h(detail.fetch('title'))}</h2><p>#{linked_copy(detail.fetch('tip'))}</p>#{search}
+      <div class="lv-week-preview" data-lv-week hidden>
+        <time aria-live="polite"></time><div aria-hidden="true"></div>
+      </div></section>)
   end
   def reminder(id)
     title,day_value={'surname'=>['Ģimenes uzvārda diena','2027-08-03'],'unlisted'=>['Neierakstīto vārdu diena','2027-05-22'],'graves'=>['Kapusvētki','']}.fetch(id)
     place=id=='graves' ? input('place','Kapsēta un pagasts','','text','maxlength="90"') : ''
     hour=id=='graves' ? input('time','Sākuma laiks','','time') : ''
-    %(<section class="lv-workbench" data-reminder hidden><h2>Personīgs atgādinājums</h2><div class="lv-fields">#{input('title','Ieraksta nosaukums',title,'text','maxlength="90"')}#{place}#{day('day','Datums',day_value)}#{hour}</div>#{calendar_action('Saglabāt kalendārā')}<p class="lv-sub">Ievadīto informāciju izmanto tikai faila sagatavošanai tavā ierīcē.</p></section>)
+    %(<section class="lv-workbench" data-reminder hidden><h2>#{id=='graves' ? 'Atgādinājums par kapusvētkiem' : 'Personīgs atgādinājums'}</h2><div class="lv-fields">#{input('title','Ieraksta nosaukums',title,'text','maxlength="90"')}#{place}#{day('day','Datums',day_value)}#{hour}</div>#{calendar_action('Saglabāt kalendārā')}<p class="lv-sub">Ievadīto informāciju izmanto tikai faila sagatavošanai tavā ierīcē.</p></section>)
   end
   def greeting(id)
     texts=ACTIVITIES['greetings'].fetch(id)
@@ -368,6 +448,6 @@ module LatviaTopics
     <div class="lv-buttons"><button class="primary" type="button" data-card-save>Saglabāt PNG</button><button type="button" data-card-copy>Kopēt tekstu</button></div>
     <span data-lv-status role="status"></span></div>
     <canvas width="1200" height="1200" data-title="#{title}" role="img" aria-label="Apsveikuma priekšskatījums"></canvas></div></section>
-    <section class="lv-workbench"><h2>Seši īsi vēlējumi</h2><ol class="lv-wishes">#{options}</ol></section>)
+    <section class="lv-workbench" id="velejumi"><h2>Seši īsi vēlējumi</h2><ol class="lv-wishes">#{options}</ol></section>)
   end
 end

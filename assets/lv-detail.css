@@ -1,0 +1,623 @@
+/* These rules are bundled only with the 40 Latvian resource pages. */
+body {
+  --topic-width: 1120px;
+  --topic-pad: clamp(16px, 3.4vw, 48px);
+  --topic-gap: clamp(22px, 3vw, 40px);
+  --topic-line: #e3dcd6;
+  --topic-copy: #454554;
+  --topic-accent: #8c203f;
+  --topic-title: "DM Sans", var(--font-ui);
+}
+#main .page-shell {
+  width: min(var(--topic-width), 100% - 2 * var(--topic-pad));
+  max-width: none;
+  padding: 0;
+  margin-inline: auto;
+}
+#main .breadcrumbs {
+  margin: 0;
+  padding: 18px 0 8px;
+  font-size: 14px;
+  line-height: 1.55;
+  gap: 6px 10px;
+  flex-wrap: wrap;
+  border: none;
+  background: transparent;
+}
+#main .lv-topic,
+#main .page-shell :is(.fieldbook, .page-reading),
+#main .lv-faq {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+#main .internal-navigation {
+  width: min(var(--topic-width), 100% - 2 * var(--topic-pad));
+  max-width: none;
+  margin: 10px auto 44px;
+}
+#main :is([id], .lv-workbench) { scroll-margin-top: 110px; }
+#main .lv-topic .lv-intro {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr) clamp(126px, 15vw, 182px);
+  column-gap: clamp(24px, 5vw, 72px);
+  padding: clamp(18px, 2vw, 28px) 0 0;
+  margin: 0 0 22px;
+  text-align: left;
+  border-bottom: 1px solid var(--topic-line);
+}
+.lv-intro > :not(.lv-topic-art) { grid-column: 1; }
+.lv-topic .lv-label {
+  font-size: 12px;
+  font-weight: 760;
+  line-height: 1.5;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  color: var(--topic-accent);
+  letter-spacing: .095em;
+}
+.lv-label span { font-size: 0; height: 1px; width: 22px; background: #b68675; }
+#main .lv-topic h1 {
+  font: 750 clamp(30px,3.32vw,46px)/1.1 var(--topic-title);
+  color: #292332;
+  max-width: 32ch;
+  text-wrap: balance;
+  letter-spacing: -.04em;
+  margin: 9px 0 12px;
+}
+.lv-intro .lv-topic-art {
+  grid-column: 2;
+  grid-row: 1/4;
+  width: 100%;
+  height: auto;
+  align-self: center;
+  justify-self: end;
+  object-fit: contain;
+  display: block;
+}
+#main .lv-intro p {
+  font-size: clamp(16px,1.35vw,18px);
+  line-height: 1.56;
+  color: var(--topic-copy);
+  max-width: 77ch;
+  margin: 0;
+}
+#main .lv-topic-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px clamp(16px,2.5vw,32px);
+  margin: 14px 0 0;
+  grid-column: 1/-1;
+}
+#main .lv-topic-nav a {
+  display: inline-flex;
+  gap: 9px;
+  min-height: 46px;
+  align-items: center;
+  text-decoration: none;
+  color: #534b56;
+  font: 660 15px/1.35 var(--topic-title);
+  padding: 8px 0 12px;
+  border-bottom: 3px solid transparent;
+}
+#main .lv-topic-nav a:first-child, #main .lv-topic-nav a:hover {
+  color: var(--topic-accent);
+  border-bottom-color: var(--topic-accent);
+}
+.lv-topic-nav a:first-child:after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  transform: translateY(-2px) rotate(45deg);
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+}
+#main .lv-workbench {
+  padding: clamp(20px, 2.4vw, 32px);
+  margin: 0;
+  border: 1px solid var(--topic-line);
+  border-radius: 18px;
+  box-shadow: 0 3px 4px #57213703, 0 10px 28px -18px #32243632;
+}
+.lv-action-area { display: grid; gap: 24px; grid-template-columns: minmax(0, 1fr); }
+#main :is(.lv-topic, .lv-faq, .fieldbook, .page-reading) h2 {
+  margin: 0;
+  color: #292332;
+  font: 730 clamp(21px, 1.95vw, 26px)/1.24 var(--topic-title);
+  letter-spacing: -.029em;
+  text-wrap: pretty;
+}
+#main .lv-workbench > h2 { margin-bottom: 22px; }
+.lv-action-area > :first-child { min-width: 0; }
+#main .lv-topic .lv-fields { gap: 18px 20px; }
+.lv-topic .lv-fields > * { min-width: 0; }
+#main .lv-topic label { font: 670 14px/1.42 var(--topic-title); }
+#main .lv-topic :is(input, textarea, select) {
+  width: 100%;
+  display: block;
+  min-height: 48px;
+  border-radius: 9px;
+  padding: 11px 13px;
+  color: #292735;
+  background-color: #fff;
+  border: 1px solid #c6bfc2;
+  margin: 7px 0 0;
+  font: 500 16px/1.38 var(--topic-title);
+}
+#main .lv-topic select { text-overflow: ellipsis; padding-right: 24px; }
+#main .lv-topic input::-webkit-date-and-time-value { text-align: left; min-height: 21px; }
+#main .lv-topic :is(button,.button), #main .fieldbook .fieldbook-save {
+  min-height: 48px;
+  gap: 10px;
+  white-space: normal;
+  min-width: 0;
+  max-width: 100%;
+  line-height: 1.3;
+  padding: 11px 18px;
+  box-shadow: none;
+  border-radius: 10px;
+  font-family: var(--topic-title);
+  font-weight: 700;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+  align-items: center;
+  justify-content: center;
+}
+#main .lv-topic .lv-buttons { gap: 14px; min-width: 0; align-items: stretch; }
+#main .lv-topic .lv-fields + .lv-buttons { margin-top: 20px; }
+#main .lv-topic :is(.primary,.button.primary) { background: var(--topic-accent); color: white; border-color: var(--topic-accent); }
+#main .lv-topic :is(.primary,.button.primary):hover { background: #69152f; border-color: #69152f; }
+#main :is(.lv-topic, .lv-faq,.lv-notes) :is(input,select,textarea,button,summary,a):focus-visible {
+  outline: 3px solid #276597;
+  outline-offset: 3px;
+}
+#main .lv-topic .lv-sub { margin: 16px 0 0; max-width: 80ch; line-height: 1.55; }
+#main .lv-topic .lv-top label { display: flex; align-items: center; gap: 12px; }
+#main .lv-topic .lv-top :is(input,select) { width: auto; margin: 0; }
+#main .lv-topic .lv-buttons [data-lv-status]:not(:empty) { align-self:center; }
+#main .lv-topic :is(.lv-context, .lv-lookup, .lv-table) a,
+#main :is(.lv-faq, .page-reading) p a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+  text-decoration-color: #c17587;
+  color: #842343;
+  font-weight: 620;
+}
+#main :is(.lv-context, .lv-lookup, .lv-table, .lv-faq, .page-reading) a:hover {
+  color: #59182b;
+  text-decoration-color: currentColor;
+}
+
+/* Download area. The paper stays in a fixed preview area as months change. */
+#main .lv-download {
+  position: relative;
+  padding: clamp(26px,3.1vw,46px) clamp(22px,3vw,40px) clamp(26px,3.1vw,46px) 54%;
+  min-height: 470px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.lv-download .lv-top { flex-direction: column; gap: 17px; align-items: stretch; margin: 0 0 18px; }
+.lv-download .lv-top label { justify-content: space-between; }
+#main .lv-download .lv-top select { flex: 1; max-width: 68%; min-width: 150px; }
+.lv-sheet { display: block; min-width: 0; }
+.lv-download .lv-paper {
+  position: absolute;
+  inset: 16px auto 16px 16px;
+  width: 49%;
+  padding: clamp(16px,2.3vw,30px);
+  background-color: #f2ede6;
+  background-image: radial-gradient(#967d6330 .8px,transparent .9px);
+  background-size: 12px 12px;
+  border-radius: 11px;
+  gap: clamp(8px,1vw,15px);
+  isolation:isolate;
+}
+.lv-download .lv-paper img {
+  min-width: 0;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  filter: drop-shadow(0 2px 2px #473a2a12) drop-shadow(0 8px 9px #493e2a24);
+}
+.lv-download .lv-paper:has(img + img) img { max-width: 48%; }
+.lv-download .lv-paper:hover { box-shadow: inset 0 0 0 2px #b98e94; }
+.lv-sheet-actions .lv-file-title {
+  font: 680 16px/1.48 var(--topic-title);
+  margin: 0 0 3px;
+  color: #39303d;
+}
+.lv-sheet-actions .lv-file-meta {
+  color: #64616a;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  margin: 0 0 20px;
+}
+#main .lv-sheet-actions .lv-buttons { display: grid; grid-template-columns: minmax(0,1fr); gap: 12px; }
+#main .lv-sheet-actions .button { width: 100%; }
+.lv-download noscript a { margin: 10px 0; display: inline-block; color: var(--topic-accent); }
+
+/* Keep the result visible while editing any field. */
+.lv-calculation form {
+  display: grid;
+  grid-template-columns: minmax(0,1.2fr) minmax(0,1fr);
+  align-items: center;
+  gap: 22px var(--topic-gap);
+}
+.lv-calculation .lv-fields { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.lv-calculation form > .lv-buttons { grid-column: 1; align-self: end; }
+.lv-calculation form .lv-result { grid-column: 2; grid-row: 1/3; align-self: stretch; }
+#main .lv-result {
+  min-width: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 9px;
+  padding: clamp(20px,2.5vw,32px);
+  color: #fffcf8;
+  background: #601c34;
+  border: 0;
+  border-radius: 12px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+#main .lv-result strong {
+  color: white;
+  font: 710 clamp(22px,2vw,28px)/1.23 var(--topic-title);
+  letter-spacing: -.025em;
+}
+#main .lv-result strong:after { display: block; content: ""; margin: 17px 0 5px; height: 2px; width: 39px; background: #edbc84; }
+#main .lv-result strong:only-child:after { display: none; }
+.lv-calculation .lv-fields > .lv-buttons, .lv-calculation .lv-fields > button { justify-self:stretch; }
+.lv-calculation .lv-fields > .lv-buttons button { flex: 1; }
+.lv-calculation .lv-fields > button[data-today] { justify-self: start; }
+#main .lv-topic .lv-top[data-lv-quarters] { margin: 22px 0 16px; }
+#main .lv-top[data-lv-quarters] + .lv-result { background: #f6f0e7; color:#43313e; }
+#main .lv-top[data-lv-quarters] + .lv-result strong { color: var(--topic-accent); }
+
+/* Lookup and calendar reminders */
+#main .lv-topic:is([data-lv-topic=surname],[data-lv-topic=unlisted]) .lv-action-area {
+  grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr);
+  gap: var(--topic-gap);
+  align-items: start;
+}
+.lv-topic .lv-lookup { padding: clamp(10px,1.8vw,24px) 0 0; }
+.lv-lookup p { margin: 14px 0 0; color: var(--topic-copy); line-height: 1.65; }
+.lv-lookup .lv-fields { margin-top: 22px; grid-template-columns: minmax(0,1fr) auto; }
+.lv-action-area [data-reminder] .lv-fields { grid-template-columns: minmax(0,1fr) minmax(158px,.6fr); }
+#main .lv-topic:not([data-lv-topic=graves]) [data-reminder] .lv-fields { grid-template-columns: minmax(0,1fr); }
+#main .lv-topic:not([data-lv-topic=graves]) [data-reminder] button { width: 100%; }
+#main [data-reminder] .lv-sub { font-size: 13.5px; }
+#main [data-lv-topic=graves] [data-reminder] .lv-fields { grid-template-columns: repeat(2,minmax(0,1fr)); }
+
+.lv-week-preview {
+  margin-top: 22px;
+  border-top: 1px solid var(--topic-line);
+  padding-top: 18px;
+  font-family: var(--topic-title);
+  font-variant-numeric: tabular-nums;
+}
+.lv-week-preview time { font-size: 16px; font-weight: 680; color: #302735; }
+.lv-week-preview > div {
+  display: grid;
+  grid-template-columns: repeat(7,minmax(0,1fr));
+  margin-top: 12px;
+  text-align: center;
+  max-width: 475px;
+}
+.lv-week-preview span { font-size: 13px; color: #685c64; }
+.lv-week-preview b {
+  margin: 4px auto 0;
+  font-size: 16px;
+  line-height: 34px;
+  width: 34px;
+  display: block;
+  color: #362e36;
+  font-weight: 580;
+}
+.lv-week-preview .lv-selected-date { font-weight: 720; color: var(--topic-accent); }
+.lv-week-preview .lv-selected-date b {
+  background: var(--topic-accent);
+  font-weight: 720;
+  color: #fff;
+  border-radius: 50%;
+}
+
+/* Filtered lists and greeting editor */
+#main .lv-topic [data-lv-filters] { max-width: 100%; }
+#main .lv-topic [data-lv-filters] > :only-child { max-width: 36rem; }
+#main [data-lv-count] { margin: 14px 0; color: #623144; font-weight: 620; }
+#main [data-lv-count]:empty { display:none; }
+#main .lv-table-wrap {
+  scrollbar-color: #b6aaad #f6f3f0;
+  border: 1px solid var(--topic-line);
+  border-radius: 12px;
+  margin: 18px 0 22px;
+}
+#main :is([data-lv-topic=grade9],[data-lv-topic=grade12],[data-lv-topic=monitor],[data-lv-topic=accounting]) .lv-table-wrap {
+  max-height: clamp(360px,58vh,640px);
+}
+#main .lv-table { border-collapse: separate; border-spacing: 0; }
+#main .lv-table thead th {
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  border-bottom: 1px solid #ddc9ce;
+  background: #f8eff1;
+}
+#main .lv-table caption {
+  color: #605964;
+  font-size: 14px;
+  padding: 12px 15px;
+  background: #faf9f6;
+}
+#main .lv-table :is(td,th) { min-width: 0; vertical-align: middle; line-height: 1.47; }
+#main .lv-table tbody tr:last-child > * { border-bottom: 0; }
+#main .lv-table tbody tr:nth-child(even) { background: #fcfbf9; }
+#main .lv-table tbody tr:hover { background: #faf6ee; }
+#main .lv-table small { color: #615d67; }
+#main .lv-table th > strong { display: block; color: var(--topic-accent); }
+#main .lv-greeting { gap: clamp(20px,4vw,54px); grid-template-columns: minmax(0,1fr) minmax(0,.92fr); }
+#main .lv-greeting canvas { width: 100%; border-radius: 12px; box-shadow: 0 6px 18px #23031812; }
+#main .lv-greeting .lv-buttons button { flex:auto; }
+#main .lv-workbench .lv-wishes {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 22px 32px;
+}
+#main .lv-wishes li {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+  padding: 18px 0 0;
+  border: 0;
+  border-top: 1px solid var(--topic-line);
+}
+#main .lv-wishes p { margin: 0; color: #38303a; line-height: 1.6; }
+#main .lv-wishes li button { margin-top: auto; }
+#main .lv-topic [data-lv-status]:not(:empty) { font-weight: 620; }
+/* Context, checklist and reading flow share the page's left and right edges. */
+#main .lv-context, #main .page-reading-inner, #main .lv-faq {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0,1fr) minmax(0,2.2fr);
+  column-gap: var(--topic-gap);
+  row-gap: 16px;
+  padding: clamp(26px,3.4vw,46px) 0;
+  border: 0;
+}
+#main .lv-context h2 { font-size: clamp(20px,1.8vw,24px); }
+#main :is(.lv-context,.page-reading-copy,.fieldbook-intro,.lv-faq) p {
+  margin: 0;
+  max-width: 78ch;
+  font: 450 16px/1.68 var(--font-ui);
+  color: var(--topic-copy);
+}
+#main .lv-topic:has(.lv-lookup) { margin-bottom: 32px; }
+#main .fieldbook .fieldbook-layout {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  gap: var(--topic-gap);
+  align-items: start;
+  background: #f4eee7;
+  border: 1px solid #e6ddd3;
+  border-radius: 16px;
+  padding: clamp(20px,2.5vw,32px);
+}
+#main .fieldbook .fieldbook-topic {
+  color: var(--topic-accent);
+  font: 750 12px/1.5 var(--topic-title);
+  text-transform: uppercase;
+  letter-spacing: .09em;
+  margin-bottom: 8px;
+}
+#main .fieldbook h2 { font-size: clamp(21px,1.7vw,24px); margin-bottom: 12px; }
+#main .fieldbook-check { background: #fffdfa; border: 1px solid #e3d8cc; padding: 15px 20px 8px; }
+#main .fieldbook-check > label { min-height: 44px; padding: 8px 0; cursor: pointer; gap:12px; }
+#main .fieldbook-check > label span { line-height: 1.55; font-weight: 530; }
+#main .fieldbook-check > div { margin-top: 8px; padding: 0; }
+#main .lv-notes { margin: 0; border-top: 1px solid var(--topic-line); padding: 2px 0; }
+#main .lv-notes label { display: block; margin: 4px 0 6px; }
+#main .lv-notes .fieldbook-hint { margin: 9px 0 16px; }
+#main .lv-notes .fieldbook-save { margin: 0 0 12px; }
+#main .page-reading-heading { padding: 0; margin: 0; }
+#main .page-reading-copy { max-width: none; }
+#main .page-reading-copy p + p { margin-top: 14px; }
+#main .page-reading h3 { margin: 24px 0 8px; color: #302934; font: 710 19px/1.37 var(--topic-title); }
+#main .page-reading-sources { padding: 18px 0 0; margin-top: 22px; border-color: var(--topic-line); }
+#main .page-reading-sources a { display: inline-block; min-height: 36px; padding: 6px 0; line-height: 1.55; font-size:14px; font-weight:550; color:#77304a; }
+#main .lv-faq { border-top: 1px solid var(--topic-line); overflow-wrap: anywhere; }
+#main .lv-faq details { margin: 0; border-bottom: 1px solid var(--topic-line); padding: 6px 0; }
+#main .lv-faq details:first-child { margin-top: -13px; }
+#main :is(.lv-faq, .lv-notes, details.lv-workbench) > summary,
+#main .lv-faq details > summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  min-height: 49px;
+  cursor: pointer;
+  color: var(--topic-accent);
+  font: 700 16px/1.4 var(--topic-title);
+}
+#main :is(.lv-faq, .lv-notes, details.lv-workbench) summary::-webkit-details-marker { display: none; }
+#main :is(.lv-faq, .lv-notes, details.lv-workbench) summary:after {
+  content: "";
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  color: var(--topic-accent);
+  background: linear-gradient(currentColor, currentColor) center / 16px 2px no-repeat,
+              linear-gradient(currentColor, currentColor) center / 2px 16px no-repeat;
+}
+#main :is(.lv-faq details,.lv-notes,details.lv-workbench)[open] summary:after { background-size: 16px 2px, 0 0; }
+#main .lv-faq details > summary { min-height: 50px; padding: 10px 4px 10px 0; }
+#main .lv-faq h3 { margin: 0; font: 690 18px/1.45 var(--topic-title); letter-spacing: -.01em; color: #2d2934; }
+#main .lv-faq summary:hover h3, #main .lv-faq details[open] h3 { color: var(--topic-accent); }
+#main .lv-faq p { margin: 0 28px 20px 0; }
+#main details.lv-workbench { padding-block: 9px; }
+#main details.lv-workbench ol { padding-inline-start: 30px; }
+#main details.lv-workbench li { padding-left: 4px; }
+#main details.lv-workbench li::marker { color: var(--topic-accent); font-weight: 700; }
+
+/* The four menu titles and footer labels belong to navigation, outside the article outline. */
+.lv-ui-title { font-family: var(--topic-title); font-weight: 730; line-height: 1.3; }
+.site-header .nav-directory-group .lv-ui-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  margin-bottom: 3px;
+  padding: 0 3px 9px;
+  font-size: 15px;
+  color: #591c2c;
+  border-bottom: 1px solid #eee4df;
+}
+.nav-directory-group .lv-ui-title img { width: 36px; height: 32px; object-fit: contain; flex: none; }
+.nav-new-tools .lv-ui-title { color: #591c2c; font-size: 13px; margin-bottom: 8px; }
+.footer-redesign .footer-link-group .lv-ui-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 13px;
+  margin: 0 0 13px;
+  border-bottom: 1px solid #eadbd4;
+  font-size: 17px;
+  letter-spacing: -.025em;
+  color: #64223a;
+}
+.footer-redesign .footer-connect-copy .lv-ui-title { color: #fffaf0; font-size: 21px; letter-spacing: -.35px; line-height: 1.4; font-weight: 650; }
+.footer-redesign .footer-discover-copy .lv-ui-title { margin: 6px 0 9px; color: #742e46; font-size: 24px; line-height: 1.2; letter-spacing: -.55px; font-weight: 750; }
+.dialog-heading .lv-ui-title { font-size: clamp(22px, 3vw, 25px); color: var(--brand); }
+
+@media (max-width: 1040px) {
+  #main .lv-topic .lv-intro { column-gap: 22px; }
+  #main .lv-download { padding-left: 53%; min-height: 414px; }
+  .lv-download .lv-paper { width: 47%; }
+  #main .lv-topic .lv-fields { gap: 16px; }
+  #main .lv-topic :is(button,.button) { padding-inline: 14px; }
+  #main .lv-calculation form { grid-template-columns: minmax(0,1.28fr) minmax(0,1fr); gap: 20px; }
+  #main .lv-topic .lv-top label { flex-wrap:wrap; }
+  #main .lv-topic .lv-top select { flex-grow:1;max-width:100%; }
+  #main .lv-calculation form > .lv-buttons button { flex:auto; }
+  .footer-redesign .footer-link-group .lv-ui-title { gap: 8px; font-size: 15px; }
+}
+@media (max-width: 840px) {
+  #main .lv-topic .lv-intro { grid-template-columns:minmax(0,1fr) 115px; }
+  #main .lv-calculation form, #main .lv-topic:is([data-lv-topic=surname],[data-lv-topic=unlisted]) .lv-action-area { grid-template-columns:minmax(0,1fr); }
+  #main .lv-topic .lv-lookup { padding-top: 0; }
+  #main .lv-lookup .lv-fields { max-width: 500px; }
+  #main .lv-topic:not([data-lv-topic=graves]) [data-reminder] .lv-fields { grid-template-columns: minmax(0,1fr) minmax(185px,.62fr); }
+  #main .lv-topic:not([data-lv-topic=graves]) [data-reminder] button { width:auto; }
+  .lv-calculation form .lv-result { grid-column: 1; grid-row: auto; }
+  #main .fieldbook .fieldbook-layout { grid-template-columns: minmax(0,1fr); gap: 16px; }
+  #main .lv-topic .lv-fields[data-lv-filters] { grid-template-columns: repeat(auto-fit,minmax(min(180px,100%),1fr)); }
+  #main .lv-topic .lv-fields[data-lv-filters]:has([name=subject]) { grid-template-columns: minmax(0,1fr); }
+  .footer-redesign .footer-connect-copy .lv-ui-title { font-size:20px; }
+}
+@media (max-width: 745px) {
+  #main .lv-topic .lv-intro { grid-template-columns: minmax(0,1fr) 92px; column-gap: 12px; }
+  #main .lv-topic h1 { margin: 8px 0 14px; font-size: clamp(26px,4.65vw,32px); letter-spacing: -.035em; }
+  #main .lv-intro .lv-topic-art { grid-row:1/3; }
+  #main .lv-intro p { grid-column:1/-1; }
+  #main .lv-greeting, #main .lv-context, #main .page-reading-inner, #main .lv-faq { grid-template-columns: minmax(0,1fr); }
+  #main .lv-faq details:first-child { margin-top: 0; }
+  #main .lv-greeting canvas { width: min(100%,410px); }
+  #main .lv-download { display:block; padding: 20px; min-height: 0; }
+  .lv-download .lv-paper { position: static; width: 100%; padding: 16px; min-height: 0; margin-bottom: 18px; }
+  .lv-download .lv-paper img { max-height: 344px; }
+  .lv-download .lv-top { gap: 14px; }
+  #main .lv-topic .lv-top label { gap: 7px 12px; }
+  #main .lv-topic .lv-top select { flex-grow: 1; max-width: 62%; }
+  #main .lv-workbench { border-radius: 15px; }
+  #main .lv-workbench .lv-wishes { grid-template-columns:minmax(0,1fr); }
+  #main .lv-topic .lv-sub { font-size:14px; }
+  #main .lv-faq h3 { font-size: 17px; }
+  #main .lv-context, #main .page-reading-inner, #main .lv-faq { gap: 13px; }
+  #main .page-reading .page-reading-copy { width:100%; }
+  #main .lv-faq p { margin-right: 12px; }
+  #main .lv-topic .lv-fields[data-lv-filters] { grid-template-columns: minmax(0,1fr); }
+  #main .lv-topic [data-lv-filters] > :only-child { max-width:none; }
+  #main .lv-topic .lv-result strong { font-size:21px; }
+  .footer-redesign .footer-discover-copy .lv-ui-title { font-size:21px; }
+}
+@media (max-width: 600px) {
+  #main .breadcrumbs { padding: 12px 0 4px; font-size:13px; }
+  #main .lv-topic .lv-intro { grid-template-columns: minmax(0,1fr) 72px; padding-top:12px; margin-bottom:18px; }
+  #main .lv-topic .lv-topic-art { align-self:start; margin-top:5px; }
+  #main .lv-topic .lv-label { font-size: 11px; gap: 4px 7px; letter-spacing:.065em; }
+  #main .lv-topic .lv-label span { width: 12px; }
+  #main .lv-topic-nav { gap: 10px 16px; margin-top: 10px; }
+  #main .lv-topic-nav a { padding: 6px 0; min-height:44px; font-size:14px; }
+  .lv-topic-nav a:first-child:after { display: none; }
+  #main .lv-workbench { padding: 18px 16px; }
+  #main .lv-workbench > h2 { margin-bottom:18px; }
+  #main .lv-topic .lv-buttons { gap: 12px; }
+  #main .lv-topic:not([data-lv-topic=graves]) [data-reminder] button,
+  #main .lv-topic .lv-buttons :is(.button,button),
+  #main .lv-topic .lv-fields > button,
+  #main .fieldbook .fieldbook-save { width: 100%; justify-self:stretch; }
+  #main .lv-topic :is(.lv-lookup,.lv-calculation,[data-reminder]) .lv-fields,
+  #main .lv-topic:not([data-lv-topic=graves]) [data-reminder] .lv-fields,
+  #main [data-lv-topic=graves] [data-reminder] .lv-fields { grid-template-columns: minmax(0,1fr); }
+  #main .lv-topic .lv-fields .lv-buttons button { width: auto; min-width: 0; }
+  #main .lv-topic .lv-top label { display: block; width: 100%; }
+  #main .lv-topic .lv-top :is(select,input) { margin-top: 7px; max-width:100%; width:100%; }
+  #main .lv-topic .lv-top select { min-width: 0; }
+  #main .lv-topic .lv-paper { padding: 12px; }
+  #main .lv-topic .lv-paper img { max-height: 315px; }
+  #main .lv-topic .lv-table caption { font-size: 13px; }
+  #main .lv-topic .lv-table tbody th { width:100%; }
+  #main .fieldbook .fieldbook-layout { padding: 18px 14px; }
+  #main .fieldbook-check { padding: 10px 14px 7px; }
+  #main .lv-topic details.lv-workbench ol { padding-inline-start: 24px; }
+  #main .lv-topic details.lv-workbench > summary { padding-block: 10px; }
+  #main .lv-faq details > summary { min-height: 48px; padding: 8px 2px; gap:14px; }
+  #main .lv-faq h3 { font-size:16px; }
+  .footer-redesign .footer-link-group .lv-ui-title { font-size:15px; line-height:1.4; padding-bottom:10px; margin-bottom:6px; }
+}
+@media (max-width: 540px) {
+  /* Keep column associations for assistive technology in the stacked view. */
+  #main .lv-topic .lv-table thead,
+  #main .lv-topic .lv-table thead :is(tr, th) {
+    position:absolute; width:0; height:0; padding:0; border:0;
+    overflow:hidden; clip-path:inset(50%); white-space:nowrap;
+  }
+  #main .lv-table tbody tr { padding: 14px; background: white; }
+  #main .lv-table tbody tr:nth-child(even) { background:#fcfaf7; }
+  #main .lv-table tbody th { font-size: 16px; }
+  #main .lv-topic .lv-table tbody tr td { grid-template-columns: minmax(0,.82fr) minmax(0,1.55fr); }
+  #main .lv-topic .lv-table tbody td:has(>strong) { align-items: center; }
+  #main :is([data-lv-topic=grade9],[data-lv-topic=grade12],[data-lv-topic=monitor],[data-lv-topic=accounting]) .lv-table-wrap { max-height: 64vh; }
+}
+@media (max-width: 454px) {
+  #main .lv-topic .lv-intro { grid-template-columns: minmax(0,1fr) 62px; gap: 0 8px; }
+  #main .lv-intro .lv-topic-art { grid-row:1; width: 62px; max-width: 100%; height:50px; margin-top:0; }
+  #main .lv-topic .lv-label { align-self: center; }
+  #main .lv-topic h1 { grid-column: 1/-1; margin-top: 6px; }
+  #main .lv-topic-nav { gap:10px 14px; }
+  #main .lv-topic-nav a { font-size: 13.5px; }
+}
+@media print {
+  #main .lv-topic .lv-topic-nav, #main .lv-intro .lv-topic-art,
+  #main .lv-topic .lv-buttons, #main .lv-faq, #main .lv-notes { display:none; }
+  #main .lv-download .lv-paper { position:static; width:100%; }
+  #main .lv-download { padding:0; }
+  #main .lv-topic .lv-table-wrap { max-height:none; overflow:visible; }
+  #main .lv-result { color: black; background: white; }
+  #main .lv-result strong { color: black; }
+}

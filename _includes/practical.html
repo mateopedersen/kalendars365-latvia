@@ -98,10 +98,12 @@
     <div class="fieldbook-check">
       {% for item in field.items %}<label><input type="checkbox" data-pp-task><span>{{ item | escape }}</span></label>{% endfor %}
       <div data-pp-enhance hidden>
+        {% if page.lv_topic and page.lv_topic != 'hub' %}<details class="lv-notes"><summary>Pievienot piezīmi</summary>{% endif %}
         <label for="fieldbook-note">Mana piezīme</label>
         <textarea id="fieldbook-note" data-pp-note rows="2" maxlength="900" autocomplete="off"></textarea>
         <span class="fieldbook-hint">Piezīme paliek šajā lapā līdz tās aizvēršanai vai pārlādei.</span>
         <button type="button" class="fieldbook-save" data-pp-save>Lejupielādēt ar piezīmi (.txt)</button>
+        {% if page.lv_topic and page.lv_topic != 'hub' %}</details>{% endif %}
       </div>
     </div>
     {% endif %}

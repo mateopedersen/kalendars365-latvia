@@ -1,0 +1,862 @@
+{
+  "sources": {
+    "periods": [
+      "Vispārējās izglītības likums par mācību stundām",
+      "https://likumi.lv/ta/id/20243-visparejas-izglitibas-likums"
+    ],
+    "library": [
+      "Latvijas Nacionālās bibliotēkas lasīšanas programma",
+      "https://lnb.lv/lv/bvjz/"
+    ],
+    "learn": [
+      "Skola2030 par mācīšanās stratēģijām",
+      "https://www.skola2030.lv/lv/jaunumi/blogs/kam-skolenam-macisanas-strategijas-un-ka-tas-palidz-macities"
+    ],
+    "budget": [
+      "Latvijas Bankas Naudas skola par budžeta plānošanu",
+      "https://www.naudasskola.lv/lv/par-naudu/budzeta-planosana/budzeta-pamatprincipi"
+    ],
+    "food": [
+      "SPKC ieteikumi ēdienreižu plānošanai",
+      "https://www.spkc.gov.lv/lv/veseliga-uztura-ieteikumi-pieaugusajiem"
+    ],
+    "habit": [
+      "Pētījums par ieraduma sasaisti ar laiku vai ikdienas darbību (angļu valodā, PDF)",
+      "https://discovery.ucl.ac.uk/id/eprint/10118622/1/Jan%20paper.pdf"
+    ],
+    "gardenlog": [
+      "Penn State Extension par dārza dienasgrāmatu (angļu valodā)",
+      "https://extension.psu.edu/keeping-a-garden-journal"
+    ],
+    "recycle": [
+      "Latvijas Zaļais punkts par atkritumu šķirošanu",
+      "https://www.zalais.lv/skirot/kur-skirot"
+    ],
+    "leap": [
+      "ASV Jūras observatorijas skaidrojums par garajiem gadiem (angļu valodā)",
+      "https://aa.usno.navy.mil/faq/leap_years"
+    ],
+    "isoweek": [
+      "Timeanddate par nedēļu numerāciju (angļu valodā)",
+      "https://www.timeanddate.com/date/week-numbers.html"
+    ],
+    "rest": [
+      "Valsts darba inspekcija par pārtraukumiem darbā",
+      "https://www.vdi.gov.lv/lv/atputas-laiks"
+    ],
+    "vocative": [
+      "Latviešu valodas aģentūra par uzrunas formu (PDF)",
+      "https://www.valodaskonsultacijas.lv/lv/questions/855.pdf"
+    ],
+    "letter": [
+      "Latviešu valodas aģentūra par “Tu” un “Jūs” rakstību (PDF)",
+      "https://www.valodaskonsultacijas.lv/en/questions/964.pdf"
+    ],
+    "examlaw": [
+      "Valsts pārbaudes darbu norises laiks",
+      "https://likumi.lv/ta/id/370905-noteikumi-par-valsts-parbaudes-darbu-norises-laiku-2026-2027-macibu-gada"
+    ]
+  },
+  "topics": {
+    "annual": {
+      "art": "tools-art/year",
+      "jump": "Izvēlēties formātu",
+      "title": "Kā plānot nedēļu, kas sākas citā mēnesī?",
+      "tip": "Piektdiena, 30. aprīlis, un svētdiena, 2. maijs, pieder vienai nedēļai. Pārbaudi tās numuru [nedēļu sarakstā](/nedelu-numuri/) un iekrāso abas mēnešu daļas. Latvijā noteiktās svētku dienas vari salīdzināt ar [svētku dienu sarakstu likumā](@holiday).",
+      "faq": [
+        {
+          "question": "Vai abus lapas virzienus var izdrukāt uz vienas A4 lapas?",
+          "answer": "Katrs fails aizņem vienu A4 lapu. Drukas logā izvēlies failam atbilstošo lapas virzienu. Lai datumi paliktu salasāmi, neizvēlies divu lappušu drukāšanu uz vienas loksnes."
+        },
+        {
+          "question": "Vai skolēnu brīvlaiki arī ir apvilkti ar aplīti?",
+          "answer": "Aplītis izceļ svētku dienu. Lai uzreiz redzētu rudens, ziemas un pavasara brīvdienas, izmanto [mācību gada plānotāju](/skolas-brivlaiki/macibu-gada-planotajs/)."
+        },
+        {
+          "question": "Kur atrast lielākas ailes pierakstiem?",
+          "answer": "Atver [drukājamos mēnešu kalendārus](/pdf-kalendari/2027/) un izvēlies vienu mēnesi. Gada lapā atzīmē ilgākus periodus, mēneša lapā ieraksti tikšanās laikus."
+        }
+      ]
+    },
+    "timesheet": {
+      "art": "tools-art/work",
+      "jump": "Izvēlēties mēnesi",
+      "title": "Ko darīt, ja pārtraukumi ir divi?",
+      "tip": "Par divām neapmaksātām pauzēm, kas ilga 15 un 30 minūtes, ailē “Pauze, min” ieraksti 45. Vienas maiņas ilgumu pārbaudi [laika kalkulatorā](/laika-kalkulators/). Prasības atsevišķai darba stundu uzskaitei atrodamas [Darba likuma 137. pantā](@labour).",
+      "faq": [
+        {
+          "question": "Vai Excel failā ir tikai izvēlētais mēnesis?",
+          "answer": "Excel darbgrāmatā ir visa gada mēneši. Ja vajadzīga viena mēneša izdruka, izvēlies vajadzīgo mēnesi un atver PDF."
+        },
+        {
+          "question": "Vai 7 stundas un 30 minūtes pieraksta kā 7,30?",
+          "answer": "Decimālskaitlī tās ir 7,5 stundas. Excel ailēs sākuma un beigu laiku ievadi, piemēram, 08:00 un 15:30."
+        },
+        {
+          "question": "Vai nakts stundas jāpieskaita kopējam stundu skaitam vēlreiz?",
+          "answer": "Ja no astoņām nostrādātajām stundām divas bija naktī, kopā ir astoņas stundas. Nakts darba ailē atsevišķi norādi divas. Pamatalgas aprēķinam noderēs [stundas likmes kalkulators](/stundas-likmes-kalkulators/)."
+        }
+      ]
+    },
+    "leave": {
+      "art": "tools-art/vacation",
+      "jump": "Atvērt grafiku",
+      "title": "Kas aizvietos kolēģi svētku nedēļā?",
+      "tip": "Ja grafiks aptver 23. un 24. jūniju, salīdzini komandas ieceres ar [jūnija darba dienām](/darba-dienu-kalendars/2027/). [Līgo diena un Jāņu diena ir svētku dienas](@holiday). Cilvēkiem, kas strādā maiņās, pārbaudi arī viņu maiņu grafiku.",
+      "faq": [
+        {
+          "question": "Kā atzīmēt atvaļinājumu pāri mēneša beigām?",
+          "answer": "Lejupielādē abas lapas un katram cilvēkam saglabā to pašu rindu. Pie pirmā mēneša pēdējās dienas uzzīmē bultiņu uz nākamo lapu."
+        },
+        {
+          "question": "Ko darīt, ja komandā ir vairāk par astoņiem cilvēkiem?",
+          "answer": "Drukā otru tā paša mēneša lapu. Vienā lapā vēlams apvienot darbiniekus, kuri cits citu aizvieto."
+        },
+        {
+          "question": "Vai iekrāsotās ailes rāda izmantotās atvaļinājuma dienas?",
+          "answer": "Tonējums norāda kalendāra dienas veidu. Savu prombūtni atzīmē ar burtu vai svītru. Vienu konkrētu periodu vari izskatīt [atvaļinājuma plānotājā](/atvalinajuma-planotajs/)."
+        }
+      ]
+    },
+    "study": {
+      "art": "tools-art/study",
+      "jump": "Atvērt plānotāju",
+      "title": "No semināra līdz eksāmenam",
+      "tip": "[Studiju kalendārā](/studiju-kalendars/) atrodi semestra robežas. Ja studē LU, salīdzini tās ar [Latvijas Universitātes akadēmisko kalendāru](@lu). Katram kursam pievieno docētāja paziņoto datumu un telpu.",
+      "faq": [
+        {
+          "question": "Cik kursiem paredzēta lapa?",
+          "answer": "Tabulā ir deviņas rindas. Ja vienā kursā ir gan rakstu darbs, gan mutiskais pārbaudījums, vari tam izmantot divas rindas."
+        },
+        {
+          "question": "Kā ieplānot darbu, kas jāiesniedz divas nedēļas pirms eksāmena?",
+          "answer": "[Nedēļu skaitītājā](/nedelu-skaititajs/) izvēlies “Atņemt nedēļas”, ieraksti eksāmena datumu un skaitli 2. Pārbaudi, vai iegūtajā dienā iesniegšana ir iespējama."
+        },
+        {
+          "question": "Ko ierakstīt ailē “Telpa / saite”, ja lekcija ir tiešsaistē?",
+          "answer": "Norādi platformu un vietu kursa vidē, piemēram, “Moodle, 5. tēma”. Izdrukā, ko turēsi kopīgā telpā, neiekļauj paroli."
+        }
+      ]
+    },
+    "ab": {
+      "art": "tools-art/timetable",
+      "jump": "Atvērt sarakstu",
+      "title": "Kā pierakstīt atšķirīgus zvanu laikus?",
+      "tip": "Ieraksti katras stundas sākuma un beigu laiku abās tabulās. Ja vajadzīga tikai viena nedēļa, izvēlies [parasto stundu sarakstu](/stundu-saraksts/). Mācību stundu ilgumu regulē [Vispārējās izglītības likums](@periods).",
+      "faq": [
+        {
+          "question": "Vai A nedēļa vienmēr atbilst nepāra nedēļas numuram?",
+          "answer": "Burti apzīmē skolas noteikto ciklu. Par sākumpunktu ņem vienu zināmu A nedēļas pirmdienu un pēc brīvlaika vēlreiz pārbaudi skolas paziņojumu."
+        },
+        {
+          "question": "Vai A un B nedēļa ir divos atsevišķos failos?",
+          "answer": "Abas tabulas ir vienā horizontālā A4 lapā. Katrai ir sava vieta pirmdienas datumam un astoņām stundām katrā darbdienā."
+        },
+        {
+          "question": "Kur pierakstīt uzdevumu, kas dots A nedēļā, bet jānodod B nedēļā?",
+          "answer": "[Mājasdarbu lapā](/drukajamas-veidnes/majasdarbu-planotajs/) norādi precīzu nodošanas datumu. Pie priekšmeta vari pievienot “B”, lai uzreiz būtu redzams, kurā tabulā meklēt stundu."
+        }
+      ]
+    },
+    "books": {
+      "art": "category-vector/school",
+      "jump": "Skatīt dienasgrāmatu",
+      "title": "Kuru grāmatu lasīt nākamo?",
+      "tip": "Ļauj bērnam izvēlēties divus interesantus nosaukumus no [Latvijas Nacionālās bibliotēkas lasīšanas programmas](@library). Pirms [skolas brīvlaika](/skolas-brivlaiki/2027/) bibliotēkā noskaidro, cik ilgi grāmatas drīkstēs paturēt.",
+      "faq": [
+        {
+          "question": "Vai par katru nodaļu jāraksta garš atstāsts?",
+          "answer": "Pietiek ar vienu konkrētu notikumu un to, ko varonis izlēma. Piemēram, “Meitene atrada atslēgu un nolēma vispirms to parādīt brālim.”"
+        },
+        {
+          "question": "Kā aizpildīt dienasgrāmatu, ja grāmatu lasām kopā?",
+          "answer": "Bērns var uzzīmēt vienu ainu un izstāstīt, kāpēc to izvēlējās. Pieaugušais var pierakstīt viņa teikto tieši bērna vārdiem."
+        },
+        {
+          "question": "Ko darīt, ja grāmatu lasu ilgāk par septiņām reizēm?",
+          "answer": "Turpini nākamajā lapā ar to pašu nosaukumu un autoru. Ja skolā jāiesniedz arī atsauksme, tās termiņu atzīmē [mājasdarbu plānotājā](/drukajamas-veidnes/majasdarbu-planotajs/)."
+        }
+      ]
+    },
+    "homework": {
+      "art": "tools-art/school",
+      "jump": "Skatīt nedēļu",
+      "title": "Kā ieplānot lasīšanu un rakstīšanu dažādās dienās?",
+      "tip": "Ja piektdien jāiesniedz grāmatas apskats, otrdien [lasīšanas dienasgrāmatā](/drukajamas-veidnes/lasisanas-dienasgramata/) izvēlies spilgtāko ainu. Trešdien uzraksti melnrakstu un ceturtdien to pārlasi. Vairāk paņēmienu atradīsi [Skola2030 rakstā par mācīšanās stratēģijām](@learn).",
+      "faq": [
+        {
+          "question": "Vai viena rinda paredzēta vienai dienai?",
+          "answer": "Viena rinda ir vienam uzdevumam. Lapā ir 14 rindas, tāpēc uz vienu datumu var ierakstīt vairākus darbus."
+        },
+        {
+          "question": "Kad atzīmēt “Gatavs”, ja darbs jānosūta elektroniski?",
+          "answer": "Pēc iesniegšanas atver nosūtīto failu un pārbaudi, vai tā ir īstā versija. Tad atzīmē rūtiņu."
+        },
+        {
+          "question": "Kā neaizmirst materiālus nākamajai stundai?",
+          "answer": "Salīdzini [A un B nedēļas sarakstu](/stundu-saraksts/a-b-nedelas/) ar nākamās dienas darbiem. Apakšā pie “Kas jāieliek somā?” ieraksti vajadzīgo, piemēram, cirkuli vai darba burtnīcu."
+        }
+      ]
+    },
+    "budget": {
+      "art": "category-vector/calculator",
+      "jump": "Atvērt budžeta lapu",
+      "title": "Vai rēķins jau ir ieskaitīts?",
+      "tip": "Ja atsevišķi pieraksti īri un komunālos maksājumus, kalkulatorā tos vari apvienot vienā summā. Iepirkumus no [nedēļas ēdienkartes](/drukajamas-veidnes/edienkarte-nedelai/) pievieno citiem izdevumiem. Par plānotās un iztērētās naudas salīdzināšanu lasi [Latvijas Bankas Naudas skolā](@budget).",
+      "faq": [
+        {
+          "question": "Vai ienākumos rakstīt algu pirms vai pēc nodokļiem?",
+          "answer": "Ieraksti kontā saņemto summu. Ja zini tikai bruto algu, aptuvenu neto summu var iegūt [algas nodokļu kalkulatorā](/nodoklu-kalkulators/)."
+        },
+        {
+          "question": "Kāpēc atlikums ir negatīvs?",
+          "answer": "Plānotie izdevumi kopā ar uzkrājumiem pārsniedz ienākumus. Vispirms pārbaudi, vai, piemēram, kopējā mājokļa summā jau ietilpst elektrības rēķins."
+        },
+        {
+          "question": "Vai mani aprēķini būs redzami PDF failā?",
+          "answer": "PDF ir neaizpildīta veidne. Kalkulatorā vari izmēģināt vairākus variantus un izvēlētās summas pārrakstīt ailē “Plānots”."
+        }
+      ]
+    },
+    "meals": {
+      "art": "tools-art/family",
+      "jump": "Skatīt ēdienkarti",
+      "title": "Viena iepirkšanās divām vakariņām",
+      "tip": "Ja otrdien gatavosi dārzeņu zupu un trešdien sacepumu, saskaiti abām receptēm vajadzīgos burkānus. Pirkuma summu ieraksti [ģimenes budžetā](/drukajamas-veidnes/gimenes-budzets/). Ēdienu izvēlei noder [SPKC ieteikumi pieaugušo uzturam](@food).",
+      "faq": [
+        {
+          "question": "Kur atzīmēt pusdienas darbam vai skolai?",
+          "answer": "Katras dienas labajā malā ir aile “Līdzi ņemšanai”. Pie ēdiena pieraksti cilvēka vārdu vai nepieciešamo kārbu skaitu."
+        },
+        {
+          "question": "Ko rakstīt sadaļā “Nedēļas vidū jānopērk”?",
+          "answer": "Atstāj tur produktus, ko plāno iegādāties tuvāk gatavošanas dienai. Pie katras rindas pieraksti iepirkšanās dienu, lai nenopirktu to pašu jau pirmajā reizē."
+        },
+        {
+          "question": "Vai ēdienkarti var lietot, ja katru vakaru mājās ir cits cilvēku skaits?",
+          "answer": "Jā. No [ģimenes kalendāra](/gimenes-kalendars/) pārnes vakarus, kuros kāds būs prom, un pie katra ēdiena iekavās ieraksti porciju skaitu."
+        }
+      ]
+    },
+    "habits": {
+      "art": "tools-art/month",
+      "jump": "Izvēlēties mēnesi",
+      "title": "Kā atcerēties pirmo atzīmi?",
+      "tip": "Ieraksti [dienas plānotājā](/dienas-planotajs/) darbību kopā ar tās sākuma brīdi, piemēram, “pēc brokastīm izlasīt divas lappuses”. Par saikni ar laiku vai ierastu darbību lasi [pētījumā par paradumu veidošanos](@habit) (PDF angļu valodā).",
+      "faq": [
+        {
+          "question": "Kā aprēķināt, cik bieži izdevās ievērot plānu?",
+          "answer": "Ja iecerēji 12 pastaigas un devies deviņās, izpildīji 9 no 12 reizēm jeb 75 %. Ailē “Kopā” vari ierakstīt 9/12."
+        },
+        {
+          "question": "Vai katrs mēnesis jādrukā atsevišķi?",
+          "answer": "Katram mēnesim ir savs fails ar atbilstošo dienu skaitu. [Gada kalendārā](/drukajamas-veidnes/kalendars-a4/) vari atzīmēt vienu datumu katra mēneša rezultātu salīdzināšanai."
+        },
+        {
+          "question": "Vai varu sākt mēneša vidū?",
+          "answer": "Jā. Pārsvītro ailes pirms sākuma datuma. Tās nepieskaiti reizēm, kad biji iecerējis pildīt uzdevumu."
+        }
+      ]
+    },
+    "garden": {
+      "art": "category-vector/garden",
+      "jump": "Skatīt dārza lapu",
+      "title": "Cik dienās parādījās pirmie asni?",
+      "tip": "Salīdzini sējas un sadīgšanas datumu vienai šķirnei divās vietās. Pie [paprikas sējas plāna](/sejas-kalendars/paprika/) pieraksti arī to, vai pods stāvēja uz palodzes vai siltumnīcā. [Penn State dārza pierakstu ceļvedī](@gardenlog) ir vēl citi piemēri angļu valodā.",
+      "faq": [
+        {
+          "question": "Kā atšķirt vienas šķirnes stādus, kas sēti dažādos datumos?",
+          "answer": "Uz poda un tabulā raksti vienādu īsu apzīmējumu, piemēram, P1 un P2. Pārstādot pārcel marķieri līdzi augam."
+        },
+        {
+          "question": "Ko atzīmēt, ja sēju uzreiz dobē?",
+          "answer": "Ailē “Izstādīšana” ievelc svītru. Pie sējas ieraksti datumu un vietu. Šādu ierakstu var salīdzināt ar [ķirbju audzēšanu no dēstiem](/sejas-kalendars/kirbji/)."
+        },
+        {
+          "question": "Kā salīdzināt ražu no dažāda lieluma dobēm?",
+          "answer": "Blakus ražas svaram atzīmē arī dobes platību. Piemēram, no 2 m² ievākti 6 kg nozīmē 3 kg uz kvadrātmetru."
+        }
+      ]
+    },
+    "chores": {
+      "art": "category-vector/family",
+      "jump": "Atvērt grafiku",
+      "title": "Kad iznest sašķiroto iepakojumu?",
+      "tip": "[Šķirošanas vietu kartē](@recycle) atrodiet tuvāko punktu un pārbaudiet, ko tur pieņem. [Ģimenes kalendārā](/gimenes-kalendars/) izvēlieties dienu, kad kāds tam brauks garām, un ierakstiet viņa vārdu pie uzdevuma.",
+      "faq": [
+        {
+          "question": "Cik darbu var sadalīt vienā lapā?",
+          "answer": "Vienā nedēļas lapā ir 11 darba rindas. Katram uzdevumam var norādīt atbildīgo un atzīmēt vienu vai vairākas dienas."
+        },
+        {
+          "question": "Kā atšķirt ieplānotos darbus no pabeigtajiem?",
+          "answer": "Plānojot ievelciet tukšu aplīti. Kad darbs pabeigts, ievelciet tajā ķeksīti. Šādi pietiek ar vienu pildspalvu."
+        },
+        {
+          "question": "Kur atzīmēt darbu, kas atkārtojas tikai katru otro nedēļu?",
+          "answer": "Nedēļas lapā norādiet tikai konkrēto reizi. Ja vēlaties redzēt visu mēnesi, atkārtojumus atzīmējiet [paradumu kalendārā](/drukajamas-veidnes/paradumu-kalendars/)."
+        }
+      ]
+    },
+    "advent": {
+      "art": "tools-art/advent",
+      "jump": "Skatīt kartītes",
+      "title": "Ko lasīt 3. decembra vakarā?",
+      "tip": "Trešajā kartītē jāizvēlas ziemas stāsts. Idejas var meklēt [Latvijas Nacionālās bibliotēkas grāmatu izlasē bērniem un jauniešiem](@library). [Ģimenes kalendārā](/gimenes-kalendars/) atzīmējiet vakaru, kad mājās būs arī kāds, kas stāstu noklausīsies.",
+      "faq": [
+        {
+          "question": "Vai uzdevumus var lietot bez printera?",
+          "answer": "Jā. Atver sarakstu “Visi 24 uzdevumi” un katru vakaru izlasi attiecīgā datuma rindiņu. Bērns var uzzīmēt savu kartīti."
+        },
+        {
+          "question": "Kā drukāt, lai, izgriežot kartītes, nezaudētu nākamos uzdevumus?",
+          "answer": "Izvēlies vienpusēju druku uz divām A4 loksnēm. Divpusējā drukā divi dažādi uzdevumi var nokļūt uz vienas kartītes abām pusēm."
+        },
+        {
+          "question": "Vai decembra uzdevumu var pārcelt uz brīvdienu?",
+          "answer": "Jā. Piemēram, 4. decembra pastaigu varat samainīt ar 5. decembra papīra eglītes gatavošanu. Nedēļas dienas var redzēt [Adventes kalendārā](/adventes-kalendars/2027/)."
+        }
+      ]
+    },
+    "school": {
+      "art": "category-vector/timetable",
+      "jump": "Atvērt gada plānu",
+      "title": "Kā salīdzināt divu klašu grafikus?",
+      "tip": "[Mācību gada brīvlaiku tabulā](/skolas-brivlaiki/2027-28/) atrodi abu bērnu klases. Ar vienu krāsu atzīmē kopīgās brīvdienas un ar diviem atšķirīgiem simboliem katras klases pēdējo skolas dienu. Datumi publicēti [ministrijas lēmumā par mācību gada norisi](@schoollaw).",
+      "faq": [
+        {
+          "question": "Vai plānotājā ir arī 2028. gada pavasaris?",
+          "answer": "Jā. Vienā lapā ir 12 mēneši no 2027. gada septembra līdz 2028. gada augustam. Pavasara brīvdienas tajā ir no 13. līdz 17. martam."
+        },
+        {
+          "question": "Kāpēc devītajai un divpadsmitajai klasei ir atsevišķi beigu datumi?",
+          "answer": "Izlaiduma klašu mācību gads turpinās arī pārbaudījumu laikā. Konkrēto izlaiduma pasākuma dienu nosaka skola."
+        },
+        {
+          "question": "Kur ierakstīt, ar kuru nedēļu sākas otrais semestris?",
+          "answer": "Kad skola to paziņo, pie janvāra pirmās mācību dienas pieraksti A vai B. Atsevišķā [divu nedēļu stundu sarakstā](/stundu-saraksts/a-b-nedelas/) ieraksti priekšmetus un kabinetus."
+        }
+      ]
+    },
+    "accounting": {
+      "art": "tools-art/tax",
+      "jump": "Atlasīt termiņus",
+      "title": "Iesniegšana un samaksa vienā mēnesī",
+      "tip": "Salīdzini [VID ziņojuma iesniegšanas kārtību](@vidjob) ar izvēlēto grafiku. Ja pie datuma redzi piezīmi “Pamatdatums”, [darba dienu kalendārā](/darba-dienu-kalendars/2027/) vari pārbaudīt, kura brīvdiena ietekmēja termiņu.",
+      "faq": [
+        {
+          "question": "Vai mēnesis filtrā apzīmē periodu, par kuru gatavots pārskats?",
+          "answer": "Filtrā izvēlies mēnesi, kurā pienāk termiņš. Piemēram, februārī meklē darba devēja ziņojumu par janvāri."
+        },
+        {
+          "question": "Kur meklēt PVN deklarāciju par pirmo ceturksni?",
+          "answer": "Ja deklarē reizi ceturksnī, izvēlies “PVN par ceturksni” un aprīli. Perioda sākumu un beigas vari pārbaudīt [ceturkšņu kalendārā](/ceturksnu-kalendars/). Savu deklarēšanas periodu apstiprini VID EDS."
+        },
+        {
+          "question": "Vai kalendāra fails atjaunosies pēc izmaiņām VID?",
+          "answer": "Saglabātajā failā ir tikai lejupielādes brīdī atlasītie termiņi. Ja datumus precizē, labo ierakstu arī savā kalendārā."
+        }
+      ]
+    },
+    "hourly": {
+      "art": "tools-art/calculator",
+      "jump": "Rēķināt likmi",
+      "title": "Kuras stundas izmantot salīdzinājumā?",
+      "tip": "No [darba laika tabeles](/drukajamas-veidnes/darba-laika-uzskaites-tabele/) paņem apmaksāto stundu kopsummu par to pašu periodu, uz kuru attiecas bruto summa. Ja nepieciešama darba samaksas aprēķinā lietojamā likme, pārbaudi [Darba likumā noteikto stundas algas likmes aprēķinu](@labour).",
+      "faq": [
+        {
+          "question": "Kā aprēķināt algu, ja zinu stundas likmi?",
+          "answer": "Izvēlies “Mēneša algu” un ievadi likmi, stundas un atlikušās minūtes. Piemēram, 80 stundas un 15 minūtes par 10 € stundā dod 802,50 € bruto."
+        },
+        {
+          "question": "Vai drīkstu ierakstīt 90 papildu minūtes?",
+          "answer": "Minūšu laukā paredzēti skaitļi no 0 līdz 59. Par 90 minūtēm stundu laukā pieskaiti vienu stundu, minūtēs ieraksti 30."
+        },
+        {
+          "question": "Vai rezultāts jau ir summa uz rokas?",
+          "answer": "Tā ir bruto summa bez atsevišķi aprēķinātām piemaksām. Lai novērtētu neto algu, pārnes mēneša bruto summu uz [nodokļu kalkulatoru](/nodoklu-kalkulators/)."
+        }
+      ]
+    },
+    "raise": {
+      "art": "category-vector/work",
+      "jump": "Salīdzināt algas",
+      "title": "Kā salīdzināt piedāvājumus ar atšķirīgu slodzi?",
+      "tip": "Vispirms [aprēķini katra piedāvājuma stundas likmi](/stundas-likmes-kalkulators/), tad šeit salīdzini mēnešalgas pie vienādiem nodokļu nosacījumiem. Ja maini darbavietu, pārbaudi, kur iesniegta nodokļa grāmatiņa un kā piemēro [neapliekamo minimumu](@vidmin).",
+      "faq": [
+        {
+          "question": "Pret kuru summu rēķināti procenti?",
+          "answer": "Bruto algas starpību dala ar pašreizējo bruto algu. Pieaugums no 1500 € līdz 1650 € ir 150 € jeb 10 %. Ja sākuma summa ir nulle, procentus nerāda."
+        },
+        {
+          "question": "Kāpēc pazūd apgādājamo lauks?",
+          "answer": "Ja atzīmē, ka nodokļa grāmatiņa nav iesniegta, kalkulators šī darba devēja mēneša aprēķinā neiekļauj atvieglojumus par apgādājamiem."
+        },
+        {
+          "question": "Kā plānot pielikumu, ja tas būs tikai no jūlija?",
+          "answer": "Pie nemainīgiem nosacījumiem reizini mēneša neto starpību ar 6. [Ģimenes budžetā](/drukajamas-veidnes/gimenes-budzets/) jauno summu ieraksti mēnesī, kad saņemsi pirmo palielināto algu."
+        }
+      ]
+    },
+    "gmi": {
+      "art": "category-vector/family",
+      "jump": "Pārbaudīt slieksni",
+      "title": "Kurus ienākumus ievadīt?",
+      "tip": "Izmanto visu mājsaimniecībai izvērtēto mēneša ienākumu kopsummu. Ja neesi drošs, kā uzskaitīt kādu maksājumu, pārbaudi [Labklājības ministrijas skaidrojumu par GMI pabalstu](@gmi) vai jautā savam sociālajam dienestam. Par iesniegšanu lasi [GMI pabalsta ceļvedī](/pabalstu-izmaksas/gmi-pabalsts/).",
+      "faq": [
+        {
+          "question": "Kāds ir 2027. gada slieksnis diviem cilvēkiem?",
+          "answer": "Pirmajam cilvēkam paredzēto 207 € un otrajam paredzēto 145 € summa ir 352 € mēnesī. Ja izvērtētie ienākumi kopā ir 300 €, aprēķinātā starpība ir 52 €."
+        },
+        {
+          "question": "Ko nozīmē 0 € rezultātā?",
+          "answer": "Ievadītie ienākumi sasniedz vai pārsniedz šeit aprēķināto GMI slieksni. Tas pats par sevi nenosaka tiesības uz [mājokļa pabalstu](/pabalstu-izmaksas/majokla-pabalsts/)."
+        },
+        {
+          "question": "Vai ar aprēķinu pietiek pabalsta pieprasīšanai?",
+          "answer": "Pieteikums jāiesniedz pašvaldības sociālajā dienestā. Šis rīks nerada iesniegumu un nenosūta ievadītos datus dienestam."
+        }
+      ]
+    },
+    "quarter": {
+      "art": "tools-art/year",
+      "jump": "Skatīt ceturkšņus",
+      "title": "Kāpēc ar dienu skaitu vien nepietiek?",
+      "tip": "Salīdzini [katra mēneša darba stundas](/darba-dienu-kalendars/2027/) un apskati saīsināto dienu sarakstu zem tabulas. Pirms svētkiem darba laiku var ietekmēt [Darba likuma 135. pants](@labour). Tabulā izmantots piecu darbdienu grafiks.",
+      "faq": [
+        {
+          "question": "Kad sākas katrs kalendāra ceturksnis?",
+          "answer": "Pirmais sākas 1. janvārī, otrais 1. aprīlī, trešais 1. jūlijā un ceturtais 1. oktobrī. Katrs ietver trīs pilnus mēnešus."
+        },
+        {
+          "question": "Vai periodā ir ieskaitīta arī ceturkšņa pēdējā diena?",
+          "answer": "Jā. Piemēram, 30. jūnijs ir otrā ceturkšņa pēdējā diena. Darba dienu kopsummā šī diena ietilpst tikai tad, ja tā ir darbdiena."
+        },
+        {
+          "question": "Kā atrast pārskata iesniegšanas mēnesi?",
+          "answer": "Atver [grāmatveža kalendāru](/gramatveza-kalendars/2027/) un atlasi savu grafiku. Piemēram, ceturkšņa PVN deklarācijas termiņš par aprīli, maiju un jūniju meklējams jūlijā."
+        }
+      ]
+    },
+    "age": {
+      "art": "category-vector/gift",
+      "jump": "Aprēķināt vecumu",
+      "title": "Cik dienu palicis līdz jubilejai?",
+      "tip": "Spied “Šodien” un zem rezultāta atrodi nākamās dzimšanas dienas datumu un atlikušo dienu skaitu. Ja dzimšanas diena ir 29. februārī, [garo gadu kalendārā](/garais-gads/) vari atrast nākamo gadu ar šo datumu. [ASV Jūras observatorija skaidro garo gadu likumu](@leap) angļu valodā.",
+      "faq": [
+        {
+          "question": "Kā noskaidrot vecumu pirmajā skolas dienā?",
+          "answer": "Ievadi dzimšanas datumu un kā salīdzinājuma datumu norādi attiecīgā gada 1. septembri. Rezultāts parāda vecumu tieši tajā rītā, neņemot vērā dzimšanas laiku."
+        },
+        {
+          "question": "Kāpēc dzimšanas datumā pagājušo dienu skaits ir nulle?",
+          "answer": "Kalkulators skaita starpību starp datumiem. No vienas dienas līdz nākamajai paiet viena diena, bet no datuma līdz tam pašam datumam nav pagājusi neviena."
+        },
+        {
+          "question": "Kā atgriezties pie pašreizējā vecuma?",
+          "answer": "Spied “Šodien”. Dzimšanas datums paliks ievadīts, bet salīdzinājumam tiks lietota šodiena Latvijā. Apsveikumu vari izveidot [dzimšanas dienas kartīšu lapā](/apsveikumi-dzimsanas-diena/)."
+        }
+      ]
+    },
+    "weeks": {
+      "art": "tools-art/week",
+      "jump": "Skaitīt nedēļas",
+      "title": "Kalendāra nedēļa vai septiņas dienas?",
+      "tip": "[ISO nedēļu tabulā](/nedelu-numuri/) pirmdienai un nākamajai svētdienai ir viens numurs. Starp šiem datumiem ir sešas dienas, bet kopā ar abām dienām sanāk septiņas. Skatīt arī [nedēļu numerācijas skaidrojumu](@isoweek) angļu valodā.",
+      "faq": [
+        {
+          "question": "Kā noskaidrot, kurš datums būs pēc 12 nedēļām?",
+          "answer": "Izvēlies “Pieskaitīt nedēļas” un ievadi 12. Kalkulators sākuma datumam pieskaitīs 84 dienas. Nedēļas diena paliks tā pati."
+        },
+        {
+          "question": "Vai aprēķinā ir arī sestdienas un svētdienas?",
+          "answer": "Jā, katrā pilnā nedēļā ir septiņas dienas, ieskaitot svētku dienas. Citu datumu darbību veikšanai izmanto [datumu kalkulatoru](/datumu-kalkulators/)."
+        },
+        {
+          "question": "Kā saskaitīt visas brīvlaika dienas no pirmdienas līdz piektdienai?",
+          "answer": "Atrodi datumus [skolas brīvlaiku sarakstā](/skolas-brivlaiki/2027/), ievadi tos un atzīmē “Ieskaitot abas dienas”. Rezultāts būs piecas dienas."
+        }
+      ]
+    },
+    "hours": {
+      "art": "tools-art/shift",
+      "jump": "Rēķināt laiku",
+      "title": "Ko ierakstīt pārtraukuma ailē?",
+      "tip": "Saskaiti tikai tās pauzes, kas jāatņem no kopējā laika. Par pārtraukumu ieskaitīšanu darba laikā lasi [Valsts darba inspekcijas skaidrojumu](@rest). Rezultātu pārnes uz attiecīgo [darba laika tabeles](/drukajamas-veidnes/darba-laika-uzskaites-tabele/) datumu.",
+      "faq": [
+        {
+          "question": "Ko izvēlēties, ja maiņa beidzas pusnaktī?",
+          "answer": "Ieraksti beigu laiku 00:00 un norādi “Nākamajā dienā”. Ja sākums ir 16:00 un pauzes nav, paiet astoņas stundas."
+        },
+        {
+          "question": "Kā ievadīt divas 15 minūšu pauzes un pusstundu pusdienām?",
+          "answer": "Ja visas trīs pauzes jāatņem, laukā “Pārtraukums minūtēs” ieraksti 60. Pārtraukuma summa nevar būt lielāka par visu izvēlēto laika posmu."
+        },
+        {
+          "question": "Kā pārvērst laiku samaksā?",
+          "answer": "[Stundas likmes kalkulatorā](/stundas-likmes-kalkulators/) izvēlies mēneša algas aprēķinu un ievadi apmaksātās stundas un minūtes atsevišķi. Izmanto laiku pēc neapmaksāto paužu atņemšanas."
+        }
+      ]
+    },
+    "zones": {
+      "art": "category-vector/earth",
+      "jump": "Salīdzināt laikus",
+      "title": "Saruna pāri pusnaktij",
+      "tip": "Ja Rīgā 15. janvārī ir plkst. 00.30, Londonā vēl ir 14. janvāra vakars. Pirms atkārtotas sapulces pārbaudi [pulksteņa maiņas datumus Latvijā](/pulkstena-pargriesana/) un [Eiropas Komisijas publicēto grafiku](@summer).",
+      "faq": [
+        {
+          "question": "Kuru datumu ievadīt, ja otrā valstī jau ir rītdiena?",
+          "answer": "Abi ievades lauki attiecas uz Rīgu. Rezultātā līdzās otras pilsētas pulkstenim redzēsi arī turienes datumu."
+        },
+        {
+          "question": "Kāpēc rudenī vienam laikam ir divi rezultāti?",
+          "answer": "Kad Latvija pāriet uz ziemas laiku, vienu stundu pulkstenis rāda divreiz. Pie abiem variantiem redzama Rīgas nobīde no UTC. Salīdzini to ar ielūguma laika joslu."
+        },
+        {
+          "question": "Vai varu uzzināt, cikos sākas Latvijas spēle, ja esmu ārzemēs?",
+          "answer": "No [hokeja spēļu grafika](/hokejs/2027/) paņem Latvijas datumu un sākuma laiku. Izvēlies sarakstā pilsētu, kurā skatīsies spēli."
+        }
+      ]
+    },
+    "golden": {
+      "art": "tools-art/sunrise",
+      "jump": "Skatīt gaismas laikus",
+      "title": "Cikos doties uz fotografēšanas vietu?",
+      "tip": "[Saullēkta un saulrieta tabulā](/saullekts-saulriets/) atrodi to pašu pilsētu un dienu. Ja gribi nofotografēt pirmos starus, ieplāno ierašanos pirms saullēkta. [Zelta stundas skaidrojumā](@suncalc) angļu valodā redzams, kā gaisma mainās līdz ar Saules augstumu.",
+      "faq": [
+        {
+          "question": "Vai “Rīt” nozīmē nākamo dienu pēc ievadītā datuma?",
+          "answer": "Poga atlasa rītdienu pēc Latvijas laika. Ja salīdzini divas citas dienas, izvēlies tās datuma laukā."
+        },
+        {
+          "question": "Vai šeit ņemti vērā mākoņi un ēku ēnas?",
+          "answer": "Aprēķins izmanto Saules stāvokli pilsētas centrā. Ēnainā pagalmā pārbaudi, kad Saule aiziet aiz jumta. Pie atklātas jūras redzamība var būt citāda."
+        },
+        {
+          "question": "Kāpēc vienā datumā Rīgai un Liepājai laiki atšķiras?",
+          "answer": "Abas pilsētas lieto vienu pulksteņa laiku, bet atrodas dažādos garuma un platuma grādos. Salīdzinājumam izvēlies abas pilsētas arī [dienas garuma tabulā](/dienas-garums/)."
+        }
+      ]
+    },
+    "hockey": {
+      "art": "tools-art/holidays",
+      "jump": "Skatīt spēles",
+      "title": "Latvija pret Somiju, 14. maijs",
+      "tip": "Pirmā spēle sākas plkst. 21.20 Latvijā un plkst. 20.20 Manheimā. Ja skatīsies citur, [pārrēķini sākuma laiku](/laika-joslas/) no Rīgas laika. Norises vietu un iespējamās izmaiņas pārbaudi [IIHF spēļu kalendārā](@iihf).",
+      "faq": [
+        {
+          "question": "Vai varu lejupielādēt tikai vienu Latvijas spēli?",
+          "answer": "Jā. Izvēlnē “Spēle” atlasi pretinieku un saglabā spēles laiku. Lai pievienotu visas septiņas grupas spēles, atjauno atlasi “Visi datumi”."
+        },
+        {
+          "question": "Kā ierakstīt rezultātu, ja Latvija spēlē viesos?",
+          "answer": "Drukātajā lapā Latvijas gūtos vārtus raksti pirmajā ailē visas septiņas reizes. Piemēram, ja Latvija iemet trīs un pretinieks divus, ieraksti 3:2."
+        },
+        {
+          "question": "Vai grupas spēļu lapā ir arī ceturtdaļfināls?",
+          "answer": "Tajā ir tikai Latvijas spēles A grupā līdz 25. maijam. Ja izlase turpina turnīru, nākamo spēli vari atzīmēt [maija kalendārā](/kalendars/2027/maijs/) pēc pāra apstiprināšanas."
+        }
+      ]
+    },
+    "town": {
+      "art": "category-vector/city",
+      "jump": "Izvēlēties pilsētu",
+      "title": "Divi maršruti vienai nedēļas nogalei",
+      "tip": "Kuldīgas programma plānota 16. un 17. jūlijā. [Svētki “Cēsis 821”](@cesis) turpinās arī svētdien, 18. jūlijā. Ja interesē amatnieku tirdziņi, salīdzini šos datumus ar [Latvijas gadatirgu sarakstu](/gadatirgi/).",
+      "faq": [
+        {
+          "question": "Kurā datumā abas pilsētas svin vienlaikus?",
+          "answer": "Gan piektdien, 16. jūlijā, gan sestdien, 17. jūlijā. Izvēlies konkrētu koncertu vai gājienu pēc pilsētas programmas publicēšanas."
+        },
+        {
+          "question": "Vai Rīgas dzimšanas diena ir tajā pašā nedēļas nogalē?",
+          "answer": "Rīgas svinību datums ir sestdiena, 14. augusts. [Rīgas dzimšanas dienas lapā](/pasakumi/rigas-dzimsanas-diena/) vari pārbaudīt informāciju par norisi."
+        },
+        {
+          "question": "Kāpēc kalendārā svētki aizņem visu dienu?",
+          "answer": "Sarakstā norādīts svētku periods. Kad rīkotājs publicē konkrētā pasākuma sākumu, pievieno to atsevišķi, piemēram, kā sestdienas vakara koncertu."
+        }
+      ]
+    },
+    "graves": {
+      "art": "category-vector/memorial",
+      "jump": "Meklēt novadu",
+      "title": "Ko noskaidrot pirms brauciena?",
+      "tip": "Piemēram, [Ludzas draudzes paziņojumos](@ludza) atrodi kapsētas nosaukumu un pārbaudi gadskaitli. Kad datums apstiprināts, [ģimenes kalendārā](/gimenes-kalendars/) atsevišķi atzīmē izbraukšanas laiku, lai to nesajauktu ar dievkalpojuma sākumu.",
+      "faq": [
+        {
+          "question": "Vai drīkstu izmantot iepriekšējā gada datumu?",
+          "answer": "Arhīva paziņojums palīdz atrast draudzi vai kapsētas nosaukumu. Pirms brauciena pārbaudi jaunāko paziņojumu vai piezvani draudzei."
+        },
+        {
+          "question": "Kāpēc laukā nav jau ievadīta datuma un laika?",
+          "answer": "Vienā novadā dažādām kapsētām var būt citi laiki. Ieraksti vietu, datumu un sākumu no konkrētās kapsētas paziņojuma. Failā nonāks tikai tava izvēle."
+        },
+        {
+          "question": "Vai kapusvētki un Mirušo piemiņas diena ir viens notikums?",
+          "answer": "Katrai kapsētai ir savs kapusvētku grafiks. [Mirušo piemiņas dienas kalendārā](/svetki-un-tradicijas/miruso-pieminas-diena/) norādīta atsevišķa piemiņas diena."
+        }
+      ]
+    },
+    "fair": {
+      "art": "category-vector/location",
+      "jump": "Skatīt gadatirgus",
+      "title": "Ko pārbaudīt pirms došanās uz tirgu?",
+      "tip": "Tirdzniecības laiks var būt īsāks par visas norises laiku. Jūnija braucienam pārbaudi [Brīvdabas muzeja gadatirgus informāciju](@museum), bet janvāra pastaigai apskati [Vecrīgas tirdziņa datumus](/pasakumi/ziemassvetku-tirdzins-riga/).",
+      "faq": [
+        {
+          "question": "Kāpēc Ziemassvētku tirdziņš ir janvāra sarakstā?",
+          "answer": "Doma laukuma tirdziņš turpinās pēc gadumijas. Te redzamas tirdziņa pēdējās trīs dienas no 1. līdz 3. janvārim."
+        },
+        {
+          "question": "Kad ieplānot braucienu uz Brīvdabas muzeju?",
+          "answer": "Gadatirgum paredzēta sestdiena, 5. jūnijs, un svētdiena, 6. jūnijs. Ja brauc tikai vienā dienā, pēc saglabāšanas vari saīsināt notikumu savā kalendārā."
+        },
+        {
+          "question": "Kur meklēt tirdziņus, kas notiek kopā ar pilsētas svētkiem?",
+          "answer": "Atver [pilsētu svētku kalendāru](/pilsetas-svetki/) un izvēlies vietu. Tirgotāju pieteikšanos un ielu tirdzniecības laiku meklē vietējā rīkotāja programmā."
+        }
+      ]
+    },
+    "admission": {
+      "art": "tools-art/study",
+      "jump": "Atlasīt termiņu",
+      "title": "No eksāmena līdz pieteikuma apstiprināšanai",
+      "tip": "Salīdzini [12. klases eksāmenu datumus](/valsts-parbaudes-darbi/12-klase/) ar izraudzītās programmas prasībām. [LU uzņemšanas lapā](@luadmit) pārbaudi, vai vajadzīgs iestājpārbaudījums un kā jāapstiprina pieteikums.",
+      "faq": [
+        {
+          "question": "Vai marta uzņemšana attiecas uz visām LU programmām?",
+          "answer": "No 1. līdz 10. martam agrā uzņemšana paredzēta noteiktām programmām. Ja savējo šajā sarakstā neatrodi, pārbaudi vasaras uzņemšanas kārtību."
+        },
+        {
+          "question": "Līdz cikiem 19. jūlijā var pieteikties elektroniski?",
+          "answer": "LU vasaras grafikā norādīts plkst. 16.00. Ja vajadzīga apstiprināšana klātienē, noskaidro arī attiecīgā uzņemšanas punkta darba laiku."
+        },
+        {
+          "question": "Kur atrast datumus pēc uzņemšanas?",
+          "answer": "Vispirms izlasi norādījumus par studiju vietas apstiprināšanu. [Studiju kalendārā](/studiju-kalendars/) meklē semestra sākumu, bet lekciju sarakstu pārbaudi savā programmā."
+        }
+      ]
+    },
+    "opendays": {
+      "art": "category-vector/school",
+      "jump": "Skatīt pasākumus",
+      "title": "Izstāde vai vizīte augstskolā?",
+      "tip": "[Izstādē “Skola 2027”](@bt1) vari salīdzināt vairāku augstskolu piedāvājumu vienuviet. Kad palikušas divas vai trīs programmas, noskaidro [uzņemšanas termiņus](/uznemsana-augstskolas/) un sagatavo jautājumus katras programmas studentiem.",
+      "faq": [
+        {
+          "question": "Vai visi pasākumi notiek Ķīpsalā?",
+          "answer": "Ķīpsalā no 18. līdz 20. februārim paredzēta izglītības izstāde. RSU atvērto durvju dienas atklāšanai 20. martā norādīta Dzirciema iela 16, Rīgā."
+        },
+        {
+          "question": "Vai datuma saglabāšana nozīmē reģistrāciju?",
+          "answer": "Kalendāra fails tikai atgādina par pasākumu. [RSU programmā](@rsu) pārbaudi, kurām nodarbībām vai ekskursijām vajadzīga pieteikšanās."
+        },
+        {
+          "question": "Ko paņemt līdzi sarunai par iestāšanos?",
+          "answer": "Sagatavo izvēlēto priekšmetu un apguves līmeņu sarakstu. Salīdzini to ar [12. klases eksāmenu grafiku](/valsts-parbaudes-darbi/12-klase/) un pajautā, kuri rezultāti tiks ņemti vērā konkursā."
+        }
+      ]
+    },
+    "grade9": {
+      "art": "tools-art/school",
+      "jump": "Atlasīt eksāmenus",
+      "title": "Kur ir svešvalodas pārbaudījums?",
+      "tip": "9. klasē svešvalodas pārbaudījumu meklē [monitoringa darbu grafikā](/valsts-parbaudes-darbi/monitoringa-darbi/). [Valsts pārbaudes darbu noteikumos](@examlaw) svešvalodas rakstu un mutvārdu daļai ir savi termiņi. Šajā tabulā apkopoti centralizētie eksāmeni.",
+      "faq": [
+        {
+          "question": "Cik dienu ir starp latviešu valodas rakstu daļu un matemātiku?",
+          "answer": "No 20. līdz 25. maijam paiet piecas dienas. Atkārtošanai starp abiem eksāmeniem ir četras pilnas dienas no 21. līdz 24. maijam."
+        },
+        {
+          "question": "Vai pēc matemātikas vēl ir eksāmens jūnijā?",
+          "answer": "Pamatlaikā dabaszinātņu jomas eksāmens paredzēts 2. jūnijā. Plānojot ģimenes braucienu, salīdzini arī [mācību beigu datumus pa klasēm](/skolas-brivlaiki/2027/)."
+        },
+        {
+          "question": "Kā kalendārā saglabāt tikai pamatlaiku?",
+          "answer": "Izvēlnē “Norise” atlasi “Pamatlaiks”. Mutvārdu daļas periods tiks saglabāts pilnā garumā. Savu ierašanās dienu un laiku precizē skolā."
+        }
+      ]
+    },
+    "grade12": {
+      "art": "tools-art/study",
+      "jump": "Atlasīt līmeni",
+      "title": "Kā pārbaudīt savas programmas prasības?",
+      "tip": "Atver [valsts pārbaudījumu grafiku](@examlaw) un atrodi eksāmenu pēc pilnā nosaukuma un apguves līmeņa. Ja turpināsi studijas, salīdzini izvēli ar [augstskolas uzņemšanas prasībām](/uznemsana-augstskolas/), kamēr vēl vari uzdot jautājumus skolā.",
+      "faq": [
+        {
+          "question": "Kāpēc pēc līmeņa izvēles saraksts ir tukšs?",
+          "answer": "Visi filtri darbojas reizē. Izvēlies visus priekšmetus un visas norises, tad atstāj vajadzīgo līmeni un sašaurini atlasi pa vienam laukam."
+        },
+        {
+          "question": "Vai matemātikai optimālajā un augstākajā līmenī ir dažādi datumi?",
+          "answer": "Abiem līmeņiem pamatlaiks ir 24. maijs. Izvēlies to līmeni, kuram esi pieteicies, lai vienu datumu kalendārā nepievienotu divreiz."
+        },
+        {
+          "question": "Ko darīt, ja pie valodas eksāmena redzami divi datumi ar “vai”?",
+          "answer": "Šādu rindu fails izlaiž. Kad skola apstiprinājusi vienu datumu, ieraksti to atsevišķi. Citu izglītības posmu datumus meklē [visu pārbaudījumu kalendārā](/valsts-parbaudes-darbi/)."
+        }
+      ]
+    },
+    "monitor": {
+      "art": "category-vector/timetable",
+      "jump": "Izvēlēties klasi",
+      "title": "Kā pārbaudīt, vai datums attiecas uz manu bērnu?",
+      "tip": "[Oficiālajā pārbaudījumu sarakstā](@examlaw) pārbaudi klasi, priekšmetu un to, kam darbs paredzēts. Ja redzi vairākas nedēļas ilgu periodu, skolas paziņoto dienu atzīmē arī [stundu sarakstā](/stundu-saraksts/).",
+      "faq": [
+        {
+          "question": "Vai tabulā katrai klasei no 2. līdz 9. ir savs darbs?",
+          "answer": "Klases izvēlnē ir tikai tās klases, kurām grafikā norādīts kāds monitoringa darbs. Dalību konkrētajā darbā precizē skola."
+        },
+        {
+          "question": "Kurā dienā 9. klasei ir svešvalodas rakstu daļa?",
+          "answer": "Pamatlaikā tā paredzēta 6. aprīlī. Mutvārdu daļai dots periods no 6. līdz 30. aprīlim. [Centralizēto eksāmenu datumi 9. klasei](/valsts-parbaudes-darbi/9-klase/) ir citā tabulā."
+        },
+        {
+          "question": "Kā nesajaukt kārtējo un kavētā darba datumu?",
+          "answer": "Vispirms izvēlies “Pamatlaiks”. Ja skola ir saskaņojusi citu norisi, maini filtru uz “Attaisnota kavējuma norise” un salīdzini periodu ar skolas ziņu."
+        }
+      ]
+    },
+    "pepper": {
+      "art": "tools-art/garden",
+      "jump": "Aprēķināt sēju",
+      "title": "Kad sēt, ja siltumnīca būs gatava 1. jūnijā?",
+      "tip": "Atskaitot 90 dienas no 2027. gada 1. jūnija, iegūst 3. martu. [Latvijas Radio dārzkopju sarunā](@pepper) skaidrots, kāpēc papriku bieži sēj agrāk par tomātiem. Salīdzini ar [tomātu sējas plānu](/sejas-kalendars/tomati/) savai siltumnīcai.",
+      "faq": [
+        {
+          "question": "Vai 90 dienas jāskaita no pirmā asna?",
+          "answer": "Šeit skaits aptver visu laiku no sējas līdz izstādīšanai. Ja uz paciņas norādīts laiks līdz ražai, tas apraksta citu posmu."
+        },
+        {
+          "question": "Ko mainīt, ja konkrētajai šķirnei iesaka 12 nedēļas?",
+          "answer": "Dienu laukā ieraksti 84. Atstāj savu stādīšanas datumu un salīdzini, kā mainās sējas diena."
+        },
+        {
+          "question": "Vai dēsti jāizstāda aprēķinātajā dienā arī aukstā laikā?",
+          "answer": "Datums ir aptuvens. Pirms izstādīšanas pārbaudi nakts temperatūru siltumnīcā. Faktisko dienu pieraksti [dārza dienasgrāmatā](/sejas-kalendars/darza-dienasgramata/)."
+        }
+      ]
+    },
+    "petunia": {
+      "art": "category-vector/names",
+      "jump": "Aprēķināt sēju",
+      "title": "Desmit vai divpadsmit nedēļas līdz balkona sezonai?",
+      "tip": "Ja puķu kastes paredzēts iznest 21. maijā, 2027. gadā desmit nedēļas iepriekš ir 12. marts, bet divpadsmit nedēļas iepriekš ir 26. februāris. Salīdzini [Aiovas Valsts universitātes ieteikumus par petūnijām](@petunia2) angļu valodā ar saviem pierakstiem [dārza dienasgrāmatā](/sejas-kalendars/darza-dienasgramata/).",
+      "faq": [
+        {
+          "question": "Kāpēc kalkulatorā ir 84 dienas?",
+          "answer": "Tās ir 12 pilnas nedēļas. Lai aprēķinātu desmit nedēļu variantu, ievadi 70 dienas. Sējas datums tad būs divas nedēļas vēlāk."
+        },
+        {
+          "question": "Vai februāra sēja der katrai palodzei?",
+          "answer": "Februārī novērtē, cik daudz gaismas stādi saņems. Ja vieta ir tumša, apsver papildapgaismojumu vai salīdzini vēlāku sējas laiku [sējas kalendārā](/sejas-kalendars/)."
+        },
+        {
+          "question": "Vai aprēķins nosaka pirmā zieda datumu?",
+          "answer": "Aprēķins palīdz izvēlēties sējas dienu pēc iecerētās iznešanas ārā. Ziedēšanas sākums ir atkarīgs arī no šķirnes, gaismas un audzēšanas apstākļiem."
+        }
+      ]
+    },
+    "pumpkin": {
+      "art": "category-vector/garden",
+      "jump": "Aprēķināt sēju",
+      "title": "Kā pārrēķināt sēju vēsākai vietai?",
+      "tip": "Ja plāno stādīt dobē 8. jūnijā, trīs nedēļas iepriekš būs 18. maijs. [Agronomu ieteikumus par ķirbju dēstiem](@pumpkin) salīdzini ar savas šķirnes norādēm un [pārējo dārzeņu sējas laikiem](/sejas-kalendars/).",
+      "faq": [
+        {
+          "question": "Vai skaitlis 21 ir dienu skaits līdz ražai?",
+          "answer": "Tās ir trīs nedēļas no sēšanas podiņā līdz plānotajai izstādīšanai. Ražas laiku skaties konkrētās šķirnes aprakstā."
+        },
+        {
+          "question": "Kā plānot divas sējas ar nedēļas starpību?",
+          "answer": "Atstāj vienādu dēstu audzēšanas ilgumu un otro stādīšanas datumu pārcel septiņas dienas vēlāk. [Dārza dienasgrāmatā](/sejas-kalendars/darza-dienasgramata/) katram sējumam atvēli savu rindu."
+        },
+        {
+          "question": "Ko atzīmēt, ja ķirbis jau ir iesēts?",
+          "answer": "Pieraksti īsto sējas dienu, pirmo asnu un izstādīšanas datumu. Nākamgad šīs pašas šķirnes plānam varēsi izmantot savā dārzā novēroto dienu skaitu."
+        }
+      ]
+    },
+    "surname": {
+      "art": "category-vector/family",
+      "jump": "Izveidot atgādinājumu",
+      "title": "Kā atrast savas ģimenes datumu?",
+      "tip": "Atver [Lielo uzvārdu kalendāru](@surname) un sameklē uzvārdu. Ja tam norādīta sava diena, aizstāj 3. augustu ar atrasto datumu. Ja meklē cilvēka personvārdu, izmanto [vārda dienu meklētāju](/varda-dienas/).",
+      "faq": [
+        {
+          "question": "Vai 3. augusts ir visu uzvārdu svētki?",
+          "answer": "Lielajā uzvārdu kalendārā šī diena paredzēta izdevumā neiekļautajiem uzvārdiem. Ja uzvārdam jau ir savs datums, atgādinājumā ieraksti to."
+        },
+        {
+          "question": "Vai varu sagatavot atsevišķu ierakstu katram dzimtas atzaram?",
+          "answer": "Jā. Ievadi pirmā ieraksta nosaukumu un datumu, saglabā failu, pēc tam nomaini abus laukus. Atver katru failu savā kalendāra lietotnē."
+        },
+        {
+          "question": "Vai pēc saglabāšanas radinieki saņems uzaicinājumu?",
+          "answer": "Fails tiek sagatavots tikai tavā ierīcē. To vari pievienot savam kalendāram un pats uzaicināt radiniekus vai ierakstīt tikšanos [ģimenes plānā](/gimenes-kalendars/)."
+        }
+      ]
+    },
+    "unlisted": {
+      "art": "tools-art/names",
+      "jump": "Pārbaudīt vārdu",
+      "title": "Kurā dienā sūtīt sveicienu?",
+      "tip": "Pārbaudi, vai vārds atrodams [Valsts valodas centra sarakstos](@vvc). Ja vārdam atsevišķa datuma nav, atver [maija vārda dienas](/varda-dienas/maijs/) un atrodi 22. maiju. 2027. gadā tā ir sestdiena.",
+      "faq": [
+        {
+          "question": "Vai vārds jāmeklē kopā ar uzvārdu?",
+          "answer": "Ieraksti tikai vārdu, piemēram, Aleksa. Dzimtas uzvārdiem paredzēts atsevišķs [uzvārdu kalendārs](/uzvardu-kalendars/)."
+        },
+        {
+          "question": "Vai varu izvēlēties citu datumu, ja ģimenē svinam citā dienā?",
+          "answer": "Jā. Ieraksti ģimenē pieņemto datumu un nomaini ieraksta nosaukumu, piemēram, uz “Vārda diena ģimenes lokā”. Izmaiņas attieksies tikai uz tavu failu."
+        },
+        {
+          "question": "Kā sagatavot kartīti, ja vārda sarakstā nav?",
+          "answer": "[Vārda dienas kartītē](/apsveikumi-varda-diena/) uzrunu vari ierakstīt pats. Kartīte pieņem arī vārdus, kuru nav drukātajos kalendāros."
+        }
+      ]
+    },
+    "nameday": {
+      "art": "tools-art/names",
+      "jump": "Veidot kartīti",
+      "title": "Kā uzrunāt vārdadienas gaviļnieku?",
+      "tip": "[Vārda dienu kalendārā](/varda-dienas/) atradīsi “Jānis”, bet kartītē vari sākt ar “Mīļo Jāni!”. Atšķirību izskaidro [Latviešu valodas aģentūras atbilde par uzrunu](@vocative) (PDF). Priekšskatījumā pārbaudi arī garumzīmes.",
+      "faq": [
+        {
+          "question": "Vai varu izmainīt tikai vienu teikumu gatavajā vēlējumā?",
+          "answer": "Izvēlies “Lietot kartītē”, tad rediģē teksta lauku. Ja izvēlēsies citu paraugu, tas aizstās tavu pašreizējo vēlējumu."
+        },
+        {
+          "question": "Kā vienā kartītē apsveikt divus cilvēkus?",
+          "answer": "Ieraksti abus vārdus vienā uzrunā, piemēram, “Līga un Jāni!”. Pārveido vēlējumu daudzskaitlī. Uzrunai ir vieta 28 rakstzīmēm."
+        },
+        {
+          "question": "Vai varu saglabāt apsveikumu bez attēla?",
+          "answer": "Spied “Kopēt tekstu” un ielīmē to ziņā. Ja vienā dienā ir arī dzimšanas diena, vari sagatavot otru [dzimšanas dienas apsveikumu](/apsveikumi-dzimsanas-diena/)."
+        }
+      ]
+    },
+    "birthday": {
+      "art": "category-vector/gift",
+      "jump": "Veidot kartīti",
+      "title": "Personisks vēlējums vienā teikumā",
+      "tip": "“Lai Tev šogad izdodas tas brauciens uz Kuldīgu, par kuru runājām pie kafijas!” Ja uzrunā vienu cilvēku, ieskaties [ieteikumā par “Tu” un “Jūs” rakstību](@letter) (PDF). Nosūtīšanas dienu vari atzīmēt [dzimšanas dienu kalendārā](/dzimsanas-dienu-kalendars/).",
+      "faq": [
+        {
+          "question": "Vai kartītē var ierakstīt jubilejas skaitli?",
+          "answer": "Jā. [Vecuma kalkulatorā](/vecuma-kalkulators/) izvēlies gaidāmās dzimšanas dienas datumu un ieraksti gadu skaitu savā vēlējumā. Kartīte pati vecumu nepievieno."
+        },
+        {
+          "question": "Kāda izmēra attēlu varēšu nosūtīt?",
+          "answer": "PNG attēls ir kvadrātveida, 1200 × 1200 pikseļu. Pēc saglabāšanas pievieno to ziņai kā attēlu."
+        },
+        {
+          "question": "Ko darīt, ja telefona ekrānā teksts šķiet pārāk sīks?",
+          "answer": "Atstāj vienu īsu vēlējumu un parakstu. Garāku stāstu vari nosūtīt kā atsevišķu ziņu kopā ar kartīti."
+        }
+      ]
+    }
+  }
+}

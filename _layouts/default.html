@@ -83,7 +83,10 @@
 {% if site.data.practical[page.url] %}<script defer src="/assets/practical.js?v={{ site.data.build.asset_version }}"></script>{% endif %}
 {% assign story = site.data.calendar-stories.entries[page.url] %}
 {% if story %}<link rel="stylesheet" href="/assets/calendar-story.css?v={{ site.data.build.asset_version }}">{% endif %}
+{% assign chrome_heading = 'h2' %}
+{% if page.lv_topic and page.lv_topic != 'hub' %}{% assign chrome_heading = 'div' %}{% assign lv_detail = true %}{% endif %}
 {% if page.lv_topic or content contains 'lv-connections' %}<style>{{ "lv-topics.css" | inline_styles }}</style>{% endif %}
+{% if lv_detail %}<style>{{ "lv-detail.css" | inline_styles }}</style>{% endif %}
 {% if page.lv_topic %}
 {% if page.lv_topic == 'raise' or page.lv_topic == 'accounting' %}<script defer src="/assets/tax-guide.js?v={{ site.data.build.asset_version }}"></script>{% endif %}
 <script type="module" src="/assets/lv-topics.mjs?v={{ site.data.build.asset_version }}"></script>
@@ -92,7 +95,7 @@
 </head>
 <body id="page-top" class="{% if page.url == '/' %}home-page{% else %}site-page{% endif %}" data-family="{{ page.family }}" data-category="{{ page.category }}" data-year="{{ page.year }}" data-month="{{ page.month }}" data-week="{{ page.week }}" data-name="{{ page.calendar_name | escape }}" data-view="{{ page.view }}">
 {% include header.html %}
-{% capture public_content %}{{ content }}{% if story %}{% include calendar-story.html %}{% endif %}{% unless page.family == 'work_year' or page.family == 'work_month' %}{% unless page.url == '/' or page.family == 'iso_week' %}{% include practical.html %}{% endunless %}{% if page.reading_notes != false and page.family != 'iso_week' %}{% include page-guide.html %}{% endif %}{% endunless %}{% include internal-navigation.html %}{% endcapture %}
+{% capture public_content %}{{ content }}{% if story %}{% include calendar-story.html %}{% endif %}{% unless page.family == 'work_year' or page.family == 'work_month' or lv_detail %}{% unless page.url == '/' or page.family == 'iso_week' %}{% include practical.html %}{% endunless %}{% if page.reading_notes != false and page.family != 'iso_week' %}{% include page-guide.html %}{% endif %}{% endunless %}{% include internal-navigation.html %}{% endcapture %}
 <main id="main">{% if ad_position %}{% capture first_unit %}{% include advertising.html position=ad_position %}{% endcapture %}{% capture later_unit %}{% include advertising.html position="continuation" %}{% endcapture %}{{ public_content | advertising_breaks: page, first_unit, later_unit }}{% else %}{{ public_content }}{% endif %}</main>
 {% include footer.html %}
 {% include sharing.html %}
