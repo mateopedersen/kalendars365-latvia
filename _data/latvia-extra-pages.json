@@ -257,9 +257,9 @@
     {
       "url": "/skolas-kalendars/",
       "family": "skolas-kalendars",
-      "title": "Skolas kalendārs 2026./2027. mācību gadam",
-      "h1": "Skolas kalendārs 2026./2027. mācību gadam",
-      "description": "2026./2027. mācību gada semestri un skolēnu brīvdienas Latvijā. Apskati atšķirīgos mācību gada beigu datumus pa klašu grupām.",
+      "title": "Skolas kalendārs 2027. gadam",
+      "h1": "Skolas kalendārs 2027. gadam",
+      "description": "Skolas semestri un skolēnu brīvdienas Latvijā 2027. gadā. Apskati atšķirīgos mācību gada beigu datumus pa klašu grupām.",
       "intro": "Skolas kalendārā apkopoti valsts noteiktie semestri un brīvdienas. Mācību gada beigu datums atšķiras pa klašu grupām, bet pirmās klases papildu brīvdienu nedēļu nosaka skola.",
       "sourceIds": [
         "school-2027",
@@ -281,9 +281,9 @@
     {
       "url": "/studiju-kalendars/",
       "family": "studiju-kalendars",
-      "title": "Studiju kalendāri Latvijā 2026./2027. gadam",
+      "title": "Studiju kalendāri Latvijā 2027. gadam",
       "h1": "Studiju kalendāri Latvijā",
-      "description": "Latvijas valsts augstskolu 2026./2027. studiju datumi: semestri, sesijas, brīvdienas un programmu izņēmumi ar oficiālajiem avotiem.",
+      "description": "Latvijas valsts augstskolu studiju kalendārs 2027. gadam: semestri, sesijas, brīvdienas un programmu izņēmumi ar oficiālajiem avotiem.",
       "intro": "Latvijas augstskolām nav viena kopīga studiju gada grafika. Izvēlies augstskolu un pārbaudi, vai publicētie datumi attiecas uz tavu studiju programmu un kursu.",
       "sourceIds": [
         "lu-2027",
@@ -304,10 +304,10 @@
     {
       "url": "/nodoklu-kalkulators/",
       "family": "nodoklu-kalkulators",
-      "title": "Nodokļu un algas kalkulators 2026 Latvijā",
-      "h1": "Nodokļu kalkulators",
-      "description": "Aprēķini bruto un neto algu 2026. gadā, IIN, VSAOI un darba devēja izmaksas. Salīdzini grāmatiņu, apgādājamos un aprēķini PVN.",
-      "intro": "No bruto summas līdz algai uz rokas pārskatāms 2026. gada aprēķins.",
+      "title": "Algas kalkulators 2027 Latvijā. Bruto un neto alga",
+      "h1": "Algas kalkulators 2027",
+      "description": "Cik saņemsi uz rokas 2027. gadā? Aprēķini neto vai bruto algu, pārbaudi IIN, sociālās iemaksas, apgādājamo atvieglojumus un darba devēja izmaksas.",
+      "intro": "Aprēķini algu uz rokas no bruto summas vai atrodi vajadzīgo bruto algu.",
       "sourceIds": []
     },
     {
@@ -315,7 +315,7 @@
       "family": "copes-kalendars",
       "title": "Copes kalendārs un makšķerēšanas liegumi Latvijā",
       "h1": "Copes kalendārs Latvijā",
-      "description": "Kad drīkst makšķerēt līdakas un zandartus? Copes kalendārs 2026–2030, sugu foto, liegumu datumi, loma limiti, licences un seši Latvijas ezeri.",
+      "description": "Kad drīkst makšķerēt līdakas un zandartus? Copes kalendārs 2027–2030, sugu foto, liegumu datumi, loma limiti, licences un seši Latvijas ezeri.",
       "intro": "Pārbaudi zivju liegumus, laivu sezonu, licences un piekļuvi Latvijas ūdenstilpēm.",
       "sourceIds": []
     },
@@ -326,15 +326,6 @@
       "h1": "Adventes kalendārs Latvijai ar 24 decembra pārsteigumiem",
       "description": "Atver 24 Adventes kalendāra lodziņus no 1. līdz 24. decembrim pēc Latvijas laika. Latviskas svētku idejas, rokdarbi un kopā būšanas mirkļi.",
       "intro": "24 decembra lodziņi ar latviskām svētku idejām.",
-      "sourceIds": []
-    },
-    {
-      "url": "/adventes-kalendars/2026/",
-      "family": "adventes-kalendars",
-      "title": "Adventes kalendārs 2026 ar 24 atveramiem lodziņiem",
-      "h1": "Adventes kalendārs 2026 ar 24 atveramiem lodziņiem",
-      "description": "Adventes kalendārs 2026. gadam Latvijā: 24 lodziņi no 1. līdz 24. decembrim, latviskas dāvanu idejas un svētdienu datumi. Atver pēc Rīgas laika.",
-      "intro": "24 decembra lodziņi 2026. gadam ar latviskām svētku idejām.",
       "sourceIds": []
     },
     {
@@ -376,8 +367,8 @@
   ],
   "educationPage": {
     "url": "/valsts-parbaudes-darbi/",
-    "title": "Valsts pārbaudes darbi 2026./2027. mācību gadā",
-    "h1": "Valsts pārbaudes darbi 2026./2027. mācību gadā",
+    "title": "Valsts pārbaudes darbi un eksāmeni 2027. gadā",
+    "h1": "Valsts pārbaudes darbi un eksāmeni 2027. gadā",
     "description": "2027. gada centralizēto eksāmenu un monitoringa darbu datumi Latvijā. Filtrē pēc klases, priekšmeta, līmeņa un norises laika.",
     "intro": "Izvēlies klasi, izglītības programmu un priekšmetu. Kalendārā atsevišķi redzami monitoringa darbi, centralizētie eksāmeni, rakstu un mutvārdu daļas un norise attaisnota kavējuma gadījumā.",
     "sourceIds": [

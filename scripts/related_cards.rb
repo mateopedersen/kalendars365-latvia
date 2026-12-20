@@ -27,6 +27,8 @@ class CalendarRelatedCards
   def type(row)
     url,f=row.values_at('url','family')
     return 'information' if INFORMATION.include?(url)
+    return 'print' if %w[lv_hub lv_print].include?(f)
+    return 'guide' if f=='lv_guide'
     return 'guide' if f.start_with?('blog_') || %w[event_guide event_index benefit_guide].include?(f)
     return 'city' if %w[sun_city moon_city sky_hub].include?(f)
     return 'print' if f.start_with?('print_') || url=='/pdf-kalendari/'

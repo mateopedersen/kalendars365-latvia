@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "scope": "local built files; no external requests",
   "origin": "https://kalendars365.lv",
-  "pageUrls": 939,
-  "indexablePages": 939,
-  "htmlDocuments": 942,
-  "imagePages": 939,
-  "uniqueImages": 4681,
-  "imageReferences": 9917,
+  "pageUrls": 979,
+  "indexablePages": 979,
+  "htmlDocuments": 982,
+  "imagePages": 979,
+  "uniqueImages": 4771,
+  "imageReferences": 10019,
   "excluded": [
     "/404.html",
     "/500.html",
@@ -15,12 +15,12 @@
   ],
   "files": {
     "sitemap.xml": {
-      "bytes": 99791,
-      "sha256": "8419d0736874e06ff75aa94eaf42e484c9e7aa2f694f0dadde665f9118036022"
+      "bytes": 104000,
+      "sha256": "57023d8f087b3e52902dfc737c24f4bd0eb9d616bbce91bf5f5de0ff3ef42d0b"
     },
     "image-sitemap.xml": {
-      "bytes": 1387110,
-      "sha256": "6239e62e39ff05f3be24a2451e6d3e712bab86aab22d0e5a3e11cfb0c3aab6fa"
+      "bytes": 1403428,
+      "sha256": "530a220718f0aae450d1ff5327c32554e47b9d981b096253106ed4627978ef23"
     }
   },
   "families": {
@@ -37,10 +37,14 @@
     "hub": 47,
     "iso_week": 209,
     "latvia_cultural": 25,
-    "latvia_special": 34,
+    "latvia_special": 33,
     "long_weekends": 4,
     "lunar_month": 48,
     "lunar_year": 4,
+    "lv_guide": 16,
+    "lv_hub": 1,
+    "lv_print": 14,
+    "lv_tool": 10,
     "memorial_year": 4,
     "month_index": 4,
     "moon_city": 82,

@@ -4,25 +4,26 @@
   const normalize=value=>String(value).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
   function periods(school,grade=8){
     if(!Number.isInteger(Number(grade))||grade<1||grade>12)throw RangeError('Izvēlies klasi no 1 līdz 12.');
-    return school.breaks.filter((item,index)=>index!==3||![9,12].includes(Number(grade))).map((item,index)=>({...item,id:item.id||['autumn','winter','spring','summer'][index],days:D.diffDays(item.start,item.end)+1}));
+    return school.breaks.filter((item,index)=>(item.id ? item.id!=='summer' : index!==3)||![9,12].includes(Number(grade))).map((item,index)=>({...item,id:item.id||['autumn','winter','spring','summer'][index],days:D.diffDays(item.start,item.end)+1}));
   }
   function gradeEnd(school,grade){return school.endByGrade[String(grade)]||school.endByGrade['1–8, 10–11'];}
   function classify(school,grade,date,holidays=[]){
     date=iso(date);
     if(date<school.start||date>school.end)return {kind:'unknown',free:false,label:'Ārpus publicētā mācību gada'};
     const matches=periods(school,grade).filter(item=>date>=item.start&&date<=item.end);
+    if(school.carryEnd && date===school.carryEnd)matches.push({label:'Ziemas brīvdienu beigas',start:date,end:date});
     const holiday=holidays.find(item=>item.date===date&&item.dayOff);
     const weekend=D.weekday(date)>5;
     if(matches.length)return {kind:'break',free:true,label:matches[0].label,period:matches[0],holiday,weekend};
     if(holiday)return {kind:'holiday',free:true,label:holiday.title,holiday,weekend};
     if(weekend)return {kind:'weekend',free:true,label:'Nedēļas nogale',weekend};
-    if(date>gradeEnd(school,grade))return {kind:'unknown',free:false,label:'Pēc klases mācību gada beigām; brīvlaika grafiks nav noteikts'};
+    if(date>gradeEnd(school,grade)&&(!school.restart||date<school.restart))return {kind:'unknown',free:false,label:'Pēc klases mācību gada beigām; brīvlaika grafiks nav noteikts'};
     return {kind:'study',free:false,label:'Mācību diena pēc pamatgrafika'};
   }
   function countRange(school,grade,from,to,holidays=[]){
     from=iso(from);to=iso(to);
     if(to<from)throw RangeError('Beigu datumam jābūt pēc sākuma datuma.');
-    if(from<school.start||to>school.end)throw RangeError('Izvēlies periodu publicētajā 2026./2027. mācību gadā.');
+    if(from<school.start||to>school.end)throw RangeError('Izvēlies datumus atlasītajā periodā.');
     const result={total:D.diffDays(from,to)+1,free:0,study:0,unknown:0};
     for(let date=from;date<=to;date=add(date,1)){
       const day=classify(school,grade,date,holidays);

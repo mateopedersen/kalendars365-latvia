@@ -1045,8 +1045,8 @@
         },
         {
           "url": "https://likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku",
-          "title": "2026./2027. mācību gada noteikumi",
-          "note": "Attiecas uz 2026./2027. mācību gadu."
+          "title": "Noteikumi par mācību gada noslēgumu 2027. gadā",
+          "note": "Mācību gada beigas un vasaras brīvlaiks pa klašu grupām."
         }
       ]
     },
@@ -1897,7 +1897,7 @@
         {
           "url": "https://www.liepajasslimnica.lv/index.php/zinas/sveicam-medicinas-darbinieku-diena",
           "title": "Liepājas slimnīca par Medicīnas darbinieku dienu",
-          "note": "Slimnīcas 2026. gada apsveikums."
+          "note": "Slimnīcas apsveikums no ziņu arhīva."
         }
       ]
     },
@@ -2525,7 +2525,7 @@
         {
           "url": "https://www.km.gov.lv/lv/jaunums/milestibas-diena-lnrmm-aicina-iepazit-radosuma-un-milas-pasauli",
           "title": "Mīlestības dienas programma Rakstniecības un mūzikas muzejā",
-          "note": "2026. gada muzeja programmas piemērs."
+          "note": "Piemērs no muzeja programmu arhīva."
         },
         {
           "url": "https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam",
@@ -3343,8 +3343,8 @@
       "sources": [
         {
           "url": "https://dabasmuzejs.lv/lv/aktualitates/gimenes-diena-dabas-tumsa-puse",
-          "title": "Dabas muzeja pasākums 2026. gada 31. oktobrī",
-          "note": "Muzeja 2026. gada programma."
+          "title": "Dabas muzeja 31. oktobra pasākums arhīvā",
+          "note": "Iepriekšējās programmas piemērs."
         },
         {
           "url": "https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam",
@@ -3813,7 +3813,7 @@
     "staro-riga": {
       "context": [
         {
-          "text": "Festivāla pēdējais vakars ir "
+          "text": "Festivāla pirmais vakars 2027. gadā ir "
         },
         {
           "topic": "latvijas-republikas-proklamesanas-diena",
@@ -3833,7 +3833,7 @@
       "inline": [
         {
           "field": "intro",
-          "exactText": "Latvijas Republikas proklamēšanas dienas",
+          "exactText": "Latvijas Republikas proklamēšanas dienu",
           "topic": "latvijas-republikas-proklamesanas-diena"
         }
       ],
@@ -3856,16 +3856,20 @@
       ],
       "sources": [
         {
+          "url": "https://www.liveriga.com/lv/apmekle/pasakumi/festivali-un-svetki/gaismas-festivals-staro-riga-1",
+          "title": "LiveRiga publicētie Staro Rīga 2027 datumi un laiks"
+        },
+        {
           "url": "https://www.riga.lv/lv/notikums/staro-riga-2026",
-          "title": "Rīgas pašvaldība Staro Rīga 2026: datumi un laiks"
+          "title": "Rīgas pašvaldības paziņojums par iepriekšējo festivālu"
         },
         {
           "url": "https://staroriga.lv/lv/news/5638/",
-          "title": "Festivāla rīkotāji 52 gaismas objekti 2026. gadā"
+          "title": "Festivāla arhīvs ar 52 gaismas objektiem"
         },
         {
           "url": "https://staroriga.lv/lv/news/staro-riga-2026-tema-un-gaismas-loki/",
-          "title": "Staro Rīga 2026. gada tēma un gaismas loki"
+          "title": "Iepriekšējā festivāla tēma un gaismas loki"
         },
         {
           "url": "https://www.liveriga.com/lv/4884-gaismas-festivals-staro-riga-1",

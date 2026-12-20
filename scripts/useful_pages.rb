@@ -45,7 +45,7 @@ def useful_pages_markup(url,family,title,body)
  if kind=='occasion'
   original=JSON.parse(File.read('_data/occasions.json')).find{|r|r['slug']==slug}
   cultural=LATVIA_EXTRA_PAGES[url]
-  config[:dates]=(original || cultural) ? (2026..2030).flat_map{|year|OccasionGuide.dates(original || cultural,year,seasons:DATA.fetch('seasons',[]))} : []
+  config[:dates]=(original || cultural) ? (2027..2030).flat_map{|year|OccasionGuide.dates(original || cultural,year,seasons:DATA.fetch('seasons',[]))} : []
   config[:sources]=original ? original.fetch('sourceUrls',[]) : Array(cultural && cultural['sourceIds']).map{|id|LATVIA_VERIFIED['sources'].find{|r|r['id']==id}&.fetch('url',nil)}.compact
   config[:dayOff]=original ? original['dayOff']==true : false
  end

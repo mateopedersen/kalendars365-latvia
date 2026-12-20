@@ -48,7 +48,7 @@ function mount(){
  document.querySelectorAll('[data-riga-today]').forEach(input=>{input.value=today;});
  document.querySelectorAll('[data-planning]').forEach(el=>{
   if(el.dataset.planningMounted==='true')return;
-  const kind=el.dataset.planning,year=Math.max(2026,Math.min(2030,Number(document.body.dataset.year)||2026));let result;
+  const kind=el.dataset.planning,year=Math.max(2027,Math.min(2030,Number(document.body.dataset.year)||2027));let result;
   if(!el.querySelector('form.planning-form'))el.innerHTML=initialMarkup(kind,year);
   el.dataset.planningMounted='true';
   const form=el.querySelector('form'),out=el.querySelector('.planning-result'),status=el.querySelector('[role=status]');

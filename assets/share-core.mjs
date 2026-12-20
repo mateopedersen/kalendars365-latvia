@@ -13,7 +13,7 @@ export function safePublicUrl(input,{date,view,year,month}={}){
  const q=params.get('q');if(url.pathname==='/varda-dienas/'&&q&&/^[\p{L} '-]{1,50}$/u.test(q))url.searchParams.set('q',q);
  if(['/skolas-brivlaiki/','/studiju-kalendars/'].includes(url.pathname)){
   const schoolYear=params.get('macibu-gads'),grade=params.get('klase'),institution=params.get('augstskola'),calendar=params.get('grafiks');
-  if(['2026-27','2027-28','2028-29','2029-30','2030-31'].includes(schoolYear))url.searchParams.set('macibu-gads',schoolYear);
+  if(['2027','2026-27','2027-28','2028-29','2029-30','2030-31'].includes(schoolYear))url.searchParams.set('macibu-gads',schoolYear);
   if(/^(?:[1-9]|1[0-2])$/.test(grade||''))url.searchParams.set('klase',grade);
   if(/^[a-z][a-z0-9-]{0,35}$/.test(institution||'')){
    url.searchParams.set('augstskola',institution);

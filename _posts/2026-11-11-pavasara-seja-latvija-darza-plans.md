@@ -9,7 +9,7 @@ author: Silvis Balodis
 date: '2026-11-11'
 reading_notes: false
 blog_slug: pavasara-seja-latvija-darza-plans
-og_image: "/assets/social-cards/v2/87e0e40d6166f207-5bdb2b2377f0.jpg"
+og_image: "/assets/social-cards/v2/87e0e40d6166f207-3974d5162248.jpg"
 og_image_width: 1200
 og_image_height: 630
 og_image_alt: Kā plānot pavasara sēju Latvijas dārzā | Kalendārs365 Latvijai

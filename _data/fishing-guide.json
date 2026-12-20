@@ -1,6 +1,6 @@
 {
   "title": "Copes kalendārs un makšķerēšanas liegumi Latvijā",
-  "description": "Kad drīkst makšķerēt līdakas un zandartus? Copes kalendārs 2026–2030, sugu foto, liegumu datumi, loma limiti, licences un seši Latvijas ezeri.",
+  "description": "Kad drīkst makšķerēt līdakas un zandartus? Copes kalendārs 2027–2030, sugu foto, liegumu datumi, loma limiti, licences un seši Latvijas ezeri.",
   "checkedAt": "2026-11-16",
   "sources": [
     {
@@ -18,17 +18,17 @@
       "kind": "Oficiālais avots"
     },
     {
-      "id": "sea2026",
-      "title": "Papildu regulējums Baltijas jūrā 2026. gadā",
-      "url": "https://likumi.lv/ta/id/365318-par-zvejas-makskeresanas-un-zemudens-medibu-papildu-regulejumu-baltijas-jura-2026-gada",
-      "purpose": "Mencu aizliegums un lašu ieguves nosacījumi konkrētajam gadam.",
+      "id": "sea2027",
+      "title": "ES zvejas noteikumi Baltijas jūrā 2027. gadam",
+      "url": "https://eur-lex.europa.eu/eli/reg/2026/2707/oj/lav",
+      "purpose": "Atpūtas zveja, mencu un lašu ieguves ierobežojumi.",
       "kind": "Oficiālais avots"
     },
     {
       "id": "card",
       "title": "Makšķerēšanas karte: oficiālā iegāde",
-      "url": "https://www.makskeresanaskarte.lv/products",
-      "purpose": "2026. gada kartes, cenas un derīguma periodi.",
+      "url": "https://www.makskeresanaskarte.lv/news/uzsakta_2027_gada_elektronisko_makskeresanas_vezosanas_un_zemudens_medibu_karsu_tirdznieciba",
+      "purpose": "2027. gada kartes, cenas un derīguma periodi.",
       "kind": "Pakalpojums un norādes"
     },
     {
@@ -147,7 +147,7 @@
       "id": "sea-log-info",
       "title": "LLKC: par piekrastes lomu ziņošanu",
       "url": "https://www.makskeresanaskarte.lv/sea-fishing/news/ar_2026_gada_janvari_jasak_zinot_par_piekraste_guto_lomu",
-      "purpose": "No 10.01.2026. piemērojamā ziņošana par noteiktām sugām.",
+      "purpose": "Lomu reģistrācija piekrastē.",
       "kind": "Pakalpojums un norādes"
     },
     {

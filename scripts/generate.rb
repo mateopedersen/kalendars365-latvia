@@ -26,6 +26,7 @@ require_relative 'organizer_components'
 require_relative 'latvia_components'
 require_relative 'city_photo_components'
 require_relative 'hub_components'
+require_relative 'school_terms'
 require_relative 'school_components'
 require_relative 'work_calendar_components'
 require_relative 'vacation_components'
@@ -39,6 +40,7 @@ require_relative 'calendar_collection_components'
 require_relative 'print_library_components'
 require_relative 'name_day_sources'
 require_relative 'name_calendar_components'
+require_relative 'latvia_topics'
 require_relative 'page_reading_notes'
 require_relative 'period_finder_components'
 require_relative 'practical_plans'
@@ -69,7 +71,7 @@ GEN = %w[janvāra februāra marta aprīļa maija jūnija jūlija augusta septemb
 SLUGS = %w[janvaris februaris marts aprilis maijs junijs julijs augusts septembris oktobris novembris decembris].freeze
 DAYS = %w[P. O. T. C. Pk. S. Sv.].freeze
 LAW = 'https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam'
-ROUTES = JSON.parse(File.read('_data/routes.json'))
+ROUTES = LatviaTopics.sync_routes(JSON.parse(File.read('_data/routes.json')))
 # Guide copy is the single source for page, navigation, search and social titles.
 # Keep the registry in sync when the editor corrects Latvian wording.
 (EventGuides::GUIDES + BenefitGuides::GUIDES).each do |guide|
@@ -109,6 +111,7 @@ DATA['sources'] += [
 DATA['sources'].each do |source|
   source['title'] = {'moon'=>'USNO galvenās Mēness fāzes','seasons'=>'USNO astronomiskie gadalaiki'}.fetch(source['id'],source['title'])
 end
+SchoolTerms.load!(DATA)
 File.write('assets/calendar-data.json', JSON.generate(DATA))
 File.write('_data/calendar.json', JSON.pretty_generate(DATA)+"\n")
 HOLIDAYS = DATA.fetch('holidays', [])
@@ -499,6 +502,11 @@ ROUTES.each do |r|
  if p=='/'
   body='{% include app.html %}'
   desc='Latvijas kalendārs, svētku dienas un ikdienas plānošana. 2027.–2030. gada kalendāri, personīgie notikumi un lejupielādējami PDF.'
+ elsif f.start_with?('lv_')
+  topic=LatviaTopics::PAGES.fetch(p)
+  title=topic.fetch('title')
+  desc=topic.fetch('description')
+  body=LatviaTopics.render(topic)
  elsif f=='benefit_guide'
   guide=BenefitGuides.find(p);title=guide.fetch('title');desc=guide.fetch('description');body=BenefitGuides.page(guide)
  elsif f=='event_guide'
@@ -554,12 +562,8 @@ ROUTES.each do |r|
    calendar_collection(y,nil,f,lunar_print_gallery(y),lunar_year_markup(y))
   end
  elsif %w[school_academic school_year_calendar].include?(f)
-  reason='school_dates_pending'
   academic = f == 'school_academic'
-  if !academic && y == 2027
-   reason='school_dates_partial'
-   desc='Oficiālie skolas brīvlaiki 2027. gada pirmajā daļā: ziemas brīvlaika beigas, pavasara un vasaras brīvlaiks, kā arī 9. un 12. klašu datumi.'
-  end
+  reason = y == 2027 ? 'ready' : (!academic && y == 2028 ? 'school_dates_partial' : 'school_dates_pending')
   body=school_period_markup(y, academic, DATA.fetch('school'))
  elsif %w[name_calendar name_day_month].include?(f)
   names=DATA.fetch('names',[]);matching=f=='name_calendar' ? names.select{|n|n['name']==r['Latvian title/topic']} : names.select{|n|n['month'].to_i==m}
@@ -686,7 +690,7 @@ ROUTES.each do |r|
  editorial=EDITORIAL[p] || {}
  if p=='/nozimigas-dienas/'
   body=EventGuides.hub+'<section id="atzimejamas-dienas"><h2>Svētki un atzīmējamās dienas</h2>'+body+'</section>'
-  title='Nozīmīgas dienas un pasākumi Latvijā';heading='Nozīmīgas dienas Latvijā';desc='Pasākumi Latvijā 2026–2027: Rīgas svētki, festivāli, muzeju vakari un dabas iniciatīvas. Atrodi datumu, norises vietu un ceļvedi pēc pilsētas vai intereses.'
+  title='Nozīmīgas dienas un pasākumi Latvijā';heading='Nozīmīgas dienas Latvijā';desc='Pasākumi Latvijā 2027. gadā. Rīgas svētki, festivāli, muzeju vakari un dabas iniciatīvas. Atrodi datumu, norises vietu un ceļvedi pēc pilsētas vai intereses.'
  end
  if p=='/copes-kalendars/'
   title=FishingGuide::DATA.fetch('title');desc=FishingGuide::DATA.fetch('description')
@@ -737,7 +741,7 @@ ROUTES.each do |r|
  if f=='occasion' && slug=='staro-riga'
   title='Staro Rīga 2027 festivāla datumi un programma'
   heading='Staro Rīga 2027'
-  desc='Staro Rīga 2027 notiks 18.–21. novembrī no 17.00 līdz 23.00. Skati LiveRiga apstiprinātos datumus, saglabā vakarus kalendārā un apskati 2026. gada kartes arhīvu.'
+  desc='Staro Rīga 2027 notiks 18.–21. novembrī no 17.00 līdz 23.00. Skati LiveRiga apstiprinātos datumus, saglabā vakarus kalendārā un apskati iepriekšējā festivāla karti.'
  end
  CalendarIndexingPolicy.validate!(p,noindex)
  front={'layout'=>'default','title'=>title,'description'=>desc,'permalink'=>p,'family'=>f,'city_id'=>(%w[sun_city moon_city].include?(f) ? slug : nil),'year'=>(r['Year'].empty? ? nil : y),'month'=>m,'week'=>week,'calendar_name'=>(f=='name_calendar' ? r['Latvian title/topic'] : nil),'view'=>(f=='iso_week' ? 'week' : f=='year' ? 'year' : nil),'noindex'=>noindex}
@@ -766,14 +770,18 @@ ROUTES.each do |r|
    front['year']=2027;front['view']=slug=='nedelas-kalendars' ? 'week' : 'month'
   end
  end
- if !p.start_with?('/adventes-kalendars/') && !%w[/nozimigas-dienas/ /pabalstu-izmaksas/ /pensiju-izmaksas/ /nodoklu-kalkulators/ /copes-kalendars/ /adventes-kalendars/].include?(p) && !%w[event_guide event_index benefit_guide].include?(f) && useful_page?(p,f) && !trust_page?(p) && slug!='staro-riga'
+ if !f.start_with?('lv_') && !p.start_with?('/adventes-kalendars/') && !%w[/nozimigas-dienas/ /pabalstu-izmaksas/ /pensiju-izmaksas/ /nodoklu-kalkulators/ /copes-kalendars/ /adventes-kalendars/].include?(p) && !%w[event_guide event_index benefit_guide].include?(f) && useful_page?(p,f) && !trust_page?(p) && slug!='staro-riga'
   body=useful_pages_markup(p,f,title,body)
   front['useful']=true
  end
+ front['reading_notes']=true if f.start_with?('lv_')
+ front['lv_topic']=topic['id'] if f.start_with?('lv_')
+ body += SchoolTerms.month_reference(DATA,p) if f=='calendar_month'
+ body += LatviaTopics.connections(p)
  visual=visual_family(f,p)
  if trust_page?(p)
   content=body
- elsif p.start_with?('/adventes-kalendars/') || %w[/nozimigas-dienas/ /pabalstu-izmaksas/ /pensiju-izmaksas/ /nodoklu-kalkulators/ /copes-kalendars/ /adventes-kalendars/].include?(p) || %w[event_guide event_index benefit_guide].include?(f)
+ elsif f.start_with?('lv_') || p.start_with?('/adventes-kalendars/') || %w[/nozimigas-dienas/ /pabalstu-izmaksas/ /pensiju-izmaksas/ /nodoklu-kalkulators/ /copes-kalendars/ /adventes-kalendars/].include?(p) || %w[event_guide event_index benefit_guide].include?(f)
   content="<div class=\"page-shell page-shell--#{h(f)}\"><nav class=\"breadcrumbs\" aria-label=\"Atrašanās vieta\">#{breadcrumb_markup(p,title)}</nav>#{body}</div>"
  elsif front['category']
   content="<div class=\"category-page category-page--#{h(slug)} category-v2\"><nav class=\"breadcrumbs\" aria-label=\"Atrašanās vieta\">#{breadcrumb_markup(p,title)}</nav>#{category_hero_markup(slug,heading)}#{body}</div>"
@@ -874,12 +882,13 @@ require_relative 'search_content'
 search_pages=manifest.select{|r|r[:indexable] || r[:status]=='owner_noindex'}.map do |page|
  city=CITIES.find{|c|page[:url].end_with?("/#{c['id']}/")}
  keywords=city ? city['name'] : ''
+ keywords += ' drukāt veidne drukāšanai PDF A4' if page[:family]=='lv_print'
  keywords+=' ascendents ascendenta uzlecošā zīme ascendant rising sign dzimšanas laiks' if page[:url]=='/horoskopa-zimes-kalkulators/'
  keywords+=' bezmaksas lejupielādēt PDF attēls' if page[:family].to_s.start_with?('print_') || %w[/nedelas-kalendars/ /gimenes-kalendars/ /stundu-saraksts/ /mainu-grafiks/ /izveidot-kalendaru/].include?(page[:url])
  page.merge(keywords:keywords).merge(CalendarSearchContent.fields(ROOT,page,READING_NOTES.pages[page[:url]]))
 end
 DATA.fetch('names',[]).each do |name|
- search_pages << {url:'/varda-dienas/?q='+URI.encode_www_form_component(name['name']),title:name['name'],kind:'Vārda diena',nameKind:name['kind'],description:"#{name['day']}. #{MONTHS[name['month'].to_i-1]} · Vārda diena (VVC #{name['edition']})",keywords:"vārda diena vārdi #{MONTHS[name['month'].to_i-1]}"}
+ search_pages << {url:'/varda-dienas/?q='+URI.encode_www_form_component(name['name']),title:name['name'],kind:'Vārda diena',nameKind:name['kind'],description:"#{name['day']}. #{MONTHS[name['month'].to_i-1]} · Vārda diena (VVC)",keywords:"vārda diena vārdi #{MONTHS[name['month'].to_i-1]}"}
 end
 DATA.fetch('holidays',[]).each do |holiday|
  date=Date.parse(holiday['date'])
@@ -892,6 +901,7 @@ exit if PREPARING_SOCIAL_COVERS
 File.write('_data/page-revisions.json',JSON.pretty_generate(page_revisions)+"\n")
 CalendarSitemap.write_source!(manifest)
 redirects = [
+  '/adventes-kalendars/2026/ /adventes-kalendars/2027/ 301',
   '/apple-touch-icon.png /assets/favicon-180.png 200',
   '/apple-touch-icon-precomposed.png /assets/favicon-180.png 200',
   '/avoti/ /avoti-un-metodika/ 301',

@@ -11,7 +11,12 @@ previews=json.loads((R/'../reports/social-cards-2026-11-11/preview.json').resolv
 routes={r['url']:r for r in read('docs/route-manifest.json')}
 rows={**catalog['pages'],**{p['url']:p for p in previews}}
 expected=set(routes)|{'/404.html','/500.html','/nedelas-kalendars/2031/01/'}
-assert set(rows)==expected
+# Retire only routes with an explicit permanent redirect to a live page.
+for line in (R/'_redirects').read_text().splitlines():
+ fields=line.split()
+ if len(fields)==3 and fields[2]=='301' and fields[0] not in expected and fields[1] in expected:
+  rows.pop(fields[0],None)
+assert set(rows)==expected, set(rows)^expected
 for url,row in rows.items():
  assert row['url']==url and row['sha256']==sha(row['src'])
  assert all(sha(path)==digest for path,digest in row['inputs'].items()),url

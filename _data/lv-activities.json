@@ -1,0 +1,238 @@
+{
+  "events": {
+    "hockey": [
+      [
+        "2027-05-14",
+        null,
+        "Latvija – Somija",
+        "SAP Arena, Manheima",
+        "iihf",
+        "21:20",
+        "FIN"
+      ],
+      [
+        "2027-05-16",
+        null,
+        "Latvija – Zviedrija",
+        "SAP Arena, Manheima",
+        "iihf",
+        "13:20",
+        "SWE"
+      ],
+      [
+        "2027-05-18",
+        null,
+        "Latvija – Šveice",
+        "SAP Arena, Manheima",
+        "iihf",
+        "21:20",
+        "SUI"
+      ],
+      [
+        "2027-05-21",
+        null,
+        "Latvija – Ukraina",
+        "SAP Arena, Manheima",
+        "iihf",
+        "17:20",
+        "UKR"
+      ],
+      [
+        "2027-05-22",
+        null,
+        "Latvija – Vācija",
+        "SAP Arena, Manheima",
+        "iihf",
+        "17:20",
+        "GER"
+      ],
+      [
+        "2027-05-24",
+        null,
+        "Latvija – Slovēnija",
+        "SAP Arena, Manheima",
+        "iihf",
+        "17:20",
+        "SLO"
+      ],
+      [
+        "2027-05-25",
+        null,
+        "Latvija – Austrija",
+        "SAP Arena, Manheima",
+        "iihf",
+        "17:20",
+        "AUT"
+      ]
+    ],
+    "town": [
+      [
+        "2027-07-16",
+        "2027-07-17",
+        "Kuldīgas Vecpilsētas svētki",
+        "Kuldīga",
+        "kuldiga"
+      ],
+      [
+        "2027-07-16",
+        "2027-07-18",
+        "Cēsis 821",
+        "Cēsis",
+        "cesis"
+      ],
+      [
+        "2027-08-14",
+        null,
+        "Rīgas dzimšanas diena",
+        "Rīga",
+        "riga"
+      ]
+    ],
+    "fair": [
+      [
+        "2027-01-01",
+        "2027-01-03",
+        "Vecrīgas tirdziņa pēdējās trīs dienas",
+        "Doma laukums, Rīga",
+        "market"
+      ],
+      [
+        "2027-04-01",
+        "2027-04-03",
+        "Izstāde “Pavasaris 2027”",
+        "Rāmava",
+        "ramava"
+      ],
+      [
+        "2027-06-05",
+        "2027-06-06",
+        "Tautas lietišķās mākslas izstrādājumu gadatirgus",
+        "Brīvdabas muzejs, Rīga",
+        "museum"
+      ]
+    ],
+    "opendays": [
+      [
+        "2027-02-18",
+        "2027-02-20",
+        "Izglītības izstāde “Skola 2027”",
+        "Ķīpsala, Rīga",
+        "bt1"
+      ],
+      [
+        "2027-03-20",
+        null,
+        "RSU atvērto durvju dienas atklāšana",
+        "Dzirciema iela 16, Rīga",
+        "rsu",
+        "11:00"
+      ]
+    ],
+    "admission": [
+      [
+        "2027-03-01",
+        "2027-03-10",
+        "LU agrā uzņemšana",
+        "Tikai norādītajām studiju programmām",
+        "luadmit"
+      ],
+      [
+        "2027-07-07",
+        null,
+        "Elektroniskās pieteikšanās sākums",
+        "Vienotā uzņemšana pamatstudijās",
+        "luadmit"
+      ],
+      [
+        "2027-07-13",
+        "2027-07-19",
+        "Pieteikuma apstiprināšana klātienē",
+        "Ja vajadzīgs, uzņemšanas punktu darba laikā",
+        "luadmit"
+      ],
+      [
+        "2027-07-19",
+        null,
+        "Elektroniskās pieteikšanās beigas",
+        "Pārbaudi pieteikuma statusu",
+        "luadmit",
+        "16:00"
+      ],
+      [
+        "2027-07-20",
+        "2027-07-24",
+        "Iestājpārbaudījumi LU",
+        "Atkarībā no studiju programmas",
+        "luadmit"
+      ],
+      [
+        "2027-07-26",
+        null,
+        "Pirmās kārtas rezultāti",
+        "No norādītā laika",
+        "luadmit",
+        "14:00"
+      ],
+      [
+        "2027-07-28",
+        null,
+        "Pēc pirmās kārtas jāizdara izvēle",
+        "Atbilstoši konkursa rezultātam",
+        "luadmit",
+        "16:00"
+      ],
+      [
+        "2027-07-28",
+        null,
+        "Otrās kārtas rezultāti",
+        "Skaties paziņojumu e-pakalpojumā",
+        "luadmit",
+        "17:00"
+      ]
+    ]
+  },
+  "tasks": [
+    "Uzzīmē pilsētu, kurā katrā logā spīd cita gaisma.",
+    "Uzraksti trīs lietas, par ko šodien gribi pateikt paldies.",
+    "Izvēlies ziemas stāstu un izlasi to kādam priekšā.",
+    "Pastaigā kopā ar pieaugušo atrodi trīs dažādas koku mizas.",
+    "Izveido mazu egli no papīra strēmelēm.",
+    "Paslēp mājās zīmīti ar labu vārdu tās atradējam.",
+    "Izdomā, kā sniegpārsla varētu ceļot līdz tavai palodzei.",
+    "Iemāci ģimenei kādu savu iemīļotu spēli.",
+    "Saloki papīra aploksni un ieliec tajā novēlējumu.",
+    "Pajautā kādam no lielajiem par bērnības svētkiem.",
+    "Izejiet ārā un sameklējiet ielā visgarāko ēnu.",
+    "Uzzīmē Ziemassvētku kartīti tikai divās krāsās.",
+    "Atrodi grāmatu, kuru kāds cits priecātos izlasīt.",
+    "Bez vārdiem parādi kādu meža dzīvnieku. Lai pārējie min!",
+    "Uzklāj galdu un izveido katram savu vietas zīmi.",
+    "Sacer mīklu par lietu, kas ziemā silda rokas.",
+    "Nosauc piecus baltus priekšmetus, nesaki vārdu “sniegs”.",
+    "Pastaigā saskaitiet izgaismotās egles savā apkaimē.",
+    "Izveido no spilveniem lasīšanas stūrīti.",
+    "Apzīmē papīra maisiņu, kuru varēs izmantot dāvanai.",
+    "Uzzīmē garāko nakti un pievieno tai vienu spožu zvaigzni.",
+    "Piezvani kādam, kuru sen neesi saticis.",
+    "Izvēlieties vienu ģimenes fotogrāfiju un atcerieties tās dienu.",
+    "Uzraksti vai uzzīmē vēlējumu visai ģimenei nākamajam gadam."
+  ],
+  "greetings": {
+    "nameday": [
+      "Lai šodien tavs vārds izskan bieži un katru reizi ar smaidu!",
+      "Priecīgu vārda dienu! Šodien kafija no manis. Kad tiekamies?",
+      "Ar tavu vārdu man saistās smiekli un garas sarunas. Lai mums abu vienmēr pietiek!",
+      "Lai vārda dienā darba saraksts īsāks un pusdienu pauze garāka!",
+      "Šodien kalendārā tavs vārds, bet man prātā mūsu nākamais piedzīvojums. Sveiciens svētkos!",
+      "Lai tev šodien piezvana arī kāds, kura balsi sen esi gribējis dzirdēt."
+    ],
+    "birthday": [
+      "Daudz laimes dzimšanas dienā! Lai šogad pietiek laika arī tām iecerēm, kuras līdz šim gaidīja.",
+      "Lai nākamajā dzimšanas dienā ir vesels albums ar šā gada priecīgākajiem mirkļiem!",
+      "Lai tev šodien labākā vieta pie galda un pati gardākā kūkas maliņa!",
+      "Man ir prieks būt tavā dzīvē. Daudz laimes un uz drīzu satikšanos!",
+      "Vēlu tev brīvus sestdienu rītus, labas ziņas un draugus, pie kuriem vari ierasties bez īpaša iemesla.",
+      "Lai jaunajā dzīves gadā izdodas tas, par ko vēl tikai klusi sapņo. Sirsnīgi sveicieni!"
+    ]
+  }
+}

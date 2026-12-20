@@ -45,3 +45,5 @@
 .shopping-studio .guide-date-ticket {top:14px;right:14px;max-width:42%;bottom:auto;transform:rotate(-2deg);padding:12px;box-sizing:border-box}
 .shopping-studio .event-hero-photo > img {object-position:center 32%}
 @media(max-width:520px){.shopping-studio .guide-date-ticket{max-width:132px;padding:10px 12px;top:12px;right:10px}}
+
+.event-guide .guide-date-pending>strong{grid-column:1/-1;font-size:37px;text-align:center}.event-guide .event-date-block>a{color:inherit;text-underline-offset:3px;overflow-wrap:anywhere}

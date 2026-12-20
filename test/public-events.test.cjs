@@ -16,7 +16,7 @@ test('public event cards link to the guide and safely show the full date range',
 });
 test('published runtime and server rendering use the same confirmed event collection',()=>{
  const data=JSON.parse(fs.readFileSync('assets/calendar-summary.json'));
- assert.equal(data.publicEvents.length,records.length+2);assert(data.publicEvents.some(e=>e.id==='public-staro-riga'));for(const g of records)assert(data.publicEvents.some(e=>e.id===g.id&&e.date===g.date&&e.end===g.end));
+ assert.equal(data.publicEvents.length,records.length+1);assert(data.publicEvents.some(e=>e.id==='public-staro-riga-2027'&&e.date==='2027-11-18'));for(const g of records)assert(data.publicEvents.some(e=>e.id===g.id&&e.date===g.date&&e.end===g.end));
  const snapshots=JSON.parse(fs.readFileSync('_data/calendar-ssr.json')).pages;
  assert(snapshots['/kalendars/2027/janvaris/'].dayMarkup.includes('/pasakumi/ziemassvetku-tirdzins-riga/'));
 });
@@ -45,7 +45,7 @@ test('homepage selects ongoing events first and advances automatically using Rig
 
 test('event calendar is read-only, separately filterable and never offered as a personal category',()=>{
  const app=fs.readFileSync('assets/app.js','utf8');assert(app.includes("event:{label:'Pasākumi'"));assert(app.includes("!['holiday','event'].includes(k)"));assert(app.includes("!e.publicEvent&&e.time"));
- const upcoming=JSON.parse(fs.readFileSync('assets/upcoming-events.json'));assert.equal(upcoming.timeZone,'Europe/Riga');assert.equal(upcoming.events.length,records.length+2);assert(upcoming.events.some(e=>e.id==='staro-riga'));assert(upcoming.events.some(e=>e.id==='staro-riga-2027'&&e.start==='2027-11-18'&&e.end==='2027-11-21'));
+ const upcoming=JSON.parse(fs.readFileSync('assets/upcoming-events.json'));assert.equal(upcoming.timeZone,'Europe/Riga');assert.equal(upcoming.events.length,records.length+1);assert(!upcoming.events.some(e=>e.id==='staro-riga'));assert(upcoming.events.some(e=>e.id==='staro-riga-2027'&&e.start==='2027-11-18'&&e.end==='2027-11-21'));
 });
 
 test('homepage preview is linked to the registered confirmed guide catalog',()=>{

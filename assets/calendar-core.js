@@ -78,7 +78,13 @@
     return text.charAt(0).toLocaleUpperCase('lv-LV')+text.slice(1);
   }
   function dateLabel(value){const d=parseISO(value);return d.getUTCFullYear()+'. gada '+d.getUTCDate()+'. '+months[d.getUTCMonth()];}
+  // Compact local labels on live widgets, full dates on other years and in files.
+  function liveDateLabel(value){
+    const day = parseISO(value);
+    return value<'2027-01-01' && value.slice(0,4)===todayRiga().slice(0,4)
+      ? day.getUTCDate()+'. '+months[day.getUTCMonth()] : dateLabel(value);
+  }
   function dateInSentence(value){const d=parseISO(value);return d.getUTCFullYear()+'. gada '+d.getUTCDate()+'. '+monthsLocative[d.getUTCMonth()];}
-  return {parseISO,dateISO,addDays,weekday,isoWeek,easter,nthWeekday,holidays,isWorkday,diffDays,workdays,workHours,monthGrid,todayRiga,relativeDayLabel,dateLabel,dateInSentence,months,monthsGenitive,monthsLocative,weekdays};
+  return {parseISO,dateISO,addDays,weekday,isoWeek,easter,nthWeekday,holidays,isWorkday,diffDays,workdays,workHours,monthGrid,todayRiga,relativeDayLabel,dateLabel,liveDateLabel,dateInSentence,months,monthsGenitive,monthsLocative,weekdays};
 });
 

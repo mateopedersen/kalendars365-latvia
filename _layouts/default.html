@@ -83,6 +83,11 @@
 {% if site.data.practical[page.url] %}<script defer src="/assets/practical.js?v={{ site.data.build.asset_version }}"></script>{% endif %}
 {% assign story = site.data.calendar-stories.entries[page.url] %}
 {% if story %}<link rel="stylesheet" href="/assets/calendar-story.css?v={{ site.data.build.asset_version }}">{% endif %}
+{% if page.lv_topic or content contains 'lv-connections' %}<style>{{ "lv-topics.css" | inline_styles }}</style>{% endif %}
+{% if page.lv_topic %}
+{% if page.lv_topic == 'raise' or page.lv_topic == 'accounting' %}<script defer src="/assets/tax-guide.js?v={{ site.data.build.asset_version }}"></script>{% endif %}
+<script type="module" src="/assets/lv-topics.mjs?v={{ site.data.build.asset_version }}"></script>
+{% endif %}
 {% if ad_position %}<style>{{ "advertising.css" | inline_styles }}</style>{% endif %}
 </head>
 <body id="page-top" class="{% if page.url == '/' %}home-page{% else %}site-page{% endif %}" data-family="{{ page.family }}" data-category="{{ page.category }}" data-year="{{ page.year }}" data-month="{{ page.month }}" data-week="{{ page.week }}" data-name="{{ page.calendar_name | escape }}" data-view="{{ page.view }}">

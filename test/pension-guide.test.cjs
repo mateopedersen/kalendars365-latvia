@@ -10,7 +10,7 @@ test('planning export contains review reminders, valid dates and bounded UTF-8 l
  assert.equal(api.subtractMonth('2027-03-31'),'2027-02-28');const ics=api.makeICS('2027-05-17');assert(ics.includes('DTSTART;VALUE=DATE:20270417'));assert(ics.includes('DTSTART;VALUE=DATE:20270517'));assert(ics.includes('BEGIN:VALARM'));assert(!ics.includes('RRULE'));for(const l of ics.split('\r\n'))assert(Buffer.byteLength(l)<=75);
 });
 test('pension guide preserves personal payment reminder and names source-specific boundaries',()=>{
- const html=fs.readFileSync('_site/pensiju-izmaksas/index.html','utf8');assert.equal((html.match(/<h1\b/g)||[]).length,1);assert(html.includes('data-pension-calculator'));assert(html.includes('data-payment-reminder="pension"'));assert(html.includes('2026–2030'));for(const topic of ['Priekšlaicīga pensija','1589','1000 eiro','pensiju līmeņi','ES sociālās drošības'])assert(html.includes(topic),topic);assert(!html.includes('data-useful-page'));
+ const html=fs.readFileSync('_site/pensiju-izmaksas/index.html','utf8');assert.equal((html.match(/<h1\b/g)||[]).length,1);assert(html.includes('data-pension-calculator'));assert(html.includes('data-payment-reminder="pension"'));assert(html.includes('2027–2030'));for(const topic of ['Priekšlaicīga pensija','236 eiro','283 eiro','1000 eiro','pensiju līmeņi','ES sociālās drošības'])assert(html.includes(topic),topic);assert(!html.includes('data-useful-page'));
 });
 
 test('pension illustration has reviewed source bytes and visible license credit',()=>{

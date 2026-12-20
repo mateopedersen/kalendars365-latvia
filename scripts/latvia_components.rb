@@ -39,7 +39,7 @@ def day_of_year_markup
 end
 
 def leap_year_markup
-  %(<section class="tool-panel extra-tool" data-leap-year><h2>Pārbaudi jebkuru Gregora kalendāra gadu</h2><form class="extra-tool-form"><label>Gads<input type="number" name="year" min="1" max="9999" value="#{Date.today.year}" required></label><button class="primary">Pārbaudīt gadu</button></form><div class="extra-result" aria-live="polite"></div><p class="print-hint">Gads dalās ar 4, izņemot gadsimta gadus, kas dalās ar 100; gadsimta gads ir garais tikai tad, ja tas dalās arī ar 400.</p></section>)
+  %(<section class="tool-panel extra-tool" data-leap-year><h2>Pārbaudi jebkuru Gregora kalendāra gadu</h2><form class="extra-tool-form"><label>Gads<input type="number" name="year" min="1" max="9999" value="#{[Date.today.year, 2027].max}" required></label><button class="primary">Pārbaudīt gadu</button></form><div class="extra-result" aria-live="polite"></div><p class="print-hint">Gads dalās ar 4, izņemot gadsimta gadus, kas dalās ar 100; gadsimta gads ir garais tikai tad, ja tas dalās arī ar 400.</p></section>)
 end
 
 def payment_reminder_markup(kind)
@@ -48,21 +48,19 @@ def payment_reminder_markup(kind)
 end
 
 def clock_change_markup
-  rows = LATVIA_VERIFIED.fetch('clockChange').fetch('rows')
+  rows = LATVIA_VERIFIED.fetch('clockChange').fetch('rows').select { |row| row['year'] >= 2027 }
   options = rows.map { |row| %(<option value="#{row['year']}"#{row['year'] == Date.today.year ? ' selected' : ''}>#{row['year']}</option>) }.join
   embedded_rows = rows.map do |row|
-    status = row['year'] == 2026 ? 'Oficiāli publicēts 2026. gadam' : 'Aprēķināts pēc pašlaik spēkā esošā noteikuma'
+    status = 'Eiropas Komisijas vasaras laika grafiks'
     %(<span hidden data-dst-row data-year="#{row['year']}" data-start-date="#{row['startDate']}" data-start-before="#{row['startBefore']}" data-start-after="#{row['startAfter']}" data-end-date="#{row['endDate']}" data-end-before="#{row['endBefore']}" data-end-after="#{row['endAfter']}" data-status="#{status}"></span>)
   end.join
-  %(<section class="tool-panel extra-tool" data-clock-change>#{embedded_rows}<div class="field-grid"><label>Gads<select name="year">#{options}</select></label><button type="button" data-clock-export>Lejupielādēt pārejas atgādinājumus (.ics)</button></div><div class="clock-change-result" aria-live="polite"></div><p>Vasaras laika pāreja: marta pēdējā svētdienā plkst. 03.00 pulkstenis pārlec uz 04.00. Ziemas laika pāreja: oktobra pēdējā svētdienā plkst. 04.00 tas atgriežas uz 03.00. Visa Latvija lieto vienu Europe/Riga laika joslu.</p><p class="print-hint">2026. gada pārejas datumi ir publicēti oficiāli. 2027.–2030. gada datumi izriet no pašlaik spēkā esošā noteikuma; nākotnes likuma grozījums var tos mainīt.</p></section>)
+  %(<section class="tool-panel extra-tool" data-clock-change>#{embedded_rows}<div class="field-grid"><label>Gads<select name="year">#{options}</select></label><button type="button" data-clock-export>Lejupielādēt pārejas atgādinājumus (.ics)</button></div><div class="clock-change-result" aria-live="polite"></div><p>Vasaras laika pāreja: marta pēdējā svētdienā plkst. 03.00 pulkstenis pārlec uz 04.00. Ziemas laika pāreja: oktobra pēdējā svētdienā plkst. 04.00 tas atgriežas uz 03.00. Visa Latvija lieto vienu Europe/Riga laika joslu.</p><p class="print-hint">2027.–2030. gada datumus vari pārbaudīt <a href="https://eur-lex.europa.eu/legal-content/LV/TXT/?uri=CELEX:52026XC01660">Eiropas Komisijas vasaras laika grafikā</a>. Latvijā laiks mainās naktī no sestdienas uz svētdienu.</p></section>)
 end
 
 def school_calendar_markup
-  school = LATVIA_VERIFIED.fetch('education').fetch('school')
-  break_cards = school.fetch('breaks').map do |item|
-    %(<article class="holiday-card"><strong>#{h(item['label'])}</strong><time datetime="#{item['start']}">#{h(Date.parse(item['start']).strftime('%d.%m.%Y.'))}#{item['end'] ? "–#{h(Date.parse(item['end']).strftime('%d.%m.%Y.'))}" : ''}</time><small>#{h(item['scope'] || '1.–12. klase')}</small></article>)
-  end.join
-  %(<section class="content-card"><p class="lead">2026./2027. mācību gads: no #{Date.parse(school['start']).strftime('%d.%m.%Y.')} līdz 1.–8. un 10.–11. klasei #{Date.parse(school['endByGrade']['1–8, 10–11']).strftime('%d.%m.%Y.')} 9. un 12. klašu beigu datumi ir atšķirīgi.</p><div class="metrics-grid"><div><b>#{Date.parse(school['endByGrade']['9']).strftime('%d.%m.')}</b><span>9. klasei</span></div><div><b>#{Date.parse(school['endByGrade']['12']).strftime('%d.%m.')}</b><span>12. klasei</span></div><div><b>#{Date.parse(school['firstSemester']['start']).strftime('%d.%m.')}</b><span>1. semestra sākums</span></div><div><b>#{Date.parse(school['secondSemesterStart']).strftime('%d.%m.')}</b><span>2. semestra sākums</span></div></div><h2>Publicētie brīvlaiki</h2><div class="holiday-card-grid">#{break_cards}</div><p>1. klasei papildu brīvlaika nedēļu otrajā semestrī nosaka konkrētā skola. Skolas vadība publicētajā kārtībā var noteikt lokālas izmaiņas; seko savas skolas paziņojumiem.</p></section>)+verified_sources_panel(['school-2027'],'Datumi attiecas tikai uz 2026./2027. mācību gadu; nepublicētiem gadiem netiek kopēti iepriekšējā gada termiņi.')
+  %(<section class="content-card"><h2>Kad sākas un beidzas semestri?</h2><p>Pēc ziemas brīvlaika skolēni klasēs atgriežas 4. janvārī. Otrā semestra pēdējā mācību diena 1.–8. un 10.–11. klasei ir 31. maijs. 9. klase mācās līdz 11. jūnijam, bet 12. klase līdz 18. jūnijam.</p><p>Jaunais mācību gads sākas trešdien, 1. septembrī. Pirmais semestris beidzas 17. decembrī. Mācības pēc ziemas brīvlaika atsākas 2028. gada 3. janvārī.</p><p>#{a('/skolas-brivlaiki/2027/', 'Visi skolēnu brīvlaiki 2027. gadā')} · #{a('/skolas-brivlaiki/2027-28/', '2027./2028. mācību gada brīvlaiki')}</p></section>) +
+    SchoolTerms.seasonal_cards(DATA['school'].select { |s| s['start'].start_with?('2027-') }) +
+    %(<section class="content-card"><h2>Kas jānoskaidro savā skolā?</h2><p>1. klases papildu brīvlaika laiks var atšķirties. Pārbaudi konkrētās skolas paziņojumu. 9. un 12. klasei atsevišķi ieplāno #{a('/valsts-parbaudes-darbi/','eksāmenus')} un konsultācijas.</p><p>Avoti. #{a(SchoolTerms::SPRING, 'IZM pavasara semestra datumi')} · #{a(SchoolTerms::DECISION,'IZM lēmums par jauno mācību gadu')}</p></section>)
 end
 
 def exam_calendar_markup
@@ -324,7 +322,7 @@ def latvia_special_markup(path, metadata)
   when 'studiju-kalendars'
     study_calendar_markup
   when 'darba-dienu-kalkulators'
-    planning_panel('work', Date.today.year) + verified_sources_panel(['holiday-law','workdays-2026'])
+    planning_panel('work', [Date.today.year, 2027].max) + verified_sources_panel(['holiday-law'])
   when 'nozimigas-dienas'
     observance_collection_markup
   when 'redakcijas-politika'

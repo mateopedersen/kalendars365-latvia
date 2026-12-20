@@ -1,7 +1,7 @@
 {
-  "title": "Nodokļu un algas kalkulators 2026 Latvijā",
-  "description": "Aprēķini bruto un neto algu 2026. gadā, IIN, VSAOI un darba devēja izmaksas. Salīdzini grāmatiņu, apgādājamos un aprēķini PVN.",
-  "checkedAt": "2026-11-16",
+  "title": "Algas kalkulators 2027 Latvijā. Bruto un neto alga",
+  "description": "Cik saņemsi uz rokas 2027. gadā? Aprēķini neto vai bruto algu, pārbaudi IIN, sociālās iemaksas, apgādājamo atvieglojumus un darba devēja izmaksas.",
+  "checkedAt": "2026-12-20",
   "sources": [
     {
       "id": "salary",
@@ -28,7 +28,7 @@
       "id": "minimum",
       "title": "VID neapliekamais minimums",
       "url": "https://www.vid.gov.lv/lv/neapliekamais-minimums",
-      "purpose": "2026. gada minimums un tā piemērošana pensijas saņēmējiem.",
+      "purpose": "Vispārējais minimums un minimuma piemērošana pensijas saņēmējiem.",
       "kind": "Oficiālais avots"
     },
     {
@@ -61,16 +61,16 @@
     },
     {
       "id": "risk",
-      "title": "MK noteikumi par riska nodevu 2026. gadā",
-      "url": "https://likumi.lv/ta/id/364203-noteikumi-par-uznemejdarbibas-riska-valsts-nodevu-2026-gada",
+      "title": "MK noteikumi Nr. 533 par riska nodevu 2027. gadā",
+      "url": "https://www.vestnesis.lv/op/2026/175.14",
       "purpose": "Darba devēja riska nodeva 0,36 eiro mēnesī un maksāšanas kārtība.",
       "kind": "Oficiālais avots"
     },
     {
       "id": "changes",
-      "title": "Finanšu ministrijas 2026. gada izmaiņas",
-      "url": "https://www.fm.gov.lv/lv/izmainas-nodoklu-un-finansu-joma-sakot-ar-2026-gadu",
-      "purpose": "2026. gada minimālā alga, neapliekamais minimums un gada sliekšņi.",
+      "title": "Finanšu ministrija par nodokļiem 2027. gada sākumā",
+      "url": "https://www.fm.gov.lv/lv/jaunums/latvija-2027-gadu-saks-ar-tehnisko-jeb-pagaidu-budzetu-ko-tas-nozimes-iedzivotajiem",
+      "purpose": "Ar 1. janvāri neapliekamais minimums ir 570 eiro mēnesī.",
       "kind": "Oficiālais avots"
     },
     {
@@ -131,9 +131,9 @@
     },
     {
       "id": "transfers",
-      "title": "2026. gada darba dienu pārcelšanas rīkojums",
-      "url": "https://likumi.lv/ta/id/361161",
-      "purpose": "2. janvāra un 22. jūnija pārcelšana, kā arī attiecīgās darba sestdienas.",
+      "title": "Labklājības ministrija par darba laiku",
+      "url": "https://www.lm.gov.lv/lv/darba-laiks",
+      "purpose": "Normālais darba laiks un pirmssvētku darba dienas.",
       "kind": "Tiesību akts"
     }
   ]

@@ -52,7 +52,7 @@ def week_finder(year)
     sun=mon+6
     foreign=mon.cwyear!=year
     label="#{mon.cweek}. nedēļa"
-    label="#{mon.cwyear}. gada #{label}" if foreign
+    label=mon.cwyear<2027 ? "Iepriekšējā gada #{label}" : "#{mon.cwyear}. gada #{label}" if foreign
     where=period_week_path([mon,jan].max)
     interval="#{mon.strftime('%d.%m.')}–#{sun.strftime('%d.%m.')}"
     month_ids=[mon,sun].select { |d| d.year==year }.map(&:month).uniq

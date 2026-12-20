@@ -18,14 +18,14 @@ test('existing payment hub discovers all guides without fabricated common paymen
  for(const g of guides)assert(html.includes('href="'+g.url+'"'));
  assert(html.includes('data-payment-reminder="benefit"'));assert(html.includes('id="mans-atgadinajums"'));
  assert(html.includes('Par kārtējo mēnesi'));assert(html.includes('Par iepriekšējo mēnesi'));
- const pension=page('/pensiju-izmaksas/');assert(pension.includes('1589 eiro'));assert(pension.includes('jaunu kopīgu pensijas izmaksas datumu'));
+ const pension=page('/pensiju-izmaksas/');assert(pension.includes('236 eiro'));assert(pension.includes('jaunu kopīgu pensijas izmaksas datumu'));
 });
 test('date-sensitive amounts retain their applicability and exceptions',()=>{
  const childcare=page('/pabalstu-izmaksas/berna-kopsanas-pabalsts/');assert(childcare.includes('2. novembrim ieskaitot'));assert(childcare.includes('42,69'));assert(childcare.includes('3. novembrī'));
  const gmi=page('/pabalstu-izmaksas/gmi-pabalsts/');assert(gmi.includes('207'));assert(gmi.includes('145'));assert(gmi.includes('2027. gada 1. janvāra'));
- const parent=page('/pabalstu-izmaksas/vecaku-pabalsts/');assert(parent.includes('neuzdodam par apstiprinātu 2027. gada likmi'));
+ const parent=page('/pabalstu-izmaksas/vecaku-pabalsts/');assert(parent.includes('75% no piešķirtā pabalsta'));
  const illness=page('/pabalstu-izmaksas/slimibas-pabalsts/');assert(illness.includes('noslēgta B lapa'));assert(illness.includes('nodokli'));
- const birth=page('/pabalstu-izmaksas/berna-piedzimsanas-pabalsts/');assert(birth.includes('600'));assert(birth.includes('2026. gada 1. janvārī'));
+ const birth=page('/pabalstu-izmaksas/berna-piedzimsanas-pabalsts/');assert(birth.includes('600'));assert(birth.includes('2027. gadā') && birth.includes('1200 eiro'));
 });
 
 test('all new event and benefit guides expose reviewed links inside the explanatory paragraphs',()=>{
@@ -52,5 +52,5 @@ test('new guides omit duplicate source directories while retaining useful links 
 test('reviewed links never break a Latvian word at an inflection',()=>{
  const cyber=page('/pasakumi/kiberpirmdiena/');
  assert(!cyber.includes('kampaņa</a>s'), 'A shorter anchor must not split kampaņas');
- assert(cyber.includes('220.lv 2026. gada kampaņas lapā'), 'The original inflected sentence stays whole');
+ assert(cyber.includes('220.lv kampaņā'), 'The original inflected sentence stays whole');
 });

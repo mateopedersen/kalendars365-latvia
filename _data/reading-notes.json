@@ -25,7 +25,7 @@
   "/nedelas-kalendars/": {
     "heading": "Nedēļas numurs un kalendāra gads",
     "paragraphs": [
-      "ISO nedēļa sākas pirmdienā un beidzas svētdienā. Pirmā nedēļa ir tā, kurā atrodas gada pirmā ceturtdiena, tāpēc janvāra sākuma datums var piederēt iepriekšējam nedēļu gadam. Piemēram, 2027. gada 1. janvāris ir 2026. gada 53. ISO nedēļā, lai gan pats datums jau pieder 2027. kalendāra gadam.",
+      "ISO nedēļa sākas pirmdienā un beidzas svētdienā. Pirmā nedēļa ir tā, kurā atrodas gada pirmā ceturtdiena, tāpēc janvāra sākuma datums var piederēt iepriekšējam nedēļu gadam. Piemēram, 2027. gada 1. janvāris ir iepriekšējā gada 53. ISO nedēļā, lai gan pats datums jau pieder 2027. kalendāra gadam.",
       "Pirms kopīga darba vai mācību plāna nosūtīšanas salīdzini nedēļas numuru ar tās pirmdienas un svētdienas datumu. Tas novērš pārpratumus gadu mijā un ļauj vienādi lasīt grafiku cilvēkiem, kuri ikdienā izmanto atšķirīgus kalendārus. Mēneša skatu izmanto termiņu apkārtnei, bet nedēļas skatu konkrētu dienu un uzdevumu secībai.",
       "Nedēļai, kas sākas 2027. gada 29. martā, atzīmē Otrās Lieldienas un mēneša pāreju no marta uz aprīli. Izdrukā visas septiņas dienas uz vienas lapas, lai aprīļa sākuma pienākumi būtu līdzās marta noslēgumam."
     ]
@@ -176,7 +176,7 @@
     "paragraphs": [
       "Skolas kalendārā ir svarīgi kopā nolasīt semestra sākumu, mācību beigas un brīvlaiku periodus. Atšķirīgs termiņš konkrētai klasei nav kļūda, ja tas ir norādīts oficiālajā regulējumā. Veidojot personīgo plānu, pievieno arī savas skolas paziņotās norises, kuras nav valsts kopējā kalendārā.",
       "Eksāmens vai konsultācija var notikt ārpus ierastā stundu saraksta. Tāpēc ceļojuma vai nometnes plānu salīdzini gan ar brīvlaiku, gan pārbaudes darbu grafiku. Šeit norādītais mācību gads un pirmavots nosaka datu tvērumu; nepublicētu nākamā gada termiņu nevar secināt tikai pēc līdzīga iepriekšējā gada izkārtojuma.",
-      "8. klases un 12. klases skolēnam vasaras sākumu plāno atsevišķi. 2026./2027. mācību gadā 12. klasei mācību gada beigas ir 18. jūnijā. Par konkrētu eksāmenu pārbaudi valsts grafiku un skolas norādījumus."
+      "8. klases un 12. klases skolēnam vasaras sākumu plāno atsevišķi. 2027. gadā 12. klasei mācību gada beigas ir 18. jūnijā. Par konkrētu eksāmenu pārbaudi valsts grafiku un skolas norādījumus."
     ]
   },
   "/studiju-kalendars/": {

@@ -9,7 +9,7 @@ author: Silvis Balodis
 date: '2026-11-11'
 reading_notes: false
 blog_slug: latvijas-svetku-dienas-2027-planosana
-og_image: "/assets/social-cards/v2/0905485a43e5455c-b2e773477dfc.jpg"
+og_image: "/assets/social-cards/v2/0905485a43e5455c-53446d57bc4a.jpg"
 og_image_width: 1200
 og_image_height: 630
 og_image_alt: Kā plānot 2027. gada svētku brīvdienas Latvijā | Kalendārs365 Latvijai

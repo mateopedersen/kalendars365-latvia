@@ -26,7 +26,7 @@ const pages={};
 for(const r of [...rows,{'URL path':'/nedelas-kalendars/2031/01/','Page family':'iso_week','Year':'2031'}]){
  const url=r['URL path'],family=r['Page family'],parts=url.split('/').filter(Boolean);
  if(!['calendar_month','iso_week'].includes(family)&&!['/','/menesa-kalendars/','/nedelas-kalendars/','/dienas-kalendars/','/dienas-planotajs/'].includes(url))continue;
- let selected=today,view='month';
+ let selected=url==='/'&&today<'2027-01-01'?'2027-01-01':today,view='month';
  const y=Number(r.Year)||2027,m=slugs.indexOf(parts.at(-1))+1;
  if(family==='calendar_month')selected=`${y}-${String(m).padStart(2,'0')}-01`;
  if(family==='iso_week'){
@@ -37,13 +37,14 @@ for(const r of [...rows,{'URL path':'/nedelas-kalendars/2031/01/','Page family':
  if(url==='/nedelas-kalendars/'){selected='2027-01-04';view='week';}
  if(url==='/dienas-kalendars/'||url==='/dienas-planotajs/')view='day';
  const sy=Number(selected.slice(0,4)),sm=Number(selected.slice(5,7)),week=C.isoWeek(selected);
- const title=view==='week'?`${week.week}. nedēļa · ${week.year}`:view==='day'?label(selected):`${months[sm-1]} ${sy}`;
+ const viewLabel=d=>d===today&&d<'2027-01-01'?new Intl.DateTimeFormat('lv-LV',{timeZone:'UTC',weekday:'long',month:'long',day:'numeric'}).format(C.parseISO(d)):label(d);
+ const title=view==='week'?`${week.week}. nedēļa · ${week.year}`:view==='day'?viewLabel(selected):`${months[sm-1]} ${sy}`;
  let markup=view==='week'?weekMarkup(selected):monthMarkup(sy,sm,selected);
- if(view==='day')markup=`<div class="day-timeline">${dayEvents(selected)}<p class="empty-state">Izvēlētā diena: ${esc(label(selected))}. Personīgos notikumus pievieno interaktīvajā skatā.</p></div>`;
+ if(view==='day')markup=`<div class="day-timeline">${dayEvents(selected)}<p class="empty-state">Izvēlētā diena: ${esc(viewLabel(selected))}. Personīgos notikumus pievieno interaktīvajā skatā.</p></div>`;
  const monthCount=new Date(Date.UTC(sy,sm,0)).getUTCDate();
  const canonicalDays=Array.from({length:view==='week'?7:monthCount},(_,i)=>iso(plus(view==='week'?selected:`${sy}-${String(sm).padStart(2,'0')}-01`,i)));
  const contentFingerprint=crypto.createHash('sha256').update(JSON.stringify({view,days:canonicalDays.map(d=>({date:d,iso:C.isoWeek(d),holidays:view==='month'?monthEvents(d):events(d)}))})).digest('hex');
- pages[url]={view,selected,title,markup,week:week.week,day:C.diffDays(`${sy}-01-01`,selected)+1,monthDays:monthCount,dayLabel:label(selected),dayMarkup:dayEvents(selected)||'<p class="empty-state">Šī diena vēl ir brīva. Pievieno notikumu un atvēli laiku svarīgākajam.</p>',monthOptions:months.map((s,i)=>`<option value="${i+1}"${i===sm-1?' selected':''}>${s}</option>`).join(''),yearOptions:[...new Set([2026,2027,2028,2029,2030,sy])].sort().map(v=>`<option value="${v}"${v===sy?' selected':''}>${v}</option>`).join(''),contentFingerprint};
+ pages[url]={view,selected,title,markup,week:week.week,day:C.diffDays(`${sy}-01-01`,selected)+1,monthDays:monthCount,dayLabel:viewLabel(selected),dayMarkup:dayEvents(selected)||'<p class="empty-state">Šī diena vēl ir brīva. Pievieno notikumu un atvēli laiku svarīgākajam.</p>',monthOptions:months.map((s,i)=>`<option value="${i+1}"${i===sm-1?' selected':''}>${s}</option>`).join(''),yearOptions:[...new Set([2027,2028,2029,2030,sy])].sort().map(v=>`<option value="${v}"${v===sy?' selected':''}>${v<2027&&String(v)===today.slice(0,4)?'Šis gads':v}</option>`).join(''),contentFingerprint};
 }
 const K=require('../assets/category-core.js'),nameRecords=JSON.parse(fs.readFileSync('_data/name-days-current.json','utf8')).records;
 const traditional=K.names(nameRecords,{kind:'traditional'});

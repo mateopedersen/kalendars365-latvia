@@ -129,7 +129,7 @@
       "family": "hub",
       "title": "Skolas brīvlaiki Latvijā",
       "h1": "Skolas brīvlaiki Latvijā",
-      "description": "Pārskati Latvijas skolēnu brīvlaiku un mācību gada datumus. Pie katra perioda norādīts avots vai tas, ka oficiālie datumi vēl nav publicēti.",
+      "description": "Skolēnu brīvlaiki Latvijā 2027. gadā un 2027./2028. mācību gadā. Izvēlies klasi, apskati brīvdienas un pievieno tās savam kalendāram.",
       "indexable": true,
       "status": "ready",
       "note": null
@@ -559,7 +559,7 @@
       "family": "school_year_calendar",
       "title": "Skolas brīvlaiki 2027. gadā",
       "h1": "Skolas brīvlaiki 2027. gadā",
-      "description": "2027. gada skolas brīvlaiku informācija Latvijā. Pie datumiem norādīts avots un tas, vai attiecīgā mācību gada kalendārs jau ir apstiprināts.",
+      "description": "Pavasara brīvlaiks 2027. gadā ir 8.–12. martā, rudens brīvlaiks 18.–22. oktobrī. Skati arī vasaras un ziemas datumus un mācību beigas pa klasēm.",
       "indexable": false,
       "status": "school_dates_pending",
       "note": "Keep existing review/noindex gates; this copy does not certify pending source data."
@@ -1779,7 +1779,7 @@
       "family": "school_year_calendar",
       "title": "Skolas brīvlaiki 2028. gadā",
       "h1": "Skolas brīvlaiki 2028. gadā",
-      "description": "2028. gada skolas brīvlaiku informācija Latvijā. Pie datumiem norādīts avots un tas, vai attiecīgā mācību gada kalendārs jau ir apstiprināts.",
+      "description": "2028. gada pavasara brīvlaiks ir no 13. līdz 17. martam. Vasaras brīvdienas, mācību beigas pa klasēm un informācija par rudens semestri.",
       "indexable": false,
       "status": "school_dates_pending",
       "note": "Keep existing review/noindex gates; this copy does not certify pending source data."

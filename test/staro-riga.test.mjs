@@ -36,7 +36,7 @@ test('the published festival page has a single current-event heading, specific m
  assert.equal(headings.length,1);assert.match(headings[0],/Staro Rīga/);assert.match(headings[0],/\b2027\b/);
  const title=plain(html.match(/<title>([\s\S]*?)<\/title>/)?.[1]||'');
  assert.match(title,/Staro Rīga.*2027/);assert.match(title,/\| Kalendārs365$/);
- const description=meta('description');assert.match(description,/Staro Rīga/);assert.match(description,/\b2026\b/);
+ const description=meta('description');assert.match(description,/Staro Rīga/);assert.doesNotMatch(description,/\b2026\b/);
  assert.match(description,/\b2027\b/);
  assert(anchors.some(a=>a.href===festival.nextEdition.programmeUrl));
  assert(anchors.some(a=>a.href==='/kalendari/staro-riga-2027.ics'));

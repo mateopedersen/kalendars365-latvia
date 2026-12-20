@@ -6,7 +6,7 @@ require_relative 'fieldnotes'
 def name_book_actions
   %(<div class="name-book-actions" data-book-actions hidden>
     <label data-book-picker>Vārds<select data-book-choice></select></label>
-    <label>Gads<select data-book-year>#{(2026..2030).map { |y| %(<option#{y==2027 ? ' selected' : ''}>#{y}</option>) }.join}</select></label>
+    <label>Gads<select data-book-year>#{(2027..2030).map { |y| %(<option#{y==2027 ? ' selected' : ''}>#{y}</option>) }.join}</select></label>
     <div class="name-book-event"><output data-book-date></output><div>
       <button type="button" data-name-print="">Izveidot kalendāru</button>
       <button type="button" data-book-ics>Saglabāt ICS</button>

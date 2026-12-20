@@ -32,7 +32,9 @@ class CalendarSearchSnippets
       start_year = Integer(slug.split('-').first)
       academic = "#{start_year}./#{start_year + 1}."
       status = @data.fetch('schoolYears').find { |s| s['academicYear'] == "#{start_year}-#{start_year + 1}" }
-      if status&.fetch('status') == 'verified'
+      if start_year == 2027 && status&.fetch('status') == 'verified'
+        'Skolēnu brīvlaiki 2027./2028. mācību gadā. Rudens brīvlaiks 18.–22. oktobrī, ziemas 20.–31. decembrī un pavasara 13.–17. martā. Skati arī vasaras brīvdienas.'
+      elsif status&.fetch('status') == 'verified'
         "#{academic} mācību gada brīvlaiki Latvijā. Apskati semestru datumus, rudens, ziemas un pavasara brīvlaiku un mācību beigu datumu savai klasei."
       else
         "#{academic} mācību gada brīvlaiku datumi šajā kalendārā vēl nav apstiprināti. Skati, kur pārbaudīt termiņus pirms ģimenes atvaļinājuma plānošanas."

@@ -20498,7 +20498,7 @@
     "kind": "months",
     "kicker": "2027. gads",
     "title": "Kuras nedēļas jāieraksta divos mēnešos?",
-    "lead": "01.01. līdz 03.01. vēl ir 2026. gada 53. nedēļā. Ja apkopo izdevumus pa mēnešiem, šajās nedēļās neiekļauj visus septiņus datumus vienā kopsummā.",
+    "lead": "01.01. līdz 03.01. vēl ir iepriekšējā gada 53. nedēļā. Ja apkopo izdevumus pa mēnešiem, šajās nedēļās neiekļauj visus septiņus datumus vienā kopsummā.",
     "rows": [
       {
         "label": "13. nedēļa",
@@ -21144,7 +21144,7 @@
       },
       {
         "url": "https://likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku",
-        "label": "2026./2027. mācību gada noteikumi"
+        "label": "Skolas datumi līdz 2027. gada augustam"
       }
     ]
   },
@@ -21209,7 +21209,7 @@
       },
       {
         "url": "https://likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku",
-        "label": "2026./2027. mācību gada noteikumi"
+        "label": "Skolas datumi līdz 2027. gada augustam"
       },
       {
         "url": "/meness-kalendars/2027/",
@@ -21997,7 +21997,7 @@
       },
       {
         "url": "https://likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku",
-        "label": "2026./2027. mācību gada noteikumi"
+        "label": "Skolas datumi līdz 2027. gada augustam"
       },
       {
         "url": "/meness-kalendars/2027/",
@@ -22066,7 +22066,7 @@
       },
       {
         "url": "https://likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku",
-        "label": "2026./2027. mācību gada noteikumi"
+        "label": "Skolas datumi līdz 2027. gada augustam"
       },
       {
         "url": "/meness-kalendars/2027/",
@@ -22135,7 +22135,7 @@
       },
       {
         "url": "https://likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku",
-        "label": "2026./2027. mācību gada noteikumi"
+        "label": "Skolas datumi līdz 2027. gada augustam"
       },
       {
         "url": "/meness-kalendars/2027/",
@@ -23963,7 +23963,7 @@
     "kind": "months",
     "kicker": "2028. gads",
     "title": "Kuras nedēļas jāieraksta divos mēnešos?",
-    "lead": "01.01. līdz 02.01. vēl ir 2027. gada 52. nedēļā. Ja apkopo izdevumus pa mēnešiem, šajās nedēļās neiekļauj visus septiņus datumus vienā kopsummā.",
+    "lead": "01.01. līdz 02.01. vēl ir iepriekšējā gada 52. nedēļā. Ja apkopo izdevumus pa mēnešiem, šajās nedēļās neiekļauj visus septiņus datumus vienā kopsummā.",
     "rows": [
       {
         "label": "5. nedēļa",
@@ -34328,7 +34328,7 @@
     "kind": "check",
     "kicker": "Praktisks piemērs",
     "title": "Kā vienu datumu pareizi ierakstīt divos pārskatos?",
-    "lead": "2027. gada 1. janvāris ir piektdiena 2026. gada 53. ISO nedēļā. Ja darbam ir gan gada, gan nedēļas uzskaite, janvāra ieraksts ietilpst 2027. gada kalendārā, bet nedēļas atskaites virsrakstā liec 2026. gadu.",
+    "lead": "2027. gada 1. janvāris ir piektdiena iepriekšējā gada 53. ISO nedēļā. Ja darbam ir gan gada, gan nedēļas uzskaite, janvāra ieraksts ietilpst 2027. gada kalendārā, bet nedēļas atskaites virsrakstā norādi iepriekšējo gadu.",
     "items": [
       "Nosaki 1. janvāra ISO gadu un numuru kopā.",
       "Pārbaudi pretējo virzienu ar 2027. gada pirmo nedēļu. Tās pirmdiena ir 4. janvāris."
@@ -46115,28 +46115,28 @@
   "/skolas-brivlaiki/2027-28/": {
     "kind": "school",
     "kicker": "2027./2028. mācību gads",
-    "title": "Kurus brīvlaikus vēl var mainīt?",
-    "lead": "Izglītības un zinātnes ministrijas prezentācijā 2027. gada rudenim un 2028. gada pavasarim piedāvātas divas pilnas nedēļas. Ziemas pārtraukuma iecere aptver divas darba nedēļas. Šie datumi ir apspriešanas materiālā. Apstiprinājumu gaidi no skolas vai ministrijas.",
+    "title": "Ar kurām dienām rēķināties ģimenes plānā?",
+    "lead": "Skolā jāatgriežas pirmdien, 25. oktobrī, pēc Ziemassvētkiem — 3. janvārī, bet pēc pavasara brīvlaika — 20. martā. Pieskaiti arī ceļam vajadzīgo laiku.",
     "rows": [
       {
-        "label": "IZM projekts",
-        "main": "18.10. līdz 22.10.2027.",
-        "detail": "Ierosinātais rudens pārtraukums"
+        "label": "Rudens brīvdienas",
+        "main": "18.10.2027. – 22.10.2027.",
+        "detail": "1.–12. klase"
       },
       {
-        "label": "IZM projekts",
-        "main": "20.12. līdz 31.12.2027.",
-        "detail": "Ierosinātais ziemas pārtraukums"
+        "label": "Ziemas brīvdienas",
+        "main": "20.12.2027. – 31.12.2027.",
+        "detail": "1.–12. klase"
       },
       {
-        "label": "IZM projekts",
-        "main": "13.03. līdz 17.03.2028.",
-        "detail": "Ierosinātais pavasara pārtraukums"
+        "label": "Pavasara brīvdienas",
+        "main": "13.03.2028. – 17.03.2028.",
+        "detail": "1.–12. klase"
       },
       {
-        "label": "IZM projekts",
-        "main": "01.06. līdz 31.08.2028.",
-        "detail": "Vasaras iecere 1.–8. un 10.–11. klasei"
+        "label": "Vasaras brīvdienas",
+        "main": "01.06.2028. – 31.08.2028.",
+        "detail": "1.–8. un 10.–11. klase"
       }
     ],
     "links": [
@@ -46149,37 +46149,37 @@
         "label": "Valsts svētki un papildu brīvdienas"
       },
       {
-        "url": "https://www.izm.gov.lv/lv/media/35288/download?attachment=#page=14",
-        "label": "IZM prezentācija, 14. lpp. · lēmuma projekts"
+        "url": "https://likumi.lv/ta/id/372979-par-2027-2028-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-ka-ari-brivdienu-laiku",
+        "label": "Izglītības un zinātnes ministrijas lēmums"
       }
     ],
-    "help": "Atzīme «IZM projekts» nozīmē, ka datums vēl var mainīties. Pirms maksā par ceļojumu, pārbaudi galīgo lēmumu. Izlaidumus un papildu pasākumus saskaņo ar skolu."
+    "help": "Ja bērns mācās 1. klasē, papildu brīvdienu nedēļu meklē skolas kalendārā. Izlaiduma dienu nosaka katra skola."
   },
   "/skolas-brivlaiki/2027/": {
     "kind": "school",
     "kicker": "2027. gads",
-    "title": "Kurus brīvlaikus vēl var mainīt?",
+    "title": "Ar kurām dienām rēķināties ģimenes plānā?",
     "lead": "8. līdz 12. martā skolēniem ir pavasara brīvlaiks. 26. līdz 29. martā ir atsevišķs Lieldienu atpūtas posms. Ja pieaugušais grib būt mājās abos posmos, pirmajam pamatgrafikā jāsaskaņo piecas darba dienas. Rudenim pagaidām pieejams ministrijas priekšlikums.",
     "rows": [
       {
-        "label": "Apstiprināts",
-        "main": "08.03. līdz 12.03.2027.",
-        "detail": "Pavasara brīvdienas visām klasēm"
+        "label": "Pavasara brīvdienas",
+        "main": "08.03.2027. – 12.03.2027.",
+        "detail": "1.–12. klase"
       },
       {
-        "label": "Apstiprināts",
-        "main": "01.06. līdz 31.08.2027.",
-        "detail": "Vasara 1.–8. un 10.–11. klasei"
+        "label": "Vasaras brīvdienas",
+        "main": "01.06.2027. – 31.08.2027.",
+        "detail": "1.–8. un 10.–11. klase"
       },
       {
-        "label": "IZM projekts",
-        "main": "18.10. līdz 22.10.2027.",
-        "detail": "Ierosinātais rudens pārtraukums"
+        "label": "Rudens brīvdienas",
+        "main": "18.10.2027. – 22.10.2027.",
+        "detail": "1.–12. klase"
       },
       {
-        "label": "IZM projekts",
-        "main": "20.12. līdz 31.12.2027.",
-        "detail": "Ierosinātais ziemas pārtraukums"
+        "label": "Ziemas brīvdienas",
+        "main": "20.12.2027. – 31.12.2027.",
+        "detail": "1.–12. klase"
       }
     ],
     "links": [
@@ -46192,15 +46192,15 @@
         "label": "Valsts svētki un papildu brīvdienas"
       },
       {
-        "url": "https://www.izm.gov.lv/lv/media/35288/download?attachment=#page=14",
-        "label": "IZM prezentācija, 14. lpp. · lēmuma projekts"
+        "url": "https://likumi.lv/ta/id/372979-par-2027-2028-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-ka-ari-brivdienu-laiku",
+        "label": "Izglītības un zinātnes ministrijas lēmums"
       },
       {
-        "url": "https://likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku",
-        "label": "Apstiprinātais 2026./2027. mācību gads"
+        "url": "https://www.izm.gov.lv/lv/jaunums/apstiprinati-20262027-macibu-gada-sakuma-beigu-un-brivdienu-laiki",
+        "label": "Mācību pavasara semestris 2027. gadā"
       }
     ],
-    "help": "Atzīme «IZM projekts» nozīmē, ka datums vēl var mainīties. Pirms maksā par ceļojumu, pārbaudi galīgo lēmumu. Izlaidumus un papildu pasākumus saskaņo ar skolu."
+    "help": "Ja bērns mācās 1. klasē, papildu brīvdienu nedēļu meklē skolas kalendārā. Izlaiduma dienu nosaka katra skola."
   },
   "/skolas-brivlaiki/2028-29/": {
     "kind": "school",
@@ -46259,23 +46259,23 @@
         "label": "Valsts svētki un papildu brīvdienas"
       }
     ],
-    "help": "Te atlasītas tikai likumā paredzētās brīvdienas no pirmdienas līdz piektdienai. Daļa būs skolas brīvlaikā. Šo sarakstu nedrīkst izmantot, lai saskaitītu nenotikušās mācību stundas."
+    "help": "Atlasītas likumā paredzētās brīvdienas no pirmdienas līdz piektdienai. Tās nav apstiprināts skolas brīvlaiku saraksts."
   },
   "/skolas-brivlaiki/2028/": {
     "kind": "school",
     "kicker": "2028. gads",
-    "title": "Kurus brīvlaikus vēl var mainīt?",
-    "lead": "Ja ģimenē ir gan devītklasnieks, gan jaunāks skolēns, vasara viņiem var sākties atšķirīgā laikā. IZM projektā 9. klasei mācību gada beigas paredzētas 9. jūnijā, 12. klasei 16. jūnijā. Tās nav izlaidumu dienas. Rudenim vajadzēs jau nākamā mācību gada grafiku.",
+    "title": "Ar kurām dienām rēķināties ģimenes plānā?",
+    "lead": "1.–8. un 10.–11. klasēm pēdējā mācību diena ir 31. maijā. 9. klasei mācības beidzas 9. jūnijā, savukārt 12. klasei — 16. jūnijā.",
     "rows": [
       {
-        "label": "IZM projekts",
-        "main": "13.03. līdz 17.03.2028.",
-        "detail": "Ierosinātais pavasara pārtraukums"
+        "label": "Pavasara brīvdienas",
+        "main": "13.03.2028. – 17.03.2028.",
+        "detail": "1.–12. klase"
       },
       {
-        "label": "IZM projekts",
-        "main": "01.06. līdz 31.08.2028.",
-        "detail": "Vasaras iecere 1.–8. un 10.–11. klasei"
+        "label": "Vasaras brīvdienas",
+        "main": "01.06.2028. – 31.08.2028.",
+        "detail": "1.–8. un 10.–11. klase"
       }
     ],
     "links": [
@@ -46288,11 +46288,11 @@
         "label": "Valsts svētki un papildu brīvdienas"
       },
       {
-        "url": "https://www.izm.gov.lv/lv/media/35288/download?attachment=#page=14",
-        "label": "IZM prezentācija, 14. lpp. · lēmuma projekts"
+        "url": "https://likumi.lv/ta/id/372979-par-2027-2028-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-ka-ari-brivdienu-laiku",
+        "label": "Izglītības un zinātnes ministrijas lēmums"
       }
     ],
-    "help": "Atzīme «IZM projekts» nozīmē, ka datums vēl var mainīties. Pirms maksā par ceļojumu, pārbaudi galīgo lēmumu. Izlaidumus un papildu pasākumus saskaņo ar skolu."
+    "help": "Ja bērns mācās 1. klasē, papildu brīvdienu nedēļu meklē skolas kalendārā. Izlaiduma dienu nosaka katra skola."
   },
   "/skolas-brivlaiki/2029-30/": {
     "kind": "school",
@@ -46366,7 +46366,7 @@
         "label": "Valsts svētki un papildu brīvdienas"
       }
     ],
-    "help": "Te atlasītas tikai likumā paredzētās brīvdienas no pirmdienas līdz piektdienai. Daļa būs skolas brīvlaikā. Šo sarakstu nedrīkst izmantot, lai saskaitītu nenotikušās mācību stundas."
+    "help": "Atlasītas likumā paredzētās brīvdienas no pirmdienas līdz piektdienai. Tās nav apstiprināts skolas brīvlaiku saraksts."
   },
   "/skolas-brivlaiki/2029/": {
     "kind": "school",
@@ -46435,7 +46435,7 @@
         "label": "Valsts svētki un papildu brīvdienas"
       }
     ],
-    "help": "Te atlasītas tikai likumā paredzētās brīvdienas no pirmdienas līdz piektdienai. Daļa būs skolas brīvlaikā. Šo sarakstu nedrīkst izmantot, lai saskaitītu nenotikušās mācību stundas."
+    "help": "Atlasītas likumā paredzētās brīvdienas no pirmdienas līdz piektdienai. Tās nav apstiprināts skolas brīvlaiku saraksts."
   },
   "/skolas-brivlaiki/2030-31/": {
     "kind": "school",
@@ -46514,7 +46514,7 @@
         "label": "Valsts svētki un papildu brīvdienas"
       }
     ],
-    "help": "Te atlasītas tikai likumā paredzētās brīvdienas no pirmdienas līdz piektdienai. Daļa būs skolas brīvlaikā. Šo sarakstu nedrīkst izmantot, lai saskaitītu nenotikušās mācību stundas."
+    "help": "Atlasītas likumā paredzētās brīvdienas no pirmdienas līdz piektdienai. Tās nav apstiprināts skolas brīvlaiku saraksts."
   },
   "/skolas-brivlaiki/2030/": {
     "kind": "school",
@@ -46588,16 +46588,16 @@
         "label": "Valsts svētki un papildu brīvdienas"
       }
     ],
-    "help": "Te atlasītas tikai likumā paredzētās brīvdienas no pirmdienas līdz piektdienai. Daļa būs skolas brīvlaikā. Šo sarakstu nedrīkst izmantot, lai saskaitītu nenotikušās mācību stundas."
+    "help": "Atlasītas likumā paredzētās brīvdienas no pirmdienas līdz piektdienai. Tās nav apstiprināts skolas brīvlaiku saraksts."
   },
   "/skolas-kalendars/": {
     "kind": "check",
     "kicker": "Praktisks piemērs",
-    "title": "Kad ziemas brīvdienas jāmeklē divos gados?",
-    "lead": "2026. gada 21. decembrī sākušās skolēnu ziemas brīvdienas turpinās līdz 2027. gada 1. janvārim. Sestdiena un svētdiena pēc tam dod vēl divas dienas ģimenes plānam. Janvāra izdrukā 1. datums nav atsevišķs jauns brīvlaiks.",
+    "title": "Kad sākas ziemas brīvlaiks 2027. gada decembrī?",
+    "lead": "Piektdien, 17. decembrī, beidzas pirmais semestris. Ziemas brīvlaiks ir no 20. līdz 31. decembrim. Pieskaitot abas blakus esošās nedēļas nogales, ģimenei bez skolas ir 16 dienas pēc kārtas.",
     "items": [
-      "Decembra lapā atzīmē pārtraukuma sākumu, blakus pierakstot nākamā gada beigu datumu.",
-      "Pirmdienai, 4. janvārim, vēlreiz apskati skolas paziņojumus par stundu sarakstu."
+      "Piektdienas plānā ieraksti pēdējo nodarbību un pārbaudi pulciņu grafiku.",
+      "Otrā semestra sākumu atzīmē pirmdien, 2028. gada 3. janvārī."
     ]
   },
   "/studiju-kalendars/": {
@@ -46774,7 +46774,7 @@
     "kind": "check",
     "kicker": "Ierosme šai dienai",
     "title": "Kuru nedēļu ierakstīt janvāra plānā?",
-    "lead": "2027. gada 1. janvāris ir piektdiena. Kopā ar 2. un 3. janvāri sanāk trīs brīvas dienas. Visas trīs vēl pieder 2026. gada 53. ISO nedēļai, tāpēc pirmo darba sanāksmi ar 2027. gada 1. nedēļas numuru meklē no 4. janvāra.",
+    "lead": "2027. gada 1. janvāris ir piektdiena. Kopā ar 2. un 3. janvāri sanāk trīs brīvas dienas. Visas trīs vēl pieder iepriekšējā gada 53. ISO nedēļai, tāpēc pirmo darba sanāksmi ar 2027. gada 1. nedēļas numuru meklē no 4. janvāra.",
     "items": [
       "Gada atskaitē šos trīs datumus pieskaiti janvārim.",
       "Nedēļas ierakstā pie 53. numura saglabā iepriekšējo ISO gadu."
@@ -49683,7 +49683,7 @@
       }
     ],
     "lead": "2027. gada aprīlī ir 4 sestdienas un 4 svētdienas. Pirmā no tām ir 3. aprīlis.",
-    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc 2026. gada izdevuma. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
+    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc Valsts valodas centra datiem. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
     "links": [
       {
         "url": "/varda-dienas/",
@@ -49747,7 +49747,7 @@
       }
     ],
     "lead": "2027. gada augustā ir 4 sestdienas un 5 svētdienas. Pirmā no tām ir 1. augusts.",
-    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc 2026. gada izdevuma. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
+    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc Valsts valodas centra datiem. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
     "links": [
       {
         "url": "/varda-dienas/",
@@ -49806,7 +49806,7 @@
       }
     ],
     "lead": "2027. gada decembrī ir 4 sestdienas un 4 svētdienas. Pirmā no tām ir 4. decembris.",
-    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc 2026. gada izdevuma. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
+    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc Valsts valodas centra datiem. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
     "links": [
       {
         "url": "/varda-dienas/",
@@ -49865,7 +49865,7 @@
       }
     ],
     "lead": "2027. gada februārī ir 4 sestdienas un 4 svētdienas. Pirmā no tām ir 6. februāris.",
-    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc 2026. gada izdevuma. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
+    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc Valsts valodas centra datiem. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
     "links": [
       {
         "url": "/varda-dienas/",
@@ -49934,7 +49934,7 @@
       }
     ],
     "lead": "2027. gada janvārī ir 5 sestdienas un 5 svētdienas. Pirmā no tām ir 2. janvāris.",
-    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc 2026. gada izdevuma. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
+    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc Valsts valodas centra datiem. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
     "links": [
       {
         "url": "/varda-dienas/",
@@ -49998,7 +49998,7 @@
       }
     ],
     "lead": "2027. gada jūlijā ir 5 sestdienas un 4 svētdienas. Pirmā no tām ir 3. jūlijs.",
-    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc 2026. gada izdevuma. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
+    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc Valsts valodas centra datiem. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
     "links": [
       {
         "url": "/varda-dienas/",
@@ -50057,7 +50057,7 @@
       }
     ],
     "lead": "2027. gada jūnijā ir 4 sestdienas un 4 svētdienas. Pirmā no tām ir 5. jūnijs.",
-    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc 2026. gada izdevuma. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
+    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc Valsts valodas centra datiem. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
     "links": [
       {
         "url": "/varda-dienas/",
@@ -50126,7 +50126,7 @@
       }
     ],
     "lead": "2027. gada maijā ir 5 sestdienas un 5 svētdienas. Pirmā no tām ir 1. maijs.",
-    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc 2026. gada izdevuma. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
+    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc Valsts valodas centra datiem. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
     "links": [
       {
         "url": "/varda-dienas/",
@@ -50185,7 +50185,7 @@
       }
     ],
     "lead": "2027. gada martā ir 4 sestdienas un 4 svētdienas. Pirmā no tām ir 6. marts.",
-    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc 2026. gada izdevuma. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
+    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc Valsts valodas centra datiem. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
     "links": [
       {
         "url": "/varda-dienas/",
@@ -50244,7 +50244,7 @@
       }
     ],
     "lead": "2027. gada novembrī ir 4 sestdienas un 4 svētdienas. Pirmā no tām ir 6. novembris.",
-    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc 2026. gada izdevuma. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
+    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc Valsts valodas centra datiem. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
     "links": [
       {
         "url": "/varda-dienas/",
@@ -50313,7 +50313,7 @@
       }
     ],
     "lead": "2027. gada oktobrī ir 5 sestdienas un 5 svētdienas. Pirmā no tām ir 2. oktobris.",
-    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc 2026. gada izdevuma. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
+    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc Valsts valodas centra datiem. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
     "links": [
       {
         "url": "/varda-dienas/",
@@ -50372,7 +50372,7 @@
       }
     ],
     "lead": "2027. gada septembrī ir 4 sestdienas un 4 svētdienas. Pirmā no tām ir 4. septembris.",
-    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc 2026. gada izdevuma. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
+    "help": "Šis ir tradicionālo vārdu saraksta piemērs pēc Valsts valodas centra datiem. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.",
     "links": [
       {
         "url": "/varda-dienas/",
@@ -50417,8 +50417,8 @@
   "/pasakumi/ziemassvetku-tirdzins-riga/": {
     "kind": "check",
     "kicker": "Apmeklētāja piezīmes",
-    "title": "Kāpēc 2. janvāri meklēt pie 2026. gada tirgus?",
-    "lead": "Doma laukuma ziemas sezona sākas 2026. gada 27. novembrī un beidzas 2027. gada 3. janvārī. Sestdiena, 2. janvāris, pieder šai pašai sezonai. Decembra piedāvājums un darba laiks ap Jaungadu var atšķirties.",
+    "title": "Vai sestdien, 2. janvārī, tirdziņš vēl būs atvērts?",
+    "lead": "Doma laukuma tirdziņa ziemas sezona noslēdzas 2027. gada 3. janvārī. Sestdiena, 2. janvāris, pieder šai pašai sezonai. Decembra piedāvājums un darba laiks ap Jaungadu var atšķirties.",
     "items": [
       "Apskati tieši sava apmeklējuma datuma darba laiku un ieeju Doma laukumā.",
       "Vienojies par tikšanās vietu ārpus tirgus rindām un pārbaudi, cikos sākas izvēlētais priekšnesums."
@@ -50588,7 +50588,7 @@
     "kind": "check",
     "kicker": "Apmeklētāja piezīmes",
     "title": "Vai paspēsi pievienoties bluķa vilkšanai?",
-    "lead": "2026. gada 19. decembris ir sestdiena. Brīvdabas muzeja vārtu sasniegšana vēl nenozīmē, ka esi pie gājiena sākuma. Pirms izbraukšanas sameklē pulcēšanās vietu muzeja teritorijā un ierēķini iešanu no ieejas.",
+    "lead": "Sameklē gājiena laiku muzeja programmā. Brīvdabas muzeja vārtu sasniegšana vēl nenozīmē, ka esi pie gājiena sākuma. Pirms izbraukšanas sameklē pulcēšanās vietu muzeja teritorijā un ierēķini iešanu no ieejas.",
     "items": [
       "Atsevišķi atzīmē ieejas atvēršanu un pašas norises sākumu.",
       "Ja vēlies piedalīties arī darbnīcā, pārbaudi, vai tā nebeidzas pirms gājiena."
@@ -50628,7 +50628,7 @@
     "kind": "check",
     "kicker": "Pirms sazinies ar iestādi",
     "title": "Kam pievērst uzmanību, bērnam sasniedzot pusotru gadu?",
-    "lead": "Lai pārbaudītu datuma robežu, pie dzimšanas mēneša pieskaiti gadu un sešus mēnešus. Piemēram, 2026. gada 10. februārī dzimušam bērnam pusotrs gads aprit 2027. gada 10. augustā. Izmaksas periodu nosaka VSAA lēmums.",
+    "lead": "Lai pārbaudītu datuma robežu, pie dzimšanas mēneša pieskaiti gadu un sešus mēnešus. Piemēram, 2027. gada 10. februārī dzimušam bērnam pusotrs gads aprit 2028. gada 10. augustā. Izmaksas periodu nosaka VSAA lēmums.",
     "items": [
       "Pārbaudi, kurai pārejas noteikumu grupai atbilst dzimšanas datums.",
       "Kalendārā atsevišķi norādi bērna kopšanas pabalsta un vecāku pabalsta periodu beigas."
@@ -50698,7 +50698,7 @@
     "kind": "check",
     "kicker": "Praktisks piemērs",
     "title": "Kur pārbaudīt starpību starp divām vienādām bruto algām?",
-    "lead": "2026. gada standarta piemērā ar 1500 eiro bruto algu un bez apgādājamiem viens no mainīgajiem ir algas nodokļa grāmatiņas iesniegšana pie darba devēja. Ja nemaini darba ņēmēja statusu, salīdzini tieši piemēroto minimumu un IIN rindu.",
+    "lead": "2027. gada standarta piemērā ar 1500 eiro bruto algu un bez apgādājamiem viens no mainīgajiem ir algas nodokļa grāmatiņas iesniegšana pie darba devēja. Ja nemaini darba ņēmēja statusu, salīdzini tieši piemēroto minimumu un IIN rindu.",
     "items": [
       "Nemaini algu un aprēķina gadu. Izmēģini abas grāmatiņas izvēles un pieraksti starpību.",
       "Salīdzini ar konkrētā mēneša algas lapiņu. Gada deklarācijā ņem vērā arī citus ienākumus un piemērotos atvieglojumus."
@@ -50722,16 +50722,6 @@
     "items": [
       "Pie pirmajiem trim datumiem pieraksti secību un atkārto to ik pēc trim dienām.",
       "Ja bērni ciemojas dažādos vakaros, samainiet divas reizes, saglabājot vienādu kopskaitu."
-    ]
-  },
-  "/adventes-kalendars/2026/": {
-    "kind": "check",
-    "kicker": "Praktisks piemērs",
-    "title": "Kuriem vakariem atstāt ilgākos darbiņus 2026. gadā?",
-    "lead": "1. decembris ir otrdienā. Pirms Ziemassvētku vakara kalendārā ir trīs sestdienas, 5., 12. un 19. decembris. Tām vari atvēlēt piparkūku cepšanu, paštaisītu dāvanu un kopīgu pastaigu.",
-    "items": [
-      "Izvēlies vienu darbiņu katrai sestdienai un piektdienas vakarā sagatavo vajadzīgo.",
-      "Pēdējam ceturtdienas lodziņam, 24. decembrim, atstāj īsu sveicienu, ko var izlasīt kopā."
     ]
   },
   "/adventes-kalendars/2027/": {
@@ -50772,6 +50762,416 @@
     "items": [
       "Pie 1., 8., 15. un 22. datuma atstāj vietu svētdienas vēlējumam.",
       "Pēdējiem diviem lodziņiem izvēlies kopīgu uzdevumu, ko var izdarīt īsā darba dienas vakarā un svētku rītā."
+    ]
+  },
+  "/drukajamas-veidnes/kalendars-a4/": {
+    "kind": "check",
+    "kicker": "Gads",
+    "title": "Kādu lapas virzienu izvēlēties?",
+    "lead": "Vertikālajā versijā katrā rindā ir viens ceturksnis. Horizontālajā versijā vienā rindā redzami četri mēneši. Izdrukas mērogu abiem failiem vari atstāt 100%, ja printeris atbalsta norādītās malas.",
+    "items": [
+      "Pie sienas atvēli vismaz 21 × 29,7 cm un izvēlies virzienu pēc brīvās vietas.",
+      "Atver drukas priekšskatījumu. Ja redzi nogrieztu malu, ieslēdz ietilpināšanu lapā."
+    ]
+  },
+  "/drukajamas-veidnes/darba-laika-uzskaites-tabele/": {
+    "kind": "check",
+    "kicker": "Darbs",
+    "title": "Februārī tabulai ir 28 dienas",
+    "lead": "2027. gada februāris sākas pirmdien un beidzas svētdien. Ja strādā astoņas stundas katru darbdienu no pirmdienas līdz piektdienai, četrās pilnās nedēļās sanāk 160 stundas.",
+    "items": [
+      "Salīdzini savas nostrādātās stundas ar darba grafiku. Atvaļinājuma dienu nepieskaiti nostrādātajam laikam.",
+      "Excel ailē pārtraukumam raksti 30, ja pusdienlaiks ilga pusstundu."
+    ]
+  },
+  "/drukajamas-veidnes/atvalinajumu-grafiks/": {
+    "kind": "check",
+    "kicker": "Darbs",
+    "title": "Divi atvaļinājumi jūnija beigās",
+    "lead": "Ja viens kolēģis ir prom 21.–25. jūnijā un otrs 25.–30. jūnijā, pārklājas piektdiena, 25. jūnijs. Līgo diena un Jāņu diena ir atzīmētas atsevišķi.",
+    "items": [
+      "Zem 25. datuma ieraksti aizvietotāja iniciāļus vai vienojies par pienākumu nodošanu.",
+      "Pēc plānu apstiprināšanas norādi, kad saraksts pēdējo reizi pārskatīts."
+    ]
+  },
+  "/drukajamas-veidnes/studiju-planotajs/": {
+    "kind": "check",
+    "kicker": "Mācības",
+    "title": "Kad rezervēt laiku darba pārbaudei?",
+    "lead": "Ja prezentācija paredzēta trešdien, pirmdienas vakarā vienojieties par pēdējo versiju. Otrdien atstājiet laiku kopīgam mēģinājumam un faila pārbaudei auditorijas datorā.",
+    "items": [
+      "Blakus kursam atzīmē, kurš iesniedz kopīgo failu.",
+      "Pie konsultācijas ieraksti vienu jautājumu, ko neizdevās atrisināt pašam."
+    ]
+  },
+  "/stundu-saraksts/a-b-nedelas/": {
+    "kind": "check",
+    "kicker": "Mācības",
+    "title": "Ja mainās tikai viena stunda",
+    "lead": "Pieņemsim, ka A nedēļā trešdienas otrā stunda ir mūzika, bet B nedēļā tajā pašā laikā ir vizuālā māksla. Saglabā abus ierakstus atsevišķi, lai iepriekšējā vakarā var sakārtot somu.",
+    "items": [
+      "Abos laukos virs tabulām ieraksti pirmo zināmo attiecīgās nedēļas datumu.",
+      "Ja pēc brīvlaika grafiks mainās, pārbaudi to skolas elektroniskajā žurnālā."
+    ]
+  },
+  "/drukajamas-veidnes/lasisanas-dienasgramata/": {
+    "kind": "check",
+    "kicker": "Mācības",
+    "title": "Vienas nodaļas pieraksts",
+    "lead": "Ja sāc ar 12. lappusi un pabeidz 19. lappusi, esi izlasījis astoņas lappuses. Pie datuma var pierakstīt arī jaunu vārdu un tā nozīmi teikumā.",
+    "items": [
+      "Atstāj vienu teikumu par notikumu, kas tevi pārsteidza.",
+      "Pēc pēdējās nodaļas izlem, kam šo grāmatu ieteiktu un kāpēc."
+    ]
+  },
+  "/drukajamas-veidnes/majasdarbu-planotajs/": {
+    "kind": "check",
+    "kicker": "Mācības",
+    "title": "Ko darīt trešdien, ja ceturtdien ir treniņš?",
+    "lead": "Ja ceturtdien pēcpusdienā mājās būsi vēlu, piektdienas uzdevumu uzraksti jau trešdien. Ceturtdien atstāj tikai īsu atkārtošanu un somas sakārtošanu.",
+    "items": [
+      "Pie katra uzdevuma pieraksti grāmatas lappusi un uzdevuma numuru.",
+      "Pirms nedēļas nogales pārbaudi arī pirmdienas stundu sarakstu."
+    ]
+  },
+  "/drukajamas-veidnes/gimenes-budzets/": {
+    "kind": "check",
+    "kicker": "Mājas",
+    "title": "Mēnesis ar vienu lielāku pirkumu",
+    "lead": "Ja ienākumi ir 1800 eiro, ikdienas izmaksas 1470 eiro un braucienam atliec 150 eiro, brīvi paliek 180 eiro. Pērkot ierīci par 200 eiro, budžetā pietrūks 20 eiro.",
+    "items": [
+      "Izdrukas ailē “Plānots” ieraksti summas pirms mēneša sākuma.",
+      "Mēneša beigās salīdzini faktisko summu ar plānoto katrā rindā."
+    ]
+  },
+  "/drukajamas-veidnes/edienkarte-nedelai/": {
+    "kind": "check",
+    "kicker": "Mājas",
+    "title": "Vakars pēc vēla treniņa",
+    "lead": "Trešdien diviem ģimenes locekļiem treniņš beidzas dažādos laikos. Vakariņu ailē pie ēdiena pieraksti, cik porciju vajadzēs vēlāk. Ceturtdienas pusdienām jau iepriekš atvēli atsevišķu rindu.",
+    "items": [
+      "Atzīmē dienas, kad bērniem pusdienas paredzētas skolā.",
+      "Pie pirmā pirkumu saraksta uzraksti, kam jāpārbauda krājumi ledusskapī."
+    ]
+  },
+  "/drukajamas-veidnes/paradumu-kalendars/": {
+    "kind": "check",
+    "kicker": "Mājas",
+    "title": "Trīs reizes nedēļā februārī",
+    "lead": "2027. gada februārī ir tieši četras katras nedēļas dienas. Ja lasīšanu ieplāno trīsreiz nedēļā, mēnesī sanāk divpadsmit reizes.",
+    "items": [
+      "Kopsummā ieraksti paveikto reižu skaitu no divpadsmit.",
+      "Blakus pieraksti, kurā dienā atrast laiku bija visvieglāk."
+    ]
+  },
+  "/sejas-kalendars/darza-dienasgramata/": {
+    "kind": "check",
+    "kicker": "Dārzs",
+    "title": "Divas paprikas sējas",
+    "lead": "Uz diviem traukiem uzraksti P1 un P2. Ja no pirmā trauka sadīgušas sešas sēklas no desmit, bet otrajā četras no piecām, atzīmē gan skaitu, gan iesēto daudzumu. Tikai asnu skaits var maldināt.",
+    "items": [
+      "Sēklu paciņas nosaukumu pārraksti, pirms to izmet.",
+      "Ražas ailē izmanto vienu mērvienību visai sezonai."
+    ]
+  },
+  "/drukajamas-veidnes/uzkopsanas-grafiks/": {
+    "kind": "check",
+    "kicker": "Mājas",
+    "title": "Atkritumu izvešanas rīts",
+    "lead": "Ja atkritumus izved otrdienas rītā, pirmdienas vakarā kādam konteiners jāizstumj ārā. Otrdien pie cita cilvēka iniciāļiem var atzīmēt tā novietošanu atpakaļ.",
+    "items": [
+      "Darbu sarakstā norādiet precīzo vietu, kur konteineram jāatrodas.",
+      "Pārbaudiet izvešanas datumu pakalpojuma sniedzēja grafikā, jo svētkos tas var mainīties."
+    ]
+  },
+  "/adventes-kalendars/uzdevumi-berniem/": {
+    "kind": "check",
+    "kicker": "Svētki",
+    "title": "Viena vakara vietā neliela izstāde",
+    "lead": "Katrs uzzīmē vienu māju ar izgaismotu logu. Salieciet zīmējumus blakus, lai sanāktu iela. Nākamajā vakarā katrs var izstāstīt, kas dzīvo viņa mājā.",
+    "items": [
+      "Lapas drukā vienpusēji un kartītes izgriez pa atzīmētajām līnijām.",
+      "Pirms iziešanas ārā vienojieties, kurš pieaugušais nāks līdzi."
+    ]
+  },
+  "/skolas-brivlaiki/macibu-gada-planotajs/": {
+    "kind": "check",
+    "kicker": "Mācības",
+    "title": "Kad skolā jāatgriežas pēc ziemas brīvlaika?",
+    "lead": "Pirmais semestris beidzas piektdien, 2027. gada 17. decembrī. Ziemas brīvdienas ir no 20. līdz 31. decembrim. Nākamajā pirmdienā, 2028. gada 3. janvārī, sākas otrais semestris.",
+    "items": [
+      "Atzīmē 3. janvāra rīta transportu, ja ģimene svētkos plāno būt ārpus mājām.",
+      "Pēc klases audzinātāja ziņas ieraksti izmaiņas pulciņu un pagarinātās dienas grafikā."
+    ]
+  },
+  "/gramatveza-kalendars/2027/": {
+    "kind": "check",
+    "kicker": "Darbs",
+    "title": "Kurā dienā iesniegt ziņojumu janvārī?",
+    "lead": "2027. gada 17. janvāris ir svētdiena. Nākamā darbdiena ir pirmdiena, 18. janvāris. VSAOI pamatdatums, 23. janvāris, ir sestdiena, tāpēc kalendārā redzēsi arī 25. janvāri.",
+    "items": [
+      "Pirms plāno naudas plūsmu, salīdzini konkrēto termiņu ar EDS kalendāru.",
+      "Ja maksājumu apstiprina kolēģis, nosūti to saskaņošanai laikus."
+    ]
+  },
+  "/stundas-likmes-kalkulators/": {
+    "kind": "check",
+    "kicker": "Darbs",
+    "title": "Kā ieskaitīt pusstundu?",
+    "lead": "Par 12 stundām un 30 minūtēm ar likmi 9,60 eiro stundā samaksa ir 120 eiro pirms nodokļiem. Skaitlis 12,30 stundas nozīmētu tikai 12 stundas un 18 minūtes.",
+    "items": [
+      "Pirms aprēķina atskaiti neapmaksāto pārtraukumu.",
+      "Ja rezultātu pārbaudi pret algas lapiņu, izmanto tās pašas bruto summas un periodu."
+    ]
+  },
+  "/algas-pieauguma-kalkulators/": {
+    "kind": "check",
+    "kicker": "Darbs",
+    "title": "Piedāvājums no 1500 līdz 1700 eiro",
+    "lead": "Ar iesniegtu grāmatiņu un bez apgādājamiem aptuvenā neto alga mainās no 1145,51 līdz 1278,87 eiro. Bruto pielikums ir 200 eiro, bet mēneša starpība uz rokas ir 133,36 eiro.",
+    "items": [
+      "Ja jaunajā amatā ir mainījies stundu skaits, salīdzini arī vienas stundas vērtību.",
+      "Lielāku algu, pensijas vai papildu atvieglojumu gadījumā vērsies VID pēc individuāla aprēķina."
+    ]
+  },
+  "/gmi-kalkulators/": {
+    "kind": "check",
+    "kicker": "Mājas",
+    "title": "Ja mājās ir četri cilvēki",
+    "lead": "Sliekšņa aprēķins ir 207 + 3 × 145 = 642 eiro. Ja izvērtētie ienākumi ir 520 eiro mēnesī, starpība ir 122 eiro. Pie 650 eiro ienākumiem starpība līdz slieksnim ir nulle.",
+    "items": [
+      "Izmanto viena mēneša summu un pārbaudi, vai tajā nav iekļauti ienākumi, kurus dienests neņem vērā.",
+      "Ja vajadzīgs atbalsts mājoklim, jautā sociālajam dienestam par atsevišķu aprēķinu."
+    ]
+  },
+  "/ceturksnu-kalendars/": {
+    "kind": "check",
+    "kicker": "Darbs",
+    "title": "Vai 31. marts un 1. aprīlis ir vienā nedēļā?",
+    "lead": "2027. gada 31. marts ir trešdiena un 1. aprīlis ir ceturtdiena. Abi datumi ir 13. ISO nedēļā, taču pieder dažādiem ceturkšņiem. Mēneša un ceturkšņa atskaitē šī nedēļa jāsadala.",
+    "items": [
+      "Vispirms pārbaudi laika posmu, par kuru iesniedz atskaiti.",
+      "Sadalot darba stundas, nepieskaiti visu nedēļu tam mēnesim, kurā tā sākusies."
+    ]
+  },
+  "/vecuma-kalkulators/": {
+    "kind": "check",
+    "kicker": "Datumi",
+    "title": "Datums pirms un pēc dzimšanas dienas",
+    "lead": "Ja bērns dzimis 2020. gada 12. septembrī, tad 2027. gada 1. septembrī viņam vēl ir seši pilni gadi. Līdz septītajai dzimšanas dienai atlikušas vienpadsmit dienas.",
+    "items": [
+      "Pārbaudi, vai beigu datumam esi izvēlējies vajadzīgo gadu.",
+      "Ievadi pašu dzimšanas dienu kā salīdzināšanas datumu, lai redzētu pilnu gadu skaitu."
+    ]
+  },
+  "/nedelu-skaititajs/": {
+    "kind": "check",
+    "kicker": "Datumi",
+    "title": "Divas nedēļas pirms 15. marta",
+    "lead": "2027. gada 15. marts ir pirmdiena. Atņemot divas nedēļas, iegūst pirmdienu, 1. martu. Ja uzdevumi jāpilda katru dienu arī 15. martā, veidojas piecpadsmit datumu saraksts.",
+    "items": [
+      "Datumu starpību vispirms apskati bez pēdējās dienas ieskaitīšanas.",
+      "Pieskaitot veselas nedēļas, abiem datumiem jābūt vienā nedēļas dienā."
+    ]
+  },
+  "/laika-kalkulators/": {
+    "kind": "check",
+    "kicker": "Darbs",
+    "title": "Nakts maiņa ar pārtraukumu",
+    "lead": "No 21.45 līdz pusnaktij ir 2 stundas un 15 minūtes. Līdz 06.15 paiet vēl 6 stundas un 15 minūtes. Pēc 30 minūšu pārtraukuma atskaitīšanas paliek tieši 8 stundas.",
+    "items": [
+      "Ievadi tikai tos pārtraukumus, kas jāatņem no kopējā laika.",
+      "Ja pārtraukumu ir vairāki, pirms ievadīšanas saskaiti to minūtes."
+    ]
+  },
+  "/laika-joslas/": {
+    "kind": "check",
+    "kicker": "Datumi",
+    "title": "Saruna ar kolēģi Londonā",
+    "lead": "Kad 2027. gada 15. janvārī Rīgā ir plkst. 09.00, Londonā ir plkst. 07.00. Savukārt plkst. 01.00 Rīgā Londonā vēl ir iepriekšējā vakara plkst. 23.00.",
+    "items": [
+      "Nosūtot uzaicinājumu, norādi arī pilsētu vai laika joslu.",
+      "Ja saruna notiek tuvu pusnaktij, skaļi nosauc abiem dalībniekiem saprotamu datumu."
+    ]
+  },
+  "/zelta-stunda/": {
+    "kind": "check",
+    "kicker": "Daba",
+    "title": "Kā izvēlēties vietu vakara portretam?",
+    "lead": "Ja parkā rietumu pusē ir gara koku rinda, ierodies pirms aprēķinātā intervāla sākuma. Atrodi vietu, kur starp kokiem vēl ir tieša gaisma, un otru vietu izkliedētai gaismai pēc saulrieta.",
+    "items": [
+      "Salīdzini vakara sākumu ar saulrieta laiku tajā pašā pilsētā.",
+      "Pārbaudi, vai pēc saulrieta vēl pietiks laika atceļam."
+    ]
+  },
+  "/hokejs/2027/": {
+    "kind": "check",
+    "kicker": "Pasākumi",
+    "title": "Kuru spēli var skatīties svētdienas pēcpusdienā?",
+    "lead": "16. maijā Latvija spēlē ar Zviedriju. Rīgā spēle sākas plkst. 13.20. Tā ir vienīgā Latvijas grupas spēle ar šādu sākuma laiku, pārējās sākas plkst. 17.20 vai 21.20.",
+    "items": [
+      "Kalendāra failā saglabāti spēļu sākumi. Ierīce tos parādīs tavā laika joslā.",
+      "Pēc spēles ieraksti rezultātu drukājamajā tabulā. Ja rīkotājs maina laiku, atjauno ierakstu arī savā kalendārā."
+    ]
+  },
+  "/pilsetas-svetki/": {
+    "kind": "check",
+    "kicker": "Pasākumi",
+    "title": "Ko pierakstīt, ja paliec pa nakti?",
+    "lead": "Divu dienu svinībām viesnīcā parasti vajadzīga viena nakts. Ja paliec līdz svētdienas vakaram, bagāžas saņemšanu un ceļu līdz stacijai ieplāno atsevišķi.",
+    "items": [
+      "Pārbaudi, vai norise ir vecpilsētā, parkā vai ārpus centra.",
+      "Atsevišķi atzīmē pēdējo atpakaļceļa reisu un vakara programmas sākumu."
+    ]
+  },
+  "/kapusvetki/": {
+    "kind": "check",
+    "kicker": "Pasākumi",
+    "title": "Kad vienā dienā ir vairāki dievkalpojumi",
+    "lead": "Pārbaudi, vai norādītais laiks attiecas uz dievkalpojumu baznīcā vai uz pulcēšanos kapos. Ja kapsēta ir tālāk no baznīcas, starp abiem ierakstiem atstāj laiku ceļam.",
+    "items": [
+      "Pirms datuma saglabāšanas noskaidro, kurš publicējis paziņojumu.",
+      "Ja dodaties ar radiniekiem, nosūtiet cits citam arī konkrētās ieejas atrašanās vietu."
+    ]
+  },
+  "/gadatirgi/": {
+    "kind": "check",
+    "kicker": "Pasākumi",
+    "title": "Kura nedēļas nogale jāatvēl amatnieku gadatirgum?",
+    "lead": "2027. gada 5. un 6. jūnijs ir sestdiena un svētdiena. Ieplānojot vienu dienu Brīvdabas muzejā, pārbaudi, kurā laikā demonstrē tevi interesējošo amatu.",
+    "items": [
+      "Saglabā muzeja karti un vienojies par tikšanās punktu.",
+      "Tieši pirms brauciena atver rīkotāja informāciju par ieejas maksu un sabiedrisko transportu."
+    ]
+  },
+  "/uznemsana-augstskolas/": {
+    "kind": "check",
+    "kicker": "Mācības",
+    "title": "Kuru datumu saglabāt, gaidot otro kārtu?",
+    "lead": "LU publicētajā grafikā 28. jūlijā plkst. 16.00 beidzas laiks attiecīgās izvēles apstiprināšanai pēc pirmās kārtas. Otrās kārtas rezultāti paredzēti plkst. 17.00. Šīs divas darbības šķir viena stunda.",
+    "items": [
+      "Pēc pieteikuma apstiprināšanas pieraksti pieteikuma numuru un pārbaudi kontaktinformāciju.",
+      "Ja iegūsti vietu, noskaidro līguma slēgšanas dienu un laiku savā fakultātē."
+    ]
+  },
+  "/atverto-durvju-dienas/": {
+    "kind": "check",
+    "kicker": "Mācības",
+    "title": "Ja dienā vari apskatīt tikai divas vietas",
+    "lead": "Vispirms rezervē nodarbību, kurai ir ierobežots vietu skaits. Brīvi apmeklējamo informācijas stendu atstāj starplaikam. RSU atklāšanas vieta nav automātiski visu praktisko nodarbību adrese.",
+    "items": [
+      "Pieraksti ēku un telpas numuru pie katras izvēlētās aktivitātes.",
+      "Pēc apmeklējuma atzīmē vienu jautājumu, ko vēl nosūtīt studiju programmas vadītājam."
+    ]
+  },
+  "/valsts-parbaudes-darbi/9-klase/": {
+    "kind": "check",
+    "kicker": "Mācības",
+    "title": "Kā ģimenei plānot jūnija sākumu?",
+    "lead": "Matemātikas eksāmens ir maijā, taču ar to 9. klases mācību gads nebeidzas. Pēc 2. jūnija pārbaudījuma līdz mācību gada noslēgumam 11. jūnijā vēl ir vairākas dienas.",
+    "items": [
+      "Ja slimības dēļ nevari ierasties, laikus sazinies ar skolu par kavējuma attaisnošanu.",
+      "Papildu norisi saglabā tikai pēc tam, kad skola apstiprinājusi dalību."
+    ]
+  },
+  "/valsts-parbaudes-darbi/12-klase/": {
+    "kind": "check",
+    "kicker": "Mācības",
+    "title": "Angļu valoda augstākajā līmenī",
+    "lead": "Rakstu daļa 2027. gadā paredzēta otrdien, 1. jūnijā. Mutvārdu daļai noteikts 3. un 4. jūnijs. Savā plānā atzīmē tieši skolas norādīto sarunas dienu.",
+    "items": [
+      "Pirms eksāmena salīdzini atlasi ar pārbaudījumiem, kuriem pieteicies.",
+      "Saglabā arī informāciju par ierašanās laiku un eksāmena norises vietu."
+    ]
+  },
+  "/valsts-parbaudes-darbi/monitoringa-darbi/": {
+    "kind": "check",
+    "kicker": "Mācības",
+    "title": "Kā nejaukt 3. un 6. klases datumus?",
+    "lead": "Rēķinpratības monitoringa darbs 6. klasei pamatlaikā ir otrdien, 2. martā, bet 3. klasei ceturtdien, 4. martā. Ja ģimenē ir abu klašu skolēni, pie datuma norādi arī klasi.",
+    "items": [
+      "Ja skolēns kavējis pārbaudījumu, pārslēdz tabulu uz attaisnota kavējuma norisēm.",
+      "Pirms iekļauj datumu ģimenes plānā, pārbaudi skolas paziņojumu."
+    ]
+  },
+  "/sejas-kalendars/paprika/": {
+    "kind": "check",
+    "kicker": "Dārzs",
+    "title": "Ko mainīt, ja izstādīšanu atliek par nedēļu?",
+    "lead": "Pirms sējas datumu vēl var pārrēķināt. Pārceļot plānoto izstādīšanu no 20. uz 27. maiju, pie tā paša 90 dienu perioda arī sējas orientieris pārvietojas par nedēļu uz 26. februāri.",
+    "items": [
+      "Ieraksti šķirni un faktisko sējas datumu uz trauka.",
+      "Pirms izstādīšanas novērtē augsnes siltumu un nakts temperatūru, nepaļaujies tikai uz kalendāru."
+    ]
+  },
+  "/sejas-kalendars/petunijas/": {
+    "kind": "check",
+    "kicker": "Dārzs",
+    "title": "Vienai balkona kastei ir divi iespējamie termiņi",
+    "lead": "Ja plānotā iznešanas diena ir 21. maijs, divpadsmit nedēļas pirms tās ir 26. februāris, bet desmit nedēļas pirms tās ir 12. marts. Šie datumi palīdz salīdzināt šķirņu audzēšanas ilgumu.",
+    "items": [
+      "Salīdzini 70 un 84 dienu aprēķinu, pirms nosaki sējas nedēļu.",
+      "Katru šķirni marķē atsevišķi, lai pēc sadīgšanas tās nesajauktu."
+    ]
+  },
+  "/sejas-kalendars/kirbji/": {
+    "kind": "check",
+    "kicker": "Dārzs",
+    "title": "Ja dobe maija beigās vēl ir auksta",
+    "lead": "Stādot ārā nedēļu vēlāk, piemēram, 8. jūnijā, trīs nedēļas iepriekš ir 18. maijs. Plānojot divas šķirnes, pieraksti, kura paredzēta agrākai ražai un kura ilgākai glabāšanai.",
+    "items": [
+      "Pirms sējas atbrīvo vietu podiem, lai lielās lapas cita citu nenoēnotu.",
+      "Pirms izstādīšanas pārbaudi tuvāko nakšu prognozi savā apvidū."
+    ]
+  },
+  "/uzvardu-kalendars/": {
+    "kind": "check",
+    "kicker": "Svētki",
+    "title": "Ko ierakstīt ģimenes kalendārā?",
+    "lead": "2027. gada 3. augusts ir otrdiena. Ja sanākšanu pārceļat uz sestdienu, 7. augustu, atgādinājumā ievadi tieši tikšanās dienu. Tā izvairīsies no diviem atšķirīgiem datumiem ielūgumā un kalendārā.",
+    "items": [
+      "Noskaidro, kura izdevuma datumu ģimene izmanto.",
+      "Nosūtīšanai pārbaudi, vai failā saglabāts tikšanās datums vai pati uzvārda diena."
+    ]
+  },
+  "/kalendara-neierakstitie-vardi/": {
+    "kind": "check",
+    "kicker": "Svētki",
+    "title": "Ja ģimene izvēlas 22. maiju",
+    "lead": "2027. gadā tas ir sestdienā. Ja apsveikumu gribi nodot skolā vai darbā, vari ieplānot piektdienu, 21. maiju, un pašu svētku dienu atstāt ģimenei.",
+    "items": [
+      "Atver pilno vārdu meklēšanu un salīdzini atrasto rakstību.",
+      "Kalendāram pievieno tikai izvēlēto dienu, lai apsveikums nedublētos."
+    ]
+  },
+  "/apsveikumi-varda-diena/": {
+    "kind": "check",
+    "kicker": "Svētki",
+    "title": "Kopīgs sveiciens no kolēģiem",
+    "lead": "Ja apsveikums ir no visas nodaļas, izvēlies īsu tekstu un parakstā norādi komandu. Personisku joku vai atmiņu vari atstāt atsevišķai ziņai.",
+    "items": [
+      "Pirms saglabāšanas izlasi tekstu kartītes priekšskatījumā.",
+      "Ja apsveic gaviļnieku īsziņā, izmanto teksta kopēšanu."
+    ]
+  },
+  "/apsveikumi-dzimsanas-diena/": {
+    "kind": "check",
+    "kicker": "Svētki",
+    "title": "Apsveikums, ko nolasīs pie galda",
+    "lead": "Izvēlies vienu kopīgu atmiņu un noslēdz ar vienu vēlējumu nākamajam gadam. Ja teksts aizņem vairākas rindas, izlasi to skaļi un atstāj tikai to, ko pats teiktu jubilāram.",
+    "items": [
+      "Parakstā liec savu vārdu vai visu sveicēju vārdus.",
+      "Ja apsveikumu sūtīsi pēc pusnakts, vispirms pārbaudi jubilāra vietējo laiku."
+    ]
+  },
+  "/drukajamas-veidnes/": {
+    "kind": "check",
+    "kicker": "Drukai",
+    "title": "Ja gatavo mapi jaunajam mācību gadam",
+    "lead": "Pirmajā lapā ievieto gada pārskatu, aiz tā stundu sarakstu abām nedēļām un dažas tukšas mājasdarbu lapas. Nākamo mēnesi pievieno tikai tad, kad zini pulciņu laikus.",
+    "items": [
+      "Izdrukā vienu pārbaudes lapu, lai pārliecinātos, ka ir ērti rakstīt ailēs.",
+      "Uz atkārtoti lietojamām lapām norādi nedēļas sākumu."
     ]
   },
   "/nedelas-kalendars/2031/01/": {
@@ -50909,10 +51309,10 @@
     "kind": "check",
     "kicker": "Izmēģini pats",
     "title": "Kā pārbaudīt, vai tabula rāda pareizo nedēļas gadu?",
-    "lead": "Izmanto divas secīgas dienas. Svētdiena, 2027. gada 3. janvāris, pieder 2026. gada 53. ISO nedēļai. Pirmdien, 4. janvārī, sākas 2027. gada pirmā nedēļa. Ja tabulā abām rindām automātiski ierakstīts 2027. gads, grupējums var būt kļūdains.",
+    "lead": "Izmanto divas secīgas dienas. Svētdiena, 2027. gada 3. janvāris, pieder iepriekšējā gada 53. ISO nedēļai. Pirmdien, 4. janvārī, sākas 2027. gada pirmā nedēļa. Ja tabulā abām rindām automātiski ierakstīts 2027. gads, grupējums var būt kļūdains.",
     "items": [
       "Blakus datumam izveido divas ailes, vienu nedēļas gadam un otru nedēļas numuram.",
-      "Sakārto rindas pēc abām ailēm un pārbaudi secību 2026-W53, 2027-W01."
+      "Sakārto rindas pēc abām ailēm un pārbaudi secību no iepriekšējā gada 53. nedēļas uz 2027. gada 1. nedēļu."
     ]
   },
   "/blogs/garais-gads-2028-februaris/": {

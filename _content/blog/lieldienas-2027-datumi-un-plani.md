@@ -20,7 +20,7 @@ Ja uz laukiem izbraucat 2027. gada 26. marta rītā un mājup dodaties 29. mart�
 
 ## Neuzskati skolas brīvlaiku par zināmu
 
-[Skolēnu pavasara brīvlaiks](/blogs/skolas-brivlaiki-2027-gimenes-plans/) nav obligāti tās pašas dienas, kurās iekrīt Lieldienas. 2026./2027. mācību gadam valsts noteiktais pavasara brīvlaiks ir no 8. līdz 12. martam. Tas ir agrāk nekā 2027. gada Lieldienu nedēļas nogale. Šo atšķirību ir svarīgi pamanīt pirms ilgākas ģimenes atpūtas plānošanas.
+[Skolēnu pavasara brīvlaiks](/blogs/skolas-brivlaiki-2027-gimenes-plans/) nav obligāti tās pašas dienas, kurās iekrīt Lieldienas. 2027. gadā [pavasara brīvlaiks](/skolas-brivlaiki/2027/) ir no 8. līdz 12. martam. Tas ir agrāk nekā 2027. gada Lieldienu nedēļas nogale. Šo atšķirību ir svarīgi pamanīt pirms ilgākas ģimenes atpūtas plānošanas.
 
 Pārbaudi arī klasi un skolas paziņojumus. Pirmklasnieku papildu brīvlaiks un konkrētu programmu norises var prasīt atsevišķu ierakstu. Ja pasākumā piedalās studenti, viņu grafiku meklē [augstskolas akadēmiskajā kalendārā](/studiju-kalendars/). Viena ģimenes svinību diena var sakrist ar dažādiem mācību un darba pienākumiem.
 

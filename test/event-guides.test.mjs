@@ -14,14 +14,26 @@ test('guides are discovered from the existing important-days page, with one cano
  assert(!routes.some(r=>r.url==='/pasakumi/'),'No parallel category competes with the existing important-days page');
 });
 test('unannounced editions do not expose invented future dates or downloadable recurring events',()=>{
- for(const guide of guides){const page=html(guide.url);assert(guide.sections.length>=4);assert(guide.sources.length);assert.equal(new Set(guide.sections.map(s=>s.text)).size,guide.sections.length);assert(page.includes('Nākamā norise vēl jāizziņo')===guide.pending);
+ for(const guide of guides){const page=html(guide.url);assert(guide.sections.length>=4);assert(guide.sources.length);assert.equal(new Set(guide.sections.map(s=>s.text)).size,guide.sections.length);if(guide.venue)assert(page.includes('Publicēts vietējais datums'),guide.slug);
+  else if(guide.holidayDate)assert(page.includes('Valsts svētku diena'),guide.slug);
+  else assert.equal(page.includes('Programma vēl jāizziņo'),guide.pending,guide.slug);
   const filename=`_site/kalendari/pasakumi/${guide.slug}.ics`;
   if(guide.pending){assert(!page.includes(`href="/kalendari/pasakumi/${guide.slug}.ics"`));if (guide.slug === '18-novembris-riga') {
    const archive = fs.readFileSync(filename, 'utf8');
    assert(archive.includes('DTSTART;VALUE=DATE:20261118'));
    assert(!archive.includes('DTSTART;VALUE=DATE:20271118'));
+  } else if (guide.slug === 'bluka-vakars') {
+   const archive = fs.readFileSync(filename,'utf8');
+   assert(archive.includes('DTSTART:20261219') && !archive.includes('DTSTART:20271219'));
   } else assert(!fs.existsSync(filename));
-  assert(page.includes(guide.start));}
+  assert(!page.includes('href="/?date='+guide.start));
+  if(guide.venue){
+   assert.equal(guide.venue.day,({'muzeju-nakts':'2027-05-22','senas-uguns-nakts':'2027-08-28','legendu-nakts':'2027-10-30'})[guide.slug]);
+   assert(page.includes('href="'+guide.venue.url+'"') && page.includes('href="/?date='+guide.venue.day));
+   assert(guide.venue.url.startsWith('https://www.visitventspils.com/pasakums/'));
+  } else assert(page.includes('Gaidām rīkotāja paziņojumu.'));
+  assert(!page.includes('<small>2026</small>'));
+  }
   else {const raw=fs.readFileSync(filename,'utf8');assert(raw.startsWith('BEGIN:VCALENDAR\r\n'));assert(raw.endsWith('END:VCALENDAR\r\n'));assert(!raw.replaceAll('\r\n','').includes('\n'));assert(!raw.includes('RRULE'));for(const line of raw.split('\r\n'))assert(Buffer.byteLength(line)<=75);assert.equal((raw.match(/BEGIN:VEVENT/g)||[]).length,1);
    if(guide.startsAt){assert(raw.includes('DTSTART:'+guide.startsAt));assert(raw.includes('DTEND:'+guide.endsAt));}
    else {const d=new Date((guide.end||guide.start)+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+1);assert(raw.includes('DTEND;VALUE=DATE:'+d.toISOString().slice(0,10).replaceAll('-','')));assert(page.includes('Visas dienas ieraksts'));}
@@ -48,9 +60,16 @@ test('each event explains a visit sequence and distinguishes source status from 
 });
 function htmlForGuide(g){return html(g.url);}
 
-test('Latvian date questions cover 2026–2030 without inventing future festival editions',()=>{
- for(const g of guides){const markup=html(g.url);assert(g.whenQuestion.startsWith('Kad '));assert(g.whereQuestion.startsWith('Kur '));assert(markup.includes(g.whenQuestion));assert(markup.includes(g.whereQuestion));assert.deepEqual(g.editionDates.map(r=>r.year),[2026,2027,2028,2029,2030]);for(const row of g.editionDates)assert(markup.includes(row.date));}
- const friday=guides.find(g=>g.slug==='melna-piektdiena');assert.deepEqual(friday.editionDates.map(r=>r.date),['27.11.2026.','26.11.2027.','24.11.2028.','23.11.2029.','29.11.2030.']);
- const cyber=guides.find(g=>g.slug==='kiberpirmdiena');assert.deepEqual(cyber.editionDates.map(r=>r.date),['30.11.2026.','29.11.2027.','27.11.2028.','26.11.2029.','02.12.2030.']);
- for(const g of guides.filter(g=>!g.shopping&&g.slug!=='18-novembris-riga'))for(const row of g.editionDates.filter(r=>r.year>Number(g.start.slice(0,4))))assert(['Vēl nav izziņots','Neattiecas'].includes(row.date),g.slug);
+test('Latvian date questions cover 2027–2030 without inventing future festival editions',()=>{
+ for(const g of guides){const markup=html(g.url);assert(g.whenQuestion.startsWith('Kad '));assert(g.whereQuestion.startsWith('Kur '));assert(markup.includes(g.whenQuestion));assert(markup.includes(g.whereQuestion));assert.deepEqual(g.editionDates.map(r=>r.year),[2027,2028,2029,2030]);for(const row of g.editionDates)assert(markup.includes(row.date));}
+ const friday=guides.find(g=>g.slug==='melna-piektdiena');assert.deepEqual(friday.editionDates.map(r=>r.date),['26.11.2027.','24.11.2028.','23.11.2029.','29.11.2030.']);
+ const cyber=guides.find(g=>g.slug==='kiberpirmdiena');assert.deepEqual(cyber.editionDates.map(r=>r.date),['29.11.2027.','27.11.2028.','26.11.2029.','02.12.2030.']);
+ for(const g of guides.filter(g=>!g.shopping&&g.slug!=='18-novembris-riga')){
+  for(const row of g.editionDates.filter(r=>r.year>Number((g.end||g.start).slice(0,4)))){
+   if(row.year===2027&&g.venue){
+    assert.equal(row.date,g.venue.day.split('-').reverse().join('.')+'.',g.slug);
+    assert(row.status.includes(g.venue.name)&&g.sources.some(s=>s.url===g.venue.url),g.slug);
+   }else assert(['Vēl nav izziņots','Neattiecas'].includes(row.date),g.slug);
+  }
+ }
 });

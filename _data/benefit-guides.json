@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-11-15",
+  "checkedAt": "2026-12-20",
   "guides": [
     {
       "slug": "gimenes-valsts-pabalsts",
       "url": "/pabalstu-izmaksas/gimenes-valsts-pabalsts/",
-      "title": "Ģimenes valsts pabalsts 2026 un izmaksas kārtība",
+      "title": "Ģimenes valsts pabalsts 2027 un izmaksas kārtība",
       "short": "Ģimenes valsts pabalsts",
       "group": "Ģimenei",
       "icon": "family",
@@ -24,7 +24,7 @@
         },
         {
           "title": "Kas mainās pēc 16 gadu vecuma?",
-          "text": "Pabalstu sāk piešķirt no bērna viena gada vecuma. No 16 gadiem līdz 20. dzimšanas dienai nozīme ir mācībām un ģimenes stāvoklim. No 2026. gada noteikumi ietver arī pilna laika klātienes studijas augstskolā, ja bērns nav laulībā. Par bērnu ar invaliditāti ir atsevišķi nosacījumi; tos pārbaudi VSAA pakalpojuma aprakstā. Pirmā dzīves gada atbalstam atsevišķi apskati bērna kopšanas pabalstu un vienreizējo bērna piedzimšanas pabalstu."
+          "text": "Pabalstu sāk piešķirt no bērna viena gada vecuma. No 16 gadiem līdz 20. dzimšanas dienai nozīme ir mācībām un ģimenes stāvoklim. Noteikumi ietver arī pilna laika klātienes studijas augstskolā, ja bērns nav laulībā. Par bērnu ar invaliditāti ir atsevišķi nosacījumi; tos pārbaudi VSAA pakalpojuma aprakstā. Pirmā dzīves gada atbalstam atsevišķi apskati bērna kopšanas pabalstu un vienreizējo bērna piedzimšanas pabalstu."
         },
         {
           "title": "Kad summa mainās ģimenes ikdienā",
@@ -132,23 +132,23 @@
     {
       "slug": "berna-kopsanas-pabalsts",
       "url": "/pabalstu-izmaksas/berna-kopsanas-pabalsts/",
-      "title": "Bērna kopšanas pabalsts 2026 un maksājumu secība",
+      "title": "Bērna kopšanas pabalsts 2027 un maksājumu secība",
       "short": "Bērna kopšanas pabalsts",
       "group": "Ģimenei",
       "icon": "planner",
       "metric": "298 €",
       "metricLabel": "Mēnesī līdz 1,5 gadiem",
       "rhythm": "Par iepriekšējo mēnesi",
-      "intro": "Bērna kopšanas pabalsts līdz pusotra gada vecumam, 2026. gada dzimšanas datuma robeža un atšķirība no vecāku pabalsta. Uzzini, par kuru mēnesi saņem naudu.",
-      "description": "Bērna kopšanas pabalsts līdz pusotra gada vecumam, 2026. gada dzimšanas datuma robeža un atšķirība no vecāku pabalsta. Uzzini, par kuru mēnesi saņem naudu.",
+      "intro": "Bērna kopšanas pabalsts 2027. gadā. Kad beidzas 298 eiro maksājums, kam pienākas 42,69 eiro un par kuru mēnesi VSAA pārskaita naudu?",
+      "description": "Bērna kopšanas pabalsts 2027. gadā. Kad beidzas 298 eiro maksājums, kam pienākas 42,69 eiro un par kuru mēnesi VSAA pārskaita naudu?",
       "sections": [
         {
           "title": "Kam paredzēts šis atbalsts?",
           "text": "Bērna kopšanas pabalsts ir noteikta summa, nevis procents no algas. To var saņemt gan strādājošs, gan nestrādājošs vecāks, ja izpildīti VSAA nosacījumi. Tāpēc to nevajag sajaukt ar vecāku pabalstu, kurā nozīme ir sociālajai apdrošināšanai un izvēlētajam periodam. Avots: VSAA bērna kopšanas pabalsts."
         },
         {
-          "title": "Kāpēc svarīgs 2026. gada 2. novembris?",
-          "text": "No 2026. gada līdz bērna pusotra gada vecumam paredzēti 298 eiro mēnesī. Par bērnu, kurš dzimis līdz 2026. gada 2. novembrim ieskaitot, no pusotra līdz divu gadu vecumam paredzēti 42,69 eiro mēnesī. Bērnam, kurš dzimis 3. novembrī vai vēlāk, šī turpinājuma nav pabalsta periods beidzas pusotra gada vecumā. Plašāk: VSAA izmaiņas 2026. gadā."
+          "title": "Kā pārbaudīt, vai pabalstu turpinās maksāt pēc pusotra gada?",
+          "text": "Līdz pusotra gada vecumam pabalsts ir 298 eiro mēnesī. Par bērnu, kurš dzimis 2027. gadā, ar to izmaksa beidzas. Vecākiem bērniem ir pārejas noteikums. Pārbaudi pirmās dzimšanas dienas datumu. Ja bērnam gads apritēja līdz 2027. gada 2. novembrim ieskaitot, tad no pusotra līdz divu gadu vecumam paredzēti 42,69 eiro mēnesī. Ja pirmā dzimšanas diena ir 2027. gada 3. novembrī vai vēlāk, šis turpinājums nepienākas. Dzimšanas datuma robežu norāda VSAA skaidrojums par pārejas periodu."
         },
         {
           "title": "Maksājums seko aprūpes mēnesim",
@@ -182,8 +182,8 @@
           "answer": "Nē. Vecāku pabalstu aprēķina no apdrošināšanas iemaksu algas. Bērna kopšanas pabalstam ir noteikts mēneša apmērs."
         },
         {
-          "question": "Vai 2026. gada 42,69 eiro turpinājums pienākas visiem?",
-          "answer": "Nē. Izšķiroša ir dzimšana līdz 2026. gada 2. novembrim ieskaitot. Neattiecini šo robežu uz bērnu, kurš dzimis vēlāk."
+          "question": "Vai par 2027. gadā dzimušu bērnu maksās arī 42,69 eiro?",
+          "answer": "Nē. Šis turpinājums attiecas tikai uz bērniem, kam līdz 2027. gada 2. novembrim apritējis vismaz viens gads. Precīzu beigu datumu skaties VSAA lēmumā."
         }
       ],
       "sources": [
@@ -194,15 +194,15 @@
           "kind": "Pamatavots"
         },
         {
-          "title": "VSAA izmaiņas 2026. gadā",
-          "url": "https://www.vsaa.gov.lv/lv/jaunums/izmainas-vsaa-pakalpojumos-2026-gada",
-          "purpose": "2026. gadā spēkā stājušās izmaiņas; nav automātiska nākamā gada prognoze.",
+          "title": "VSAA skaidrojums par pārejas periodu",
+          "url": "https://www.vsaa.gov.lv/lv/pakalpojumi/berna-kopsanas-pabalsta-pieskirsana-un-izmaksasana",
+          "purpose": "Bērna dzimšanas datums un pabalsta ilgums.",
           "kind": "Noteikumi un skaidrojumi"
         },
         {
-          "title": "LM atbalsts vecākiem 2026. gadā",
+          "title": "LM atbalsts vecākiem",
           "url": "https://www.lm.gov.lv/lv/media/34136/download?attachment=",
-          "purpose": "2026. gada atbalsta veidu un apmēru kopsavilkums vecākiem.",
+          "purpose": "Pabalstu summas un pārejas nosacījumi.",
           "kind": "Noteikumi un skaidrojumi"
         }
       ],
@@ -213,7 +213,7 @@
       ],
       "table": {
         "title": "Kuru vecuma robežu pārbaudīt?",
-        "caption": "2026. gada noteikumi; dzimšanas datumu robeža ir būtiska.",
+        "caption": "Pārbaudi bērna vecumu un pirmās dzimšanas dienas datumu.",
         "headers": [
           "Bērna vecums",
           "Pamata apmērs",
@@ -228,27 +228,27 @@
           [
             "1,5–2 gadi",
             "42,69 € mēnesī",
-            "Tikai bērnam, kas dzimis līdz 02.11.2026. ieskaitot"
+            "Pirmā dzimšanas diena līdz 02.11.2027. ieskaitot"
           ],
           [
             "Pēc 1,5 gadiem",
             "Šis turpinājums nepienākas",
-            "Ja bērns dzimis 03.11.2026. vai vēlāk"
+            "Pirmā dzimšanas diena 03.11.2027. vai vēlāk"
           ]
         ]
       },
       "example": {
-        "title": "Divas blakus dzimšanas dienas",
-        "text": "Bērniem, kas dzimuši 2. un 3. novembrī 2026. gadā, līdz pusotra gada vecumam piemērojama viena pamata apmēra grupa. Taču 42,69 eiro turpinājuma noteikums šajā pārskatā attiecas tikai uz pirmo bērnu. Šis piemērs rāda robežu, nevis individuālu pabalsta piešķiršanu.",
-        "label": "Noteikumu robeža",
+        "title": "Pirmā dzimšanas diena divos piemēros",
+        "text": "Ja bērnam gads aprit 2. novembrī, pēc pusotra gada vecuma sasniegšanas pārejas periodā vēl paredzēta mazākā summa. Ja gads aprit par dienu vēlāk, šis maksājums nepienākas. Abos piemēros līdz pusotram gadam pamata summa ir vienāda.",
+        "label": "Datums, kad aprit viens gads",
         "values": [
           [
-            "02.11.2026.",
-            "Ar vecuma nosacījumu līdz 2 gadiem"
+            "02.11.2027.",
+            "Pabalsta periods līdz divu gadu vecumam"
           ],
           [
-            "03.11.2026.",
-            "Līdz 1,5 gadiem"
+            "03.11.2027.",
+            "Pabalsta periods līdz pusotra gada vecumam"
           ]
         ]
       },
@@ -261,19 +261,19 @@
     {
       "slug": "berna-piedzimsanas-pabalsts",
       "url": "/pabalstu-izmaksas/berna-piedzimsanas-pabalsts/",
-      "title": "Bērna piedzimšanas pabalsts 2026 Latvijā",
+      "title": "Bērna piedzimšanas pabalsts 2027 Latvijā",
       "short": "Bērna piedzimšanas pabalsts",
       "group": "Ģimenei",
       "icon": "gift",
       "metric": "600 €",
-      "metricLabel": "Vienreiz par bērnu, kas dzimis no 01.01.2026.",
+      "metricLabel": "Vienreiz par katru 2027. gadā dzimušo bērnu",
       "rhythm": "Vienreiz pēc piešķiršanas",
-      "intro": "600 eiro valsts bērna piedzimšanas pabalsts par bērnu, kas dzimis no 2026. gada 1. janvāra. Kā pieteikties un kā atšķirt valsts atbalstu no pašvaldības pabalsta.",
-      "description": "600 eiro valsts bērna piedzimšanas pabalsts par bērnu, kas dzimis no 2026. gada 1. janvāra. Kā pieteikties un kā atšķirt valsts atbalstu no pašvaldības pabalsta.",
+      "intro": "Valsts bērna piedzimšanas pabalsts 2027. gadā ir 600 eiro. Uzzini, kā to pieprasīt VSAA un kad atsevišķi jāpiesakās pašvaldības pabalstam.",
+      "description": "Valsts bērna piedzimšanas pabalsts 2027. gadā ir 600 eiro. Uzzini, kā to pieprasīt VSAA un kad atsevišķi jāpiesakās pašvaldības pabalstam.",
       "sections": [
         {
           "title": "Dzimšanas datums nosaka apmēru",
-          "text": "Par bērnu, kurš dzimis 2026. gada 1. janvārī vai vēlāk, valsts vienreizējais pabalsts ir 600 eiro. Tas nav ikmēneša maksājums. Vēlāka pieteikuma iesniegšana pati par sevi nepārceļ bērnu uz citas dzimšanas dienas noteikumiem. Avots: VSAA bērna piedzimšanas pabalsta pieteikšana. Plašāk: Ministru kabinets 2026. gada izmaiņas."
+          "text": "Par katru bērnu, kurš dzimis 2027. gadā, valsts vienreizējais pabalsts ir 600 eiro. Piemēram, par dvīņiem tie ir 1200 eiro. Ja dzimšanas diena un pieteikums ir dažādos gados, apmēru nosaka pēc bērna dzimšanas datuma. Avots: VSAA bērna piedzimšanas pabalsta pieteikšana. Skatāms arī Ministru kabineta skaidrojums par pabalsta apmēru."
         },
         {
           "title": "Vispirms reģistrācija, tad pieteikums",
@@ -323,9 +323,9 @@
           "kind": "Pamatavots"
         },
         {
-          "title": "Ministru kabinets 2026. gada izmaiņas",
+          "title": "Ministru kabineta skaidrojums par pabalsta apmēru",
           "url": "https://www.mk.gov.lv/lv/jaunums/kas-jazina-par-izmainam-likumos-un-noteikumos-2026-gada",
-          "purpose": "2026. gadā spēkā stājušās izmaiņas; nav automātiska nākamā gada prognoze.",
+          "purpose": "Vienreizējā valsts atbalsta summa.",
           "kind": "Noteikumi un skaidrojumi"
         }
       ],
@@ -384,15 +384,15 @@
     {
       "slug": "vecaku-pabalsts",
       "url": "/pabalstu-izmaksas/vecaku-pabalsts/",
-      "title": "Vecāku pabalsts 2026 un nenododamā daļa",
+      "title": "Vecāku pabalsts 2027 un nenododamā daļa",
       "short": "Vecāku pabalsts",
       "group": "Ģimenei",
       "icon": "family",
       "metric": "13 vai 19",
       "metricLabel": "Kopējā perioda izvēle mēnešos",
       "rhythm": "Par iepriekšējo mēnesi",
-      "intro": "Kā atšķiras vecāku pabalsts, bērna kopšanas atvaļinājums un katram vecākam paredzētā nenododamā daļa? Izmaksas secība un svarīgās 2026. gada robežas.",
-      "description": "Kā atšķiras vecāku pabalsts, bērna kopšanas atvaļinājums un katram vecākam paredzētā nenododamā daļa? Izmaksas secība un svarīgās 2026. gada robežas.",
+      "intro": "Vecāku pabalsts 2027. gadā. Salīdzini 13 un 19 mēnešu periodus, katra vecāka nenododamo daļu un izmaksu, atgriežoties darbā.",
+      "description": "Vecāku pabalsts 2027. gadā. Salīdzini 13 un 19 mēnešu periodus, katra vecāka nenododamo daļu un izmaksu, atgriežoties darbā.",
       "sections": [
         {
           "title": "Izvēle ietekmē gan periodu, gan procentu",
@@ -404,7 +404,7 @@
         },
         {
           "title": "Darbs un mēneša pārskaitījums",
-          "text": "Pabalstu izmaksā par iepriekšējo mēnesi un attiecīgo kalendāro dienu skaitu. 2026. gadā strādājošam pamatdaļas saņēmējam, kurš nav bērna kopšanas atvaļinājumā, piemēro 75% no piešķirtā pabalsta apmēra. Šo 2026. gada nosacījumu neuzdodam par apstiprinātu 2027. gada likmi. Pirms atgriešanās darbā pārbaudi savu situāciju VSAA. Noteiktas summas atbalstu izskaidro bērna kopšanas pabalsta ceļvedis. Darba zaudējuma situāciju pārbaudi bezdarbnieka pabalsta lapā. Plašāk: VSAA 2026. gada izmaiņas."
+          "text": "Pabalstu izmaksā par iepriekšējo mēnesi un attiecīgo kalendāro dienu skaitu. Ja turpini strādāt un neatrodies bērna kopšanas atvaļinājumā vai gūsti ienākumus kā pašnodarbinātais, par pamatdaļu izmaksā 75% no piešķirtā pabalsta. No 2027. gada 1. janvāra šis nosacījums ir pastāvīgs. Piemēram, no piešķirtiem 800 eiro tie ir 600 eiro. Fiksētās summas izskaidro bērna kopšanas pabalsta ceļvedis. Ja zaudē darbu, nosacījumus pārbaudi bezdarbnieka pabalsta lapā. Avots: VSAA izmaiņas no 2027. gada."
         },
         {
           "title": "Plānu izveido abiem vecākiem",
@@ -446,15 +446,15 @@
           "kind": "Pamatavots"
         },
         {
-          "title": "LM vecākiem ar bērniem 2026",
+          "title": "LM atbalsts vecākiem ar bērniem",
           "url": "https://www.lm.gov.lv/lv/media/34136/download?attachment=",
-          "purpose": "2026. gada atbalsta veidu un apmēru kopsavilkums vecākiem.",
+          "purpose": "Valsts pabalstu veidi ģimenēm.",
           "kind": "Noteikumi un skaidrojumi"
         },
         {
-          "title": "VSAA 2026. gada izmaiņas",
-          "url": "https://www.vsaa.gov.lv/lv/jaunums/izmainas-vsaa-pakalpojumos-2026-gada",
-          "purpose": "2026. gadā spēkā stājušās izmaiņas; nav automātiska nākamā gada prognoze.",
+          "title": "VSAA izmaiņas no 2027. gada",
+          "url": "https://www.vsaa.gov.lv/lv/jaunums/izmainas-vsaa-pakalpojumos-no-2027-gada",
+          "purpose": "Vecāku pabalsts strādājošajiem.",
           "kind": "Noteikumi un skaidrojumi"
         }
       ],
@@ -564,7 +564,7 @@
         },
         {
           "question": "Ko darīt, sākot jaunu darbu?",
-          "answer": "Paziņo NVA atbilstoši statusa nosacījumiem. No 2026. gada 1. aprīļa ir mainīti nodarbinātības un pabalsta savienošanas noteikumi; nepaļaujies uz vecu pieredzi."
+          "answer": "Paziņo NVA par darba sākumu un norunā, kā iesniegt ziņas par plānoto nodarbinātības ilgumu. Noskaidro VSAA, par kuru periodu pabalsta izmaksa tiks pārtraukta."
         }
       ],
       "sources": [
@@ -581,9 +581,9 @@
           "kind": "Noteikumi un skaidrojumi"
         },
         {
-          "title": "VSAA izmaiņas no 2026. gada 1. aprīļa",
+          "title": "VSAA par nodarbinātību un pabalstu",
           "url": "https://www.vsaa.gov.lv/lv/jaunums/no-2026-gada-1-aprila-izmainas-bezdarbnieka-statusa-un-pabalsta-sanemsana",
-          "purpose": "2026. gadā spēkā stājušās izmaiņas; nav automātiska nākamā gada prognoze.",
+          "purpose": "Kā, uzsākot darbu, rīkoties pabalsta saņēmējam.",
           "kind": "Noteikumi un skaidrojumi"
         }
       ],
@@ -795,7 +795,7 @@
         },
         {
           "title": "Rīgas piemērs un visas Latvijas noteikumi",
-          "text": "Rīgā mājsaimniecībām, kurās ir tikai pensionāri vai personas ar invaliditāti, tiesības pārskata reizi sešos mēnešos; ja ir vismaz viena darbspējīga persona reizi trijos. Citā novadā iesniegšanas vietu un vietējo kārtību pārbaudi atsevišķi. 2026. gada sākuma pagaidu koeficientus nedrīkst automātiski piemērot rudens rēķiniem. Ikdienas ienākumu atbalstam apskati GMI pabalstu; regulārā pensijas datuma pārbaudei izmanto pensiju izmaksu pārskatu."
+          "text": "Rīgā mājsaimniecībām, kurās ir tikai pensionāri vai personas ar invaliditāti, tiesības pārskata reizi sešos mēnešos; ja ir vismaz viena darbspējīga persona reizi trijos. Citā novadā iesniegšanas vietu un vietējo kārtību pārbaudi atsevišķi. Izmanto tieši rēķina mēnesī spēkā esošo koeficientu. Ikdienas ienākumu atbalstam apskati GMI pabalstu; regulārā pensijas datuma pārbaudei izmanto pensiju izmaksu pārskatu."
         },
         {
           "title": "Sakārto rēķinus vienā pārskatā",
@@ -909,19 +909,19 @@
     {
       "slug": "gmi-pabalsts",
       "url": "/pabalstu-izmaksas/gmi-pabalsts/",
-      "title": "GMI pabalsts 2026 un 2027 Latvijā",
+      "title": "GMI pabalsts 2027 Latvijā",
       "short": "GMI pabalsts",
       "group": "Pašvaldības atbalsts",
       "icon": "calculator",
-      "metric": "187 / 131 €",
-      "metricLabel": "2026. gada ienākumu sliekšņi",
+      "metric": "207 / 145 €",
+      "metricLabel": "Ienākumu sliekšņi no 2027. gada 1. janvāra",
       "rhythm": "Pašvaldības izvērtēts atbalsts",
-      "intro": "Garantētā minimālā ienākuma slieksnis nav vienāda summa katra cilvēka kontā. Salīdzini 2026. un 2027. gada sliekšņus un uzzini, kur pieteikties GMI pabalstam.",
-      "description": "Garantētā minimālā ienākuma slieksnis nav vienāda summa katra cilvēka kontā. Salīdzini 2026. un 2027. gada sliekšņus un uzzini, kur pieteikties GMI pabalstam.",
+      "intro": "GMI pabalsts 2027. gadā. Ienākumu slieksnis pirmajai personai ir 207 eiro, katrai nākamajai 145 eiro. Skaties piemērus un pieteikšanās kārtību.",
+      "description": "GMI pabalsts 2027. gadā. Ienākumu slieksnis pirmajai personai ir 207 eiro, katrai nākamajai 145 eiro. Skaties piemērus un pieteikšanās kārtību.",
       "sections": [
         {
-          "title": "Slieksnis un izmaksājamā summa ir atšķirīgi",
-          "text": "2026. gadā GMI slieksnis pirmajai vai vienīgajai personai mājsaimniecībā ir 187 eiro, katrai nākamajai 131 eiro. Labklājības ministrija 2027. gadam publicējusi attiecīgi 207 un 145 eiro. Tie ir ienākumu izvērtēšanas sliekšņi. Ja mājsaimniecībai jau ir ienākumi, pabalsts nav automātiski visa šo skaitļu summa. Avots: LM minimālo ienākumu sliekšņi 2026 un 2027."
+          "title": "Kā aprēķina mājsaimniecības slieksni?",
+          "text": "No 2027. gada 1. janvāra vienam cilvēkam GMI slieksnis ir 207 eiro mēnesī. Ja mājsaimniecībā ir vairāki cilvēki, par katru nākamo pieskaita 145 eiro. No kopējā sliekšņa sociālais dienests atņem izvērtētos ienākumus. Avots: LM minimālo ienākumu sliekšņi 2027. gadam."
         },
         {
           "title": "Kādus datus vērtē pašvaldība?",
@@ -932,12 +932,12 @@
           "text": "Tie ir saistīti sociālās palīdzības jautājumi, tomēr nav viens un tas pats atbalsts. GMI palīdz sasniegt garantēto ienākumu līmeni, mājokļa pabalsts attiecas uz atzīstamajiem mājokļa izdevumiem. Vienā vizītē pajautā dienestam, kādus atbalsta veidus tas var izvērtēt tavai situācijai. Par apkures un īres rēķiniem lasi mājokļa pabalsta ceļvedi. Ja darbs zaudēts nesen, atsevišķi pārbaudi bezdarbnieka pabalstu. Plašāk: LM GMI pabalsta kārtība."
         },
         {
-          "title": "Divu cilvēku piemērs bez tiesību prognozes",
-          "text": "2026. gada sliekšņu kopsumma divu personu mājsaimniecībai ir 187 + 131 = 318 eiro. Ja tikai ilustrācijai pieņem 150 eiro dienesta izvērtētu mēneša ienākumu, starpība būtu 168 eiro. Šī ir aritmētika, nevis solījums piešķirt 168 eiro: mājsaimniecības sastāvu, vērtējamos ienākumus un pārējos nosacījumus nosaka sociālais dienests."
+          "title": "Piemērs diviem cilvēkiem",
+          "text": "Divu cilvēku mājsaimniecībā slieksnis ir 207 + 145 = 352 eiro. Ja sociālais dienests ieskaita 150 eiro mēneša ienākumu, starpība ir 202 eiro. Pirms lēmuma dienests izvērtē arī mājsaimniecības sastāvu un materiālo situāciju."
         },
         {
           "title": "Gada maiņā pārbaudi periodu",
-          "text": "2027. gadam publicētais slieksnis neattiecas atpakaļ uz 2026. gada mēnesi. Saglabā lēmumu ar piešķīruma termiņu un noskaidro, vai gada maiņā vajadzīga jauna informācija. Budžeta tabulā ienākumu slieksni nesajauc ar neto algu vai pensijas minimumu: šie skaitļi pieder dažādiem pakalpojumiem un aprēķiniem."
+          "text": "2027. gadam publicētais slieksnis neattiecas atpakaļ uz iepriekšējā gada mēnešiem. Saglabā lēmumu ar piešķīruma termiņu un noskaidro, vai gada maiņā vajadzīga jauna informācija. Budžeta tabulā ienākumu slieksni nesajauc ar neto algu vai pensijas minimumu: šie skaitļi pieder dažādiem pakalpojumiem un aprēķiniem."
         }
       ],
       "steps": [
@@ -947,27 +947,19 @@
       ],
       "faq": [
         {
-          "question": "Kad izmaksā GMI pabalstu?",
-          "answer": "Pēc pašvaldības izvērtējuma atbilstoši lēmumā noteiktajam periodam un izmaksas kārtībai. Publicētais ienākumu slieksnis pats par sevi nav izmaksas solījums."
+          "question": "Vai ikvienam izmaksā 207 eiro?",
+          "answer": "Nē. Tā ir sliekšņa daļa par pirmo cilvēku. Pabalsta apmērs atkarīgs no mājsaimniecības kopējiem ienākumiem un sociālā dienesta izvērtējuma."
         },
         {
-          "question": "Kur pieteikties GMI pabalstam?",
-          "answer": "Savas deklarētās dzīvesvietas pašvaldības sociālajā dienestā. Pašvaldības vietnē pārbaudi dokumentus un iesniegšanas veidus."
-        },
-        {
-          "question": "Vai 187 eiro izmaksā ikvienam?",
-          "answer": "Nē. Tas ir 2026. gada slieksnis pirmajai personai, nevis universāls maksājums. Faktisko pabalstu nosaka pēc mājsaimniecības situācijas."
-        },
-        {
-          "question": "Vai 2027. gada summas var izmantot jau tagad?",
-          "answer": "Nē. LM tabulā 207 un 145 eiro norādīti no 2027. gada 1. janvāra. Lēmumu par 2026. gada periodu nevērtē pēc nākamā gada sliekšņiem."
+          "question": "No kura mēneša piemēro šos sliekšņus?",
+          "answer": "Jaunie sliekšņi ir spēkā no 2027. gada 1. janvāra. Ja lēmums skar gada maiņu, pārbaudi katru mēnesi atsevišķi."
         }
       ],
       "sources": [
         {
-          "title": "LM minimālo ienākumu sliekšņi 2026 un 2027",
+          "title": "LM minimālo ienākumu sliekšņi 2027. gadam",
           "url": "https://www.lm.gov.lv/lv/minimalo-ienakumu-limenis",
-          "purpose": "Piešķiršanas nosacījumi, apmērs un pieteikšanās kārtība šim atbalstam.",
+          "purpose": "GMI pirmajai un katrai nākamajai personai.",
           "kind": "Pamatavots"
         },
         {
@@ -989,38 +981,48 @@
         "gimenes-valsts-pabalsts"
       ],
       "table": {
-        "title": "Publicētie GMI sliekšņi pa gadiem",
-        "caption": "Eiro mēnesī; slieksnis nav automātiski izmaksājamā summa.",
+        "title": "GMI slieksnis dažāda lieluma mājsaimniecībām",
+        "caption": "Eiro mēnesī no 2027. gada janvāra.",
         "headers": [
-          "Periods",
-          "Pirmajai vai vienīgajai personai",
-          "Katrai nākamajai personai"
+          "Cilvēku skaits",
+          "Aprēķins",
+          "Slieksnis kopā"
         ],
         "rows": [
           [
-            "01.01.–31.12.2026.",
-            "187 €",
-            "131 €"
+            "1",
+            "207 €",
+            "207 €"
           ],
           [
-            "No 01.01.2027.",
-            "207 €",
-            "145 €"
+            "2",
+            "207 + 145",
+            "352 €"
+          ],
+          [
+            "3",
+            "207 + 2 × 145",
+            "497 €"
+          ],
+          [
+            "4",
+            "207 + 3 × 145",
+            "642 €"
           ]
         ]
       },
       "example": {
-        "title": "Sliekšņa un pabalsta atšķirība skaitļos",
-        "text": "Divas personas 2026. gadā: 318 eiro slieksnis mīnus 150 eiro piemēra ienākumi = 168 eiro starpība. Piemērā nav izvērtēts īpašums, mājsaimniecības sastāvs vai faktiskās tiesības; to dara dienests.",
-        "label": "Tikai aprēķina ilustrācija",
+        "title": "Kas mainās, ja ienākumi pieaug?",
+        "text": "Ja diviem cilvēkiem kopējie izvērtētie ienākumi pieaug no 150 līdz 250 eiro, starpība līdz slieksnim sarūk par 100 eiro. Piemērā pieņemts, ka mājsaimniecības sastāvs nemainās.",
+        "label": "Starpība līdz slieksnim",
         "values": [
           [
-            "187 + 131",
-            "318 € sliekšņu kopsumma"
+            "352 − 150",
+            "202 €"
           ],
           [
-            "318 − 150",
-            "168 € piemēra starpība"
+            "352 − 250",
+            "102 €"
           ]
         ]
       },

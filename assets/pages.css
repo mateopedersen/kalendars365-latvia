@@ -25,3 +25,11 @@
 .source-evidence-list li>a{font-weight:700}
 
 .plan-event--public{display:grid;grid-template-columns:70px minmax(0,1fr);gap:12px;padding:16px 0;align-items:start;border-top:1px solid #e7dfe1}.public-event-status{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:#6c4d58;padding-top:5px}.public-event-info{min-width:0}.public-event-title{display:block;color:#71253d;font-weight:700;font-size:14px;line-height:1.45;text-underline-offset:3px}.public-event-info small{display:block;font-size:11px;line-height:1.6;color:#6c4d58;margin-top:6px}.public-event-info p{font-size:11px;line-height:1.6;color:#6c4d58;margin:8px 0}.public-event-guide{display:inline-flex;font-size:11px;font-weight:700;color:#71253d;padding-block:5px;text-underline-offset:3px}.week-day .plan-event--public,.day-timeline .plan-event--public{grid-template-columns:1fr}.week-day .public-event-status{padding:0}.day-plan .plan-event--public{grid-template-columns:1fr;gap:7px}.plan-event--public a{overflow-wrap:anywhere}
+
+.content-card.school-period,.hub-school-break{scroll-margin-top:154px}
+.content-card.school-period:target{border-color:var(--brand);box-shadow:inset 4px 0 0 var(--brand)}
+.content-card.school-period h2,[data-school-confirmed] h2{font-weight:700}
+[data-school-confirmed] nav{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap;margin-top:12px}
+[data-school-confirmed] nav a,.content-card.school-period a{text-underline-offset:3px;font-weight:650}
+@media(max-width:680px){[data-school-confirmed] nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+[data-school-confirmed] nav a{display:flex;align-items:center;justify-content:center;border:1px solid #e5d5d8;border-radius:9px;padding:8px;min-height:45px;text-align:center;line-height:1.25}}

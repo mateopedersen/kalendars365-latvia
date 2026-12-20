@@ -16,7 +16,6 @@ class PracticalPlans
   DAYS = PageReadingNotes::DAYS
   LABOUR = 'https://likumi.lv/ta/id/26019-darba-likums'
   OFFICIAL = 'https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam'
-  SCHOOL = 'https://www.izm.gov.lv/lv/media/35288/download?attachment=#page=14'
   ASTRONOMY = 'https://aa.usno.navy.mil/faq/RST_defs'
   SONG = 'https://likumi.lv/ta/id/367734-par-xxviii-visparejo-latviesu-dziesmu-un-xviiideju-svetku-norises-laiku'
   SUMMER_TIME = 'https://eur-lex.europa.eu/legal-content/LV/TXT/?uri=CELEX:52026XC01660'
@@ -63,6 +62,7 @@ class PracticalPlans
   end
 
   def for_route(url, family)
+    return LatviaTopics.example(url) if family.start_with?('lv_')
     parts = url.split('/').drop(1)
     year = parts[1].to_i
     month_index = SLUGS.index(parts.last)
@@ -135,7 +135,7 @@ class PracticalPlans
     sources = [link('/varda-dienas/', 'Vārdu saraksti un to avots'),link('/saullekts-saulriets/riga/','Rīgas saulrieta aprēķins')]
     sources << link(SONG,'Ministru kabineta rīkojums par Dziesmu un deju svētkiem') if y == 2028 && (26..28).cover?(w)
     sources << link(SUMMER_TIME,'Eiropas Komisijas vasaras laika grafiks') if [3,10].include?(days.last.month) && (days.last+7).month != days.last.month
-    sources << link(@calendar.fetch('school').first.fetch('source'),'2026./2027. mācību gada noteikumi') if y==2027 && [9,10,22,23,24].include?(w)
+    sources << link(@calendar.fetch('school').first.fetch('source'),'Skolas datumi līdz 2027. gada augustam') if y==2027 && [9,10,22,23,24].include?(w)
     if y<=2030 && days.any? { |d| @phases.key?(d.iso8601) }
       sources << link(month_path('meness-kalendars',y),'Mēness fāzes pēc Latvijas laika')
     end
@@ -364,7 +364,7 @@ class PracticalPlans
     end
     {kind:'names',kicker:"#{MONTHS[m-1].capitalize} · 2027",title:'Kam rakstīt nedēļas nogalēs?',rows:rows,
       lead:"2027. gada #{LOC[m-1]} ir #{dates.count(&:saturday?)} sestdienas un #{dates.count(&:sunday?)} svētdienas. Pirmā no tām ir #{dates.first.day}. #{MONTHS[m-1]}.",
-      help:'Šis ir tradicionālo vārdu saraksta piemērs pēc 2026. gada izdevuma. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.',
+      help:'Šis ir tradicionālo vārdu saraksta piemērs pēc Valsts valodas centra datiem. Paplašinātā saraksta vārdus pārbaudi pilnajā meklētājā.',
       links:[link('/varda-dienas/','Meklēt arī paplašinātajā sarakstā'),link(month_path('kalendars',2027,m),'Atvērt atbilstošo mēnesi')]}
   end
 
@@ -460,7 +460,7 @@ class PracticalPlans
       end
       first=Date.commercial(y,1)
       before=Date.new(y,1,1)
-      prior=first>before ? "#{short(before)} līdz #{short(first-1)} vēl ir #{y-1}. gada #{before.cweek}. nedēļā." : "Pirmā ISO nedēļa sākas #{short(first)}#{first.year}."
+      prior=first>before ? "#{short(before)} līdz #{short(first-1)} vēl ir iepriekšējā gada #{before.cweek}. nedēļā." : "Pirmā ISO nedēļa sākas #{short(first)}#{first.year}."
       {kind:'months',kicker:kicker,title:'Kuras nedēļas jāieraksta divos mēnešos?',
        lead:"#{prior} Ja apkopo izdevumus pa mēnešiem, šajās nedēļās neiekļauj visus septiņus datumus vienā kopsummā.",rows:pairs,
        help:'Atlasītas nedēļas ar šā ISO gada numuru, kuru pirmdiena un svētdiena ir dažādos mēnešos. Izvēlies rindu, lai skatītu atsevišķas dienas.',
@@ -482,11 +482,11 @@ class PracticalPlans
 
   def school(y, family)
     academic=family=='school_academic'
-    draft=y==2027 || (!academic && y==2028)
+    published=y==2027 || (!academic && y==2028)
     lead={
       [2027,false]=>'8. līdz 12. martā skolēniem ir pavasara brīvlaiks. 26. līdz 29. martā ir atsevišķs Lieldienu atpūtas posms. Ja pieaugušais grib būt mājās abos posmos, pirmajam pamatgrafikā jāsaskaņo piecas darba dienas. Rudenim pagaidām pieejams ministrijas priekšlikums.',
-      [2027,true]=>'Izglītības un zinātnes ministrijas prezentācijā 2027. gada rudenim un 2028. gada pavasarim piedāvātas divas pilnas nedēļas. Ziemas pārtraukuma iecere aptver divas darba nedēļas. Šie datumi ir apspriešanas materiālā. Apstiprinājumu gaidi no skolas vai ministrijas.',
-      [2028,false]=>'Ja ģimenē ir gan devītklasnieks, gan jaunāks skolēns, vasara viņiem var sākties atšķirīgā laikā. IZM projektā 9. klasei mācību gada beigas paredzētas 9. jūnijā, 12. klasei 16. jūnijā. Tās nav izlaidumu dienas. Rudenim vajadzēs jau nākamā mācību gada grafiku.',
+      [2027,true]=>'Skolā jāatgriežas pirmdien, 25. oktobrī, pēc Ziemassvētkiem — 3. janvārī, bet pēc pavasara brīvlaika — 20. martā. Pieskaiti arī ceļam vajadzīgo laiku.',
+      [2028,false]=>'1.–8. un 10.–11. klasēm pēdējā mācību diena ir 31. maijā. 9. klasei mācības beidzas 9. jūnijā, savukārt 12. klasei — 16. jūnijā.',
       [2028,true]=>'1. septembris ir piektdienā. Ja bērns sāk mācības citā skolā, jau augustā atsevišķi noskaidro svinīgās dienas sākumu, autobusa laikus un pirmās pilnās nedēļas stundu sarakstu. 18. novembris ir sestdienā, tāpēc pirmdiena, 20. novembris, ir papildu brīvdiena.',
       [2029,false]=>'Lieldienu brīvdienas sākas piektdien, 30. martā, un beidzas pirmdien, 2. aprīlī. Rēķinot ģimenes laiku pa mēnešiem, katrā ieraksti divas dienas. Pavasara brīvlaiku pie šī posma pieskaiti tikai tad, kad būs pieejams pārbaudīts grafiks.',
       [2029,true]=>'1. septembris ir sestdiena. Svinīgās tikšanās un pirmo stundu datumu noskaidro tieši skolā. Savukārt pirmdiena, 19. novembris, ir brīvdiena pēc valsts svētkiem. Pārbaudi, vai tajā dienā paredzēts bērna treniņš.',
@@ -494,19 +494,15 @@ class PracticalPlans
       [2030,true]=>'1. septembris ir svētdienā, un vecākiem jānoskaidro pirmais ierašanās laiks skolā. Novembrī 18. datums jau ir pirmdiena, tāpēc nākamā diena automātiski nekļūst brīva. Pavasarī 2031. gada maija sākumā situācija būs citāda.'
     }.fetch([y,academic])
     periods=[]
-    if y==2027 && !academic
-      periods<<table('Apstiprināts','08.03. līdz 12.03.2027.','Pavasara brīvdienas visām klasēm')
-      periods<<table('Apstiprināts','01.06. līdz 31.08.2027.','Vasara 1.–8. un 10.–11. klasei')
-    end
-    if y==2027
-      periods<<table('IZM projekts','18.10. līdz 22.10.2027.','Ierosinātais rudens pārtraukums')
-      periods<<table('IZM projekts','20.12. līdz 31.12.2027.','Ierosinātais ziemas pārtraukums')
-    end
-    if draft && (academic || y==2028)
-      periods<<table('IZM projekts','13.03. līdz 17.03.2028.','Ierosinātais pavasara pārtraukums')
-      periods<<table('IZM projekts','01.06. līdz 31.08.2028.','Vasaras iecere 1.–8. un 10.–11. klasei')
-    end
-    unless draft
+    if published
+      first=Date.new(y,academic ? 9 : 1,1).iso8601
+      last=Date.new(academic ? y+1 : y,academic ? 8 : 12,-1).iso8601
+      periods=@calendar.fetch('school').filter_map do |item|
+        next unless (first..last).cover?(item['start']) && item['status']=='verified'
+        dates=%w[start end].map { |key| Date.iso8601(item[key]).strftime('%d.%m.%Y.') }
+        table(item['title'],dates.join(' – '),item['grades'])
+      end
+    else
       first=Date.new(y,academic ? 9 : 1,1)
       last=Date.new(academic ? y+1 : y,academic ? 8 : 12,-1)
       periods=@calendar.fetch('holidays').filter_map do |h|
@@ -516,12 +512,13 @@ class PracticalPlans
       end
     end
     links=[link('/stundu-saraksts/','Sagatavot nedēļas stundu sarakstu'),link(OFFICIAL,'Valsts svētki un papildu brīvdienas')]
-    links<<link(SCHOOL,'IZM prezentācija, 14. lpp. · lēmuma projekts') if draft
-    links<<link(@calendar['school'].first['source'],'Apstiprinātais 2026./2027. mācību gads') if y==2027 && !academic
+    links<<link(SchoolTerms::DECISION,'Izglītības un zinātnes ministrijas lēmums') if published
+    links<<link(SchoolTerms::SPRING,'Mācību pavasara semestris 2027. gadā') if y==2027 && !academic
     {kind:'school',kicker:academic ? "#{y}./#{y+1}. mācību gads" : "#{y}. gads",
-     title:draft ? 'Kurus brīvlaikus vēl var mainīt?' : 'Kuras darba dienas ģimenes plānā jau ir brīvas?',
+     title:published ? 'Ar kurām dienām rēķināties ģimenes plānā?' : 'Kuras darba dienas ģimenes plānā jau ir brīvas?',
      lead:lead,rows:periods,links:links,
-     help:draft ? 'Atzīme «IZM projekts» nozīmē, ka datums vēl var mainīties. Pirms maksā par ceļojumu, pārbaudi galīgo lēmumu. Izlaidumus un papildu pasākumus saskaņo ar skolu.' : 'Te atlasītas tikai likumā paredzētās brīvdienas no pirmdienas līdz piektdienai. Daļa būs skolas brīvlaikā. Šo sarakstu nedrīkst izmantot, lai saskaitītu nenotikušās mācību stundas.'}
+     help:published ? 'Ja bērns mācās 1. klasē, papildu brīvdienu nedēļu meklē skolas kalendārā. Izlaiduma dienu nosaka katra skola.' : 'Atlasītas likumā paredzētās brīvdienas no pirmdienas līdz piektdienai. Tās nav apstiprināts skolas brīvlaiku saraksts.'}
+
   end
 
   def homepage

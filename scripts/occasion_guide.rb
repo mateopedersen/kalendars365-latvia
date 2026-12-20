@@ -132,7 +132,7 @@ end
 
 def occasion_dates_markup(article)
   title=OccasionGuide.title(article)
-  year_rows = (2026..2030).to_h { |year| [year, OccasionGuide.dates(article, year, seasons: DATA.fetch('seasons', []))] }
+  year_rows = (2027..2030).to_h { |year| [year, OccasionGuide.dates(article, year, seasons: DATA.fetch('seasons', []))] }
   upcoming = year_rows.values.flatten.select { |row| Date.iso8601(row.fetch('date')) >= Date.today }.min_by { |row| row.fetch('date') }
   next_date = if upcoming
     label = OccasionGuide.sentence_date(upcoming)
@@ -152,7 +152,7 @@ def occasion_dates_markup(article)
   end.join
   <<~HTML
     <section class="occasion-dates occasion-dates--guide" id="datumi" data-occasion-dates>
-      <div class="section-heading"><div><span class="eyebrow">GADU PA GADAM</span><h2>Kad ir #{h(title)}? Datumi 2026.–2030. gadā</h2></div><span>#{h(OccasionGuide.status(article))}</span></div>
+      <div class="section-heading"><div><span class="eyebrow">GADU PA GADAM</span><h2>Kad ir #{h(title)}? Datumi 2027.–2030. gadā</h2></div><span>#{h(OccasionGuide.status(article))}</span></div>
       #{next_date}
       <div class="occasion-year-cards">#{cards}</div>
     </section>

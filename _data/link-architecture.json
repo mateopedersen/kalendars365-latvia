@@ -96,11 +96,51 @@
     "/nodoklu-kalkulators/": "/visi-riki/",
     "/copes-kalendars/": "/visi-riki/",
     "/adventes-kalendars/": "/visi-riki/",
-    "/adventes-kalendars/2026/": "/adventes-kalendars/",
     "/adventes-kalendars/2027/": "/adventes-kalendars/",
     "/adventes-kalendars/2028/": "/adventes-kalendars/",
     "/adventes-kalendars/2029/": "/adventes-kalendars/",
-    "/adventes-kalendars/2030/": "/adventes-kalendars/"
+    "/adventes-kalendars/2030/": "/adventes-kalendars/",
+    "/drukajamas-veidnes/kalendars-a4/": "/drukajamas-veidnes/",
+    "/drukajamas-veidnes/darba-laika-uzskaites-tabele/": "/drukajamas-veidnes/",
+    "/drukajamas-veidnes/atvalinajumu-grafiks/": "/drukajamas-veidnes/",
+    "/drukajamas-veidnes/studiju-planotajs/": "/drukajamas-veidnes/",
+    "/stundu-saraksts/a-b-nedelas/": "/stundu-saraksts/",
+    "/drukajamas-veidnes/lasisanas-dienasgramata/": "/drukajamas-veidnes/",
+    "/drukajamas-veidnes/majasdarbu-planotajs/": "/drukajamas-veidnes/",
+    "/drukajamas-veidnes/gimenes-budzets/": "/drukajamas-veidnes/",
+    "/drukajamas-veidnes/edienkarte-nedelai/": "/drukajamas-veidnes/",
+    "/drukajamas-veidnes/paradumu-kalendars/": "/drukajamas-veidnes/",
+    "/sejas-kalendars/darza-dienasgramata/": "/sejas-kalendars/",
+    "/drukajamas-veidnes/uzkopsanas-grafiks/": "/drukajamas-veidnes/",
+    "/adventes-kalendars/uzdevumi-berniem/": "/adventes-kalendars/",
+    "/skolas-brivlaiki/macibu-gada-planotajs/": "/skolas-brivlaiki/",
+    "/gramatveza-kalendars/2027/": "/nodoklu-kalkulators/",
+    "/stundas-likmes-kalkulators/": "/nodoklu-kalkulators/",
+    "/algas-pieauguma-kalkulators/": "/nodoklu-kalkulators/",
+    "/gmi-kalkulators/": "/pabalstu-izmaksas/",
+    "/ceturksnu-kalendars/": "/darba-dienu-kalendars/",
+    "/vecuma-kalkulators/": "/datumu-kalkulators/",
+    "/nedelu-skaititajs/": "/datumu-kalkulators/",
+    "/laika-kalkulators/": "/darba-laika-kalendars/",
+    "/laika-joslas/": "/pulkstena-pargriesana/",
+    "/zelta-stunda/": "/saullekts-saulriets/",
+    "/hokejs/2027/": "/nozimigas-dienas/",
+    "/pilsetas-svetki/": "/nozimigas-dienas/",
+    "/kapusvetki/": "/nozimigas-dienas/",
+    "/gadatirgi/": "/nozimigas-dienas/",
+    "/uznemsana-augstskolas/": "/studiju-kalendars/",
+    "/atverto-durvju-dienas/": "/studiju-kalendars/",
+    "/valsts-parbaudes-darbi/9-klase/": "/valsts-parbaudes-darbi/",
+    "/valsts-parbaudes-darbi/12-klase/": "/valsts-parbaudes-darbi/",
+    "/valsts-parbaudes-darbi/monitoringa-darbi/": "/valsts-parbaudes-darbi/",
+    "/sejas-kalendars/paprika/": "/sejas-kalendars/",
+    "/sejas-kalendars/petunijas/": "/sejas-kalendars/",
+    "/sejas-kalendars/kirbji/": "/sejas-kalendars/",
+    "/uzvardu-kalendars/": "/varda-dienas/",
+    "/kalendara-neierakstitie-vardi/": "/varda-dienas/",
+    "/apsveikumi-varda-diena/": "/varda-dienas/",
+    "/apsveikumi-dzimsanas-diena/": "/dzimsanas-dienu-kalendars/",
+    "/drukajamas-veidnes/": "/pdf-kalendari/"
   },
   "labels": {
     "/": "Sākums",
@@ -177,7 +217,48 @@
     "/pabalstu-izmaksas/majokla-pabalsts/": "Mājokļa pabalsts",
     "/pabalstu-izmaksas/gmi-pabalsts/": "GMI pabalsts",
     "/nodoklu-kalkulators/": "Nodokļu un algas kalkulators",
-    "/copes-kalendars/": "Copes kalendārs"
+    "/copes-kalendars/": "Copes kalendārs",
+    "/drukajamas-veidnes/kalendars-a4/": "Gada kalendārs A4",
+    "/drukajamas-veidnes/darba-laika-uzskaites-tabele/": "Darba laika tabele",
+    "/drukajamas-veidnes/atvalinajumu-grafiks/": "Atvaļinājumu grafiks",
+    "/drukajamas-veidnes/studiju-planotajs/": "Studiju plānotājs",
+    "/stundu-saraksts/a-b-nedelas/": "A un B nedēļa",
+    "/drukajamas-veidnes/lasisanas-dienasgramata/": "Lasīšanas dienasgrāmata",
+    "/drukajamas-veidnes/majasdarbu-planotajs/": "Mājasdarbi",
+    "/drukajamas-veidnes/gimenes-budzets/": "Ģimenes budžets",
+    "/drukajamas-veidnes/edienkarte-nedelai/": "Nedēļas ēdienkarte",
+    "/drukajamas-veidnes/paradumu-kalendars/": "Paradumu kalendārs",
+    "/sejas-kalendars/darza-dienasgramata/": "Dārza dienasgrāmata",
+    "/drukajamas-veidnes/uzkopsanas-grafiks/": "Uzkopšanas grafiks",
+    "/adventes-kalendars/uzdevumi-berniem/": "Adventes uzdevumi",
+    "/skolas-brivlaiki/macibu-gada-planotajs/": "Mācību gada plānotājs",
+    "/gramatveza-kalendars/2027/": "Grāmatveža kalendārs",
+    "/stundas-likmes-kalkulators/": "Stundas likme",
+    "/algas-pieauguma-kalkulators/": "Algas pieaugums",
+    "/gmi-kalkulators/": "GMI kalkulators",
+    "/ceturksnu-kalendars/": "Gada ceturkšņi",
+    "/vecuma-kalkulators/": "Vecuma kalkulators",
+    "/nedelu-skaititajs/": "Nedēļu skaitītājs",
+    "/laika-kalkulators/": "Laika kalkulators",
+    "/laika-joslas/": "Laika joslas",
+    "/zelta-stunda/": "Zelta stunda",
+    "/hokejs/2027/": "Latvijas izlases spēles",
+    "/pilsetas-svetki/": "Pilsētas svētki",
+    "/kapusvetki/": "Kapusvētki",
+    "/gadatirgi/": "Gadatirgi",
+    "/uznemsana-augstskolas/": "Uzņemšana augstskolās",
+    "/atverto-durvju-dienas/": "Atvērto durvju dienas",
+    "/valsts-parbaudes-darbi/9-klase/": "9. klases eksāmeni",
+    "/valsts-parbaudes-darbi/12-klase/": "12. klases eksāmeni",
+    "/valsts-parbaudes-darbi/monitoringa-darbi/": "Monitoringa darbi",
+    "/sejas-kalendars/paprika/": "Paprikas sēja",
+    "/sejas-kalendars/petunijas/": "Petūniju sēja",
+    "/sejas-kalendars/kirbji/": "Ķirbju sēja",
+    "/uzvardu-kalendars/": "Uzvārda diena",
+    "/kalendara-neierakstitie-vardi/": "Neierakstīto vārdu diena",
+    "/apsveikumi-varda-diena/": "Vārda dienas kartītes",
+    "/apsveikumi-dzimsanas-diena/": "Dzimšanas dienas kartītes",
+    "/drukajamas-veidnes/": "A4 veidnes"
   },
   "related": {
     "/": [
@@ -772,11 +853,6 @@
     "/svetki-un-tradicijas/ziemassvetki/": [
       "/adventes-kalendars/"
     ],
-    "/adventes-kalendars/2026/": [
-      "/svetki-un-tradicijas/advente/",
-      "/svetki-un-tradicijas/ziemassvetki/",
-      "/pasakumi/ziemassvetku-tirdzins-riga/"
-    ],
     "/adventes-kalendars/2027/": [
       "/svetki-un-tradicijas/advente/",
       "/svetki-un-tradicijas/ziemassvetki/",
@@ -796,6 +872,239 @@
       "/svetki-un-tradicijas/advente/",
       "/svetki-un-tradicijas/ziemassvetki/",
       "/pasakumi/ziemassvetku-tirdzins-riga/"
+    ],
+    "/drukajamas-veidnes/kalendars-a4/": [
+      "/pdf-kalendari/2027/",
+      "/kalendars/2027/",
+      "/nedelu-numuri/",
+      "/skolas-brivlaiki/macibu-gada-planotajs/"
+    ],
+    "/drukajamas-veidnes/darba-laika-uzskaites-tabele/": [
+      "/darba-dienu-kalendars/2027/",
+      "/laika-kalkulators/",
+      "/stundas-likmes-kalkulators/",
+      "/gramatveza-kalendars/2027/"
+    ],
+    "/drukajamas-veidnes/atvalinajumu-grafiks/": [
+      "/atvalinajuma-planotajs/",
+      "/darba-dienu-kalendars/2027/",
+      "/garas-brivdienas/2027/",
+      "/drukajamas-veidnes/darba-laika-uzskaites-tabele/"
+    ],
+    "/drukajamas-veidnes/studiju-planotajs/": [
+      "/studiju-kalendars/",
+      "/uznemsana-augstskolas/",
+      "/atverto-durvju-dienas/",
+      "/nedelu-skaititajs/"
+    ],
+    "/stundu-saraksts/a-b-nedelas/": [
+      "/stundu-saraksts/",
+      "/skolas-kalendars/",
+      "/drukajamas-veidnes/majasdarbu-planotajs/",
+      "/nedelu-numuri/"
+    ],
+    "/drukajamas-veidnes/lasisanas-dienasgramata/": [
+      "/skolas-brivlaiki/2027/",
+      "/drukajamas-veidnes/majasdarbu-planotajs/",
+      "/svetki-un-tradicijas/pasaules-gramatu-diena/"
+    ],
+    "/drukajamas-veidnes/majasdarbu-planotajs/": [
+      "/stundu-saraksts/a-b-nedelas/",
+      "/valsts-parbaudes-darbi/",
+      "/skolas-brivlaiki/2027/",
+      "/drukajamas-veidnes/lasisanas-dienasgramata/"
+    ],
+    "/drukajamas-veidnes/gimenes-budzets/": [
+      "/nodoklu-kalkulators/",
+      "/gmi-kalkulators/",
+      "/drukajamas-veidnes/edienkarte-nedelai/",
+      "/pabalstu-izmaksas/"
+    ],
+    "/drukajamas-veidnes/edienkarte-nedelai/": [
+      "/gimenes-kalendars/",
+      "/drukajamas-veidnes/gimenes-budzets/",
+      "/drukajamas-veidnes/uzkopsanas-grafiks/"
+    ],
+    "/drukajamas-veidnes/paradumu-kalendars/": [
+      "/dienas-planotajs/",
+      "/nedelu-skaititajs/",
+      "/drukajamas-veidnes/kalendars-a4/"
+    ],
+    "/sejas-kalendars/darza-dienasgramata/": [
+      "/sejas-kalendars/",
+      "/sejas-kalendars/paprika/",
+      "/sejas-kalendars/kirbji/",
+      "/sejas-kalendars/petunijas/"
+    ],
+    "/drukajamas-veidnes/uzkopsanas-grafiks/": [
+      "/gimenes-kalendars/",
+      "/drukajamas-veidnes/edienkarte-nedelai/",
+      "/drukajamas-veidnes/paradumu-kalendars/"
+    ],
+    "/adventes-kalendars/uzdevumi-berniem/": [
+      "/adventes-kalendars/2027/",
+      "/svetki-un-tradicijas/advente/",
+      "/gimenes-kalendars/"
+    ],
+    "/skolas-brivlaiki/macibu-gada-planotajs/": [
+      "/skolas-brivlaiki/2027-28/",
+      "/skolas-kalendars/",
+      "/skolas-brivlaiki/2028/",
+      "/stundu-saraksts/a-b-nedelas/"
+    ],
+    "/gramatveza-kalendars/2027/": [
+      "/nodoklu-kalkulators/",
+      "/darba-dienu-kalendars/2027/",
+      "/drukajamas-veidnes/darba-laika-uzskaites-tabele/",
+      "/ceturksnu-kalendars/"
+    ],
+    "/stundas-likmes-kalkulators/": [
+      "/drukajamas-veidnes/darba-laika-uzskaites-tabele/",
+      "/nodoklu-kalkulators/",
+      "/darba-dienu-kalendars/2027/",
+      "/algas-pieauguma-kalkulators/"
+    ],
+    "/algas-pieauguma-kalkulators/": [
+      "/nodoklu-kalkulators/",
+      "/stundas-likmes-kalkulators/",
+      "/drukajamas-veidnes/gimenes-budzets/"
+    ],
+    "/gmi-kalkulators/": [
+      "/pabalstu-izmaksas/gmi-pabalsts/",
+      "/pabalstu-izmaksas/majokla-pabalsts/",
+      "/drukajamas-veidnes/gimenes-budzets/"
+    ],
+    "/ceturksnu-kalendars/": [
+      "/darba-dienu-kalendars/2027/",
+      "/gramatveza-kalendars/2027/",
+      "/drukajamas-veidnes/kalendars-a4/",
+      "/drukajamas-veidnes/atvalinajumu-grafiks/"
+    ],
+    "/vecuma-kalkulators/": [
+      "/dzimsanas-dienu-kalendars/",
+      "/apsveikumi-dzimsanas-diena/",
+      "/garais-gads/",
+      "/nedelu-skaititajs/"
+    ],
+    "/nedelu-skaititajs/": [
+      "/nedelu-numuri/",
+      "/datumu-kalkulators/",
+      "/drukajamas-veidnes/studiju-planotajs/",
+      "/skolas-brivlaiki/2027/"
+    ],
+    "/laika-kalkulators/": [
+      "/drukajamas-veidnes/darba-laika-uzskaites-tabele/",
+      "/stundas-likmes-kalkulators/",
+      "/mainu-grafiks/",
+      "/laika-joslas/"
+    ],
+    "/laika-joslas/": [
+      "/pulkstena-pargriesana/",
+      "/dienas-garums/",
+      "/laika-kalkulators/",
+      "/hokejs/2027/"
+    ],
+    "/zelta-stunda/": [
+      "/saullekts-saulriets/",
+      "/dienas-garums/",
+      "/saullekts-saulriets/riga/",
+      "/pulkstena-pargriesana/"
+    ],
+    "/hokejs/2027/": [
+      "/nozimigas-dienas/",
+      "/kalendars/2027/maijs/",
+      "/laika-joslas/",
+      "/svetku-dienas/2027/maijs/"
+    ],
+    "/pilsetas-svetki/": [
+      "/nozimigas-dienas/",
+      "/pasakumi/rigas-dzimsanas-diena/",
+      "/gadatirgi/",
+      "/pasakumi/liepaja-2027-atklasana/"
+    ],
+    "/kapusvetki/": [
+      "/nozimigas-dienas/",
+      "/svetki-un-tradicijas/miruso-pieminas-diena/",
+      "/gimenes-kalendars/"
+    ],
+    "/gadatirgi/": [
+      "/nozimigas-dienas/",
+      "/pilsetas-svetki/",
+      "/pasakumi/ziemassvetku-tirdzins-riga/",
+      "/sejas-kalendars/darza-dienasgramata/"
+    ],
+    "/uznemsana-augstskolas/": [
+      "/studiju-kalendars/",
+      "/atverto-durvju-dienas/",
+      "/valsts-parbaudes-darbi/12-klase/",
+      "/drukajamas-veidnes/studiju-planotajs/"
+    ],
+    "/atverto-durvju-dienas/": [
+      "/studiju-kalendars/",
+      "/uznemsana-augstskolas/",
+      "/valsts-parbaudes-darbi/12-klase/"
+    ],
+    "/valsts-parbaudes-darbi/9-klase/": [
+      "/valsts-parbaudes-darbi/",
+      "/valsts-parbaudes-darbi/monitoringa-darbi/",
+      "/skolas-brivlaiki/2027/",
+      "/drukajamas-veidnes/majasdarbu-planotajs/"
+    ],
+    "/valsts-parbaudes-darbi/12-klase/": [
+      "/valsts-parbaudes-darbi/",
+      "/uznemsana-augstskolas/",
+      "/atverto-durvju-dienas/",
+      "/skolas-brivlaiki/macibu-gada-planotajs/"
+    ],
+    "/valsts-parbaudes-darbi/monitoringa-darbi/": [
+      "/valsts-parbaudes-darbi/",
+      "/valsts-parbaudes-darbi/9-klase/",
+      "/skolas-brivlaiki/2027/",
+      "/stundu-saraksts/"
+    ],
+    "/sejas-kalendars/paprika/": [
+      "/sejas-kalendars/",
+      "/sejas-kalendars/tomati/",
+      "/sejas-kalendars/darza-dienasgramata/",
+      "/sejas-kalendars/kirbji/"
+    ],
+    "/sejas-kalendars/petunijas/": [
+      "/sejas-kalendars/",
+      "/sejas-kalendars/paprika/",
+      "/sejas-kalendars/darza-dienasgramata/"
+    ],
+    "/sejas-kalendars/kirbji/": [
+      "/sejas-kalendars/",
+      "/sejas-kalendars/gurki/",
+      "/sejas-kalendars/darza-dienasgramata/"
+    ],
+    "/uzvardu-kalendars/": [
+      "/varda-dienas/",
+      "/kalendara-neierakstitie-vardi/",
+      "/gimenes-kalendars/"
+    ],
+    "/kalendara-neierakstitie-vardi/": [
+      "/varda-dienas/",
+      "/varda-dienas/maijs/",
+      "/apsveikumi-varda-diena/",
+      "/uzvardu-kalendars/"
+    ],
+    "/apsveikumi-varda-diena/": [
+      "/varda-dienas/",
+      "/kalendara-neierakstitie-vardi/",
+      "/apsveikumi-dzimsanas-diena/",
+      "/kalendars-ar-vardu/"
+    ],
+    "/apsveikumi-dzimsanas-diena/": [
+      "/dzimsanas-dienu-kalendars/",
+      "/vecuma-kalkulators/",
+      "/apsveikumi-varda-diena/"
+    ],
+    "/drukajamas-veidnes/": [
+      "/pdf-kalendari/",
+      "/drukajamas-veidnes/kalendars-a4/",
+      "/drukajamas-veidnes/darba-laika-uzskaites-tabele/",
+      "/skolas-brivlaiki/macibu-gada-planotajs/"
     ]
   },
   "discover": {

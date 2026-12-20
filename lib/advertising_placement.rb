@@ -4,14 +4,14 @@
 # download lists, individual calendar cells, navigation, forms or exports.
 module AdvertisingPlacement
   GROUPS = {
-    'calendar' => %w[year calendar_month month_index print_index print_month],
+    'calendar' => %w[year calendar_month month_index print_index print_month lv_print],
     'week' => %w[week_index iso_week],
     'sky' => %w[lunar_year lunar_month moon_city sun_city sky_hub],
     'holidays' => %w[holiday_year holiday_month long_weekends memorial_year occasion latvia_cultural],
-    'work' => %w[work_month work_year school_year_calendar school_academic],
+    'work' => %w[work_month work_year school_year_calendar school_academic lv_tool],
     'names' => %w[name_calendar name_day_month],
-    'guides' => %w[blog_article blog_index event_guide garden garden_month horoscope benefit_guide],
-    'directory' => %w[hub latvia_special city_photos]
+    'guides' => %w[blog_article blog_index event_guide garden garden_month horoscope benefit_guide lv_guide],
+    'directory' => %w[hub latvia_special city_photos lv_hub]
   }.freeze
   # Only the public path chooses this mode. Never inspect inputs, birth data,
   # benefit amounts, locally stored appointments or search terms.
@@ -20,6 +20,9 @@ module AdvertisingPlacement
     dzimsanas-dienu-kalendars gimenes-kalendars horoskopa-zimes-kalkulators
     horoskops izveidot-kalendaru kontakti mainu-grafiks meklesana nodoklu-kalkulators
     pabalstu-izmaksas pensiju-izmaksas stundu-saraksts
+    algas-pieauguma-kalkulators stundas-likmes-kalkulators gmi-kalkulators
+    apsveikumi-varda-diena apsveikumi-dzimsanas-diena vecuma-kalkulators
+    kapusvetki uzvardu-kalendars kalendara-neierakstitie-vardi drukajamas-veidnes
   ].freeze
 
   def self.position(url, family)

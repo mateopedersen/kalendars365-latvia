@@ -1,3 +1,4 @@
+import './lv-topics.test.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -98,7 +99,9 @@ test('each local exercise opens its date and describes a measured event at the s
 
 test('each public non-blog route shows its own question, complete worked answer and destination links once',()=>{
   const pages=routes.filter(({url})=>!url.startsWith('/blogs/'));
-  assert.equal(pages.length,914);
+  const additions=pages.filter(p=>p.family.startsWith('lv_'));
+  assert.equal(pages.length,913+additions.length);
+  assert.ok(!pages.some(p=>p.url==='/adventes-kalendars/2026/'));
   const destinations=new Set(routes.map(r=>r.url)),titles=new Set(),answers=new Set();
   // Source copy is plain text. Let the HTML parser interpret entities once,
   // including literal &amp; strings which would otherwise be decoded twice.

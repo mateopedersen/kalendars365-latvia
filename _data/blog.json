@@ -682,7 +682,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/iso-nedelu-numuri-kalendara/",
-      "wordCount": 867,
+      "wordCount": 863,
       "readingMinutes": 5,
       "photo": {
         "id": "monthly",
@@ -778,7 +778,7 @@
           "href": "/nedelas-kalendars/2027/"
         }
       },
-      "contentSha256": "eddf780297ed46395778dd200bdcd08c4e1d6fe241f3670122956b3c6fb1e5fd"
+      "contentSha256": "31379abcd73e25cc2b246510a7a9bc0654182a1b7a593aaaea824355b34a5214"
     },
     {
       "order": 7,
@@ -1050,7 +1050,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/lieldienas-2027-datumi-un-plani/",
-      "wordCount": 869,
+      "wordCount": 865,
       "readingMinutes": 5,
       "photo": {
         "id": "easter",
@@ -1135,7 +1135,7 @@
           "url": "https://aa.usno.navy.mil/faq/calendars"
         },
         {
-          "title": "IZM: apstiprināts 2026./2027. mācību gada kalendārs",
+          "title": "IZM par mācībām un brīvlaikiem līdz 2027. gada vasarai",
           "url": "https://www.izm.gov.lv/lv/jaunums/apstiprinati-20262027-macibu-gada-sakuma-beigu-un-brivdienu-laiki"
         }
       ],
@@ -1150,7 +1150,7 @@
           "href": "/svetku-dienas/2027/marts/"
         }
       },
-      "contentSha256": "715119b0e79114372d0b4c0725d8f6bd59695889fc64a6cbf1b8f498670db62a"
+      "contentSha256": "e36ae195aeec5cb87d1ca4866be9699f60f754fffcecec1587acfe0bfb711478"
     },
     {
       "order": 10,
@@ -1278,7 +1278,7 @@
       "title": "Kā ģimenei plānot skolas brīvlaikus 2027. gadā",
       "category": "Plānošana",
       "photoKey": "school",
-      "description": "Apskati 2026./2027. mācību gada brīvlaikus un atšķirīgos mācību beigu datumus pa klasēm. Uzzini, ko pirms brauciena precizēt savā skolā.",
+      "description": "Kā 2027. gadā saplānot skolēnu brīvlaikus, kad bērni mācās dažādās klasēs? Pavasara un rudens datumi, eksāmeni un laiks ģimenes braucienam.",
       "related": [
         "/skolas-brivlaiki/",
         "/valsts-parbaudes-darbi/",
@@ -1296,7 +1296,7 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/skolas-brivlaiki-2027-gimenes-plans/",
-      "wordCount": 882,
+      "wordCount": 881,
       "readingMinutes": 5,
       "photo": {
         "id": "school",
@@ -1373,11 +1373,11 @@
       ],
       "sources": [
         {
-          "title": "IZM: apstiprināts 2026./2027. mācību gada kalendārs",
+          "title": "IZM par mācībām un brīvlaikiem līdz 2027. gada vasarai",
           "url": "https://www.izm.gov.lv/lv/jaunums/apstiprinati-20262027-macibu-gada-sakuma-beigu-un-brivdienu-laiki"
         },
         {
-          "title": "Noteikumi par 2026./2027. mācību gadu",
+          "title": "Mācību gada noteikumi līdz 2027. gada augustam",
           "url": "https://likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku"
         },
         {
@@ -1396,7 +1396,7 @@
           "href": "/skolas-brivlaiki/"
         }
       },
-      "contentSha256": "6930a0363a5f93673efa0161ebc40dc5d9e1fb706aa7d25d7e2bef93032ca29f"
+      "contentSha256": "cfda7ef1f904d65748572122df3d34e1e8748041f16b13a7d64039732f672465"
     },
     {
       "order": 12,
@@ -1498,7 +1498,7 @@
       ],
       "sources": [
         {
-          "title": "Latvijas Universitātes 2026./2027. akadēmiskais kalendārs",
+          "title": "Latvijas Universitātes 2027. gada pavasara semestris",
           "url": "https://www.lu.lv/en/studies/study-process/academic-calendar/2026/2027-academic-year-calendar/"
         },
         {
@@ -1521,7 +1521,7 @@
           "href": "/studiju-kalendars/"
         }
       },
-      "contentSha256": "4e401157b8ecfe9fc64ed572d8eaed079dcd59f4e12f5033615e4676e4dec2da"
+      "contentSha256": "8393aa5ca6ea76dfc9a30113af2f032ea2499f90066c434550360289541f6bd9"
     },
     {
       "order": 13,
@@ -1622,7 +1622,7 @@
       ],
       "sources": [
         {
-          "title": "IZM: apstiprināts 2026./2027. mācību gada kalendārs",
+          "title": "IZM par mācībām un brīvlaikiem līdz 2027. gada vasarai",
           "url": "https://www.izm.gov.lv/lv/jaunums/apstiprinati-20262027-macibu-gada-sakuma-beigu-un-brivdienu-laiki"
         }
       ],
@@ -1637,7 +1637,7 @@
           "href": "/gimenes-kalendars/"
         }
       },
-      "contentSha256": "461c8dd164da38c297f591fe1ea3b20cbe410f20b25b8a0d624ac2edf226a52d"
+      "contentSha256": "6c06f1fbeca3fb5bdbd3cd85320a856fd094ae51489f5c2adab8077bd77d218a"
     },
     {
       "order": 14,
@@ -2966,6 +2966,6 @@
     }
   ],
   "count": 24,
-  "wordCount": 20823,
+  "wordCount": 20814,
   "publishedAt": "2026-12-16"
 }

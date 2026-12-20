@@ -76,9 +76,12 @@ class CalendarDateTest < Minitest::Test
     assert_equal 248,data['moon'].length
     assert_equal 50,data['moon'].count { |r| r['date'].start_with?('2026-') }
     assert_equal [49,50,49,50],(2027..2030).map { |y| data['moon'].count { |r| r['date'].start_with?(y.to_s) } }
-    assert_equal 4,data['school'].length
-    assert data['school'].all? { |r| r['status']=='verified' && r['academicYear']=='2026-2027' }
-    assert data['schoolYears'].drop(1).all? { |r| r['status']=='pending' }
+    assert_equal 8,data['school'].length
+    assert_equal({'2026-2027'=>4,'2027-2028'=>4},data['school'].map { |r| r['academicYear'] }.tally)
+    assert data['school'].all? { |r| r['status']=='verified' }
+    assert_equal %w[2027-10-18 2027-12-20 2028-03-13 2028-06-01],data['school'].last(4).map { |s| s['start'] }
+    assert data['schoolYears'].take(2).all? { |r| r['status']=='verified' }
+    assert data['schoolYears'].drop(2).all? { |r| r['status']=='pending' }
     assert_equal 30,data['seasons'].length
     assert_equal 10,data['seasons'].count { |s| s['phenomenon']=='Solstice' }
     assert_equal 5652,data['names'].length

@@ -16,4 +16,5 @@ def advent_panel(r):
   s.text(im,(x+51,y+15),str(n+1).zfill(2),24,'#782239' if light else '#fff4df',True,anchor='mt')
  return im,{'kind':'culture','kicker':'LATVIJAS ZIEMAS MAZIE PRIEKI','subtitle':'24 lodziņi · Latviskas idejas · Tavs decembris','badge':'ADVENTE','assets':['/_data/advent-calendar.json','/scripts/render_advent_social.py','/assets/tools-art/advent.svg'],'photos':[],'year':year,'month':None}
 s.render_panel=advent_panel
-s.main()
+if __name__ == '__main__':
+ s.main()

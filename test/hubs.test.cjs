@@ -36,7 +36,9 @@ test('holiday hub counts agree with the published Latvia day-off data', () => {
 test('school hub uses verified dates, distinct licensed Latvia photos and class endings', () => {
   const page = html('skolas-brivlaiki');
   const school = JSON.parse(fs.readFileSync(path.join(root, '_data/latvia-verified-data.json'), 'utf8')).education.school;
-  for (const item of school.breaks) {
+  const dates = JSON.parse(fs.readFileSync(path.join(root,'assets/calendar-data.json'),'utf8')).school.filter(item => item.start >= '2027-01-01' && item.start < '2028-09-01' && item.status==='verified');
+  assert.deepEqual(dates.map(x=>x.start),['2027-03-08','2027-06-01','2027-10-18','2027-12-20','2028-03-13','2028-06-01']);
+  for (const item of dates) {
     assert.ok(page.includes(item.start), item.label);
     assert.ok(page.includes(item.end), item.label);
   }
@@ -56,6 +58,6 @@ test('school hub uses verified dates, distinct licensed Latvia photos and class 
   const cardBytes = photos.reduce((total, photo) => total + photo.files.at(-1).bytes, 0);
   assert.ok(cardBytes < sourceBytes * 0.5, 'School card photos should cost less than half the former transfer');
   assert.equal((page.match(/Ilustratīvs attēls/g) || []).length, 4);
-  assert.ok(page.includes('365210-noteikumi-par-20262027'));
+  assert.ok(page.includes('apstiprinati-20262027-') && page.includes('372979-par-2027-2028-'));
   assert.ok(page.includes('/studiju-kalendars/'));
 });

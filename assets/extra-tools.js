@@ -30,7 +30,7 @@ document.querySelectorAll('[data-day-of-year]').forEach(root => {
     const first = Date.parse(year + '-01-01T00:00:00Z');
     const ordinal = (Date.parse(input.value + 'T00:00:00Z') - first) / 86400000 + 1;
     const days = isLeapYear(Number(year)) ? 366 : 365;
-    output.innerHTML = `<div class="extra-result-grid"><article><strong>${ordinal}. / ${days}</strong><span>diena gadā</span></article><article><strong>${days - ordinal}</strong><span>dienas pēc šī datuma līdz gada beigām</span></article><article><strong>${days === 366 ? 'Garais' : 'Parastais'}</strong><span>Gregora kalendāra gads</span></article></div><p>${escapeHtml(dateLabel(input.value))}</p>`;
+    output.innerHTML = `<div class="extra-result-grid"><article><strong>${ordinal}. / ${days}</strong><span>diena gadā</span></article><article><strong>${days - ordinal}</strong><span>dienas pēc šī datuma līdz gada beigām</span></article><article><strong>${days === 366 ? 'Garais' : 'Parastais'}</strong><span>Gregora kalendāra gads</span></article></div><p>${escapeHtml(globalThis.CalendarCore?.liveDateLabel(input.value)||dateLabel(input.value))}</p>`;
   }
   $(root, 'form').addEventListener('submit', event => { event.preventDefault(); render(); });
   input.addEventListener('change', render);
@@ -170,7 +170,7 @@ document.querySelectorAll('[data-exam-table]').forEach(root => {
       title: [row.cells[3].textContent, row.cells[2].textContent].join(' · '),
       description: [fields.kind, fields.session, fields.start === fields.end ? '' : 'Norises periods. Savu laiku precizē skolā.', 'https://kalendars365.lv/valsts-parbaudes-darbi/'].filter(Boolean).join('\n')
     }));
-    download(calendar(events,'Latvijas pārbaudes darbu kalendārs 2026./2027.'),'kalendars365-parbaudes-darbi-2026-2027.ics','text/calendar;charset=utf-8');
+    download(calendar(events,'Latvijas pārbaudes darbu kalendārs 2027. gadam'),'kalendars365-parbaudes-darbi-2027.ics','text/calendar;charset=utf-8');
     status.textContent = `Failā saglabāti ieraksti: ${selected.length}.`;
   });
   filter();

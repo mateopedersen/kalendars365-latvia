@@ -68,7 +68,7 @@ if(typeof module==='object'&&module.exports)module.exports={createCityPhotoLoade
    zone=nextZone;clockFormatter=new Intl.DateTimeFormat('en-GB',{timeZone:zone,hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23',timeZoneName:'short'});
    solarFormatter=new Intl.DateTimeFormat('lv-LV',{timeZone:zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
    dateFormatter=new Intl.DateTimeFormat('en-CA',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'});
-   fullDateFormatter=new Intl.DateTimeFormat('lv-LV',{timeZone:zone,weekday:'long',year:'numeric',month:'long',day:'numeric'});
+   fullDateFormatter=new Intl.DateTimeFormat('lv-LV',{timeZone:zone,weekday:'long',month:'long',day:'numeric'});
   }
   function updatePhoto(now=new Date()){
    if(!city||!solarTimes||Date.now()<photoRetryAt)return;

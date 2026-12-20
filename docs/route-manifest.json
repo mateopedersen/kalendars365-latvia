@@ -6,12 +6,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Apskati Latvijas kalendāru, šodienas vārda dienas un tuvākos svētkus. Atver vajadzīgo mēnesi, pievieno savus notikumus vai lejupielādē kalendāru drukai.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-day",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/astronomiskais-kalendars/",
@@ -272,12 +272,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Plāno atvaļinājumu 2027.–2030. gadam: aprēķini savus datumus, salīdzini periodus un seko darba dienu budžetam. Saglabā gada plānu un izdrukā to.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/atvalinajuma-planotajs/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/avoti-un-metodika/",
@@ -286,12 +286,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Uzzini, no kurienes iegūti svētku un vārda dienu datumi un kā aprēķināti Saules un Mēness laiki. Katram datu veidam norādīts avots un tā izmantojums.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/avoti-un-metodika/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "check-methodology",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/biezak-uzdotie-jautajumi/",
@@ -314,12 +314,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Aprēķini darba dienas un stundas, salīdzini datumus vai pieskaiti laiku. Latvijas svētki un tavs darba grafiks vienā vietā.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/darba-dienu-kalendars/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "calculate-workdays",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/darba-dienu-kalendars/2027/",
@@ -328,12 +328,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Darba dienas 2027. gadā: 252. Plānotais laiks no pirmdienas līdz piektdienai: 2009 h. Pielāgo grafiku un lejupielādē stundas pa datumiem CSV failā.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/darba-dienu-kalendars/2027/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "calculate-workdays",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/darba-dienu-kalendars/2027/aprilis/",
@@ -1056,12 +1056,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Aprēķini darba dienas izvēlētajā periodā un pielāgo darba nedēļu. Pārbaudi svētku dienu ietekmi un atsevišķi ievēro pārceltās darba dienas.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/darba-laika-kalendars/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/datumu-kalkulators/",
@@ -1070,12 +1070,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Aprēķini dienu vai darba dienu skaitu starp datumiem. Pieskaiti vai atņem dienas un pārbaudi, vai aprēķinā iekļauts sākuma un beigu datums.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/datumu-kalkulators/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "calculate-date",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/dienas-garums/",
@@ -1098,12 +1098,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Izvēlies datumu un pārskati dienas notikumus, uzdevumus un piezīmes. Personīgos ierakstus vari glabāt savā pārlūkā un izdrukāt dienas plānu.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/dienas-kalendars/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/dienas-planotajs/",
@@ -1112,12 +1112,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Saplāno savu dienu ar notikumiem, uzdevumiem un piezīmēm. Ieraksti paliek tavā pārlūkā; dienas plānu vari sagatavot arī drukāšanai.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/dienas-planotajs/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/dienu-skaititajs/",
@@ -1140,12 +1140,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Izveido personīgu kalendāru nozīmīgiem datumiem un apsveikumiem. Izvēlies dizainu un virsrakstu un sagatavo PDF vai attēlu failu.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/dzimsanas-dienu-kalendars/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/gada-diena/",
@@ -1182,12 +1182,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Pārbaudi, vai izvēlētais gads ir garais gads, un uzzini, kā Gregora kalendārā nosaka gadus ar 29. februāri un 366 dienām.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/garais-gads/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/garas-brivdienas/",
@@ -1266,12 +1266,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Plāno ģimenes notikumus, mājas darbus un maltītes vienuviet. Izvēlies no 15 oriģināliem A4 dizainiem un saglabā PDF vai augstas kvalitātes attēlu.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/gimenes-kalendars/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/horoskopa-zimes-kalkulators/",
@@ -1518,12 +1518,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Alise» ir 4. martā. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/alise/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/amelija/",
@@ -1532,12 +1532,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Amēlija» ir 5. oktobrī. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/amelija/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/anna/",
@@ -1546,12 +1546,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Anna» ir 26. jūlijā. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/anna/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/emilija/",
@@ -1560,12 +1560,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Emīlija» ir 22. maijā. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/emilija/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/emils/",
@@ -1574,12 +1574,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Emīls» ir 21. jūnijā. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/emils/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/emma/",
@@ -1588,12 +1588,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Emma» ir 2. jūnijā. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/emma/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/estere/",
@@ -1602,12 +1602,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Estere» ir 16. jūlijā. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/estere/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/everts/",
@@ -1616,12 +1616,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Everts» ir 22. augustā. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/everts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/gustavs/",
@@ -1630,12 +1630,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Gustavs» ir 27. martā. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/gustavs/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/jekabs/",
@@ -1644,12 +1644,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Jēkabs» ir 25. jūlijā. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/jekabs/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/karlis/",
@@ -1658,12 +1658,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Kārlis» ir 28. janvārī. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/karlis/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/marks/",
@@ -1672,12 +1672,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Marks» ir 10. novembrī. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/marks/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/marta/",
@@ -1686,12 +1686,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Marta» ir 27. jūlijā. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/marta/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/nora/",
@@ -1700,12 +1700,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Nora» ir 12. jūnijā. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/nora/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/olivers/",
@@ -1714,12 +1714,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Olivers» ir 10. jūlijā. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/olivers/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/olivija/",
@@ -1728,12 +1728,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Olīvija» ir 10. jūlijā. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/olivija/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/ricards/",
@@ -1742,12 +1742,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Ričards» ir 7. februārī. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/ricards/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/roberts/",
@@ -1756,12 +1756,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Roberts» ir 14. janvārī. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/roberts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/sofija/",
@@ -1770,12 +1770,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Sofija» ir 15. maijā. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/sofija/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars-ar-vardu/teodors/",
@@ -1784,12 +1784,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vārda diena vārdam «Teodors» ir 9. novembrī. Izvēlies vienu no 15 dizainiem, pievieno fotoattēlu un saglabā savu A4 kalendāru PDF vai attēla formātā.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars-ar-vardu/teodors/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars/",
@@ -1812,12 +1812,12 @@
     "indexable": true,
     "status": "ready",
     "description": "2027. gada kalendārā ir 365 dienas, un 1. janvāris ir piektdiena. Apskati Latvijas svētku dienas, ISO nedēļas un lejupielādē gada kalendāru.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars/2027/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "view-year",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars/2027/aprilis/",
@@ -1840,12 +1840,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kā izkārtotas nedēļas 2027. gada augustā? Mēneša pirmā diena ir svētdiena, bet pēdējā ir otrdiena. Apskati svētku dienas un saglabā mēneša kalendāru.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars/2027/augusts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "view-month",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars/2027/decembris/",
@@ -1854,12 +1854,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kā izkārtotas nedēļas 2027. gada decembrī? Mēneša pirmā diena ir trešdiena, bet pēdējā ir piektdiena. Apskati svētku dienas un saglabā mēneša kalendāru.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars/2027/decembris/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "view-month",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars/2027/februaris/",
@@ -1896,12 +1896,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kā izkārtotas nedēļas 2027. gada jūlijā? Mēneša pirmā diena ir ceturtdiena, bet pēdējā ir sestdiena. Apskati svētku dienas un saglabā mēneša kalendāru.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars/2027/julijs/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "view-month",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars/2027/junijs/",
@@ -1910,12 +1910,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kā izkārtotas nedēļas 2027. gada jūnijā? Mēneša pirmā diena ir otrdiena, bet pēdējā ir trešdiena. Apskati svētku dienas un saglabā mēneša kalendāru.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars/2027/junijs/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "view-month",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars/2027/maijs/",
@@ -1924,12 +1924,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kā izkārtotas nedēļas 2027. gada maijā? Mēneša pirmā diena ir sestdiena, bet pēdējā ir pirmdiena. Apskati svētku dienas un saglabā mēneša kalendāru.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars/2027/maijs/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "view-month",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars/2027/marts/",
@@ -1938,12 +1938,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kā izkārtotas nedēļas 2027. gada martā? Mēneša pirmā diena ir pirmdiena, bet pēdējā ir trešdiena. Apskati svētku dienas un saglabā mēneša kalendāru.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars/2027/marts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "view-month",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars/2027/novembris/",
@@ -1966,12 +1966,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kā izkārtotas nedēļas 2027. gada oktobrī? Mēneša pirmā diena ir piektdiena, bet pēdējā ir svētdiena. Apskati svētku dienas un saglabā mēneša kalendāru.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars/2027/oktobris/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "view-month",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars/2027/septembris/",
@@ -2022,12 +2022,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kā izkārtotas nedēļas 2028. gada augustā? Mēneša pirmā diena ir otrdiena, bet pēdējā ir ceturtdiena. Apskati svētku dienas un saglabā mēneša kalendāru.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars/2028/augusts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "view-month",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars/2028/decembris/",
@@ -2078,12 +2078,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kā izkārtotas nedēļas 2028. gada jūlijā? Mēneša pirmā diena ir sestdiena, bet pēdējā ir pirmdiena. Apskati svētku dienas un saglabā mēneša kalendāru.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars/2028/julijs/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "view-month",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars/2028/junijs/",
@@ -2092,12 +2092,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kā izkārtotas nedēļas 2028. gada jūnijā? Mēneša pirmā diena ir ceturtdiena, bet pēdējā ir piektdiena. Apskati svētku dienas un saglabā mēneša kalendāru.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars/2028/junijs/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "view-month",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars/2028/maijs/",
@@ -2120,12 +2120,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kā izkārtotas nedēļas 2028. gada martā? Mēneša pirmā diena ir trešdiena, bet pēdējā ir piektdiena. Apskati svētku dienas un saglabā mēneša kalendāru.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/kalendars/2028/marts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "view-month",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/kalendars/2028/novembris/",
@@ -4612,12 +4612,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Plāno savu nedēļu un izvēlies kādu no 15 oriģināliem A4 dizainiem. Saglabā PDF vai augstas kvalitātes attēlu ar saviem notikumiem un piezīmēm.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/nedelas-kalendars/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/nedelas-kalendars/2027/",
@@ -4626,12 +4626,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kurai ISO nedēļai atbilst datums 2027. gadā? Atrodi nedēļas numuru, pirmdienu un svētdienu, pārbaudi gadu miju un atver nedēļas plānu.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/nedelas-kalendars/2027/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "choose-week",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/nedelas-kalendars/2027/01/",
@@ -4640,12 +4640,12 @@
     "indexable": true,
     "status": "ready",
     "description": "2027. gada 1. ISO nedēļa sākas 4. janvārī un beidzas 10. janvārī. Atver dienu, pievieno savus notikumus vai izdrukā nedēļas plānu.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/nedelas-kalendars/2027/01/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-week",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/nedelas-kalendars/2027/02/",
@@ -4752,12 +4752,12 @@
     "indexable": true,
     "status": "ready",
     "description": "2027. gada 9. ISO nedēļa sākas 1. martā un beidzas 7. martā. Atver dienu, pievieno savus notikumus vai izdrukā nedēļas plānu.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/nedelas-kalendars/2027/09/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-week",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/nedelas-kalendars/2027/10/",
@@ -4766,12 +4766,12 @@
     "indexable": true,
     "status": "ready",
     "description": "2027. gada 10. ISO nedēļa sākas 8. martā un beidzas 14. martā. Atver dienu, pievieno savus notikumus vai izdrukā nedēļas plānu.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/nedelas-kalendars/2027/10/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-week",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/nedelas-kalendars/2027/11/",
@@ -4934,12 +4934,12 @@
     "indexable": true,
     "status": "ready",
     "description": "2027. gada 22. ISO nedēļa sākas 31. maijā un beidzas 6. jūnijā. Atver dienu, pievieno savus notikumus vai izdrukā nedēļas plānu.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/nedelas-kalendars/2027/22/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-week",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/nedelas-kalendars/2027/23/",
@@ -4948,12 +4948,12 @@
     "indexable": true,
     "status": "ready",
     "description": "2027. gada 23. ISO nedēļa sākas 7. jūnijā un beidzas 13. jūnijā. Atver dienu, pievieno savus notikumus vai izdrukā nedēļas plānu.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/nedelas-kalendars/2027/23/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-week",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/nedelas-kalendars/2027/24/",
@@ -4962,12 +4962,12 @@
     "indexable": true,
     "status": "ready",
     "description": "2027. gada 24. ISO nedēļa sākas 14. jūnijā un beidzas 20. jūnijā. Atver dienu, pievieno savus notikumus vai izdrukā nedēļas plānu.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/nedelas-kalendars/2027/24/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-week",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/nedelas-kalendars/2027/25/",
@@ -5368,12 +5368,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kurai ISO nedēļai atbilst datums 2028. gadā? Atrodi nedēļas numuru, pirmdienu un svētdienu, pārbaudi gadu miju un atver nedēļas plānu.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/nedelas-kalendars/2028/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "choose-week",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/nedelas-kalendars/2028/01/",
@@ -7594,12 +7594,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Atrodi ISO nedēļas numuru un tās sākuma un beigu datumu. Pārskati gada nedēļas un to, kā nedēļu numerācija darbojas gadumijā.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/nedelu-numuri/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/nozimigas-dienas/",
@@ -7607,7 +7607,7 @@
     "family": "latvia_special",
     "indexable": true,
     "status": "ready",
-    "description": "Pasākumi Latvijā 2026–2027: Rīgas svētki, festivāli, muzeju vakari un dabas iniciatīvas. Atrodi datumu, norises vietu un ceļvedi pēc pilsētas vai intereses.",
+    "description": "Pasākumi Latvijā 2027. gadā. Rīgas svētki, festivāli, muzeju vakari un dabas iniciatīvas. Atrodi datumu, norises vietu un ceļvedi pēc pilsētas vai intereses.",
     "lastmod": "2026-12-20",
     "canonicalPath": "/nozimigas-dienas/",
     "locale": "lv-LV",
@@ -7622,12 +7622,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Bērnu, vecāku, bezdarbnieka un slimības pabalsti Latvijā. Mājokļa atbalsts, GMI sliekšņi, pieteikšanās un personīgais izmaksas datums.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pabalstu-izmaksas/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/par-projektu/",
@@ -7650,12 +7650,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Atrodi 2027.–2030. gada un mēneša kalendārus PDF un attēla formātā. Atlasi dizainu, lapas virzienu un svētku atzīmes. A3 drukai, 600 dpi.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pdf-kalendari/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "download-calendar",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pdf-kalendari/2027/",
@@ -7664,12 +7664,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Lejupielādē 2027. gada kalendāru drukāšanai A3 formātā. Izvēlies kādu no 15 dizainiem, apskati priekšskatījumu un saglabā PDF dokumentu vai augstas izšķirtspējas attēlu.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pdf-kalendari/2027/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "download-year",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pdf-kalendari/2027/aprilis/",
@@ -8392,12 +8392,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kad var pensionēties Latvijā? Aprēķini 65 gadu datumu, salīdzini priekšlaicīgo pensiju, stāžu, izmaksas, nodokļus un VSAA pieteikšanos.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pensiju-izmaksas/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/perseidas/",
@@ -8406,12 +8406,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Uzzini, kas ir Perseīdas un kas jāņem vērā, izvēloties augusta nakti meteoru vērošanai Latvijā: tumsa, Mēness un laikapstākļi.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/perseidas/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pieklustamiba/",
@@ -8462,12 +8462,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kad Latvijā maina laiku un kurā virzienā pagriezt pulksteni? Apskati pāreju datumus un Latvijas laika joslu Europe/Riga.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pulkstena-pargriesana/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/redakcijas-politika/",
@@ -9666,12 +9666,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Latvijas dārzeņu sējas un stādīšanas orientieri, avoti, salnu un augsnes apstākļi. Izveido personiskus atgādinājumus savam dārzam.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/sejas-kalendars/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-gardening",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/sejas-kalendars/burkani/",
@@ -10085,41 +10085,41 @@
     "family": "hub",
     "indexable": true,
     "status": "ready",
-    "description": "Pārskati Latvijas skolēnu brīvlaiku un mācību gada datumus. Pie katra perioda norādīts avots vai tas, ka oficiālie datumi vēl nav publicēti.",
-    "lastmod": "2026-12-12",
+    "description": "Skolēnu brīvlaiki Latvijā 2027. gadā un 2027./2028. mācību gadā. Izvēlies klasi, apskati brīvdienas un pievieno tās savam kalendāram.",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/skolas-brivlaiki/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-school-holidays",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/skolas-brivlaiki/2027-28/",
     "title": "Skolas brīvlaiki 2027./2028. mācību gadā",
     "family": "school_academic",
     "indexable": true,
-    "status": "school_dates_pending",
-    "description": "2027./2028. mācību gada brīvlaiku datumi šajā kalendārā vēl nav apstiprināti. Skati, kur pārbaudīt termiņus pirms ģimenes atvaļinājuma plānošanas.",
-    "lastmod": "2026-12-16",
+    "status": "ready",
+    "description": "Skolēnu brīvlaiki 2027./2028. mācību gadā. Rudens brīvlaiks 18.–22. oktobrī, ziemas 20.–31. decembrī un pavasara 13.–17. martā. Skati arī vasaras brīvdienas.",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/skolas-brivlaiki/2027-28/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-school-holidays",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/skolas-brivlaiki/2027/",
     "title": "Skolas brīvlaiki 2027. gadā",
     "family": "school_year_calendar",
     "indexable": true,
-    "status": "school_dates_partial",
-    "description": "2027. gada skolas brīvlaiku informācija Latvijā. Pie datumiem norādīts avots un tas, vai attiecīgā mācību gada kalendārs jau ir apstiprināts.",
-    "lastmod": "2026-12-16",
+    "status": "ready",
+    "description": "Pavasara brīvlaiks 2027. gadā ir 8.–12. martā, rudens brīvlaiks 18.–22. oktobrī. Skati arī vasaras un ziemas datumus un mācību beigas pa klasēm.",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/skolas-brivlaiki/2027/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-school-holidays",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/skolas-brivlaiki/2028-29/",
@@ -10128,26 +10128,26 @@
     "indexable": true,
     "status": "school_dates_pending",
     "description": "2028./2029. mācību gada brīvlaiku datumi šajā kalendārā vēl nav apstiprināti. Skati, kur pārbaudīt termiņus pirms ģimenes atvaļinājuma plānošanas.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/skolas-brivlaiki/2028-29/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-school-holidays",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/skolas-brivlaiki/2028/",
     "title": "Skolas brīvlaiki 2028. gadā",
     "family": "school_year_calendar",
     "indexable": true,
-    "status": "school_dates_pending",
-    "description": "2028. gada skolas brīvlaiku informācija Latvijā. Pie datumiem norādīts avots un tas, vai attiecīgā mācību gada kalendārs jau ir apstiprināts.",
-    "lastmod": "2026-12-16",
+    "status": "school_dates_partial",
+    "description": "2028. gada pavasara brīvlaiks ir no 13. līdz 17. martam. Vasaras brīvdienas, mācību beigas pa klasēm un informācija par rudens semestri.",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/skolas-brivlaiki/2028/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-school-holidays",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/skolas-brivlaiki/2029-30/",
@@ -10156,12 +10156,12 @@
     "indexable": true,
     "status": "school_dates_pending",
     "description": "2029./2030. mācību gada brīvlaiku datumi šajā kalendārā vēl nav apstiprināti. Skati, kur pārbaudīt termiņus pirms ģimenes atvaļinājuma plānošanas.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/skolas-brivlaiki/2029-30/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-school-holidays",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/skolas-brivlaiki/2029/",
@@ -10170,12 +10170,12 @@
     "indexable": true,
     "status": "school_dates_pending",
     "description": "2029. gada skolas brīvlaiku informācija Latvijā. Pie datumiem norādīts avots un tas, vai attiecīgā mācību gada kalendārs jau ir apstiprināts.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/skolas-brivlaiki/2029/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-school-holidays",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/skolas-brivlaiki/2030-31/",
@@ -10184,12 +10184,12 @@
     "indexable": true,
     "status": "school_dates_pending",
     "description": "2030./2031. mācību gada brīvlaiku datumi šajā kalendārā vēl nav apstiprināti. Skati, kur pārbaudīt termiņus pirms ģimenes atvaļinājuma plānošanas.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/skolas-brivlaiki/2030-31/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-school-holidays",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/skolas-brivlaiki/2030/",
@@ -10198,26 +10198,26 @@
     "indexable": true,
     "status": "school_dates_pending",
     "description": "2030. gada skolas brīvlaiku informācija Latvijā. Pie datumiem norādīts avots un tas, vai attiecīgā mācību gada kalendārs jau ir apstiprināts.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/skolas-brivlaiki/2030/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-school-holidays",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/skolas-kalendars/",
-    "title": "Skolas kalendārs 2026./2027. mācību gadam",
+    "title": "Skolas kalendārs 2027. gadam",
     "family": "latvia_special",
     "indexable": true,
     "status": "ready",
-    "description": "2026./2027. mācību gada semestri un skolēnu brīvdienas Latvijā. Apskati atšķirīgos mācību gada beigu datumus pa klašu grupām.",
-    "lastmod": "2026-12-16",
+    "description": "Skolas semestri un skolēnu brīvdienas Latvijā 2027. gadā. Apskati atšķirīgos mācību gada beigu datumus pa klašu grupām.",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/skolas-kalendars/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/studiju-kalendars/",
@@ -10225,13 +10225,13 @@
     "family": "latvia_special",
     "indexable": true,
     "status": "ready",
-    "description": "Latvijas valsts augstskolu 2026./2027. studiju datumi: semestri, sesijas, brīvdienas un programmu izņēmumi ar oficiālajiem avotiem.",
-    "lastmod": "2026-12-12",
+    "description": "Latvijas valsts augstskolu studiju kalendārs 2027. gadam: semestri, sesijas, brīvdienas un programmu izņēmumi ar oficiālajiem avotiem.",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/studiju-kalendars/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-university-calendar",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/stundu-saraksts/",
@@ -10254,12 +10254,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Iepazīsti Latvijas valsts svētkus, gadskārtu tradīcijas un atceres dienas. Atrodi datumus, skaidrojumus un katras tēmas avotus.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/advente/",
@@ -10268,12 +10268,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Advente 2027. gadā sākas 28. novembrī. Nākamās trīs sveces iededz 5., 12. un 19. decembrī. Salīdzini adventes svētdienas līdz 2030. gadam.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/advente/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/baltu-vienibas-diena/",
@@ -10282,12 +10282,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Baltu vienības diena 2027. gadā ir 22. septembrī (trešdienā). Kā sagatavot kopīgu Latvijas un Lietuvas klases tikšanos?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/baltu-vienibas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/barikazu-aizstavju-atceres-diena/",
@@ -10296,12 +10296,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Barikāžu aizstāvju atceres diena 2027. gadā ir 20. janvārī (trešdienā). Kā saglabāt vienu barikāžu laika liecību?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/barikazu-aizstavju-atceres-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/bernu-aizsardzibas-diena/",
@@ -10310,12 +10310,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Bērnu aizsardzības diena 2027. gadā ir 1. jūnijā (otrdienā). Vai 1. jūnijā visiem bērniem jau ir brīvlaiks?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/bernu-aizsardzibas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/darba-svetki/",
@@ -10324,12 +10324,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Darba svētki 2027. gadā ir 1. maijā (sestdienā). Kā 1. maijs var saīsināt aprīļa darba laiku?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/darba-svetki/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/dziesmu-un-deju-svetki/",
@@ -10338,12 +10338,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Dziesmu un deju svētki Rīgā notiks no 2028. gada 30. jūnija līdz 9. jūlijam. Kāpēc pirmdiena, 10. jūlijs, kalendārā arī ir brīva?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/dziesmu-un-deju-svetki/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/dzimtas-valodas-diena/",
@@ -10352,12 +10352,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Starptautiskā dzimtās valodas diena 2027. gadā ir 21. februārī (svētdienā). Kā vienu ģimenes vārdu saglabāt nākamajai paaudzei?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/dzimtas-valodas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/ebreju-tautas-genocida-upuru-pieminas-diena/",
@@ -10366,12 +10366,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Ebreju tautas genocīda upuru piemiņas diena 2027. gadā ir 4. jūlijā (svētdienā). Ko Latvijā piemin 4. jūlijā?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/ebreju-tautas-genocida-upuru-pieminas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/eiropas-diena/",
@@ -10380,12 +10380,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Eiropas diena 2027. gadā ir 9. maijā (svētdienā). Kad 9. maijā var pārklāties divi plāni?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/eiropas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/eiropas-valodu-diena/",
@@ -10394,12 +10394,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Eiropas Valodu diena 2027. gadā ir 26. septembrī (svētdienā). Kad sarīkot valodu darbnīcu klasē?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/eiropas-valodu-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/helovins/",
@@ -10408,12 +10408,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Helovīns Latvijā 2027. gadā ir 31. oktobrī (svētdienā). Kurā vakarā sarīkot masku gājienu?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/helovins/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/holokausta-upuru-pieminas-diena/",
@@ -10422,12 +10422,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Holokausta upuru piemiņas diena Latvijā un pasaulē 2027. gadā ir 27. janvārī (trešdienā). Kā izvēlēties avotu piemiņas stundai?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/holokausta-upuru-pieminas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/janu-diena/",
@@ -10436,12 +10436,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Jāņu diena 2027. gadā ir 24. jūnijā (ceturtdienā). Vai pēc Jāņiem uzreiz sākas nedēļas nogale?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/janu-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/jaunavas-marijas-debesbrauksanas-svetki/",
@@ -10450,12 +10450,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Jaunavas Marijas debesīs uzņemšanas svētki 2027. gadā ir 15. augustā (svētdienā). Kuru dienu atvēlēt braucienam uz Aglonu?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/jaunavas-marijas-debesbrauksanas-svetki/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/jaungada-diena/",
@@ -10464,12 +10464,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Jaungada diena 2027. gadā ir 1. janvārī (piektdienā). Kuru nedēļu ierakstīt janvāra plānā?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/jaungada-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/juras-svetku-diena/",
@@ -10478,12 +10478,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Jūras svētku diena 2027. gadā ir 10. jūlijā (sestdienā). Kā atrast svētku sestdienu piekrastē?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/juras-svetku-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/komunistiska-genocida-upuru-pieminas-diena/",
@@ -10492,12 +10492,12 @@
     "indexable": true,
     "status": "ready",
     "description": "2027. gada 25. martā piemin 1949. gadā deportētos, bet 14. jūnijā atceras 1941. gada deportācijas. Divi datumi un to nozīme Latvijas vēsturē.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/komunistiska-genocida-upuru-pieminas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/konstitucionala-likuma-pienemsanas-diena/",
@@ -10506,12 +10506,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Konstitucionālā likuma “Par Latvijas Republikas valstisko statusu” pieņemšanas diena 2027. gadā ir 21. augustā (sestdienā). Kā atšķirt 21. augustu no 4. maija?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/konstitucionala-likuma-pienemsanas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/lacplesa-diena/",
@@ -10520,12 +10520,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Lāčplēša diena 2027. gadā ir 11. novembrī (ceturtdienā). Kāpēc 11. un 18. novembra plāni atšķiras?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/lacplesa-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/latgales-kongresa-diena/",
@@ -10534,12 +10534,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Latgales kongresa diena 2027. gadā ir 27. aprīlī (otrdienā). Kā sasaistīt Rēzekni ar kongresa datumu?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/latgales-kongresa-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/latvijas-brivibas-cinitaju-pieminas-diena/",
@@ -10548,12 +10548,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Latvijas brīvības cīnītāju piemiņas diena 2027. gadā ir 11. augustā (trešdienā). Kur laika līnijā iederas 11. augusts?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/latvijas-brivibas-cinitaju-pieminas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/latvijas-de-jure-atzisanas-diena/",
@@ -10562,12 +10562,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Latvijas Republikas starptautiskās (de jure) atzīšanas diena 2027. gadā ir 26. janvārī (otrdienā). Kāpēc valsts proklamēšanai un atzīšanai ir dažādi datumi?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/latvijas-de-jure-atzisanas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/latvijas-republikas-okupacijas-diena/",
@@ -10576,12 +10576,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Latvijas Republikas okupācijas diena 2027. gadā ir 17. jūnijā (ceturtdienā). Kā vienā nedēļā nošķirt divas piemiņas dienas?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/latvijas-republikas-okupacijas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/latvijas-republikas-proklamesanas-diena/",
@@ -10590,12 +10590,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Latvijas Republikas Proklamēšanas diena 2027. gadā ir 18. novembrī (ceturtdienā). Kā valsts svētki maina nākamo darbdienu?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/latvijas-republikas-proklamesanas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/liela-piektdiena/",
@@ -10604,12 +10604,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Lielā Piektdiena 2027. gadā ir 26. martā (piektdienā). Kuru darbdienu atstāt pēdējiem pirkumiem?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/liela-piektdiena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/lieldienas/",
@@ -10618,12 +10618,12 @@
     "indexable": true,
     "status": "ready",
     "description": "2027. gadā Pirmās Lieldienas ir 28. martā un Otrās Lieldienas 29. martā. Kopā ar Lielo piektdienu un sestdienu tās dod četras brīvas dienas pēc kārtas.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/lieldienas/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/ligo-diena/",
@@ -10632,12 +10632,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Līgo diena 2027. gadā ir 23. jūnijā (trešdienā). Kad sākt ceļu uz Līgo vakaru?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/ligo-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/martindiena/",
@@ -10646,12 +10646,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Mārtiņus 2027. gadā atzīmē trešdien, 10. novembrī. Ko latviešu gadskārtu tradīcijā nozīmē Mārtiņdiena un kā tā atšķiras no svētku brīvdienas?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/martindiena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/mates-diena/",
@@ -10660,12 +10660,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Mātes diena 2027. gadā ir 9. maijā (svētdienā). Kad apsveikumu nosūtīt citai pilsētai?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/mates-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/medicinas-darbinieku-diena/",
@@ -10674,12 +10674,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Medicīnas darbinieku diena 2027. gadā ir 20. jūnijā (svētdienā). Kā atcerēties jūnija trešo svētdienu?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/medicinas-darbinieku-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/meteni/",
@@ -10688,12 +10688,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Iepazīsti Meteņu tradīcijas un atšķirīgos svinēšanas laikus. Gadskārtas, kristīgā kalendāra un konkrēta pasākuma datums var nesakrist.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/meteni/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/mikeli/",
@@ -10702,12 +10702,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Miķeļi un ražas svētku tradīcijas Latvijā 2027. gadā ir 29. septembrī (trešdienā). Kā sagatavot Miķeļdienas ražas galdu?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/mikeli/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/miruso-pieminas-diena/",
@@ -10716,12 +10716,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Mirušo piemiņas dienas katoļu un luterāņu tradīcijā 2027. gadā ir 2. novembrī (otrdienā) un 21. novembrī (svētdienā). Kuru datumu ierakstīt ģimenes piemiņas plānā?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/miruso-pieminas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/nacionalas-pretosanas-kustibas-pieminas-diena/",
@@ -10730,12 +10730,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Nacionālās pretošanās kustības piemiņas diena 2027. gadā ir 17. martā (trešdienā). Kuru dokumentu lasīt 17. martā?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/nacionalas-pretosanas-kustibas-pieminas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/nacionalo-partizanu-pretosanas-atceres-diena/",
@@ -10744,12 +10744,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Nacionālo partizānu bruņotās pretošanās atceres diena 2027. gadā ir 2. martā (otrdienā). Kā 2. marta ierakstu saistīt ar konkrētu vietu?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/nacionalo-partizanu-pretosanas-atceres-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/nacisma-sagraves-un-otra-pasaules-kara-upuru-pieminas-diena/",
@@ -10758,12 +10758,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Nacisma sagrāves diena un Otrā pasaules kara upuru piemiņas diena 2027. gadā ir 8. maijā (sestdienā). Kā atzīmēt 8. un 9. maiju kalendārā?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/nacisma-sagraves-un-otra-pasaules-kara-upuru-pieminas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/neatkaribas-atjaunosanas-diena/",
@@ -10772,12 +10772,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Neatkarības atjaunošanas diena 2027. gadā ir 4. maijā (otrdienā). Vai 3. maijā ir jāstrādā?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/neatkaribas-atjaunosanas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/pasaules-bernu-diena/",
@@ -10786,12 +10786,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Pasaules bērnu diena 2027. gadā ir 20. novembrī (sestdienā). Kā atšķirt novembra un jūnija bērnu dienas?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/pasaules-bernu-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/pasaules-bisu-diena/",
@@ -10800,12 +10800,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Pasaules bišu diena 2027. gadā ir 20. maijā (ceturtdienā). Ko desmit minūtēs var novērot ziedu dobē?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/pasaules-bisu-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/pasaules-dzivnieku-diena/",
@@ -10814,12 +10814,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Pasaules dzīvnieku diena 2027. gadā ir 4. oktobrī (pirmdienā). Ko patversmei vajag tieši šomēnes?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/pasaules-dzivnieku-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/pasaules-gramatu-diena/",
@@ -10828,12 +10828,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Pasaules grāmatu un autortiesību diena 2027. gadā ir 23. aprīlī (piektdienā). Kā sarīkot grāmatu apmaiņu vienā starpbrīdī?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/pasaules-gramatu-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/pasaules-udens-diena/",
@@ -10842,12 +10842,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Pasaules ūdens diena 2027. gadā ir 22. martā (pirmdienā). Ko var uzzināt no diviem skaitītāja rādījumiem?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/pasaules-udens-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/pasaules-vides-diena/",
@@ -10856,12 +10856,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Pasaules vides diena 2027. gadā ir 5. jūnijā (sestdienā). Kā fiksēt vienas vietas pārmaiņas?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/pasaules-vides-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/pavasara-ekvinokcija/",
@@ -10870,12 +10870,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Pavasara ekvinokcija Latvijā 2027. gadā ir 20. martā (sestdienā). Vai dienasgaisma ilgst tieši divpadsmit stundu?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/pavasara-ekvinokcija/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/pavasara-tradicijas/",
@@ -10884,12 +10884,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Iepazīsti Meteņu tradīcijas, Latvijas Lieldienu datumus un pavasara ekvinokciju. Gadskārtu, baznīcas un astronomiskos kalendārus turi atsevišķi.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/pavasara-tradicijas/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/policijas-darbinieku-diena/",
@@ -10898,12 +10898,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Policijas darbinieku diena 2027. gadā ir 5. decembrī (svētdienā). Kas vēl ir kalendārā 5. decembrī?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/policijas-darbinieku-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/pupolu-svetdiena/",
@@ -10912,12 +10912,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Pūpolu svētdiena un Lielās nedēļas sākums 2027. gadā ir 21. martā (svētdienā). Kā pēc Lieldienu datuma atrast Pūpolsvētdienu?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/pupolu-svetdiena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/robezsargu-diena/",
@@ -10926,12 +10926,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Robežsargu diena 2027. gadā ir 7. novembrī (svētdienā). Vai 7. novembrī notiks publisks pasākums?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/robezsargu-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/rudens-ekvinokcija/",
@@ -10940,12 +10940,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Rudens ekvinokcija Latvijā 2027. gadā ir 23. septembrī (ceturtdienā). Kāpēc vakara pastaigai svarīgs arī nākamais mēnesis?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/rudens-ekvinokcija/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/saulgriezi/",
@@ -10954,12 +10954,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Saulgrieži 2027. gadā ir 21. jūnijā (pirmdienā) un 22. decembrī (trešdienā). Cik liela ir atšķirība starp abiem saulgriežiem?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/saulgriezi/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/skolotaju-diena/",
@@ -10968,12 +10968,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Skolotāju diena 2027. gadā ir 5. oktobrī (otrdienā). Ko darīt, ja skolā svin citā dienā?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/skolotaju-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/stalinisma-un-nacisma-upuru-atceres-diena/",
@@ -10982,12 +10982,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Staļinisma un nacisma upuru atceres diena 2027. gadā ir 23. augustā (pirmdienā). Kāpēc 23. augustam bieži redzami divi gadskaitļi?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/stalinisma-un-nacisma-upuru-atceres-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/starptautiska-gimenes-diena/",
@@ -10996,12 +10996,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Starptautiskā ģimenes diena 2027. gadā ir 15. maijā (sestdienā). Kā atrast visiem kopīgu stundu?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/starptautiska-gimenes-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/starptautiska-nevalstisko-organizaciju-diena/",
@@ -11010,12 +11010,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Starptautiskā nevalstisko organizāciju diena 2027. gadā ir 27. februārī (sestdienā). Kā ieplānot pirmo brīvprātīgā darba reizi?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/starptautiska-nevalstisko-organizaciju-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/starptautiska-senioru-diena/",
@@ -11024,12 +11024,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Starptautiskā senioru diena 2027. gadā ir 1. oktobrī (piektdienā). Kā ieplānot tikšanos bez steigas?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/starptautiska-senioru-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/starptautiska-sieviesu-diena/",
@@ -11038,12 +11038,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Starptautiskā sieviešu diena 2027. gadā ir 8. martā (pirmdienā). Kad 8. marts sakrīt ar skolēnu brīvdienām?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/starptautiska-sieviesu-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/sveta-nikolaja-diena/",
@@ -11052,12 +11052,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Svētā Nikolaja diena Latvijā 2027. gadā ir 6. decembrī (pirmdienā). Kad sagatavot pārsteigumu rītam?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/sveta-nikolaja-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/tevu-diena/",
@@ -11066,12 +11066,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Tēva diena 2027. gadā ir 12. septembrī (svētdienā). Kā atrast otro svētdienu, ja mēnesis sākas svētdienā?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/tevu-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/totalitara-komunistiska-rezima-genocida-upuru-pieminas-diena/",
@@ -11080,12 +11080,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Pret latviešu tautu vērstā totalitārā komunistiskā režīma genocīda upuru piemiņas diena 2027. gadā ir 5. decembrī (svētdienā). Kāpēc piemiņas diena decembrī maina datumu?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/totalitara-komunistiska-rezima-genocida-upuru-pieminas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/totalitaro-rezimu-upuru-pieminas-diena/",
@@ -11094,12 +11094,12 @@
     "indexable": true,
     "status": "ready",
     "description": "23. augusts Eiropā: totalitāro režīmu upuru piemiņa 2027. gadā ir 23. augustā (pirmdienā). Kā 23. augustu nosauc dažādos avotos?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/totalitaro-rezimu-upuru-pieminas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/ugunsdzeseju-un-glabeju-diena/",
@@ -11108,12 +11108,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Ugunsdzēsēju un glābēju diena 2027. gadā ir 17. maijā (pirmdienā). Vai atvērto durvju diena ir tajā pašā datumā?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/ugunsdzeseju-un-glabeju-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/valentina-diena/",
@@ -11122,12 +11122,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Valentīndiena Latvijā 14. februārī 2027. gadā ir 14. februārī (svētdienā). Kurā vakarā ieplānot pārsteigumu?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/valentina-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/valsts-valodas-diena/",
@@ -11136,12 +11136,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Valsts valodas diena 2027. gadā ir 15. oktobrī (piektdienā). Kā vienu neskaidru teikumu padarīt saprotamu?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/valsts-valodas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/varonu-pieminas-diena/",
@@ -11150,12 +11150,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Varoņu piemiņas diena (Cēsu kaujas atceres diena) 2027. gadā ir 22. jūnijā (otrdienā). Kāpēc 22. jūnijam ir divas atšķirīgas atzīmes?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/varonu-pieminas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/vasaras-saulgriezi/",
@@ -11164,12 +11164,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vasaras saulgrieži 2027. gadā ir 21. jūnijā (pirmdienā). Vai jāgaida saulriets, lai atzīmētu saulgriežu brīdi?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/vasaras-saulgriezi/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/vasarsvetki/",
@@ -11178,12 +11178,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vasarsvētki 2027. gadā ir 16. maijā (svētdienā). Kā pārbaudīt Vasarsvētku datumu bez tabulas?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/vasarsvetki/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/vecgada-diena/",
@@ -11192,12 +11192,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Vecgada diena 2027. gadā ir 31. decembrī (piektdienā). Kā nepazaudēt gada pēdējo darba dienu?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/vecgada-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/zemes-diena/",
@@ -11206,12 +11206,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Zemes diena Latvijā 2027. gadā ir 22. aprīlī (ceturtdienā). Kā vienu ieceri turpināt talkas dienā?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/zemes-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/ziemas-saulgriezi/",
@@ -11220,12 +11220,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Ziemas saulgrieži 2027. gadā ir 22. decembrī (trešdienā). Kāpēc ziemas saulgriežu rītā vēl ir tumšs?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/ziemas-saulgriezi/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/ziemassvetki/",
@@ -11234,12 +11234,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Ziemassvētki Latvijā 2027. gadā ir no piektdienas, 24. decembra, līdz svētdienai, 26. decembrim. Pārbaudi darba laiku pirms svētkiem un nākamo gadu datumus.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/ziemassvetki/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/zinibu-diena/",
@@ -11248,12 +11248,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Zinību diena 2027. gadā ir 1. septembrī (trešdienā). Kurā gadā 1. septembris iekrīt nedēļas nogalē?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/zinibu-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/zolitudes-tragedijas-atceres-diena/",
@@ -11262,12 +11262,12 @@
     "indexable": true,
     "status": "ready",
     "description": "2013. gada 21. novembra traģēdijas atceres diena 2027. gadā ir 21. novembrī (svētdienā). Kā sagatavot cieņpilnu piemiņas ierakstu?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/zolitudes-tragedijas-atceres-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetki-un-tradicijas/zvaigznes-diena/",
@@ -11276,12 +11276,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Zvaigznes diena 2027. gadā ir trešdien, 6. janvārī. Kā šis datums saistīts ar Ziemassvētku laika noslēgumu, un vai Latvijā tā ir brīvdiena?",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/zvaigznes-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetku-dienas/",
@@ -11374,12 +11374,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Svētku kalendārs 2027. gada janvārī. Svētku brīvdienu datumi: 1. janvārī. Apskati arī atceres un atzīmējamās dienas.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetku-dienas/2027/janvaris/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "find-holidays",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/svetku-dienas/2027/julijs/",
@@ -12041,17 +12041,17 @@
   },
   {
     "url": "/valsts-parbaudes-darbi/",
-    "title": "Valsts pārbaudes darbi 2026./2027. mācību gadā",
+    "title": "Valsts pārbaudes darbi 2027. gadā",
     "family": "latvia_special",
     "indexable": true,
     "status": "ready",
     "description": "2027. gada centralizēto eksāmenu un monitoringa darbu datumi Latvijā. Filtrē pēc klases, priekšmeta, līmeņa un norises laika.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/valsts-parbaudes-darbi/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/varda-dienas/",
@@ -12074,12 +12074,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Atrodi vārda dienu aprīlī pēc vārda vai datuma. Mēneša pirmajā dienā tradicionālajā sarakstā: Dagne, Dagnis.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/varda-dienas/aprilis/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/varda-dienas/augusts/",
@@ -12088,12 +12088,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Atrodi vārda dienu augustā pēc vārda vai datuma. Mēneša pirmajā dienā tradicionālajā sarakstā: Albīna, Albīns.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/varda-dienas/augusts/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/varda-dienas/decembris/",
@@ -12102,12 +12102,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Atrodi vārda dienu decembrī pēc vārda vai datuma. Mēneša pirmajā dienā tradicionālajā sarakstā: Arnolds, Emanuels.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/varda-dienas/decembris/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/varda-dienas/februaris/",
@@ -12116,12 +12116,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Atrodi vārda dienu februārī pēc vārda vai datuma. Mēneša pirmajā dienā tradicionālajā sarakstā: Brigita, Indars, Indra.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/varda-dienas/februaris/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/varda-dienas/janvaris/",
@@ -12130,12 +12130,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Atrodi vārda dienu janvārī pēc vārda vai datuma. Mēneša pirmajā dienā tradicionālajā sarakstā: Laimnesis, Solvija, Solvita.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/varda-dienas/janvaris/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/varda-dienas/julijs/",
@@ -12144,12 +12144,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Atrodi vārda dienu jūlijā pēc vārda vai datuma. Mēneša pirmajā dienā tradicionālajā sarakstā: Imants, Ingars, Intars.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/varda-dienas/julijs/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/varda-dienas/junijs/",
@@ -12158,12 +12158,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Atrodi vārda dienu jūnijā pēc vārda vai datuma. Mēneša pirmajā dienā tradicionālajā sarakstā: Bernedīne, Biruta, Mairita.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/varda-dienas/junijs/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/varda-dienas/maijs/",
@@ -12172,12 +12172,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Atrodi vārda dienu maijā pēc vārda vai datuma. Mēneša pirmajā dienā tradicionālajā sarakstā: Ziedonis.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/varda-dienas/maijs/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/varda-dienas/marts/",
@@ -12186,12 +12186,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Atrodi vārda dienu martā pēc vārda vai datuma. Mēneša pirmajā dienā tradicionālajā sarakstā: Ilgvars, Ivars.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/varda-dienas/marts/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/varda-dienas/novembris/",
@@ -12200,12 +12200,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Atrodi vārda dienu novembrī pēc vārda vai datuma. Mēneša pirmajā dienā tradicionālajā sarakstā: Ikars.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/varda-dienas/novembris/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/varda-dienas/oktobris/",
@@ -12214,12 +12214,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Atrodi vārda dienu oktobrī pēc vārda vai datuma. Mēneša pirmajā dienā tradicionālajā sarakstā: Lāsma, Zanda, Zandis.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/varda-dienas/oktobris/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/varda-dienas/septembris/",
@@ -12228,12 +12228,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Atrodi vārda dienu septembrī pēc vārda vai datuma. Mēneša pirmajā dienā tradicionālajā sarakstā: Austrums, Ilmārs, Iluta.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/varda-dienas/septembris/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "find-name-day",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/visi-riki/",
@@ -12242,12 +12242,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Atrodi kalendārus drukai, aprēķini dienas un plāno darbu, mācības vai atpūtu. Latvijas svētku datumi, skolu brīvlaiki, Saules laiki un Mēness fāzes.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/visi-riki/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/zodiaka-zimes/",
@@ -12269,27 +12269,27 @@
     "family": "occasion",
     "indexable": true,
     "status": "ready",
-    "description": "Staro Rīga 2027 notiks 18.–21. novembrī no 17.00 līdz 23.00. Skati LiveRiga apstiprinātos datumus, saglabā vakarus kalendārā un apskati 2026. gada kartes arhīvu.",
-    "lastmod": "2026-12-16",
+    "description": "Staro Rīga 2027 notiks 18.–21. novembrī no 17.00 līdz 23.00. Skati LiveRiga apstiprinātos datumus, saglabā vakarus kalendārā un apskati iepriekšējā festivāla karti.",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/svetki-un-tradicijas/staro-riga/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "learn-tradition",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/ziemassvetku-tirdzins-riga/",
-    "title": "Rīgas Ziemassvētku tirdziņš 2026–2027",
+    "title": "Rīgas Ziemassvētku tirdziņš 2027. gada janvārī",
     "family": "event_guide",
     "indexable": true,
     "status": "ready",
-    "description": "Rīgas Ziemassvētku tirdziņš Doma laukumā no 2026. gada 27. novembra līdz 2027. gada 3. janvārim. Salīdzini darba laiku darbdienās un nedēļas nogalēs.",
-    "lastmod": "2026-12-19",
+    "description": "Rīgas Ziemassvētku tirdziņš Doma laukumā ir atvērts līdz 2027. gada 3. janvārim. Darba laiks, svētku dienas un pastaigas maršruts Vecrīgā.",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/ziemassvetku-tirdzins-riga/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/18-novembris-riga/",
@@ -12298,12 +12298,12 @@
     "indexable": true,
     "status": "ready",
     "description": "18. novembris 2027. gadā ir ceturtdiena. Kur meklēt Rīgas svētku programmu un satiksmes izmaiņas, kamēr pašvaldība vēl precizē norises?",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/18-novembris-riga/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/liepaja-2027-atklasana/",
@@ -12312,12 +12312,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Liepājas kultūras galvaspilsētas gada atklāšana no 22. līdz 24. janvārim. Izvēlies norises Liepājā, Aizputē un Kuldīgā un ieplāno ceļu starp tām.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/liepaja-2027-atklasana/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/ledus-skulpturu-festivals-jelgava/",
@@ -12326,12 +12326,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Ledus skulptūras Jelgavā 2027. gada 6. un 7. februārī no plkst. 11.00 līdz 22.00. Apskates vietas, biļetes un gaisma fotogrāfijām.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/ledus-skulpturu-festivals-jelgava/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/zemes-stunda/",
@@ -12340,12 +12340,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Zemes stunda Latvijā 2027. gada 20. martā no plkst. 20.30 līdz 21.30. Ierosmes, kā iesaistīties mājās vai kopā ar kaimiņiem.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/zemes-stunda/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/enu-diena/",
@@ -12354,12 +12354,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Ēnu diena Latvijā 2027. gada 7. aprīlī. Kā izvēlēties vakanci, saņemt apstiprinājumu un sagatavot jautājumus darba vietas apmeklējumam.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/enu-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/liela-talka/",
@@ -12368,12 +12368,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Lielā talka sestdien, 2027. gada 24. aprīlī. Atrodi talkas vietu un noskaidro pie koordinatora, cikos pulcēties un ko ņemt līdzi.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/liela-talka/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/rigas-maratons/",
@@ -12382,12 +12382,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Rimi Rīgas maratons 2027. gada 15. un 16. maijā. Atrodi savas distances dienu un ieplāno numura saņemšanu, startu un tikšanos pie finiša.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/rigas-maratons/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/muzeju-nakts/",
@@ -12395,13 +12395,13 @@
     "family": "event_guide",
     "indexable": true,
     "status": "ready",
-    "description": "Kad Latvijā notiks Muzeju nakts 2027? Kur pārbaudīt datumu, rezervēt darbnīcu un atrast pēdējo ieeju. 2026. gada programma atstāta salīdzināšanai.",
-    "lastmod": "2026-12-19",
+    "description": "Muzeju nakts 2027 Ventspilī notiks 22. maijā. Uzzini, kur pārbaudīt citu Latvijas muzeju programmu, ieejas laiku un darbnīcu rezervācijas.",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/muzeju-nakts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/rigas-operas-festivals/",
@@ -12410,12 +12410,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Rīgas Operas festivāls no 2027. gada 2. līdz 19. jūnijam Latvijas Nacionālajā operā. Kur pārbaudīt konkrētās izrādes laiku, sastāvu un biļetes.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/rigas-operas-festivals/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/sarunu-festivals-lampa/",
@@ -12424,12 +12424,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Sarunu festivāls LAMPA Cēsīs 2027. gada 2. un 3. jūlijā. Kā salikt diskusiju maršrutu un ieplānot laiku starp dažādām skatuvēm.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/sarunu-festivals-lampa/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/summer-sound/",
@@ -12438,12 +12438,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Summer Sound Liepājas pludmalē 2027. gada 30. un 31. jūlijā. Pārbaudi ieeju, nakšņošanu un mājupceļu pēc pēdējā koncerta.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/summer-sound/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/rigas-dzimsanas-diena/",
@@ -12452,12 +12452,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Rīgas dzimšanas dienu svinēs sestdien, 2027. gada 14. augustā. Kur meklēt Vecrīgas norises, sākuma laikus un izmaiņas satiksmē?",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/rigas-dzimsanas-diena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/senas-uguns-nakts/",
@@ -12465,13 +12465,13 @@
     "family": "event_guide",
     "indexable": true,
     "status": "ready",
-    "description": "Senās uguns nakts Latvijas piekrastē. Kur gaidīt 2027. gada paziņojumus par pulcēšanos un ko var uzzināt no Staldzenes iepriekšējās norises.",
-    "lastmod": "2026-12-19",
+    "description": "Senās uguns nakts 2027. gada 28. augustā Staldzenes stāvkrastā. Sākums plkst. 20.00. Pulcēšanās vieta Ventspilī un citu piekrastes norišu avoti.",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/senas-uguns-nakts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/balta-nakts/",
@@ -12480,12 +12480,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Baltā nakts Rīgā 2027. gada 4. septembrī. Salīdzini kultūras foruma objektu adreses, vienreizējos priekšnesumus un pēdējās ieejas laiku.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/balta-nakts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/zinatnieku-nakts/",
@@ -12494,12 +12494,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Zinātnieku nakts Latvijā. Kur gaidīt 2027. gada laboratoriju un darbnīcu programmu, kā pārbaudīt pieteikšanos un dalībnieku vecumu.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/zinatnieku-nakts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/legendu-nakts/",
@@ -12507,21 +12507,21 @@
     "family": "event_guide",
     "indexable": true,
     "status": "ready",
-    "description": "Leģendu nakts Latvijas pilīs un muižās. Atrodi 2027. gada dalībnieku saraksta avotu un uzzini, ko precizēt pirms vakara ekskursijas.",
-    "lastmod": "2026-12-19",
+    "description": "Leģendu nakts 2027 Livonijas ordeņa pilī Ventspilī būs 30. oktobrī. Kur meklēt pārējo piļu un muižu programmas un precizēt biļešu cenas.",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/legendu-nakts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/bluka-vakars/",
-    "title": "Bluķa vakars Brīvdabas muzejā 2026",
+    "title": "Bluķa vakars 2027 Brīvdabas muzejā",
     "family": "event_guide",
     "indexable": true,
     "status": "ready",
-    "description": "Bluķa vakars Latvijas Etnogrāfiskajā brīvdabas muzejā 2026. gada 19. decembrī no plkst. 11.00 līdz 15.00. Kur pulcēties un ko ieplānot ģimenei.",
+    "description": "Kad Brīvdabas muzejā notiks Bluķa vakars 2027? Kur meklēt programmu, kā atrast pulcēšanās vietu un ko ņemt vērā, dodoties uz muzeju ar bērniem.",
     "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/bluka-vakars/",
     "locale": "lv-LV",
@@ -12536,12 +12536,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Melnā piektdiena 2027. gada 26. novembrī. Salīdzini vienādas komplektācijas preces cenu ar piegādi un pārbaudi konkrētā tirgotāja akcijas laiku.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/melna-piektdiena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pasakumi/kiberpirmdiena/",
@@ -12550,68 +12550,68 @@
     "indexable": true,
     "status": "ready",
     "description": "Kiberpirmdiena 2027. gada 29. novembrī. Kā pārbaudīt internetveikala piedāvājuma beigu laiku, preces versiju, piegādi un groza kopsummu.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pasakumi/kiberpirmdiena/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "plan-event",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pabalstu-izmaksas/gimenes-valsts-pabalsts/",
-    "title": "Ģimenes valsts pabalsts 2026 un izmaksas kārtība",
+    "title": "Ģimenes valsts pabalsts 2027 un izmaksas kārtība",
     "family": "benefit_guide",
     "indexable": true,
     "status": "ready",
     "description": "Cik maksā par vienu, diviem vai vairākiem bērniem, kad sākas ģimenes valsts pabalsts un kur atrast savu izmaksas datumu? Īss ceļvedis vecākiem Latvijā.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pabalstu-izmaksas/gimenes-valsts-pabalsts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "understand-benefit",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pabalstu-izmaksas/berna-kopsanas-pabalsts/",
-    "title": "Bērna kopšanas pabalsts 2026 un maksājumu secība",
+    "title": "Bērna kopšanas pabalsts 2027 un maksājumu secība",
     "family": "benefit_guide",
     "indexable": true,
     "status": "ready",
-    "description": "Bērna kopšanas pabalsts līdz pusotra gada vecumam, 2026. gada dzimšanas datuma robeža un atšķirība no vecāku pabalsta. Uzzini, par kuru mēnesi saņem naudu.",
-    "lastmod": "2026-12-12",
+    "description": "Bērna kopšanas pabalsts 2027. gadā. Kad beidzas 298 eiro maksājums, kam pienākas 42,69 eiro un par kuru mēnesi VSAA pārskaita naudu?",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pabalstu-izmaksas/berna-kopsanas-pabalsts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "understand-benefit",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pabalstu-izmaksas/berna-piedzimsanas-pabalsts/",
-    "title": "Bērna piedzimšanas pabalsts 2026 Latvijā",
+    "title": "Bērna piedzimšanas pabalsts 2027 Latvijā",
     "family": "benefit_guide",
     "indexable": true,
     "status": "ready",
-    "description": "600 eiro valsts bērna piedzimšanas pabalsts par bērnu, kas dzimis no 2026. gada 1. janvāra. Kā pieteikties un kā atšķirt valsts atbalstu no pašvaldības pabalsta.",
-    "lastmod": "2026-12-12",
+    "description": "Valsts bērna piedzimšanas pabalsts 2027. gadā ir 600 eiro. Uzzini, kā to pieprasīt VSAA un kad atsevišķi jāpiesakās pašvaldības pabalstam.",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pabalstu-izmaksas/berna-piedzimsanas-pabalsts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "understand-benefit",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pabalstu-izmaksas/vecaku-pabalsts/",
-    "title": "Vecāku pabalsts 2026 un nenododamā daļa",
+    "title": "Vecāku pabalsts 2027 un nenododamā daļa",
     "family": "benefit_guide",
     "indexable": true,
     "status": "ready",
-    "description": "Kā atšķiras vecāku pabalsts, bērna kopšanas atvaļinājums un katram vecākam paredzētā nenododamā daļa? Izmaksas secība un svarīgās 2026. gada robežas.",
-    "lastmod": "2026-12-12",
+    "description": "Vecāku pabalsts 2027. gadā. Salīdzini 13 un 19 mēnešu periodus, katra vecāka nenododamo daļu un izmaksu, atgriežoties darbā.",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pabalstu-izmaksas/vecaku-pabalsts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "understand-benefit",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pabalstu-izmaksas/bezdarbnieka-pabalsts/",
@@ -12620,12 +12620,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kad sāk maksāt bezdarbnieka pabalstu, kāpēc svarīgs darba attiecību izbeigšanas pamats un kā mainās piešķirtā summa? NVA un VSAA pieteikumi vienā ceļvedī.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pabalstu-izmaksas/bezdarbnieka-pabalsts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "understand-benefit",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pabalstu-izmaksas/slimibas-pabalsts/",
@@ -12648,40 +12648,40 @@
     "indexable": true,
     "status": "ready",
     "description": "Palīdzība īres, apkures un citu mājokļa rēķinu segšanai. Kā sagatavot dokumentus sociālajam dienestam un kādi noteikumi ir īpaši svarīgi Rīgas iedzīvotājiem.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pabalstu-izmaksas/majokla-pabalsts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "understand-benefit",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/pabalstu-izmaksas/gmi-pabalsts/",
-    "title": "GMI pabalsts 2026 un 2027 Latvijā",
+    "title": "GMI pabalsts 2027 Latvijā",
     "family": "benefit_guide",
     "indexable": true,
     "status": "ready",
-    "description": "Garantētā minimālā ienākuma slieksnis nav vienāda summa katra cilvēka kontā. Salīdzini 2026. un 2027. gada sliekšņus un uzzini, kur pieteikties GMI pabalstam.",
-    "lastmod": "2026-12-12",
+    "description": "GMI pabalsts 2027. gadā. Ienākumu slieksnis pirmajai personai ir 207 eiro, katrai nākamajai 145 eiro. Skaties piemērus un pieteikšanās kārtību.",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pabalstu-izmaksas/gmi-pabalsts/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "understand-benefit",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/nodoklu-kalkulators/",
-    "title": "Nodokļu un algas kalkulators 2026 Latvijā",
+    "title": "Algas kalkulators 2027 Latvijā. Bruto un neto alga",
     "family": "latvia_special",
     "indexable": true,
     "status": "ready",
-    "description": "Aprēķini bruto un neto algu 2026. gadā, IIN, VSAOI un darba devēja izmaksas. Salīdzini grāmatiņu, apgādājamos un aprēķini PVN.",
-    "lastmod": "2026-12-12",
+    "description": "Cik saņemsi uz rokas 2027. gadā? Aprēķini neto vai bruto algu, pārbaudi IIN, sociālās iemaksas, apgādājamo atvieglojumus un darba devēja izmaksas.",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/nodoklu-kalkulators/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "calculate-tax",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/copes-kalendars/",
@@ -12689,13 +12689,13 @@
     "family": "latvia_special",
     "indexable": true,
     "status": "ready",
-    "description": "Kad drīkst makšķerēt līdakas un zandartus? Copes kalendārs 2026–2030, sugu foto, liegumu datumi, loma limiti, licences un seši Latvijas ezeri.",
-    "lastmod": "2026-12-12",
+    "description": "Kad drīkst makšķerēt līdakas un zandartus? Copes kalendārs 2027–2030, sugu foto, liegumu datumi, loma limiti, licences un seši Latvijas ezeri.",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/copes-kalendars/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/adventes-kalendars/",
@@ -12704,26 +12704,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Atver 24 Adventes kalendāra lodziņus no 1. līdz 24. decembrim pēc Latvijas laika. Latviskas svētku idejas, rokdarbi un kopā būšanas mirkļi.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/adventes-kalendars/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
-  },
-  {
-    "url": "/adventes-kalendars/2026/",
-    "title": "Adventes kalendārs 2026 ar 24 atveramiem lodziņiem",
-    "family": "latvia_special",
-    "indexable": true,
-    "status": "ready",
-    "description": "Adventes kalendārs 2026. gadam Latvijā: 24 lodziņi no 1. līdz 24. decembrim, latviskas dāvanu idejas un svētdienu datumi. Atver pēc Rīgas laika.",
-    "lastmod": "2026-12-12",
-    "canonicalPath": "/adventes-kalendars/2026/",
-    "locale": "lv-LV",
-    "pageType": "WebPage",
-    "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/adventes-kalendars/2027/",
@@ -12732,12 +12718,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Adventes kalendārs 2027. gadam Latvijā: 24 lodziņi no 1. līdz 24. decembrim, latviskas dāvanu idejas un svētdienu datumi. Atver pēc Rīgas laika.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/adventes-kalendars/2027/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/adventes-kalendars/2028/",
@@ -12746,12 +12732,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Adventes kalendārs 2028. gadam Latvijā: 24 lodziņi no 1. līdz 24. decembrim, latviskas dāvanu idejas un svētdienu datumi. Atver pēc Rīgas laika.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/adventes-kalendars/2028/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/adventes-kalendars/2029/",
@@ -12760,12 +12746,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Adventes kalendārs 2029. gadam Latvijā: 24 lodziņi no 1. līdz 24. decembrim, latviskas dāvanu idejas un svētdienu datumi. Atver pēc Rīgas laika.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/adventes-kalendars/2029/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/adventes-kalendars/2030/",
@@ -12774,12 +12760,586 @@
     "indexable": true,
     "status": "ready",
     "description": "Adventes kalendārs 2030. gadam Latvijā: 24 lodziņi no 1. līdz 24. decembrim, latviskas dāvanu idejas un svētdienu datumi. Atver pēc Rīgas laika.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/adventes-kalendars/2030/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/drukajamas-veidnes/kalendars-a4/",
+    "title": "2027. gada kalendārs A4 formātā ar nedēļu numuriem",
+    "family": "lv_print",
+    "indexable": true,
+    "status": "ready",
+    "description": "Lejupielādē 2027. gada A4 kalendāru vienā lapā. Izvēlies vertikālu vai horizontālu PDF ar Latvijas svētku dienām un ISO nedēļu numuriem.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/drukajamas-veidnes/kalendars-a4/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "download-template",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/drukajamas-veidnes/darba-laika-uzskaites-tabele/",
+    "title": "Darba laika uzskaites tabele 2027. gadam",
+    "family": "lv_print",
+    "indexable": true,
+    "status": "ready",
+    "description": "Darba laika uzskaites tabele katram 2027. gada mēnesim. Lejupielādē A4 PDF vai aizpildi Excel tabulu ar darba laiku, pārtraukumiem un stundu kopsummu.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/drukajamas-veidnes/darba-laika-uzskaites-tabele/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "download-template",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/drukajamas-veidnes/atvalinajumu-grafiks/",
+    "title": "Atvaļinājumu grafiks 2027. gadam komandai",
+    "family": "lv_print",
+    "indexable": true,
+    "status": "ready",
+    "description": "Atvaļinājumu grafiks līdz astoņiem cilvēkiem. Katrā 2027. gada mēneša A4 lapā atzīmē prombūtni, aizvietošanu un dienas, kurās plāni pārklājas.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/drukajamas-veidnes/atvalinajumu-grafiks/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "download-template",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/drukajamas-veidnes/studiju-planotajs/",
+    "title": "Studiju plānotājs lekcijām, ieskaitēm un eksāmeniem",
+    "family": "lv_print",
+    "indexable": true,
+    "status": "ready",
+    "description": "A4 studiju plānotājs semestrim. Saglabā kursa nosaukumu, ieskaites formu, konsultāciju, nodošanas termiņu un eksāmena datumu vienuviet.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/drukajamas-veidnes/studiju-planotajs/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "download-template",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/stundu-saraksts/a-b-nedelas/",
+    "title": "Stundu saraksts A un B nedēļai drukāšanai",
+    "family": "lv_print",
+    "indexable": true,
+    "status": "ready",
+    "description": "Divu nedēļu stundu saraksts vienā A4 lapā. Ievadi A un B nedēļas sākumu, atzīmē stundu laikus un izdrukā atšķirīgos priekšmetus.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/stundu-saraksts/a-b-nedelas/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "download-template",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/drukajamas-veidnes/lasisanas-dienasgramata/",
+    "title": "Lasīšanas dienasgrāmata skolēniem drukāšanai",
+    "family": "lv_print",
+    "indexable": true,
+    "status": "ready",
+    "description": "Lasīšanas dienasgrāmata A4 formātā. Grāmatas autors, izlasītās lappuses, varoņi un paša vērtējums vienā izdrukā bērniem un vecākiem.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/drukajamas-veidnes/lasisanas-dienasgramata/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "download-template",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/drukajamas-veidnes/majasdarbu-planotajs/",
+    "title": "Mājasdarbu plānotājs nedēļai",
+    "family": "lv_print",
+    "indexable": true,
+    "status": "ready",
+    "description": "Nedēļas mājasdarbu saraksts skolēnam. A4 veidnē atzīmē mācību priekšmetu, uzdevumu, nodošanas dienu un to, kas vēl jāieliek skolas somā.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/drukajamas-veidnes/majasdarbu-planotajs/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "download-template",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/drukajamas-veidnes/gimenes-budzets/",
+    "title": "Ģimenes budžeta plānotājs mēnesim",
+    "family": "lv_print",
+    "indexable": true,
+    "status": "ready",
+    "description": "Ģimenes mēneša budžets PDF formātā un vienkāršs kalkulators. Ievadi ienākumus, mājokļa izmaksas, pirkumus un uzkrājumus, lai redzētu mēneša atlikumu.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/drukajamas-veidnes/gimenes-budzets/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "download-template",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/drukajamas-veidnes/edienkarte-nedelai/",
+    "title": "Ēdienkarte nedēļai un iepirkumu saraksts",
+    "family": "lv_print",
+    "indexable": true,
+    "status": "ready",
+    "description": "Drukājama ēdienkarte nedēļai ar brokastīm, pusdienām, vakariņām un vietu iepirkumu sarakstam. Saglabā A4 veidni un aizpildi to visai ģimenei.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/drukajamas-veidnes/edienkarte-nedelai/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "download-template",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/drukajamas-veidnes/paradumu-kalendars/",
+    "title": "Paradumu kalendārs 2027. gada mēnešiem",
+    "family": "lv_print",
+    "indexable": true,
+    "status": "ready",
+    "description": "A4 paradumu kalendārs 2027. gadam. Izvēlies mēnesi, izdrukā tā datumus un atzīmē lasīšanu, pastaigas vai citas ikdienas nodarbes.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/drukajamas-veidnes/paradumu-kalendars/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "download-template",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/sejas-kalendars/darza-dienasgramata/",
+    "title": "Dārza dienasgrāmata sējai, stādiem un ražai",
+    "family": "lv_print",
+    "indexable": true,
+    "status": "ready",
+    "description": "Izdrukā dārza darbu žurnālu. Atzīmē šķirni, sējas un sadīgšanas dienu, pārstādīšanu, vietu dobē un pirmo ražu, lai salīdzinātu sezonas.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/sejas-kalendars/darza-dienasgramata/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "download-template",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/drukajamas-veidnes/uzkopsanas-grafiks/",
+    "title": "Mājas uzkopšanas grafiks nedēļai",
+    "family": "lv_print",
+    "indexable": true,
+    "status": "ready",
+    "description": "Izdrukā mājas uzkopšanas grafiku. Sadaliet darbus pa telpām un nedēļas dienām, ierakstiet atbildīgo un atzīmējiet paveikto vienā A4 lapā.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/drukajamas-veidnes/uzkopsanas-grafiks/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "download-template",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/adventes-kalendars/uzdevumi-berniem/",
+    "title": "Adventes kalendārs bērniem ar 24 uzdevumiem",
+    "family": "lv_print",
+    "indexable": true,
+    "status": "ready",
+    "description": "24 Adventes uzdevumi bērniem latviešu valodā. Izdrukā divas A4 lapas, izgriez kartītes un ieliec tās decembra aploksnēs vai kalendāra kabatiņās.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/adventes-kalendars/uzdevumi-berniem/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "download-template",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/skolas-brivlaiki/macibu-gada-planotajs/",
+    "title": "Mācību gada plānotājs 2027./2028. gadam",
+    "family": "lv_print",
+    "indexable": true,
+    "status": "ready",
+    "description": "Skolas kalendārs drukāšanai no 2027. gada septembra līdz 2028. gada augustam. Vienā A4 lapā redzami semestri, brīvlaiki un mācību beigas pa klasēm.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/skolas-brivlaiki/macibu-gada-planotajs/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "download-template",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/gramatveza-kalendars/2027/",
+    "title": "Grāmatveža kalendārs 2027. gadam",
+    "family": "lv_tool",
+    "indexable": true,
+    "status": "ready",
+    "description": "Grāmatveža kalendārs 2027. Darba devēja ziņojums, VSAOI un PVN termiņi pa mēnešiem. Pārbaudi brīvdienu ietekmi un saglabā izvēlētos datumus kalendārā.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/gramatveza-kalendars/2027/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "use-calendar-tool",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/stundas-likmes-kalkulators/",
+    "title": "Stundas likmes kalkulators. Alga un darba stundas",
+    "family": "lv_tool",
+    "indexable": true,
+    "status": "ready",
+    "description": "Aprēķini stundas likmi pēc bruto algas un stundu skaita vai nosaki mēneša algu pēc stundas likmes. Var ievadīt arī nepilnas stundas.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/stundas-likmes-kalkulators/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "use-calendar-tool",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/algas-pieauguma-kalkulators/",
+    "title": "Algas pieauguma kalkulators 2027. Bruto un neto starpība",
+    "family": "lv_tool",
+    "indexable": true,
+    "status": "ready",
+    "description": "Salīdzini pašreizējo un piedāvāto bruto algu. Aprēķini pieaugumu procentos, izmaiņas uz rokas mēnesī un starpību par 12 mēnešiem pēc 2027. gada likmēm.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/algas-pieauguma-kalkulators/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "use-calendar-tool",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/gmi-kalkulators/",
+    "title": "GMI kalkulators 2027. Mājsaimniecības ienākumu slieksnis",
+    "family": "lv_tool",
+    "indexable": true,
+    "status": "ready",
+    "description": "Aprēķini 2027. gada GMI slieksni pēc cilvēku skaita un salīdzini ar izvērtētajiem mēneša ienākumiem. Apskati summas sadalījumu un aprēķina piemēru.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/gmi-kalkulators/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "use-calendar-tool",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/ceturksnu-kalendars/",
+    "title": "Ceturkšņu kalendārs 2027. Darba dienas un stundas",
+    "family": "lv_tool",
+    "indexable": true,
+    "status": "ready",
+    "description": "2027. gada ceturkšņi ar sākuma un beigu datumiem, darba dienām, svētkiem un stundām. Izvēlies ceturksni, lai redzētu dalījumu pa mēnešiem.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/ceturksnu-kalendars/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "use-calendar-tool",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/vecuma-kalkulators/",
+    "title": "Vecuma kalkulators gados, mēnešos un dienās",
+    "family": "lv_tool",
+    "indexable": true,
+    "status": "ready",
+    "description": "Aprēķini vecumu šodien vai izvēlētā datumā, kopējo dienu skaitu un laiku līdz nākamajai dzimšanas dienai. Ievadi tikai abus datumus.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/vecuma-kalkulators/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "use-calendar-tool",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/nedelu-skaititajs/",
+    "title": "Nedēļu skaitītājs starp diviem datumiem",
+    "family": "lv_tool",
+    "indexable": true,
+    "status": "ready",
+    "description": "Cik nedēļu ir starp diviem datumiem? Nosaki pilnas nedēļas, atlikušās dienas un datumu pēc izvēlēta nedēļu skaita. Vari ieskaitīt arī beigu dienu.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/nedelu-skaititajs/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "use-calendar-tool",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/laika-kalkulators/",
+    "title": "Laika kalkulators stundām, minūtēm un pārtraukumiem",
+    "family": "lv_tool",
+    "indexable": true,
+    "status": "ready",
+    "description": "Cik stundu ir no darba sākuma līdz beigām? Aprēķini ilgumu arī pāri pusnaktij, atņem pārtraukumu un pārvērt minūtes decimālstundās.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/laika-kalkulators/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "use-calendar-tool",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/laika-joslas/",
+    "title": "Laika starpība starp Latviju un citām valstīm",
+    "family": "lv_tool",
+    "indexable": true,
+    "status": "ready",
+    "description": "Cik ir pulkstenis Londonā, Ņujorkā vai Helsinkos, kad Rīgā ir pusdienlaiks? Izvēlies datumu un pārrēķini Latvijas laiku citā pilsētā.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/laika-joslas/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "use-calendar-tool",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/zelta-stunda/",
+    "title": "Zelta stunda šodien un rīt Latvijas pilsētās",
+    "family": "lv_tool",
+    "indexable": true,
+    "status": "ready",
+    "description": "Atrodi rīta un vakara zelta stundas sākumu un beigas Rīgā vai citā Latvijas pilsētā. Izvēlies datumu un salīdzini ar saullēktu un saulrietu.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/zelta-stunda/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "use-calendar-tool",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/hokejs/2027/",
+    "title": "PČ hokejā 2027. Latvijas izlases spēļu kalendārs",
+    "family": "lv_guide",
+    "indexable": true,
+    "status": "ready",
+    "description": "Latvijas hokeja izlases septiņas grupu spēles 2027. gada pasaules čempionātā. Pretinieki, sākuma laiki Latvijā un Manheimā, PDF un telefona kalendārs.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/hokejs/2027/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "plan-activity",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/pilsetas-svetki/",
+    "title": "Pilsētas svētki Latvijā 2027. Datumi pa pilsētām",
+    "family": "lv_guide",
+    "indexable": true,
+    "status": "ready",
+    "description": "Kad ir pilsētas svētki 2027. gadā? Salīdzini Cēsu, Kuldīgas un Rīgas datumus, pārbaudi rīkotāju ziņas un atzīmē nedēļas nogali kalendārā.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/pilsetas-svetki/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "plan-activity",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/kapusvetki/",
+    "title": "Kapusvētki 2027. Kur meklēt datumus pa novadiem?",
+    "family": "lv_guide",
+    "indexable": true,
+    "status": "ready",
+    "description": "Kapusvētku datumi un avoti pa novadiem. Atrodi draudzes vai pašvaldības paziņojumu, pieraksti kapsētas nosaukumu un saglabā pārbaudīto laiku.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/kapusvetki/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "plan-activity",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/gadatirgi/",
+    "title": "Gadatirgi Latvijā 2027. Tirgus dienas un norises vietas",
+    "family": "lv_guide",
+    "indexable": true,
+    "status": "ready",
+    "description": "Gadatirgi 2027. gadā Rīgā un Rāmavā. Atrodi Doma laukuma tirdziņa noslēgumu, pavasara izstādi un Brīvdabas muzeja gadatirgus nedēļas nogali.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/gadatirgi/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "plan-activity",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/uznemsana-augstskolas/",
+    "title": "Uzņemšana augstskolās 2027. Pieteikšanās un rezultāti",
+    "family": "lv_guide",
+    "indexable": true,
+    "status": "ready",
+    "description": "Kad pieteikties studijām 2027. gadā? Latvijas Universitātes agrā uzņemšana, VUPP pieteikuma termiņi, iestājpārbaudījumi un konkursa rezultāti.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/uznemsana-augstskolas/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "plan-activity",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/atverto-durvju-dienas/",
+    "title": "Atvērto durvju dienas augstskolās 2027. gadā",
+    "family": "lv_guide",
+    "indexable": true,
+    "status": "ready",
+    "description": "Atvērto durvju dienu un izglītības pasākumu kalendārs. Izstāde “Skola 2027” Ķīpsalā, RSU atvērto durvju diena un jautājumi programmu salīdzināšanai.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/atverto-durvju-dienas/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "plan-activity",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/valsts-parbaudes-darbi/9-klase/",
+    "title": "9. klases eksāmeni 2027. Datumi un papildtermiņi",
+    "family": "lv_guide",
+    "indexable": true,
+    "status": "ready",
+    "description": "9. klases eksāmenu grafiks 2027. gadam. Latviešu valoda, matemātika un dabaszinātnes. Pamatlaiks un attaisnota kavējuma datumi atsevišķi.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/valsts-parbaudes-darbi/9-klase/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "plan-activity",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/valsts-parbaudes-darbi/12-klase/",
+    "title": "12. klases eksāmeni 2027. Grafiks pēc līmeņa",
+    "family": "lv_guide",
+    "indexable": true,
+    "status": "ready",
+    "description": "Vidusskolas eksāmenu datumi 2027. gadā. Atlasi priekšmetu, norises laiku un apguves līmeni, salīdzini rakstu un mutvārdu daļas.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/valsts-parbaudes-darbi/12-klase/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "plan-activity",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/valsts-parbaudes-darbi/monitoringa-darbi/",
+    "title": "Monitoringa darbi 2027. gadā pa klasēm",
+    "family": "lv_guide",
+    "indexable": true,
+    "status": "ready",
+    "description": "Monitoringa darbu datumi 2., 3., 5., 6., 8. un 9. klasei 2027. gadā. Tekstpratība, rēķinpratība, dabaszinātnes, svešvalodas un papildu norises.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/valsts-parbaudes-darbi/monitoringa-darbi/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "plan-activity",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/sejas-kalendars/paprika/",
+    "title": "Kad sēt papriku stādiem 2027. gadā?",
+    "family": "lv_guide",
+    "indexable": true,
+    "status": "ready",
+    "description": "Paprikas sējas laiks Latvijā. Izvēlies iespējamo stādīšanas dienu siltumnīcā un aprēķini, kad sēt papriku stādiem un ko pārbaudīt pirms izstādīšanas.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/sejas-kalendars/paprika/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "plan-activity",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/sejas-kalendars/petunijas/",
+    "title": "Kad sēt petūnijas? Sējas laiks un stādu plāns",
+    "family": "lv_guide",
+    "indexable": true,
+    "status": "ready",
+    "description": "Kad Latvijā sēt petūnijas stādiem? Aprēķini sējas dienu pirms plānotās iznešanas ārā. Pārbaudi gaismu, sēklu pārklāšanu un salnu risku.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/sejas-kalendars/petunijas/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "plan-activity",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/sejas-kalendars/kirbji/",
+    "title": "Kad sēt ķirbjus stādiem un stādīt laukā?",
+    "family": "lv_guide",
+    "indexable": true,
+    "status": "ready",
+    "description": "Aprēķini ķirbju sējas datumu pēc iecerētās izstādīšanas dobē. Salīdzini audzēšanu podiņā un sēju tieši laukā pēc salnām.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/sejas-kalendars/kirbji/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "plan-activity",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/uzvardu-kalendars/",
+    "title": "Uzvārdu kalendārs. Kad svin uzvārda dienu?",
+    "family": "lv_guide",
+    "indexable": true,
+    "status": "ready",
+    "description": "Kā atrast uzvārda dienu un ko darīt, ja uzvārda nav sarakstā? Uzzini, ko nozīmē 3. augusts Lielajā uzvārdu kalendārā, un saglabā ģimenes atgādinājumu.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/uzvardu-kalendars/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "plan-activity",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/kalendara-neierakstitie-vardi/",
+    "title": "Kalendārā neierakstīto vārdu diena 2027. gadā",
+    "family": "lv_guide",
+    "indexable": true,
+    "status": "ready",
+    "description": "Kad svin vārda dienu, ja vārda nav kalendārā? 2027. gadā 22. maijs ir sestdiena. Pārbaudi arī paplašināto vārdu sarakstu un saglabā atgādinājumu.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/kalendara-neierakstitie-vardi/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "plan-activity",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/apsveikumi-varda-diena/",
+    "title": "Apsveikumi vārda dienā un kartītes ar vārdu",
+    "family": "lv_guide",
+    "indexable": true,
+    "status": "ready",
+    "description": "Īsi apsveikumi vārda dienā draugam, kolēģim vai kādam no ģimenes. Izvēlies vēlējumu, pievieno uzrunu un lejupielādē kartīti vai kopē tekstu.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/apsveikumi-varda-diena/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "plan-activity",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/apsveikumi-dzimsanas-diena/",
+    "title": "Apsveikumi dzimšanas dienā un veidojama kartīte",
+    "family": "lv_guide",
+    "indexable": true,
+    "status": "ready",
+    "description": "Sirsnīgs dzimšanas dienas apsveikums vai īsa ziņa jubilāram. Izveido kartīti ar uzrunu, savu vēlējumu un parakstu, lejupielādē to kā attēlu.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/apsveikumi-dzimsanas-diena/",
+    "locale": "lv-LV",
+    "pageType": "WebPage",
+    "primaryIntent": "plan-activity",
+    "significantModifiedAt": "2026-12-20"
+  },
+  {
+    "url": "/drukajamas-veidnes/",
+    "title": "Drukājamas A4 veidnes mājām, skolai un darbam",
+    "family": "lv_hub",
+    "indexable": true,
+    "status": "ready",
+    "description": "Lejupielādē A4 plānotājus latviešu valodā. Izvēlies darba laika tabeli, mācību gada kalendāru, nedēļas ēdienkarti vai dārza dienasgrāmatu.",
+    "lastmod": "2026-12-20",
+    "canonicalPath": "/drukajamas-veidnes/",
+    "locale": "lv-LV",
+    "pageType": "CollectionPage",
+    "primaryIntent": "choose-template",
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/nedelas-kalendars/2031/01/",
@@ -12802,12 +13362,12 @@
     "indexable": false,
     "status": "owner_noindex",
     "description": "Latvijas pilsētu, svētku, festivālu, augstskolu un kultūraugu fotogrāfijas ar autoriem, avota failiem un licencēm.",
-    "lastmod": "2026-12-16",
+    "lastmod": "2026-12-20",
     "canonicalPath": "/pilsetas-un-fotografijas/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/blogs/",
@@ -12816,13 +13376,13 @@
     "indexable": true,
     "status": "ready",
     "description": "Praktiski raksti par Latvijas svētkiem, skolas un studiju kalendāriem, laika plānošanu, debesīm un dārzu. Autors Silvis Balodis.",
-    "lastmod": "2026-12-16",
-    "contentSha256": "7a80240e03237e792e28ae699450c063c0ae4f5bfe9af6cdca08f47608ec4332",
+    "lastmod": "2026-12-20",
+    "contentSha256": "08c1e261ef957114b08ce0f07ddeb08bca9efe3c77b4edfa573811a0d9356666",
     "canonicalPath": "/blogs/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "choose-guide",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/blogs/kora-skates-diena-2027-laika-plans/",
@@ -12906,13 +13466,13 @@
     "indexable": true,
     "status": "ready",
     "description": "Piemēri no 2027. līdz 2030. gadam rāda, kāpēc janvāra sākums dažreiz pieder iepriekšējā gada ISO nedēļai un kā pierakstīt darba nedēļas datumu.",
-    "lastmod": "2026-12-16",
-    "contentSha256": "eddf780297ed46395778dd200bdcd08c4e1d6fe241f3670122956b3c6fb1e5fd",
+    "lastmod": "2026-12-20",
+    "contentSha256": "31379abcd73e25cc2b246510a7a9bc0654182a1b7a593aaaea824355b34a5214",
     "canonicalPath": "/blogs/iso-nedelu-numuri-kalendara/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "read-guide",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/blogs/garais-gads-2028-februaris/",
@@ -12951,13 +13511,13 @@
     "indexable": true,
     "status": "ready",
     "description": "2027. gadā Lielā piektdiena ir 26. martā, Pirmās Lieldienas 28. martā un Otrās Lieldienas 29. martā. Kā svētku datumus izmantot ģimenes plānā?",
-    "lastmod": "2026-12-16",
-    "contentSha256": "715119b0e79114372d0b4c0725d8f6bd59695889fc64a6cbf1b8f498670db62a",
+    "lastmod": "2026-12-20",
+    "contentSha256": "e36ae195aeec5cb87d1ca4866be9699f60f754fffcecec1587acfe0bfb711478",
     "canonicalPath": "/blogs/lieldienas-2027-datumi-un-plani/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "read-guide",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/blogs/varda-dienas-tradicionalais-paplasinatais-saraksts/",
@@ -12980,14 +13540,14 @@
     "family": "blog_article",
     "indexable": true,
     "status": "ready",
-    "description": "Apskati 2026./2027. mācību gada brīvlaikus un atšķirīgos mācību beigu datumus pa klasēm. Uzzini, ko pirms brauciena precizēt savā skolā.",
-    "lastmod": "2026-12-16",
-    "contentSha256": "6930a0363a5f93673efa0161ebc40dc5d9e1fb706aa7d25d7e2bef93032ca29f",
+    "description": "Kā 2027. gadā saplānot skolēnu brīvlaikus, kad bērni mācās dažādās klasēs? Pavasara un rudens datumi, eksāmeni un laiks ģimenes braucienam.",
+    "lastmod": "2026-12-20",
+    "contentSha256": "cfda7ef1f904d65748572122df3d34e1e8748041f16b13a7d64039732f672465",
     "canonicalPath": "/blogs/skolas-brivlaiki-2027-gimenes-plans/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "read-guide",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/blogs/studiju-kalendars-sesija-un-brivlaiks/",
@@ -12996,13 +13556,13 @@
     "indexable": true,
     "status": "ready",
     "description": "Kur savas augstskolas kalendārā meklēt semestra sākumu, sesiju un brīvlaiku? Salīdzini publicētos datumus ar savas programmas lekcijām un pārbaudījumiem.",
-    "lastmod": "2026-12-16",
-    "contentSha256": "4e401157b8ecfe9fc64ed572d8eaed079dcd59f4e12f5033615e4676e4dec2da",
+    "lastmod": "2026-12-20",
+    "contentSha256": "8393aa5ca6ea76dfc9a30113af2f032ea2499f90066c434550360289541f6bd9",
     "canonicalPath": "/blogs/studiju-kalendars-sesija-un-brivlaiks/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "read-guide",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/blogs/gimenes-kalendars-nedelas-planosana/",
@@ -13011,13 +13571,13 @@
     "indexable": true,
     "status": "ready",
     "description": "Saliec vienā nedēļas plānā skolu, darbu, nodarbības un braucienus. Piemēri palīdz sadalīt pienākumus un atstāt laiku nokļūšanai no vienas vietas citā.",
-    "lastmod": "2026-12-16",
-    "contentSha256": "461c8dd164da38c297f591fe1ea3b20cbe410f20b25b8a0d624ac2edf226a52d",
+    "lastmod": "2026-12-20",
+    "contentSha256": "6c06f1fbeca3fb5bdbd3cd85320a856fd094ae51489f5c2adab8077bd77d218a",
     "canonicalPath": "/blogs/gimenes-kalendars-nedelas-planosana/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "read-guide",
-    "significantModifiedAt": "2026-12-16"
+    "significantModifiedAt": "2026-12-20"
   },
   {
     "url": "/blogs/darba-dienas-un-stundas-ka-skaitit/",

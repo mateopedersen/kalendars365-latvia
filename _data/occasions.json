@@ -3,7 +3,7 @@
     "slug": "jaungada-diena",
     "title": "Jaungada diena",
     "description": "1. janvāris Latvijā: svētku dienas statuss un nedēļas dienas 2027.–2030. gadā.",
-    "bodyHtml": "<p>Jaungada diena Latvijā ir 1. janvāris. Tā ir valsts noteikta svētku diena, ar kuru sākas jaunais kalendāra gads. 31. decembris kalendārā ir atsevišķa svētku diena Vecgada diena; abus datumus plānotājā ir vērts atzīmēt atsevišķi.</p><p>2027. gadā 1. janvāris ir piektdienā, tādēļ cilvēkam ar ierasto piecu dienu darba nedēļu izveidojas trīs brīvas dienas pēc kārtas. 2028. gadā tas ir sestdienā, bet 2029. un 2030. gadā attiecīgi pirmdienā un otrdienā. Likums neparedz automātisku papildu pirmdienas brīvdienu par katru nedēļas nogalē iekritušu Jaungada dienu.</p><h2>Gadu robeža un nedēļas numurs</h2><p>Datums gada sākumā var piederēt iepriekšējā ISO nedēļu gada pēdējai nedēļai. Piemēram, 2027. gada 1. janvāris ir 2026. gada 53. ISO nedēļā. Tas nemaina svētku datumu vai kalendāra gadu.</p><h2>Datumi 2027.–2030. gadā</h2><div class=\"table-scroll\"><table class=\"data-table\"><thead><tr><th>Datums</th><th>Nedēļas diena</th><th>Kalendāra ieraksts</th><th>Statuss</th></tr></thead><tbody><tr><td><time datetime=\"2027-01-01\">2027. gada 1. janvāris</time></td><td>piektdiena</td><td>Jaungada diena</td><td>Svētku diena</td></tr><tr><td><time datetime=\"2028-01-01\">2028. gada 1. janvāris</time></td><td>sestdiena</td><td>Jaungada diena</td><td>Svētku diena</td></tr><tr><td><time datetime=\"2029-01-01\">2029. gada 1. janvāris</time></td><td>pirmdiena</td><td>Jaungada diena</td><td>Svētku diena</td></tr><tr><td><time datetime=\"2030-01-01\">2030. gada 1. janvāris</time></td><td>otrdiena</td><td>Jaungada diena</td><td>Svētku diena</td></tr></tbody></table></div><p class=\"fineprint\">Avoti pārbaudīti 2026. gada 22. oktobrī. Nākotnes tiesību aktu grozījumi vai pasākumu norises izmaiņas var mainīt plānošanu.</p>",
+    "bodyHtml": "<p>Jaungada diena Latvijā ir 1. janvāris. Tā ir valsts noteikta svētku diena, ar kuru sākas jaunais kalendāra gads. 31. decembris kalendārā ir atsevišķa svētku diena Vecgada diena; abus datumus plānotājā ir vērts atzīmēt atsevišķi.</p><p>2027. gadā 1. janvāris ir piektdienā, tādēļ cilvēkam ar ierasto piecu dienu darba nedēļu izveidojas trīs brīvas dienas pēc kārtas. 2028. gadā tas ir sestdienā, bet 2029. un 2030. gadā attiecīgi pirmdienā un otrdienā. Likums neparedz automātisku papildu pirmdienas brīvdienu par katru nedēļas nogalē iekritušu Jaungada dienu.</p><h2>Gadu robeža un nedēļas numurs</h2><p>Datums gada sākumā var piederēt iepriekšējā ISO nedēļu gada pēdējai nedēļai. Piemēram, 2027. gada 1. janvāris ir iepriekšējā gada 53. ISO nedēļā. Tas nemaina svētku datumu vai kalendāra gadu.</p><h2>Datumi 2027.–2030. gadā</h2><div class=\"table-scroll\"><table class=\"data-table\"><thead><tr><th>Datums</th><th>Nedēļas diena</th><th>Kalendāra ieraksts</th><th>Statuss</th></tr></thead><tbody><tr><td><time datetime=\"2027-01-01\">2027. gada 1. janvāris</time></td><td>piektdiena</td><td>Jaungada diena</td><td>Svētku diena</td></tr><tr><td><time datetime=\"2028-01-01\">2028. gada 1. janvāris</time></td><td>sestdiena</td><td>Jaungada diena</td><td>Svētku diena</td></tr><tr><td><time datetime=\"2029-01-01\">2029. gada 1. janvāris</time></td><td>pirmdiena</td><td>Jaungada diena</td><td>Svētku diena</td></tr><tr><td><time datetime=\"2030-01-01\">2030. gada 1. janvāris</time></td><td>otrdiena</td><td>Jaungada diena</td><td>Svētku diena</td></tr></tbody></table></div><p class=\"fineprint\">Avoti pārbaudīti 2026. gada 22. oktobrī. Nākotnes tiesību aktu grozījumi vai pasākumu norises izmaiņas var mainīt plānošanu.</p>",
     "verified": true,
     "sourceUrls": [
       "https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam"
@@ -63,7 +63,7 @@
       },
       {
         "section": "Plānošana",
-        "text": "Datums gada sākumā var piederēt iepriekšējā ISO nedēļu gada pēdējai nedēļai. Piemēram, 2027. gada 1. janvāris ir 2026. gada 53. ISO nedēļā. Tas nemaina svētku datumu vai kalendāra gadu.",
+        "text": "Datums gada sākumā var piederēt iepriekšējā ISO nedēļu gada pēdējai nedēļai. Piemēram, 2027. gada 1. janvāris ir iepriekšējā gada 53. ISO nedēļā. Tas nemaina svētku datumu vai kalendāra gadu.",
         "sourceUrls": [
           "https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam"
         ]
@@ -1276,12 +1276,12 @@
         "dateSource": "https://likumi.lv/ta/id/367734-par-xxviii-visparejo-latviesu-dziesmu-un-xviiideju-svetku-norises-laiku"
       }
     ],
-    "intro": "XXVIII Vispārējie latviešu dziesmu un XVIII Deju svētki Rīgā ir noteikti no 2028. gada 30. jūnija līdz 9. jūlijam. Norises laiku apstiprina Ministru kabineta rīkojums; par valdības lēmumu 2026. gada 14. aprīlī ziņoja Kultūras ministrija.",
+    "intro": "XXVIII Vispārējie latviešu dziesmu un XVIII Deju svētki Rīgā ir noteikti no 2028. gada 30. jūnija līdz 9. jūlijam. Norises laiku apstiprina Ministru kabineta rīkojums; par valdības lēmumu ziņoja Kultūras ministrija.",
     "photoKey": "songfestival",
     "factNotes": [
       {
         "section": "Nozīme un vēsture",
-        "text": "XXVIII Vispārējie latviešu dziesmu un XVIII Deju svētki Rīgā ir noteikti no 2028. gada 30. jūnija līdz 9. jūlijam. Norises laiku apstiprina Ministru kabineta rīkojums; par valdības lēmumu 2026. gada 14. aprīlī ziņoja Kultūras ministrija.",
+        "text": "XXVIII Vispārējie latviešu dziesmu un XVIII Deju svētki Rīgā ir noteikti no 2028. gada 30. jūnija līdz 9. jūlijam. Norises laiku apstiprina Ministru kabineta rīkojums; par valdības lēmumu ziņoja Kultūras ministrija.",
         "sourceUrls": [
           "https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam",
           "https://likumi.lv/ta/id/367734-par-xxviii-visparejo-latviesu-dziesmu-un-xviiideju-svetku-norises-laiku",
@@ -2544,7 +2544,7 @@
     "slug": "bernu-aizsardzibas-diena",
     "title": "Bērnu aizsardzības diena",
     "description": "1. jūnijs Latvijas kalendārā un atšķirība no skolēnu vasaras brīvlaika.",
-    "bodyHtml": "<p>Starptautiskā bērnu aizsardzības diena Latvijas atzīmējamo dienu sarakstā ir 1. jūnijā. Kalendārā tā ir atsevišķa tēma līdzās skolas gada beigu un vasaras plānošanai. Atzīmējamās dienas statuss nepadara šo datumu par vispārēju brīvdienu.</p><p>1. jūniju nevajadzētu automātiski uztvert kā brīvlaika sākumu ikvienam skolēnam. Mācību gada beigas atšķiras pa klašu grupām, īpaši eksāmenu klasēs. Precīzos datumus nosaka konkrētā mācību gada Ministru kabineta noteikumi.</p><h2>Pārbaudīts piemērs</h2><p>2026./2027. mācību gadā vasaras brīvdienas no 1. jūnija līdz 31. augustam noteiktas 1.–8. un 10.–11. klasei. 9. un 12. klases mācību gada beigu datumi ir citi. Nākamo gadu datumus šeit neaizstājam ar iepriekšējā gada prognozi.</p><h2>Datumi 2027.–2030. gadā</h2><div class=\"table-scroll\"><table class=\"data-table\"><thead><tr><th>Datums</th><th>Nedēļas diena</th><th>Kalendāra ieraksts</th><th>Statuss</th></tr></thead><tbody><tr><td><time datetime=\"2027-06-01\">2027. gada 1. jūnijs</time></td><td>otrdiena</td><td>Starptautiskā bērnu aizsardzības diena</td><td>Atzīmējama diena</td></tr><tr><td><time datetime=\"2028-06-01\">2028. gada 1. jūnijs</time></td><td>ceturtdiena</td><td>Starptautiskā bērnu aizsardzības diena</td><td>Atzīmējama diena</td></tr><tr><td><time datetime=\"2029-06-01\">2029. gada 1. jūnijs</time></td><td>piektdiena</td><td>Starptautiskā bērnu aizsardzības diena</td><td>Atzīmējama diena</td></tr><tr><td><time datetime=\"2030-06-01\">2030. gada 1. jūnijs</time></td><td>sestdiena</td><td>Starptautiskā bērnu aizsardzības diena</td><td>Atzīmējama diena</td></tr></tbody></table></div><p class=\"fineprint\">Avoti pārbaudīti 2026. gada 22. oktobrī. Nākotnes tiesību aktu grozījumi vai pasākumu norises izmaiņas var mainīt plānošanu.</p>",
+    "bodyHtml": "<p>Starptautiskā bērnu aizsardzības diena Latvijas atzīmējamo dienu sarakstā ir 1. jūnijā. Kalendārā tā ir atsevišķa tēma līdzās skolas gada beigu un vasaras plānošanai. Atzīmējamās dienas statuss nepadara šo datumu par vispārēju brīvdienu.</p><p>1. jūniju nevajadzētu automātiski uztvert kā brīvlaika sākumu ikvienam skolēnam. Mācību gada beigas atšķiras pa klašu grupām, īpaši eksāmenu klasēs. Precīzos datumus nosaka konkrētā mācību gada Ministru kabineta noteikumi.</p><h2>Pārbaudīts piemērs</h2><p>2027. gadā vasaras brīvdienas no 1. jūnija līdz 31. augustam noteiktas 1.–8. un 10.–11. klasei. 9. un 12. klases mācību gada beigu datumi ir citi. Nākamo gadu datumus šeit neaizstājam ar iepriekšējā gada prognozi.</p><h2>Datumi 2027.–2030. gadā</h2><div class=\"table-scroll\"><table class=\"data-table\"><thead><tr><th>Datums</th><th>Nedēļas diena</th><th>Kalendāra ieraksts</th><th>Statuss</th></tr></thead><tbody><tr><td><time datetime=\"2027-06-01\">2027. gada 1. jūnijs</time></td><td>otrdiena</td><td>Starptautiskā bērnu aizsardzības diena</td><td>Atzīmējama diena</td></tr><tr><td><time datetime=\"2028-06-01\">2028. gada 1. jūnijs</time></td><td>ceturtdiena</td><td>Starptautiskā bērnu aizsardzības diena</td><td>Atzīmējama diena</td></tr><tr><td><time datetime=\"2029-06-01\">2029. gada 1. jūnijs</time></td><td>piektdiena</td><td>Starptautiskā bērnu aizsardzības diena</td><td>Atzīmējama diena</td></tr><tr><td><time datetime=\"2030-06-01\">2030. gada 1. jūnijs</time></td><td>sestdiena</td><td>Starptautiskā bērnu aizsardzības diena</td><td>Atzīmējama diena</td></tr></tbody></table></div><p class=\"fineprint\">Avoti pārbaudīti 2026. gada 22. oktobrī. Nākotnes tiesību aktu grozījumi vai pasākumu norises izmaiņas var mainīt plānošanu.</p>",
     "verified": true,
     "sourceUrls": [
       "https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam",
@@ -2607,7 +2607,7 @@
       },
       {
         "section": "Plānošana",
-        "text": "2026./2027. mācību gadā vasaras brīvdienas no 1. jūnija līdz 31. augustam noteiktas 1.–8. un 10.–11. klasei. 9. un 12. klases mācību gada beigu datumi ir citi. Nākamo gadu datumus šeit neaizstājam ar iepriekšējā gada prognozi.",
+        "text": "2027. gadā vasaras brīvdienas no 1. jūnija līdz 31. augustam noteiktas 1.–8. un 10.–11. klasei. 9. un 12. klases mācību gada beigu datumi ir citi. Nākamo gadu datumus šeit neaizstājam ar iepriekšējā gada prognozi.",
         "sourceUrls": [
           "https://likumi.lv/ta/id/72608-par-svetku-atceres-un-atzimejamam-dienam",
           "https://likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku"
@@ -6581,7 +6581,7 @@
   {
     "slug": "staro-riga",
     "title": "Staro Rīga",
-    "description": "Staro Rīga 2027: 18.–21. novembrī no plkst. 17.00 līdz 23.00. Publicētie datumi, 2027. gada kalendārs un 2026. gada karte arhīvā.",
+    "description": "Staro Rīga 2027: 18.–21. novembrī no plkst. 17.00 līdz 23.00. Festivāla kalendārs un iepriekšējās norises karte arhīvā.",
     "bodyHtml": "",
     "verified": true,
     "sourceUrls": [
@@ -6615,7 +6615,7 @@
         "title": "Staro Rīga"
       }
     ],
-    "intro": "Staro Rīga ir gaismas mākslas festivāls, kuru iepazīst pastaigā pa pilsētu. Vakara tumsā ēku fasādes, laukumi un parki kļūst par vietu instalācijām un projekcijām. 2026. gadā festivāls notika četrus vakarus no 15. līdz 18. novembrim. Tas sakrīt ar Latvijas Republikas proklamēšanas dienas laiku, taču katram notikumam ir sava programma.",
+    "intro": "Staro Rīga ir gaismas mākslas festivāls, kuru iepazīst pastaigā pa pilsētu. Vakara tumsā ēku fasādes, laukumi un parki kļūst par vietu instalācijām un projekcijām. 2027. gadā festivāls notiks no 18. līdz 21. novembrim. Pirmais vakars sakrīt ar Latvijas Republikas proklamēšanas dienu. Abiem notikumiem ir sava programma.",
     "factNotes": [],
     "type": "festival",
     "dayOff": false,

@@ -3,56 +3,21 @@
   "timeZone": "Europe/Riga",
   "events": [
     {
-      "id": "staro-riga",
-      "title": "Staro Rīga 2026",
-      "url": "/svetki-un-tradicijas/staro-riga/",
-      "start": "2026-11-15",
-      "end": "2026-11-18",
-      "endTime": "23:00",
-      "city": "Rīga",
-      "place": "Gaismas objekti Rīgā",
-      "schedule": "Katru vakaru 17:00–23:00",
-      "summary": "Gaismas festivāls Rīgā. Atver objektu karti un izvēlies savu vakara pastaigu.",
-      "image": "/assets/photos/staro-riga/ratsnams-2011-ef739992fbc1-800.webp",
-      "imageAlt": "Rīgas Rātsnama pulksteņa tornis un gaismas stari naksnīgajās debesīs festivālā Staro Rīga 2011. gadā",
-      "imageCaption": "Rātslaukums festivālā Staro Rīga 2011. gada 18. novembrī. Arhīva foto, nevis 2026. gada programmas attēls.",
-      "imageWidth": 800,
-      "imageHeight": 600,
-      "source": "https://staroriga.lv/lv/news/5638/"
-    },
-    {
       "id": "ziemassvetku-tirdzins-riga",
-      "title": "Rīgas Ziemassvētku tirdziņš 2026–2027",
+      "title": "Rīgas Ziemassvētku tirdziņš 2027. gada janvārī",
       "url": "/pasakumi/ziemassvetku-tirdzins-riga/",
       "start": "2026-11-27",
       "end": "2027-01-03",
       "city": "Rīga",
       "place": "Doma laukums, Vecrīga",
       "schedule": "Atkarīgs no nedēļas dienas",
-      "summary": "Doma laukuma tirdziņš ir labs viena vakara pastaigas mērķis: vispirms apskatīt namiņus, tad ieturēt siltu pauzi un atstāt laiku Vecrīgas ielām. 2026.–2027. gada sezona sākas 27. novembrī un noslēdzas 3. janvārī. Tirdziņa atvēršana un Adventes sākums ir dažādi datumi.",
+      "summary": "Doma laukumā svētku tirdziņu var apmeklēt līdz svētdienai, 2027. gada 3. janvārim. Janvāra pirmās trīs dienas ir ziemas sezonas noslēgums. Ja brauc uz Vecrīgu, pārbaudi tieši savas dienas darba laiku un programmu.",
       "image": "/assets/occasions/christmas-960.webp",
       "imageAlt": "Ziemassvētku tirdziņa namiņi un egle Rīgas vecpilsētas laukumā",
       "imageCaption": "Ziemassvētku tirdziņš Rīgā, 2024. gada 9. decembris. Svētku laika arhīva attēls. Arhīva ilustrācija, nevis jaunās programmas fotogrāfija.",
       "imageWidth": 960,
       "imageHeight": 723,
       "source": "https://vzt.lv/atverta-registracija-dalibai-ziemassvetku-tirdzina-2026-2027-gada-sezona/"
-    },
-    {
-      "id": "bluka-vakars",
-      "title": "Bluķa vakars Brīvdabas muzejā 2026",
-      "url": "/pasakumi/bluka-vakars/",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "city": "Rīga",
-      "place": "Brīvdabas muzejs, Brīvības gatve 440, Rīga",
-      "schedule": "11.00–15.00",
-      "summary": "Bluķa vakara norise Brīvdabas muzejā 2026. gadā paredzēta 19. decembrī 11.00–15.00. Tas ir muzeja pasākums pirms astronomiskajiem saulgriežiem, nevis jauns saulgriežu aprēķina datums.",
-      "image": "/assets/occasions/winter-960.webp",
-      "imageAlt": "Apsniguši koki un Rīgas Kristus Piedzimšanas katedrāle ziemā",
-      "imageCaption": "Rīga ziemā. Vietas noskaņas ilustrācija, nevis Bluķa vakara norises foto.",
-      "imageWidth": 960,
-      "imageHeight": 720,
-      "source": "https://www.liveriga.com/lv/apmekle/pasakumi/brivdabas-pasakumi/ziemas-saulgriezi-bluka-vakars"
     },
     {
       "id": "liepaja-2027-atklasana",
@@ -254,7 +219,7 @@
       "summary": "Gaismas festivāls Rīgā. Pārbaudi publicētos datumus un plāno vakara pastaigu.",
       "image": "/assets/photos/staro-riga/ratsnams-2011-ef739992fbc1-800.webp",
       "imageAlt": "Rīgas Rātsnama pulksteņa tornis un gaismas stari naksnīgajās debesīs festivālā Staro Rīga 2011. gadā",
-      "imageCaption": "Rātslaukums festivālā Staro Rīga 2011. gada 18. novembrī. Arhīva foto, nevis 2026. gada programmas attēls.",
+      "imageCaption": "Rātslaukums festivālā Staro Rīga 2011. gada 18. novembrī. Festivāla arhīva foto.",
       "imageWidth": 800,
       "imageHeight": 600,
       "source": "https://www.liveriga.com/lv/apmekle/pasakumi/festivali-un-svetki/gaismas-festivals-staro-riga-1"
@@ -294,41 +259,24 @@
       "source": "https://220.lv/lv/super/black-friday"
     }
   ],
-  "today": "2026-12-16",
+  "today": "2026-12-20",
   "initial": [
     {
       "id": "ziemassvetku-tirdzins-riga",
-      "title": "Rīgas Ziemassvētku tirdziņš 2026–2027",
+      "title": "Rīgas Ziemassvētku tirdziņš 2027. gada janvārī",
       "url": "/pasakumi/ziemassvetku-tirdzins-riga/",
       "start": "2026-11-27",
       "end": "2027-01-03",
       "city": "Rīga",
       "place": "Doma laukums, Vecrīga",
       "schedule": "Atkarīgs no nedēļas dienas",
-      "summary": "Doma laukuma tirdziņš ir labs viena vakara pastaigas mērķis: vispirms apskatīt namiņus, tad ieturēt siltu pauzi un atstāt laiku Vecrīgas ielām. 2026.–2027. gada sezona sākas 27. novembrī un noslēdzas 3. janvārī. Tirdziņa atvēršana un Adventes sākums ir dažādi datumi.",
+      "summary": "Doma laukumā svētku tirdziņu var apmeklēt līdz svētdienai, 2027. gada 3. janvārim. Janvāra pirmās trīs dienas ir ziemas sezonas noslēgums. Ja brauc uz Vecrīgu, pārbaudi tieši savas dienas darba laiku un programmu.",
       "image": "/assets/occasions/christmas-960.webp",
       "imageAlt": "Ziemassvētku tirdziņa namiņi un egle Rīgas vecpilsētas laukumā",
       "imageCaption": "Ziemassvētku tirdziņš Rīgā, 2024. gada 9. decembris. Svētku laika arhīva attēls. Arhīva ilustrācija, nevis jaunās programmas fotogrāfija.",
       "imageWidth": 960,
       "imageHeight": 723,
       "source": "https://vzt.lv/atverta-registracija-dalibai-ziemassvetku-tirdzina-2026-2027-gada-sezona/"
-    },
-    {
-      "id": "bluka-vakars",
-      "title": "Bluķa vakars Brīvdabas muzejā 2026",
-      "url": "/pasakumi/bluka-vakars/",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "city": "Rīga",
-      "place": "Brīvdabas muzejs, Brīvības gatve 440, Rīga",
-      "schedule": "11.00–15.00",
-      "summary": "Bluķa vakara norise Brīvdabas muzejā 2026. gadā paredzēta 19. decembrī 11.00–15.00. Tas ir muzeja pasākums pirms astronomiskajiem saulgriežiem, nevis jauns saulgriežu aprēķina datums.",
-      "image": "/assets/occasions/winter-960.webp",
-      "imageAlt": "Apsniguši koki un Rīgas Kristus Piedzimšanas katedrāle ziemā",
-      "imageCaption": "Rīga ziemā. Vietas noskaņas ilustrācija, nevis Bluķa vakara norises foto.",
-      "imageWidth": 960,
-      "imageHeight": 720,
-      "source": "https://www.liveriga.com/lv/apmekle/pasakumi/brivdabas-pasakumi/ziemas-saulgriezi-bluka-vakars"
     },
     {
       "id": "liepaja-2027-atklasana",
@@ -363,6 +311,23 @@
       "imageWidth": 500,
       "imageHeight": 781,
       "source": "https://kultura.jelgava.lv/wp-content/uploads/2026/11/Ledus-skulpturu-NOLIKUMS-2027.pdf"
+    },
+    {
+      "id": "zemes-stunda",
+      "title": "Zemes stunda 2027 Latvijā",
+      "url": "/pasakumi/zemes-stunda/",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "city": "Latvija",
+      "place": "Mājās, kopienā vai vietējā rīkotāja pasākumā",
+      "schedule": "20.30–21.30 pēc Latvijas laika",
+      "summary": "WWF 2027. gada Zemes stundai norāda 20. martu plkst. 20.30 pēc vietējā laika. Tā ir iespēja veltīt stundu dabai. Datumu pārbaudi katram gadam: to nedrīkst vienmēr aprēķināt kā pēdējo marta sestdienu.",
+      "image": "/assets/cities-night/riga-night-b42caec573cd.webp",
+      "imageAlt": "Rīga pēc saulrieta",
+      "imageCaption": "Melngalvju nams Rīgā naktī. Vietas ilustrācija, nevis Baltās nakts vai Zemes stundas norises foto.",
+      "imageWidth": 1200,
+      "imageHeight": 675,
+      "source": "https://www.earthhour.org/"
     }
   ]
 }

@@ -28,7 +28,7 @@ Tādēļ nav pareizi sākt skaitīt ar pirmo kalendārā redzamo janvāra rūti�
 ## Piemērs ar 2027. gada sākumu
 {: #section-2}
 
-2027\. gada 1. janvāris ir piektdiena un pieder 2026. gada 53. ISO nedēļai. Pirmdien, 4. janvārī, sākas [2027. gada pirmā ISO nedēļa](/nedelas-kalendars/2027/01/). Abi pieraksti ir savstarpēji saderīgi: datums var būt 2027. gadā, bet nedēļas numuram pievienotais gads vēl ir 2026.
+2027\. gada 1. janvāris ir piektdiena un pieder iepriekšējā gada 53. ISO nedēļai. Pirmdien, 4. janvārī, sākas [2027. gada pirmā ISO nedēļa](/nedelas-kalendars/2027/01/). Ja nedēļu atskaitē iekļauj 1.–3. janvāri, meklē šīs dienas iepriekšējā gada pēdējā nedēļā.
 
 Ja komandā plāno darbu “2027. gada pirmajā nedēļā”, norādi arī datumu intervālu. Cilvēks, kurš skatās uz [mēneša pirmo rindu](/kalendars/2027/janvaris/), citādi var saprast pavisam citu periodu. Īsa piebilde ar pirmdienas un svētdienas datumu ir daudz vērtīgāka par vēlāku strīdu par numuru.
 
@@ -67,7 +67,7 @@ Arī mācību semestra nedēļas numurs ne vienmēr ir ISO numurs. Augstskola va
 ## 2027. gada janvāra pirmais piektdienas termiņš
 {: #section-7}
 
-2027\. gada 1. janvāris ir piektdiena un ietilpst [2026. gada 53. ISO nedēļā](/?date=2027-01-01&view=week). Nākamā pirmdiena, 4. janvāris, sāk 2027. gada 1. ISO nedēļu. Ja pasūtījumam norādīts tikai «1. nedēļa», pajautā, vai ar to domāta nedēļa, kurā ir Jaungada diena, vai ISO nedēļa.
+2027\. gada 1. janvāris ir piektdiena un ietilpst [iepriekšējā gada 53. ISO nedēļā](/?date=2027-01-01&view=week). Nākamā pirmdiena, 4. janvāris, sāk 2027. gada 1. ISO nedēļu. Ja pasūtījumam norādīts tikai «1. nedēļa», pajautā, vai ar to domāta nedēļa, kurā ir Jaungada diena, vai ISO nedēļa.
 
 Ja dalies ar grafiku, palūdz otram cilvēkam pēc ieraksta atrast konkrētu darba dienu. Viņam nav jāmin, vai domāts mēneša rindas numurs, semestra nedēļa vai ISO sistēma. Ja atbilde nav viennozīmīga, papildini virsrakstu un intervālu. Šāda neliela lietošanas pārbaude ir vērtīga arī papīra kalendāram: ailei ar numuru jāatrodas pietiekami atsevišķi no datumiem, un pie gada maiņas jāsaglabā saprotama norāde. Tieši šeit labi izvēlēta leģenda ir svarīgāka par dekoratīvu nedēļas simbolu vai lielu numuru bez paskaidrojuma.
 

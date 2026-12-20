@@ -351,7 +351,7 @@ class PageReadingNotes
     when '/zodiaka-zimes/', '/horoskops/', '/horoskopa-zimes-kalkulators/'
       link('https://spaceplace.nasa.gov/constellations/en/', 'NASA par zvaigznājiem un nakts debesu vērojumiem')
     when '/stundu-saraksts/'
-      link('https://likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku','Ministru kabineta noteikumi par 2026./2027. mācību gada semestriem')
+      link('https://likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku','Ministru kabineta noteikumi par 2027. gada pavasara semestri')
     when '/labojumi/', '/redakcijas-politika/', '/kalendars/', '/meklesana/', '/lietošanas-noteikumi/'
       source(['holidays']).first
     when '/mainu-grafiks/'
@@ -375,7 +375,9 @@ class PageReadingNotes
 
   def for_route(route)
     url=route.fetch('URL path');family=route.fetch('Page family');slug=url.split('/').last;year=route['Year'].to_i;month=SLUGS.index(slug);month+=1 if month
-    note=if url.start_with?('/adventes-kalendars/')
+    note=if family.start_with?('lv_')
+      LatviaTopics.notes(url)
+    elsif url.start_with?('/adventes-kalendars/')
       AdventCalendar.notes(url.split('/')[2]&.to_i)
     elsif url=='/copes-kalendars/'
       FishingGuide.notes
@@ -534,8 +536,9 @@ class PageReadingNotes
     sources = [link('https://likumi.lv/ta/id/50759-izglitibas-likums','Izglītības likums un pārejas noteikumi')]
     sources += source(['holidays'])
     sources += source(['school']) if partial
+    sources << link(SchoolTerms::DECISION, 'IZM lēmums par 2027./2028. mācību gadu') if year==2027 || (year==2028 && !academic)
     related = [link("/svetku-dienas/#{year}/",'Svētku brīvdienas'), link('/valsts-parbaudes-darbi/','Valsts pārbaudes darbu pārskats')]
-    {'heading'=>heading,'paragraphs'=>[intro,check],'icon'=>'school','sources'=>sources,'related'=>related,'basis'=>{'status'=>partial ? 'partially-published' : 'not-published','label'=>label}}
+    {'heading'=>heading,'paragraphs'=>[intro,check],'icon'=>'school','sources'=>sources,'related'=>related,'basis'=>{'status'=>year==2027 ? 'published' : (!academic && year==2028 ? 'partially-published' : 'not-published'),'label'=>label}}
   end
   def occasion_note(article)
     if article['type']=='festival'

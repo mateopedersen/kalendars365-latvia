@@ -38,7 +38,7 @@ test('the date resolver preserves all accepted 2027–2030 dates and precise ast
  assert.deepEqual(resolved['dziesmu-un-deju-svetki'][2027],[]);
 });
 
-test('every new day guide renders five years, four date answers and practical information without duplicate prose',()=>{
+test('every new day guide renders four planning years, four date answers and practical information without duplicate prose',()=>{
  for(const r of rows){
   const id=slug(r),html=fs.readFileSync('_site/svetki-un-tradicijas/'+id+'/index.html','utf8');
   assert(html.includes('data-occasion-guide="'+id+'"'),id);
@@ -47,10 +47,10 @@ test('every new day guide renders five years, four date answers and practical in
   assert.equal((faq?.match(/<summary>/g)||[]).length,4,id);
   for(const year of [2027,2028,2029,2030])assert(faq.includes(year+'. gadā?'),id);
   assert(!html.includes('data-page-reading'),id+' duplicate generic guide');
-  for(const year of [2026,2027,2028,2029,2030])for(const row of resolved[id][year]){
+  for(const year of [2027,2028,2029,2030])for(const row of resolved[id][year]){
    const date=row.date,anchor='id="datums-'+date+'"';
    assert.equal(html.split(anchor).length-1,1,id+' '+date);
-   assert(html.includes(year===2026?'href="/?date='+date+'&amp;view=day"':'?date='+date+'&amp;view=day#calendar-app"'),id+' calendar destination');
+   assert(html.includes('?date='+date+'&amp;view=day#calendar-app"'),id+' calendar destination');
   }
  }
 });

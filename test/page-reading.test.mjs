@@ -148,17 +148,22 @@ test('garden month notes follow resolved source windows, including protected win
 
 test('unpublished school pages and the 2031 boundary stay indexable without fabricating confirmed schedules',()=>{
   const pending=Object.entries(notes).filter(([,n])=>n.basis?.status==='not-published');
-  assert.equal(pending.length,7);
-  const partial='/skolas-brivlaiki/2027/';
+  assert.equal(pending.length,5);
+  const partial='/skolas-brivlaiki/2028/';
   assert.equal(notes[partial].basis.status,'partially-published');
   assert.equal(manifest.find(x=>x.url===partial).status,'school_dates_partial');
-  const html=fs.readFileSync(path.join(root,'_site/skolas-brivlaiki/2027/index.html'),'utf8');
-  const confirmed=html.match(/<section[^>]+data-school-confirmed>[\s\S]*?<\/section>/)?.[0];
-  assert.ok(confirmed);
-  for(const date of ['2027-01-01','2027-03-08','2027-03-12','2027-06-01','2027-06-11','2027-06-18','2027-08-31']){
-    assert.ok(confirmed.includes('datetime="'+date+'"'),date);
+  for(const [slug,dates] of Object.entries({
+    '2027':['2027-03-08','2027-03-12','2027-06-01','2027-06-11','2027-06-18','2027-08-31','2027-10-18','2027-10-22','2027-12-20','2027-12-31'],
+    '2027-28':['2027-10-18','2027-10-22','2027-12-20','2027-12-31','2028-03-13','2028-03-17','2028-06-01','2028-06-09','2028-06-16','2028-08-31']
+  })){
+    const url='/skolas-brivlaiki/'+slug+'/';
+    assert.equal(notes[url].basis.status,'published');
+    assert.equal(manifest.find(x=>x.url===url).status,'ready');
+    const html=fs.readFileSync(path.join(root,'_site',url,'index.html'),'utf8');
+    assert.ok(html.includes('data-school-confirmed'));
+    for(const date of dates)assert.ok(html.includes('datetime="'+date+'"'), date);
+    assert.ok(html.includes('372979-par-2027-2028-'));
   }
-  assert.match(html,/2027\. gada septembris līdz decembris/);
   for(const [url,note] of pending){
     const page=manifest.find(x=>x.url===url);
     assert.equal(page.indexable,true,url);
@@ -206,7 +211,11 @@ test('built HTML contains the notes as visible, escaped main content without dis
       assert(!html.includes('data-page-reading'),'Avoid a second generic guide below the complete festival article');
       continue;
     }
-    if(url.startsWith('/adventes-kalendars/')) {
+    if(url==='/adventes-kalendars/uzdevumi-berniem/') {
+      assert(html.includes('data-lv-topic="advent"'));
+      assert.equal((html.match(/<details class="lv-workbench">[\s\S]*?<\/details>/)?.[0].match(/<li>/g)??[]).length,24);
+      assert(html.includes('/downloads/veidnes/advent/'));
+    } else if(url.startsWith('/adventes-kalendars/')) {
       assert(html.includes('data-advent-calendar'));
       assert.equal((html.match(/data-advent-day=/g)||[]).length,24);
       assert(!html.includes('data-page-reading'));

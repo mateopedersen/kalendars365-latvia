@@ -6,10 +6,10 @@
     {
       "slug": "ziemassvetku-tirdzins-riga",
       "url": "/pasakumi/ziemassvetku-tirdzins-riga/",
-      "title": "Rīgas Ziemassvētku tirdziņš 2026–2027",
+      "title": "Rīgas Ziemassvētku tirdziņš 2027. gada janvārī",
       "category": "Ziemas pilsēta",
       "city": "Rīga",
-      "dateLabel": "27.11.2026.–03.01.2027.",
+      "dateLabel": "Līdz 03.01.2027.",
       "start": "2026-11-27",
       "end": "2027-01-03",
       "time": "Atkarīgs no nedēļas dienas",
@@ -30,7 +30,7 @@
           "kind": "Noteikumi un skaidrojumi"
         }
       ],
-      "intro": "Doma laukuma tirdziņš ir labs viena vakara pastaigas mērķis: vispirms apskatīt namiņus, tad ieturēt siltu pauzi un atstāt laiku Vecrīgas ielām. 2026.–2027. gada sezona sākas 27. novembrī un noslēdzas 3. janvārī. Tirdziņa atvēršana un Adventes sākums ir dažādi datumi.",
+      "intro": "Doma laukumā svētku tirdziņu var apmeklēt līdz svētdienai, 2027. gada 3. janvārim. Janvāra pirmās trīs dienas ir ziemas sezonas noslēgums. Ja brauc uz Vecrīgu, pārbaudi tieši savas dienas darba laiku un programmu.",
       "sections": [
         {
           "title": "Darba laiks parastajā nedēļā",
@@ -58,7 +58,7 @@
         },
         {
           "title": "Maršruts īsai pastaigai Vecrīgā",
-          "text": "Izvēlies Doma laukumu kā vienu pieturu un ieplāno atgriešanos uz sabiedrisko transportu. 2026./2027. gada tirdziņš turpinās pāri gadu mijai. Ja iecerēta vizīte 31. decembrī vai 1. janvārī, atver tieši svētku dienas darba laiku rīkotāja programmā."
+          "text": "Izvēlies Doma laukumu kā vienu pieturu un ieplāno atgriešanos uz sabiedrisko transportu. Ziemas tirdziņš turpinās pāri gadu mijai. Ja iecerēta vizīte 31. decembrī vai 1. janvārī, atver tieši svētku dienas darba laiku rīkotāja programmā."
         }
       ],
       "related": [
@@ -68,7 +68,7 @@
       ],
       "pending": false,
       "checkedAt": "2026-11-15",
-      "description": "Rīgas Ziemassvētku tirdziņš Doma laukumā no 2026. gada 27. novembra līdz 2027. gada 3. janvārim. Salīdzini darba laiku darbdienās un nedēļas nogalēs.",
+      "description": "Rīgas Ziemassvētku tirdziņš Doma laukumā ir atvērts līdz 2027. gada 3. janvārim. Darba laiks, svētku dienas un pastaigas maršruts Vecrīgā.",
       "mapQuery": "Doma laukums, Rīga, Latvia",
       "checklist": [
         "Izvēlētās dienas darba laiks, īpaši svētku vakarā.",
@@ -101,7 +101,7 @@
         }
       ],
       "confirmed": [
-        "27.11.2026.–03.01.2027.",
+        "Līdz 03.01.2027.",
         "Doma laukums, Vecrīga",
         "Atkarīgs no nedēļas dienas"
       ],
@@ -112,17 +112,12 @@
       "queryName": "Rīgas Ziemassvētku tirdziņš",
       "whenQuestion": "Kad notiek Rīgas Ziemassvētku tirdziņš?",
       "whereQuestion": "Kur notiek Rīgas Ziemassvētku tirdziņš?",
-      "dateOverviewTitle": "Rīgas Ziemassvētku tirdziņa datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Rīgas Ziemassvētku tirdziņa datumi 2027.–2030. gadā",
       "editionDates": [
         {
-          "year": 2026,
-          "date": "27.11.2026.–03.01.2027.",
-          "status": "Datums publicēts; detalizēto programmu pārbaudi avotā."
-        },
-        {
           "year": 2027,
-          "date": "Vēl nav izziņots",
-          "status": "Jaunās sezonas datums jāpārbauda pie rīkotāja."
+          "date": "1.–3. janvāris",
+          "status": "Ziemas sezonas noslēgums. Nākamās sezonas sākums vēl nav izziņots."
         },
         {
           "year": 2028,
@@ -143,7 +138,7 @@
       "quickAnswers": [
         {
           "question": "Kad notiek Rīgas Ziemassvētku tirdziņš?",
-          "answer": "Publicētais datums ir 27.11.2026.–03.01.2027. Atkarīgs no nedēļas dienas."
+          "answer": "Sezona noslēdzas 2027. gada 3. janvārī. Nākamā tirdziņa atklāšanas datumu pārbaudi rīkotāja vietnē."
         },
         {
           "question": "Kur notiek Rīgas Ziemassvētku tirdziņš?",
@@ -184,7 +179,7 @@
           "kind": "Noteikumi un skaidrojumi"
         }
       ],
-      "intro": "2027. gadā Latvijas Republikas proklamēšanas diena ir ceturtdiena, 18. novembris. Pašvaldības detalizētā svētku programma vēl nav publicēta. Zemāk arhīvā var apskatīt 2026. gada norises.",
+      "intro": "2027. gadā Latvijas Republikas proklamēšanas diena ir ceturtdiena, 18. novembris. Pašvaldības detalizētā svētku programma vēl nav publicēta. Zemāk arhīvā var apskatīt iepriekšējā gada norises.",
       "sections": [
         {
           "title": "Parāde un dienas norises",
@@ -251,9 +246,9 @@
         }
       ],
       "confirmed": [
-        "18.11.2026.",
-        "Brīvības laukums, 11. novembra krastmala un citas Rīgas vietas",
-        "Atsevišķas norises 10.00–23.00"
+        "18.11.2027. ir ceturtdiena",
+        "Latvijas Republikas proklamēšanas diena",
+        "Rīgas programma vēl jāizziņo"
       ],
       "toCheck": [
         "Izvēlētās norises sākuma laiks un nokļūšana līdz tai",
@@ -262,13 +257,8 @@
       "queryName": "18. novembra pasākumi Rīgā",
       "whenQuestion": "Kad notiek 18. novembra pasākumi Rīgā?",
       "whereQuestion": "Kur notiek 18. novembra pasākumi Rīgā?",
-      "dateOverviewTitle": "18. novembra pasākumu Rīgā datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "18. novembra pasākumu Rīgā datumi 2027.–2030. gadā",
       "editionDates": [
-        {
-          "year": 2026,
-          "date": "18.11.2026.",
-          "status": "Iepriekšējā norise. Programmas arhīvs."
-        },
         {
           "year": 2027,
           "date": "18.11.2027.",
@@ -297,9 +287,10 @@
         },
         {
           "question": "Kur notiek 18. novembra pasākumi Rīgā?",
-          "answer": "Brīvības laukums un 11. novembra krastmala bija 2026. gada norises vietas. 2027. gadā pirms brauciena pārbaudi Rīgas pašvaldības programmu."
+          "answer": "Brīvības laukums un 11. novembra krastmala bija iepriekšējā gada norises vietas. 2027. gadā pirms brauciena pārbaudi Rīgas pašvaldības programmu."
         }
-      ]
+      ],
+      "holidayDate": "2027-11-18"
     },
     {
       "slug": "liepaja-2027-atklasana",
@@ -409,13 +400,8 @@
       "queryName": "Liepāja 2027 atklāšana",
       "whenQuestion": "Kad notiek Liepāja 2027 atklāšana?",
       "whereQuestion": "Kur notiek Liepāja 2027 atklāšana?",
-      "dateOverviewTitle": "Liepāja 2027 atklāšanas datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Liepāja 2027 atklāšanas datumi 2027.–2030. gadā",
       "editionDates": [
-        {
-          "year": 2026,
-          "date": "Neattiecas",
-          "status": "Liepāja 2027 gada atklāšana nav ikgadējs pasākums."
-        },
         {
           "year": 2027,
           "date": "22.–24.01.2027.",
@@ -535,7 +521,7 @@
       ],
       "faq": [
         {
-          "question": "Vai 2026. gada biļetes cena der 2027. gadam?",
+          "question": "Vai iepriekšējās sezonas biļetes cena der 2027. gadam?",
           "answer": "Nē. Šajā lapā nav pārnestas vecās cenas. Jaunās sezonas piedāvājums jāpārbauda pirms pirkuma."
         },
         {
@@ -555,13 +541,8 @@
       "queryName": "Ledus skulptūru festivāls Jelgavā",
       "whenQuestion": "Kad notiek Ledus skulptūru festivāls Jelgavā?",
       "whereQuestion": "Kur notiek Ledus skulptūru festivāls Jelgavā?",
-      "dateOverviewTitle": "Ledus skulptūru festivāla Jelgavā datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Ledus skulptūru festivāla Jelgavā datumi 2027.–2030. gadā",
       "editionDates": [
-        {
-          "year": 2026,
-          "date": "Nav pārbaudīts",
-          "status": "Šajā ceļvedī nav apstiprinātas informācijas par 2026. gada norisi."
-        },
         {
           "year": 2027,
           "date": "06.–07.02.2027.",
@@ -704,13 +685,8 @@
       "queryName": "Zemes stunda",
       "whenQuestion": "Kad notiek Zemes stunda?",
       "whereQuestion": "Kur notiek Zemes stunda?",
-      "dateOverviewTitle": "Zemes stundas datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Zemes stundas datumi 2027.–2030. gadā",
       "editionDates": [
-        {
-          "year": 2026,
-          "date": "Nav pārbaudīts",
-          "status": "Šajā ceļvedī nav apstiprinātas informācijas par 2026. gada norisi."
-        },
         {
           "year": 2027,
           "date": "20.03.2027.",
@@ -845,13 +821,8 @@
       "queryName": "Ēnu diena",
       "whenQuestion": "Kad notiek Ēnu diena?",
       "whereQuestion": "Kur notiek Ēnu diena?",
-      "dateOverviewTitle": "Ēnu dienas datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Ēnu dienas datumi 2027.–2030. gadā",
       "editionDates": [
-        {
-          "year": 2026,
-          "date": "Nav pārbaudīts",
-          "status": "Šajā ceļvedī nav apstiprinātas informācijas par 2026. gada norisi."
-        },
         {
           "year": 2027,
           "date": "07.04.2027.",
@@ -992,13 +963,8 @@
       "queryName": "Lielā talka",
       "whenQuestion": "Kad notiek Lielā talka?",
       "whereQuestion": "Kur notiek Lielā talka?",
-      "dateOverviewTitle": "Lielās talkas datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Lielās talkas datumi 2027.–2030. gadā",
       "editionDates": [
-        {
-          "year": 2026,
-          "date": "Nav pārbaudīts",
-          "status": "Šajā ceļvedī nav apstiprinātas informācijas par 2026. gada norisi."
-        },
         {
           "year": 2027,
           "date": "24.04.2027.",
@@ -1145,13 +1111,8 @@
       "queryName": "Rimi Rīgas maratons",
       "whenQuestion": "Kad notiek Rimi Rīgas maratons?",
       "whereQuestion": "Kur notiek Rimi Rīgas maratons?",
-      "dateOverviewTitle": "Rimi Rīgas maratona datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Rimi Rīgas maratona datumi 2027.–2030. gadā",
       "editionDates": [
-        {
-          "year": 2026,
-          "date": "Nav pārbaudīts",
-          "status": "Šajā ceļvedī nav apstiprinātas informācijas par 2026. gada norisi."
-        },
         {
           "year": 2027,
           "date": "15.–16.05.2027.",
@@ -1190,14 +1151,20 @@
       "title": "Muzeju nakts Latvijā 2027",
       "category": "Kultūra naktī",
       "city": "Latvija",
-      "dateLabel": "2027. gada datums vēl jāizziņo",
+      "dateLabel": "22.05.2027. · Ventspils",
       "start": "2026-05-23",
       "end": null,
-      "time": "Katrai dalībvietai savs grafiks",
-      "place": "Muzeji un citas dalībvietas visā Latvijā",
-      "admission": "Ieeju, rezervāciju un aktivitāšu nosacījumus pārbaudi pie dalībvietas.",
+      "time": "Pils vakara programmu un pēdējās ieejas laiku precizē muzejā.",
+      "place": "Livonijas ordeņa pils, Ventspils",
+      "admission": "Ieeja pilī bez maksas. Atsevišķām nodarbībām pārbaudi pieteikšanos.",
       "photo": "occasion:valsts-valodas-diena",
       "sources": [
+        {
+          "title": "VisitVentspils — Muzeju nakts Livonijas ordeņa pilī",
+          "url": "https://www.visitventspils.com/pasakums/starptautiska-muzeju-nakts-livonijas-ordena-pili/",
+          "kind": "2027. gada pasākums",
+          "purpose": "22.05.2027. Livonijas ordeņa pils, Ventspils."
+        },
         {
           "title": "Kultūras ministrijas Muzeju nakts lapa",
           "url": "https://www.km.gov.lv/lv/muzeju-nakts",
@@ -1205,13 +1172,13 @@
           "kind": "Arhīvs / nākamie paziņojumi"
         },
         {
-          "title": "2026. gada Latvijas norise",
+          "title": "iepriekšējā gada Latvijas norise",
           "url": "https://www.km.gov.lv/lv/jaunums/akcija-muzeju-nakts-2026-makslas-muzejos",
-          "purpose": "2026. gada norises piemērs; nav 2027. gada programmas apstiprinājums.",
+          "purpose": "iepriekšējā gada norises piemērs; nav 2027. gada programmas apstiprinājums.",
           "kind": "Arhīvs / nākamie paziņojumi"
         }
       ],
-      "intro": "Latvijas Muzeju nakts 2027. gada datumu un dalībnieku programmu pārbaudi Kultūras ministrijas lapā. Zemāk saglabāts 2026. gada piemērs.",
+      "intro": "Ventspils muzeju kalendārā Muzeju nakts paredzēta sestdien, 22. maijā. Livonijas ordeņa pilī ieeja būs bez maksas. Citu Latvijas muzeju programmu un pēdējās ieejas laiku pārbaudi pie katra muzeja.",
       "sections": [
         {
           "title": "Divas vai trīs pieturas",
@@ -1219,7 +1186,7 @@
         },
         {
           "title": "Programma un rezervācijas",
-          "text": "Izstāde, ekskursija un darbnīca nav viens piedāvājums. Pat pie brīvas kopējās ieejas konkrētai nodarbībai var būt rezervācija vai vietu limits. Nosacījumus pārbaudi izvēlētā muzeja lapā. Iepriekšējo programmu raksturo 2026. gada mākslas muzeju paziņojums; tas nav jaunās sezonas piedāvājums."
+          "text": "Izstāde, ekskursija un darbnīca nav viens piedāvājums. Pat pie brīvas kopējās ieejas konkrētai nodarbībai var būt rezervācija vai vietu limits. Nosacījumus pārbaudi izvēlētā muzeja lapā. Iepriekšējo programmu raksturo iepriekšējā gada mākslas muzeju paziņojums; tas nav jaunās sezonas piedāvājums."
         },
         {
           "title": "Vakars ar bērniem",
@@ -1227,7 +1194,7 @@
         },
         {
           "title": "Ko sagatavot 2027. gadam",
-          "text": "Saglabā interesējošo muzeju sarakstu. Pēc Latvijas datuma izziņošanas pārbaudi dalību no jauna. 2026. gada iestāžu saraksts nav solījums par nākamo sezonu. Kultūras vakarus salīdzini arī Baltās nakts un Leģendu nakts ceļvežos; tajos atšķiras vietas, ieeja un datuma apstiprinājums."
+          "text": "Saglabā interesējošo muzeju sarakstu. Pēc Latvijas datuma izziņošanas pārbaudi dalību no jauna. Iepriekšējās norises iestāžu saraksts nav solījums par nākamo sezonu. Kultūras vakarus salīdzini arī Baltās nakts un Leģendu nakts ceļvežos; tajos atšķiras vietas, ieeja un datuma apstiprinājums."
         },
         {
           "title": "Mazāks maršruts, vairāk laika ekspozīcijai",
@@ -1244,8 +1211,8 @@
         "zinatnieku-nakts"
       ],
       "pending": true,
-      "checkedAt": "2026-11-15",
-      "description": "Kad Latvijā notiks Muzeju nakts 2027? Kur pārbaudīt datumu, rezervēt darbnīcu un atrast pēdējo ieeju. 2026. gada programma atstāta salīdzināšanai.",
+      "checkedAt": "2026-12-20",
+      "description": "Muzeju nakts 2027 Ventspilī notiks 22. maijā. Uzzini, kur pārbaudīt citu Latvijas muzeju programmu, ieejas laiku un darbnīcu rezervācijas.",
       "checklist": [
         "Attiecīgā gada dalībmuzeju saraksts.",
         "Atsevišķas ekskursijas rezervācija un dalībnieku skaits.",
@@ -1254,11 +1221,11 @@
       "closing": "Divi tuvumā esoši muzeji var dot pilnvērtīgāku vakaru nekā garš saraksts pretējos pilsētas galos. Nākamo apmeklējumu rezervē tikai pēc jaunās programmas publicēšanas.",
       "visitPlan": [
         {
-          "label": "Tagad",
-          "text": "Izveido interesējošo muzeju sarakstu bez izdomāta 2027. gada laika."
+          "label": "Izvēlies apmeklējumu",
+          "text": "Ventspilī atzīmē 22. maiju. Ja dodies uz citu pilsētu, vispirms atrodi tās muzeja paziņojumu."
         },
         {
-          "label": "Pēc izziņošanas",
+          "label": "Pirms brauciena",
           "text": "Izvēlies īsu maršrutu un piesaki nepieciešamās rezervācijas."
         },
         {
@@ -1268,8 +1235,8 @@
       ],
       "faq": [
         {
-          "question": "Vai 2027. gada Latvijas datums jau ir apstiprināts?",
-          "answer": "Šeit pārbaudītajos avotos tas vēl nav izziņots. 2026. gada datums netiek pasniegts kā nākamās norises datums."
+          "question": "Vai 22. maijā durvis vērs visi Latvijas muzeji?",
+          "answer": "Ventspils datumam ir konkrēta norises vieta. Citu muzeju dalību un darba laiku pārbaudi kopējā programmā vai paša muzeja vietnē."
         },
         {
           "question": "Vai visas aktivitātes vienmēr ir bez rezervācijas?",
@@ -1277,28 +1244,23 @@
         }
       ],
       "confirmed": [
-        "2027. gada datums vēl jāizziņo",
-        "Muzeji un citas dalībvietas visā Latvijā",
-        "Katrai dalībvietai savs grafiks"
+        "22.05.2027. · Ventspils",
+        "Livonijas ordeņa pils, Ventspils",
+        "Ieeja pilī bez maksas. Atsevišķām nodarbībām pārbaudi pieteikšanos."
       ],
       "toCheck": [
-        "Nākamās sezonas Latvijas datums",
-        "Jaunās programmas dalībvietas, stundas un rezervācija"
+        "Pēdējās izmaiņas rīkotāja paziņojumā",
+        "Pārējo dalībvietu adrese, programma un ieejas nosacījumi"
       ],
       "queryName": "Muzeju nakts",
       "whenQuestion": "Kad notiek Muzeju nakts?",
       "whereQuestion": "Kur notiek Muzeju nakts?",
-      "dateOverviewTitle": "Muzeju nakts datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Muzeju nakts datumi 2027.–2030. gadā",
       "editionDates": [
         {
-          "year": 2026,
-          "date": "23.05.2026.",
-          "status": "Iepriekšējā norise. Programmas arhīvs."
-        },
-        {
           "year": 2027,
-          "date": "Vēl nav izziņots",
-          "status": "Jaunās sezonas datums jāpārbauda pie rīkotāja."
+          "date": "22.05.2027.",
+          "status": "Muzeju nakts Livonijas ordeņa pilī. Citu vietu norises pārbaudi pie rīkotājiem."
         },
         {
           "year": 2028,
@@ -1319,13 +1281,20 @@
       "quickAnswers": [
         {
           "question": "Kad notiek Muzeju nakts?",
-          "answer": "Iepriekšējā pārbaudītā norise: 2027. gada datums vēl jāizziņo Nākamās sezonas datums vēl nav izziņots."
+          "answer": "Livonijas ordeņa pilī Ventspilī tā būs 2027. gada 22. maijā. Vienotu Latvijas programmu meklē Kultūras ministrijas vietnē."
         },
         {
           "question": "Kur notiek Muzeju nakts?",
-          "answer": "Muzeji un citas dalībvietas visā Latvijā. Pirms brauciena pārbaudi izvēlētās norises adresi un ieejas nosacījumus."
+          "answer": "Livonijas ordeņa pils, Ventspils. Citas vietas un to programmas pārbaudi atsevišķi."
         }
-      ]
+      ],
+      "venue": {
+        "day": "2027-05-22",
+        "city": "Ventspils",
+        "url": "https://www.visitventspils.com/pasakums/starptautiska-muzeju-nakts-livonijas-ordena-pili/",
+        "name": "Muzeju nakts Livonijas ordeņa pilī"
+      },
+      "mapQuery": "Livonijas ordeņa pils, Ventspils"
     },
     {
       "slug": "rigas-operas-festivals",
@@ -1436,13 +1405,8 @@
       "queryName": "Rīgas operas festivāls",
       "whenQuestion": "Kad notiek Rīgas operas festivāls?",
       "whereQuestion": "Kur notiek Rīgas operas festivāls?",
-      "dateOverviewTitle": "Rīgas operas festivāla datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Rīgas operas festivāla datumi 2027.–2030. gadā",
       "editionDates": [
-        {
-          "year": 2026,
-          "date": "Nav pārbaudīts",
-          "status": "Šajā ceļvedī nav apstiprinātas informācijas par 2026. gada norisi."
-        },
         {
           "year": 2027,
           "date": "02.–19.06.2027.",
@@ -1578,13 +1542,8 @@
       "queryName": "Sarunu festivāls LAMPA",
       "whenQuestion": "Kad notiek sarunu festivāls LAMPA?",
       "whereQuestion": "Kur notiek sarunu festivāls LAMPA?",
-      "dateOverviewTitle": "Sarunu festivāla LAMPA datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Sarunu festivāla LAMPA datumi 2027.–2030. gadā",
       "editionDates": [
-        {
-          "year": 2026,
-          "date": "Nav pārbaudīts",
-          "status": "Šajā ceļvedī nav apstiprinātas informācijas par 2026. gada norisi."
-        },
         {
           "year": 2027,
           "date": "02.–03.07.2027.",
@@ -1726,13 +1685,8 @@
       "queryName": "Festivāls Summer Sound",
       "whenQuestion": "Kad notiek festivāls Summer Sound?",
       "whereQuestion": "Kur notiek festivāls Summer Sound?",
-      "dateOverviewTitle": "Festivāla Summer Sound datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Festivāla Summer Sound datumi 2027.–2030. gadā",
       "editionDates": [
-        {
-          "year": 2026,
-          "date": "Nav pārbaudīts",
-          "status": "Šajā ceļvedī nav apstiprinātas informācijas par 2026. gada norisi."
-        },
         {
           "year": 2027,
           "date": "30.–31.07.2027.",
@@ -1873,13 +1827,8 @@
       "queryName": "Rīgas dzimšanas diena",
       "whenQuestion": "Kad notiek Rīgas dzimšanas dienas svinības?",
       "whereQuestion": "Kur notiek Rīgas dzimšanas dienas svinības?",
-      "dateOverviewTitle": "Rīgas dzimšanas dienas datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Rīgas dzimšanas dienas datumi 2027.–2030. gadā",
       "editionDates": [
-        {
-          "year": 2026,
-          "date": "Nav pārbaudīts",
-          "status": "Šajā ceļvedī nav apstiprinātas informācijas par 2026. gada norisi."
-        },
         {
           "year": 2027,
           "date": "14.08.2027.",
@@ -1918,30 +1867,36 @@
       "title": "Senās uguns nakts Latvijā 2027",
       "category": "Piekrastes tradīcijas",
       "city": "Latvijas piekraste",
-      "dateLabel": "2027. gada vietējās norises vēl jāizziņo",
+      "dateLabel": "28.08.2027. · Staldzene",
       "start": "2026-08-29",
       "end": null,
-      "time": "Staldzenes 2026. gada piemērs 20.00–22.00",
-      "place": "Latvijas piekraste; pārbaudītais piemērs Staldzenes stāvkrastā",
-      "admission": "Staldzenes 2026. gada norisē ieeja bija bez maksas.",
+      "time": "Sākums plkst. 20.00. Beigu laiks nav norādīts.",
+      "place": "Staldzenes stāvkrasts, Bangu iela 61, Ventspils",
+      "admission": "Ventspils tūrisma kalendārā norādīta bezmaksas ieeja.",
       "photo": "city:ventspils",
       "sources": [
         {
+          "title": "VisitVentspils — Senās uguns nakts Staldzenes stāvkrastā",
+          "url": "https://www.visitventspils.com/pasakums/senas-uguns-nakts-staldzenes-stavkrasta/",
+          "kind": "2027. gada pasākums",
+          "purpose": "28.08.2027. Staldzenes stāvkrasts, Bangu iela 61, Ventspils."
+        },
+        {
           "title": "Latvijas tūrisma portāls par Staldzeni",
           "url": "https://www.latvia.travel/lv/pasakums/senas-uguns-nakts-staldzenes-stavkrasta",
-          "purpose": "Pārbaudīts 2026. gada Staldzenes piemērs; nākamā norise vēl jāizziņo.",
+          "purpose": "Agrākās norises vieta un piekrastes apraksts.",
           "kind": "Arhīvs / nākamie paziņojumi"
         }
       ],
-      "intro": "Senās uguns nakts norises 2027. gadā izziņos piekrastes pašvaldības un vietējie rīkotāji. 2026. gada Staldzenes norise zemāk palīdz saprast pasākuma veidu.",
+      "intro": "Staldzenes stāvkrastā Senās uguns nakts notiks sestdien, 28. augustā, plkst. 20.00. Ja plāno vakaru citā piekrastes vietā, pārbaudi vietējās pašvaldības norādīto laiku un pulcēšanās punktu.",
       "sections": [
         {
           "title": "Izvēlies konkrētu vietu",
           "text": "Atrodi pulcēšanās punktu un atļauto pieeju pludmalei. Vienāds nosaukums nenozīmē, ka ugunskuru drīkst kurināt jebkur. Ievēro vietējos ugunsdrošības un dabas aizsardzības noteikumus. Par iepriekšējo norisi lasi Latvijas tūrisma portāla Staldzenes ierakstā."
         },
         {
-          "title": "Staldzenes piemērs",
-          "text": "Latvijas tūrisma portālā 2026. gada pasākumam norādīts stāvkrasts, vakara programma un bezmaksas ieeja. Šis arhīva piemērs neapstiprina to pašu koncertu 2027. gadā."
+          "title": "Vakars Staldzenē",
+          "text": "Ventspils kalendārā norādītā adrese ir Bangu iela 61. Pirms ceļa pārbaudi, kā nokļūt līdz pasākumam un cikos pēc tam varēsi tikt atpakaļ pilsētā."
         },
         {
           "title": "Pastaiga pēc saulrieta",
@@ -1957,7 +1912,7 @@
         },
         {
           "title": "Kopīga tradīcija ar vietējām atšķirībām",
-          "text": "Nosaukums apvieno piekrastes gaismu tradīciju, taču atsevišķām vietām var būt cits organizators, mūzika, sākums un noteikumi. Šajā lapā Staldzene ir pārbaudīts 2026. gada piemērs. Jaunai sezonai atrodi konkrētās vietas paziņojumu; vecs bezmaksas koncerts nenozīmē tādu pašu programmu vai cenu nākamgad."
+          "text": "Ja draugi gaida citā piekrastes ciemā, nosūti viņiem izvēlētās norises adresi un vietējā rīkotāja saiti. Plkst. 20.00 ir Staldzenes sākuma laiks. Citā vietā programma var sākties agrāk vai vēlāk."
         }
       ],
       "related": [
@@ -1966,8 +1921,8 @@
         "balta-nakts"
       ],
       "pending": true,
-      "checkedAt": "2026-11-15",
-      "description": "Senās uguns nakts Latvijas piekrastē. Kur gaidīt 2027. gada paziņojumus par pulcēšanos un ko var uzzināt no Staldzenes iepriekšējās norises.",
+      "checkedAt": "2026-12-20",
+      "description": "Senās uguns nakts 2027. gada 28. augustā Staldzenes stāvkrastā. Sākums plkst. 20.00. Pulcēšanās vieta Ventspilī un citu piekrastes norišu avoti.",
       "checklist": [
         "Oficiāli izziņota pulcēšanās vieta piekrastē.",
         "Vējš un rīkotāja norādes par uguns drošību.",
@@ -1976,8 +1931,8 @@
       "closing": "Uguni nekurini pēc savas iniciatīvas aizliegtā vietā. Pievienojies rīkotāja norisei un pirms izbraukšanas pārbaudi, vai laikapstākļi nav mainījuši programmu.",
       "visitPlan": [
         {
-          "label": "Līdz jaunajam paziņojumam",
-          "text": "Izvēlies interesējošo piekrastes vietu, nevis izdomātu norises laiku."
+          "label": "Izvēlies piekrastes vietu",
+          "text": "Staldzenē pulcēšanās paredzēta pie stāvkrasta. Ja brauc citur, sameklē vietējo norises punktu."
         },
         {
           "label": "Pirms vakara",
@@ -1994,33 +1949,28 @@
           "answer": "Nē. Pārbaudi vietējos ierobežojumus un rīkotāja norādes; pasākuma tradīcija nav vispārēja atļauja."
         },
         {
-          "question": "Vai Staldzenes 2026. gada stundas der 2027. gadam?",
-          "answer": "Nē. Tās ir arhīva piemērs, kamēr nav izziņota jaunā norise."
+          "question": "Cik ilgi plānots vakars Staldzenē?",
+          "answer": "Rīkotāja kalendārā ir norādīts sākums plkst. 20.00. Beigu laiku un pēdējo reisu pārbaudi pirms brauciena."
         }
       ],
       "confirmed": [
-        "2027. gada vietējās norises vēl jāizziņo",
-        "Latvijas piekraste; pārbaudītais piemērs Staldzenes stāvkrastā",
-        "Staldzenes 2026. gada piemērs 20.00–22.00"
+        "28.08.2027. · Staldzene",
+        "Staldzenes stāvkrasts, Bangu iela 61, Ventspils",
+        "Ventspils tūrisma kalendārā norādīta bezmaksas ieeja."
       ],
       "toCheck": [
-        "Nākamās sezonas Latvijas datums",
-        "Jaunās programmas dalībvietas, stundas un rezervācija"
+        "Pēdējās izmaiņas rīkotāja paziņojumā",
+        "Pārējo dalībvietu adrese, programma un ieejas nosacījumi"
       ],
       "queryName": "Senās uguns nakts",
       "whenQuestion": "Kad notiek Senās uguns nakts?",
       "whereQuestion": "Kur notiek Senās uguns nakts?",
-      "dateOverviewTitle": "Senās uguns nakts datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Senās uguns nakts datumi 2027.–2030. gadā",
       "editionDates": [
         {
-          "year": 2026,
-          "date": "29.08.2026.",
-          "status": "Iepriekšējā norise. Programmas arhīvs."
-        },
-        {
           "year": 2027,
-          "date": "Vēl nav izziņots",
-          "status": "Jaunās sezonas datums jāpārbauda pie rīkotāja."
+          "date": "28.08.2027.",
+          "status": "Senās uguns nakts Staldzenes stāvkrastā. Citu vietu norises pārbaudi pie rīkotājiem."
         },
         {
           "year": 2028,
@@ -2041,13 +1991,20 @@
       "quickAnswers": [
         {
           "question": "Kad notiek Senās uguns nakts?",
-          "answer": "Iepriekšējā pārbaudītā norise: 2027. gada vietējās norises vēl jāizziņo Nākamās sezonas datums vēl nav izziņots."
+          "answer": "Staldzenes stāvkrastā pasākums sākas 2027. gada 28. augustā plkst. 20.00 pēc Latvijas laika."
         },
         {
           "question": "Kur notiek Senās uguns nakts?",
-          "answer": "Latvijas piekraste; pārbaudītais piemērs Staldzenes stāvkrastā. Pirms brauciena pārbaudi izvēlētās norises adresi un ieejas nosacījumus."
+          "answer": "Staldzenes stāvkrasts, Bangu iela 61, Ventspils. Citas vietas un to programmas pārbaudi atsevišķi."
         }
-      ]
+      ],
+      "venue": {
+        "day": "2027-08-28",
+        "city": "Staldzene",
+        "url": "https://www.visitventspils.com/pasakums/senas-uguns-nakts-staldzenes-stavkrasta/",
+        "name": "Senās uguns nakts Staldzenes stāvkrastā"
+      },
+      "mapQuery": "Staldzenes stāvkrasts, Bangu iela 61, Ventspils"
     },
     {
       "slug": "balta-nakts",
@@ -2157,13 +2114,8 @@
       "queryName": "Baltā nakts Rīgā",
       "whenQuestion": "Kad notiek Baltā nakts Rīgā?",
       "whereQuestion": "Kur notiek Baltā nakts Rīgā?",
-      "dateOverviewTitle": "Baltās nakts Rīgā datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Baltās nakts Rīgā datumi 2027.–2030. gadā",
       "editionDates": [
-        {
-          "year": 2026,
-          "date": "Nav pārbaudīts",
-          "status": "Šajā ceļvedī nav apstiprinātas informācijas par 2026. gada norisi."
-        },
         {
           "year": 2027,
           "date": "04.09.2027.",
@@ -2211,9 +2163,9 @@
       "photo": "university:rtu",
       "sources": [
         {
-          "title": "IZM par Zinātnieku nakti 2026",
+          "title": "IZM par iepriekšējo Zinātnieku nakti",
           "url": "https://www.izm.gov.lv/lv/jaunums/zinatnieku-nakts-2026-aicina-atklat-zinatnes-dabu-visa-latvija",
-          "purpose": "2026. gada Latvijas norises apraksts un dalības formāts.",
+          "purpose": "iepriekšējā gada Latvijas norises apraksts un dalības formāts.",
           "kind": "Arhīvs / nākamie paziņojumi"
         },
         {
@@ -2223,11 +2175,11 @@
           "kind": "Arhīvs / nākamie paziņojumi"
         }
       ],
-      "intro": "Latvijas 2027. gada laboratoriju, eksperimentu un darbnīcu programma vēl jāprecizē pie vietējiem rīkotājiem. Zemāk ir 2026. gada norises arhīvs.",
+      "intro": "Latvijas 2027. gada laboratoriju, eksperimentu un darbnīcu programma vēl jāprecizē pie vietējiem rīkotājiem. Zemāk ir iepriekšējā gada norises arhīvs.",
       "sections": [
         {
           "title": "Izvēlies aktivitāti",
-          "text": "Eksperiments bērniem, laboratorijas ekskursija un pētnieka saruna var notikt vienā ēkā dažādos laikos. Skaties vecumu, valodu un ilgumu. Izvēlies sākumu, uz kuru vari ierasties laikus. Arhīva tvērumu skaidro IZM paziņojums par 2026. gada Zinātnieku nakti."
+          "text": "Eksperiments bērniem, laboratorijas ekskursija un pētnieka saruna var notikt vienā ēkā dažādos laikos. Skaties vecumu, valodu un ilgumu. Izvēlies sākumu, uz kuru vari ierasties laikus. Arhīva tvērumu skaidro IZM paziņojums par iepriekšējā gada Zinātnieku nakti."
         },
         {
           "title": "Vietu skaits un reģistrācija",
@@ -2284,7 +2236,7 @@
           "answer": "Dalību, vecumu un rezervāciju nosaka konkrētā iestāde un aktivitāte."
         },
         {
-          "question": "Vai drīkst plānot 2027. gada vakaru pēc 2026. gada programmas?",
+          "question": "Vai varu izvēlēties laboratoriju pēc iepriekšējās programmas?",
           "answer": "Arhīvs der iestāžu un tēmu iepazīšanai, taču neapstiprina nākamās sezonas datumu vai dalībniekus."
         }
       ],
@@ -2300,13 +2252,8 @@
       "queryName": "Zinātnieku nakts",
       "whenQuestion": "Kad notiek Zinātnieku nakts?",
       "whereQuestion": "Kur notiek Zinātnieku nakts?",
-      "dateOverviewTitle": "Zinātnieku nakts datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Zinātnieku nakts datumi 2027.–2030. gadā",
       "editionDates": [
-        {
-          "year": 2026,
-          "date": "25.09.2026.",
-          "status": "Iepriekšējā norise. Programmas arhīvs."
-        },
         {
           "year": 2027,
           "date": "Vēl nav izziņots",
@@ -2331,7 +2278,7 @@
       "quickAnswers": [
         {
           "question": "Kad notiek Zinātnieku nakts?",
-          "answer": "Iepriekšējā pārbaudītā norise: 2027. gada programma vēl jāizziņo Nākamās sezonas datums vēl nav izziņots."
+          "answer": "Latvijas Zinātnieku nakts programmas datumu 2027. gadam pārbaudi pie universitātes vai pētniecības institūta, kuru gribi apmeklēt."
         },
         {
           "question": "Kur notiek Zinātnieku nakts?",
@@ -2345,14 +2292,20 @@
       "title": "Leģendu nakts Latvijas pilīs un muižās 2027",
       "category": "Kultūra naktī",
       "city": "Latvija",
-      "dateLabel": "2027. gada programma vēl jāizziņo",
+      "dateLabel": "30.10.2027. · Ventspils",
       "start": "2026-10-31",
       "end": null,
-      "time": "Katrai pilij un muižai savs laiks",
-      "place": "Dalībvietas Latvijas Piļu un muižu asociācijas programmā",
-      "admission": "Maksa un rezervācija atšķiras katrā dalībvietā.",
+      "time": "Sākuma laiku pārbaudi pils pasākumu programmā.",
+      "place": "Livonijas ordeņa pils, Ventspils",
+      "admission": "Ieeja Livonijas ordeņa pilī par maksu. Biļetes cenu pārbaudi pirms apmeklējuma.",
       "photo": "city:cesis",
       "sources": [
+        {
+          "title": "VisitVentspils — Leģendu nakts Livonijas ordeņa pilī",
+          "url": "https://www.visitventspils.com/pasakums/legendu-nakts-livonijas-ordena-pili/",
+          "kind": "2027. gada pasākums",
+          "purpose": "30.10.2027. Livonijas ordeņa pils, Ventspils."
+        },
         {
           "title": "Latvijas Piļu un muižu asociācijas notikumi",
           "url": "https://pilis.lv/home/projekti/",
@@ -2360,13 +2313,13 @@
           "kind": "Arhīvs / nākamie paziņojumi"
         },
         {
-          "title": "Tukuma tūrisma 2026. gada norises",
+          "title": "Tukuma tūrisma iepriekšējā gada norises",
           "url": "https://www.visittukums.lv/lv/Aktualitates/Legendu-nakts-2026",
-          "purpose": "Tukuma puses 2026. gada norises piemēri; nav nākamās sezonas saraksts.",
+          "purpose": "Tukuma puses iepriekšējā gada norises piemēri; nav nākamās sezonas saraksts.",
           "kind": "Arhīvs / nākamie paziņojumi"
         }
       ],
-      "intro": "2027. gada datumu un dalībnieku sarakstu pārbaudi Latvijas Piļu un muižu asociācijā. Šeit saglabāts arī iepriekšējās sezonas piemērs.",
+      "intro": "Ventspils Livonijas ordeņa pilī Leģendu nakts plānota sestdien, 30. oktobrī. Citās pilīs un muižās ekskursiju sākumi, cenas un pieteikšanās kārtība var atšķirties.",
       "sections": [
         {
           "title": "Viena muiža vai neliels loks",
@@ -2374,7 +2327,7 @@
         },
         {
           "title": "Biļete konkrētam sākumam",
-          "text": "Ekskursijai, vakariņām un teritorijas apskatei var būt dažādas rezervācijas. Pārbaudi, ko biļete ietver. Ierodies pirms grupas pulcēšanās, nevis programmas vidū. Konkrēts iepriekšējās sezonas piemērs ir Tukuma tūrisma 2026. gada ceļvedis."
+          "text": "Ekskursijai, vakariņām un teritorijas apskatei var būt dažādas rezervācijas. Pārbaudi, ko biļete ietver. Ierodies pirms grupas pulcēšanās, nevis programmas vidū. Konkrēts iepriekšējās sezonas piemērs ir Tukuma tūrisma iepriekšējā gada ceļvedis."
         },
         {
           "title": "Leģenda un vēsture",
@@ -2382,7 +2335,7 @@
         },
         {
           "title": "2027. gada plānošana",
-          "text": "Jaunās sezonas dalībvietas pārbaudītajos avotos vēl nav izziņotas. Rezervāciju veic pēc konkrētā gada programmas. Arhīva adrese pati par sevi nenozīmē dalību nākamajā akcijā. Ja vēlies iepazīt citas ekspozīcijas, salīdzini Muzeju nakti. Rīgas laikmetīgās mākslas maršrutam apskati Balto nakti."
+          "text": "Ja dodies uz Livonijas ordeņa pili, atzīmē 30. oktobri un salīdzini ekskursiju laikus pirms biļešu iegādes. Ja vēlies iepazīt citas ekspozīcijas, salīdzini Muzeju nakti. Rīgas laikmetīgās mākslas maršrutam apskati Balto nakti."
         },
         {
           "title": "Apciemot vienu vietu nesteidzīgi",
@@ -2399,8 +2352,8 @@
         "staro"
       ],
       "pending": true,
-      "checkedAt": "2026-11-15",
-      "description": "Leģendu nakts Latvijas pilīs un muižās. Atrodi 2027. gada dalībnieku saraksta avotu un uzzini, ko precizēt pirms vakara ekskursijas.",
+      "checkedAt": "2026-12-20",
+      "description": "Leģendu nakts 2027 Livonijas ordeņa pilī Ventspilī būs 30. oktobrī. Kur meklēt pārējo piļu un muižu programmas un precizēt biļešu cenas.",
       "checklist": [
         "Tieši šīs sezonas dalībmuiža un izvēlētā norise.",
         "Ekskursijas vai vakariņu rezervācija.",
@@ -2428,32 +2381,27 @@
         },
         {
           "question": "Vai 2027. gada dalībvietas jau zināmas?",
-          "answer": "Pārbaudītajos avotos jaunā programma vēl nav izziņota. Arhīva vietu neuzdodam par apstiprinātu dalībnieku."
+          "answer": "Ventspils kalendārā ir Livonijas ordeņa pils. Citu piļu un muižu dalību skaties asociācijas paziņojumos."
         }
       ],
       "confirmed": [
-        "2027. gada programma vēl jāizziņo",
-        "Dalībvietas Latvijas Piļu un muižu asociācijas programmā",
-        "Katrai pilij un muižai savs laiks"
+        "30.10.2027. · Ventspils",
+        "Livonijas ordeņa pils, Ventspils",
+        "Ieeja Livonijas ordeņa pilī par maksu. Biļetes cenu pārbaudi pirms apmeklējuma."
       ],
       "toCheck": [
-        "Nākamās sezonas Latvijas datums",
-        "Jaunās programmas dalībvietas, stundas un rezervācija"
+        "Pēdējās izmaiņas rīkotāja paziņojumā",
+        "Pārējo dalībvietu adrese, programma un ieejas nosacījumi"
       ],
       "queryName": "Leģendu nakts",
       "whenQuestion": "Kad notiek Leģendu nakts?",
       "whereQuestion": "Kur notiek Leģendu nakts?",
-      "dateOverviewTitle": "Leģendu nakts datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Leģendu nakts datumi 2027.–2030. gadā",
       "editionDates": [
         {
-          "year": 2026,
-          "date": "31.10.2026.",
-          "status": "Iepriekšējā norise. Programmas arhīvs."
-        },
-        {
           "year": 2027,
-          "date": "Vēl nav izziņots",
-          "status": "Jaunās sezonas datums jāpārbauda pie rīkotāja."
+          "date": "30.10.2027.",
+          "status": "Leģendu nakts Livonijas ordeņa pilī. Citu vietu norises pārbaudi pie rīkotājiem."
         },
         {
           "year": 2028,
@@ -2474,26 +2422,33 @@
       "quickAnswers": [
         {
           "question": "Kad notiek Leģendu nakts?",
-          "answer": "Iepriekšējā pārbaudītā norise: 2027. gada programma vēl jāizziņo Nākamās sezonas datums vēl nav izziņots."
+          "answer": "Livonijas ordeņa pils Ventspilī Leģendu nakti rīko 2027. gada 30. oktobrī. Ekskursijas sākumu precizē pils programmā."
         },
         {
           "question": "Kur notiek Leģendu nakts?",
-          "answer": "Dalībvietas Latvijas Piļu un muižu asociācijas programmā. Pirms brauciena pārbaudi izvēlētās norises adresi un ieejas nosacījumus."
+          "answer": "Livonijas ordeņa pils, Ventspils. Citas vietas un to programmas pārbaudi atsevišķi."
         }
-      ]
+      ],
+      "venue": {
+        "day": "2027-10-30",
+        "city": "Ventspils",
+        "url": "https://www.visitventspils.com/pasakums/legendu-nakts-livonijas-ordena-pili/",
+        "name": "Leģendu nakts Livonijas ordeņa pilī"
+      },
+      "mapQuery": "Livonijas ordeņa pils, Ventspils"
     },
     {
       "slug": "bluka-vakars",
       "url": "/pasakumi/bluka-vakars/",
-      "title": "Bluķa vakars Brīvdabas muzejā 2026",
+      "title": "Bluķa vakars 2027 Brīvdabas muzejā",
       "category": "Ziemas tradīcijas",
       "city": "Rīga",
-      "dateLabel": "19.12.2026.",
+      "dateLabel": "2027. gada datums vēl jāizziņo",
       "start": "2026-12-19",
       "end": null,
-      "time": "11.00–15.00",
+      "time": "Norises laiku precizēs muzejs",
       "place": "Brīvdabas muzejs, Brīvības gatve 440, Rīga",
-      "admission": "LiveRiga ierakstā 4 EUR; aktuālos atvieglojumus pārbaudi muzejā.",
+      "admission": "Biļetes cenu un atvieglojumus pārbaudi pēc programmas publicēšanas.",
       "photo": "occasion:ziemas-saulgriezi",
       "sources": [
         {
@@ -2509,7 +2464,7 @@
           "kind": "Noteikumi un skaidrojumi"
         }
       ],
-      "intro": "Bluķa vakara norise Brīvdabas muzejā 2026. gadā paredzēta 19. decembrī 11.00–15.00. Tas ir muzeja pasākums pirms astronomiskajiem saulgriežiem, nevis jauns saulgriežu aprēķina datums.",
+      "intro": "Bluķa vakara svinībām Latvijas Etnogrāfiskajā brīvdabas muzejā vēl nav izziņots 2027. gada datums. Bluķa vilkšana var notikt dienas gaišajā laikā, un muzeja svētki ne vienmēr iekrīt pašā ziemas saulgriežu dienā.",
       "sections": [
         {
           "title": "Tradīcijas nozīme",
@@ -2521,7 +2476,7 @@
         },
         {
           "title": "Biļetes un stundas",
-          "text": "Pasākums notiek 11.00–15.00; tas nav viss muzeja darba laiks. LiveRiga uzskaita 4 EUR cenu. Bērnu, ģimenes un citus atvieglojumus pārbaudi muzejā pirms iegādes."
+          "text": "Kad muzejs izziņojis programmu, salīdzini ieejas laiku ar gājiena sākumu. Ja brauc ar bērniem, noskaidro, vai darbnīcai nepieciešams atsevišķs pieraksts un vai ģimenes biļete sedz visus pasākumus."
         },
         {
           "title": "Decembra dienas plāns",
@@ -2529,7 +2484,7 @@
         },
         {
           "title": "Dienas apmeklējums plašā teritorijā",
-          "text": "11.00–15.00 ir pasākuma laiks, kurā jāietilpina ceļš līdz aktivitātēm, nevis tikai ierašanās muzeja vārtos. Izvēlies vienu galveno nodarbi un atstāj laiku iešanai starp vietām. Ziemas apstākļos maršrutu saīsini pēc dalībnieku iespējām. Ar bērniem iepriekš vienojies par tikšanās punktu un to, kā palikt kopā lielākā cilvēku plūsmā."
+          "text": "No muzeja vārtiem līdz norises vietai jāiet kājām. Izvēlies vienu galveno nodarbi un ieplāno laiku ceļam starp ēkām. Ziemā taciņas var būt slidenas. Ar bērniem iepriekš vienojieties, pie kura objekta gaidīsiet cits citu."
         },
         {
           "title": "Tradīcija nav jāatkārto bez uzraudzības",
@@ -2537,7 +2492,7 @@
         },
         {
           "title": "Ja uz Brīvdabas muzeju dodies ar bērniem",
-          "text": "Atvēli vienu posmu nokļūšanai līdz muzejam un vienu pašai norisei. Bluķa vakaram 19. decembrī kopējais laiks ir no 11.00 līdz 15.00. Muzeja programmā pārbaudi, kad ieplānota bluķa vilkšana, ja gribi piedalīties tieši šajā daļā."
+          "text": "Ar bērniem pirms došanās uz muzeju izdomājiet, ko gribat atstāt vecajā gadā. Gājiena sākumam un darbnīcām var būt atšķirīgi laiki. Izvēlieties, kur pulcēsieties un kur pēc pastaigas sasildīsieties."
         }
       ],
       "related": [
@@ -2545,14 +2500,14 @@
         "ziemassvetku-tirdzins-riga",
         "advente"
       ],
-      "pending": false,
+      "pending": true,
       "checkedAt": "2026-11-15",
-      "description": "Bluķa vakars Latvijas Etnogrāfiskajā brīvdabas muzejā 2026. gada 19. decembrī no plkst. 11.00 līdz 15.00. Kur pulcēties un ko ieplānot ģimenei.",
+      "description": "Kad Brīvdabas muzejā notiks Bluķa vakars 2027? Kur meklēt programmu, kā atrast pulcēšanās vietu un ko ņemt vērā, dodoties uz muzeju ar bērniem.",
       "mapQuery": "Latvijas Etnogrāfiskais brīvdabas muzejs, Brīvības gatve 440, Rīga",
       "startsAt": "20261219T090000Z",
       "endsAt": "20261219T130000Z",
       "checklist": [
-        "Norises laiks 19. decembrī un muzeja ieeja.",
+        "Pulcēšanās diena, sākuma laiks un tuvākā muzeja ieeja.",
         "Biļetes atvieglojumi tavai apmeklētāju grupai.",
         "Apavi pastaigai pa muzeja āra teritoriju."
       ],
@@ -2573,18 +2528,18 @@
       ],
       "faq": [
         {
-          "question": "Vai 11.00–15.00 ir viss muzeja darba laiks?",
-          "answer": "Nē. Šeit norādīts pasākuma logs; muzeja vispārējo darbalaiku pārbaudi atsevišķi."
+          "question": "Vai bluķi velk tikai vakarā?",
+          "answer": "Arī dienā. Muzeja pasākums var beigties pirms tumsas iestāšanās. Programmā meklē tieši gājiena laiku."
         },
         {
-          "question": "Vai 4 eiro cena der visiem apmeklētājiem?",
-          "answer": "Tā ir LiveRiga ieraksta cena. Vecuma, ģimenes un citus atvieglojumus precizē muzejā pirms pirkuma."
+          "question": "Kur meklēt ģimenes biļetes cenu?",
+          "answer": "Pārbaudi muzeja pasākuma aprakstu. Svētku biļetes nosacījumi var atšķirties no ikdienas ieejas maksas."
         }
       ],
       "confirmed": [
-        "19.12.2026.",
-        "Brīvdabas muzejs, Brīvības gatve 440, Rīga",
-        "11.00–15.00"
+        "Latvijas Etnogrāfiskais brīvdabas muzejs",
+        "Brīvības gatve 440, Rīga",
+        "Iepriekšējā norise bija decembrī"
       ],
       "toCheck": [
         "Izvēlētās norises sākuma laiks un nokļūšana līdz tai",
@@ -2593,13 +2548,8 @@
       "queryName": "Bluķa vakars Brīvdabas muzejā",
       "whenQuestion": "Kad notiek Bluķa vakars Brīvdabas muzejā?",
       "whereQuestion": "Kur notiek Bluķa vakars Brīvdabas muzejā?",
-      "dateOverviewTitle": "Bluķa vakara Brīvdabas muzejā datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Bluķa vakara Brīvdabas muzejā datumi 2027.–2030. gadā",
       "editionDates": [
-        {
-          "year": 2026,
-          "date": "19.12.2026.",
-          "status": "Datums publicēts; detalizēto programmu pārbaudi avotā."
-        },
         {
           "year": 2027,
           "date": "Vēl nav izziņots",
@@ -2624,7 +2574,7 @@
       "quickAnswers": [
         {
           "question": "Kad notiek Bluķa vakars Brīvdabas muzejā?",
-          "answer": "Publicētais datums ir 19.12.2026. 11.00–15.00."
+          "answer": "Muzejs vēl nav izziņojis 2027. gada Bluķa vakara datumu un pulcēšanās laiku."
         },
         {
           "question": "Kur notiek Bluķa vakars Brīvdabas muzejā?",
@@ -2652,7 +2602,7 @@
       "intro": "Melnā piektdiena 2027. gadā ir 26. novembrī. Pirms pirkuma pārbaudi preces modeli un kopējo cenu ar piegādi. Iepriekšējo gadu kampaņas šeit saglabātas salīdzināšanai.",
       "sources": [
         {
-          "title": "Euronics 2026. gada kampaņas datumi",
+          "title": "Euronics iepriekšējā gada kampaņas datumi",
           "url": "https://www.euronics.lv/blackfriday",
           "purpose": "Latvijas kampaņas periods 23.–30.11.2026.",
           "kind": "Pamatavots"
@@ -2702,8 +2652,8 @@
       ],
       "sections": [
         {
-          "title": "Kas jau izziņots 2026. gadam?",
-          "text": "Euronics Latvijas lapā publicēts 23.–30. novembra kampaņas periods gan internetā, gan Latvijas veikalos. 220.lv norāda galveno datumu 27. novembrī un Kiberpirmdienu 30. novembrī. Tas apstiprina datumus, nevis katras preces cenu vai pieejamību. Pārbaudīts 15. novembrī; citu veikalu 2025. gada procentus uz šo sezonu nepārnesam. Datumu pamats ir Euronics Latvijas kampaņas lapa."
+          "title": "Kurā nedēļā salīdzināt cenas?",
+          "text": "2027. gada Melnā piektdiena ir 26. novembrī. Pieraksti konkrētā modeļa cenu pirms akcijas un vēlreiz piektdienā. Euronics Latvijas kampaņas lapa palīdz pārbaudīt veikala noteikumus. Iepriekšējā akcijas nedēļa nenosaka šā gada sākuma un beigu datumu."
         },
         {
           "title": "Kur skatīties elektroniku un sadzīves tehniku?",
@@ -2770,7 +2720,7 @@
         }
       ],
       "confirmed": [
-        "27.11.2026.",
+        "26.11.2027.",
         "Latvijas e-veikali un klātienes veikali",
         "Piektdiena; katram tirgotājam savs akcijas termiņš"
       ],
@@ -2781,13 +2731,8 @@
       "queryName": "Melnā piektdiena",
       "whenQuestion": "Kad ir Melnā piektdiena?",
       "whereQuestion": "Kur notiek Melnā piektdiena?",
-      "dateOverviewTitle": "Melnās piektdienas datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Melnās piektdienas datumi 2027.–2030. gadā",
       "editionDates": [
-        {
-          "year": 2026,
-          "date": "27.11.2026.",
-          "status": "Kalendāra datums; veikalu akciju periodi var atšķirties."
-        },
         {
           "year": 2027,
           "date": "26.11.2027.",
@@ -2840,7 +2785,7 @@
       "intro": "Kiberpirmdiena 2027. gadā ir 29. novembrī. Pirms pirkuma pārbaudi preces modeli un kopējo cenu ar piegādi. Iepriekšējo gadu kampaņas šeit saglabātas salīdzināšanai.",
       "sources": [
         {
-          "title": "220.lv par Kiberpirmdienu 2026",
+          "title": "220.lv par iepriekšējo Kiberpirmdienu",
           "url": "https://220.lv/lv/super/black-friday",
           "purpose": "Kiberpirmdienas datums 30.11.2026.",
           "kind": "Pamatavots"
@@ -2890,8 +2835,8 @@
       ],
       "sections": [
         {
-          "title": "Kas būs 30. novembrī?",
-          "text": "220.lv 2026. gada kampaņas lapā nosauc 30. novembri par Kiberpirmdienu. Euronics izziņotais 23.–30. novembra periods aptver arī šo pirmdienu; lapā minēti turpinājuma piedāvājumi internetā. 15. novembrī pārbaudītā informācija nedod pamatu solīt papildu samazinājumu katram modelim vai nosaukt vislētāko veikalu visām precēm. Datums norādīts arī 220.lv 2026. gada kampaņā."
+          "title": "Ko pārbaudīt 29. novembrī?",
+          "text": "Kiberpirmdiena 2027. gadā ir 29. novembrī. Ja prece jau bija noskatīta piektdien, salīdzini groza kopsummu ar piegādi uz to pašu adresi. Iepriekšējā 220.lv kampaņā norādītie termiņi ir piemērs. Aktuālos akcijas datumus pārbaudi pie tirgotāja."
         },
         {
           "title": "Salīdzinājums ar piektdienu",
@@ -2907,7 +2852,7 @@
         },
         {
           "title": "Ko zinām par iepriekšējo Kiberpirmdienu?",
-          "text": "Dāvanu Serviss 2025. gada noteikumi paredzēja atlasītajām precēm 20% atlaidi no 28. novembra līdz 1. decembrim, tātad arī tā gada pirmdienā. Tās pašas akcijas turpinājums nav pierādījums, ka pirmdienā pievienota vēl viena atlaide. 2025. gada kods nav 2026. gada kupons."
+          "text": "Dāvanu Serviss 2025. gada noteikumi paredzēja atlasītajām precēm 20% atlaidi no 28. novembra līdz 1. decembrim, tātad arī tā gada pirmdienā. Tās pašas akcijas turpinājums nav pierādījums, ka pirmdienā pievienota vēl viena atlaide. 2025. gada kods nav šā gada kupons."
         },
         {
           "title": "Atgriešana un drošs maksājums",
@@ -2958,7 +2903,7 @@
         }
       ],
       "confirmed": [
-        "30.11.2026.",
+        "29.11.2027.",
         "Latvijas interneta veikali un pārdevēji, kas piegādā Latvijā",
         "Pirmdiena; piedāvājuma beigas pārbaudi pie tirgotāja"
       ],
@@ -2969,13 +2914,8 @@
       "queryName": "Kiberpirmdiena",
       "whenQuestion": "Kad ir Kiberpirmdiena?",
       "whereQuestion": "Kur notiek Kiberpirmdiena?",
-      "dateOverviewTitle": "Kiberpirmdienas datumi 2026.–2030. gadā",
+      "dateOverviewTitle": "Kiberpirmdienas datumi 2027.–2030. gadā",
       "editionDates": [
-        {
-          "year": 2026,
-          "date": "30.11.2026.",
-          "status": "Kalendāra datums; veikalu akciju periodi var atšķirties."
-        },
         {
           "year": 2027,
           "date": "29.11.2027.",

@@ -102779,6 +102779,42 @@
       "grades": "1.–8. un 10.–11. klase",
       "status": "verified",
       "source": "https://likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku"
+    },
+    {
+      "academicYear": "2027-2028",
+      "start": "2027-10-18",
+      "end": "2027-10-22",
+      "title": "Rudens brīvdienas",
+      "grades": "1.–12. klase",
+      "status": "verified",
+      "source": "https://likumi.lv/ta/id/372979-par-2027-2028-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-ka-ari-brivdienu-laiku"
+    },
+    {
+      "academicYear": "2027-2028",
+      "start": "2027-12-20",
+      "end": "2027-12-31",
+      "title": "Ziemas brīvdienas",
+      "grades": "1.–12. klase",
+      "status": "verified",
+      "source": "https://likumi.lv/ta/id/372979-par-2027-2028-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-ka-ari-brivdienu-laiku"
+    },
+    {
+      "academicYear": "2027-2028",
+      "start": "2028-03-13",
+      "end": "2028-03-17",
+      "title": "Pavasara brīvdienas",
+      "grades": "1.–12. klase",
+      "status": "verified",
+      "source": "https://likumi.lv/ta/id/372979-par-2027-2028-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-ka-ari-brivdienu-laiku"
+    },
+    {
+      "academicYear": "2027-2028",
+      "start": "2028-06-01",
+      "end": "2028-08-31",
+      "title": "Vasaras brīvdienas",
+      "grades": "1.–8. un 10.–11. klase",
+      "status": "verified",
+      "source": "https://likumi.lv/ta/id/372979-par-2027-2028-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-ka-ari-brivdienu-laiku"
     }
   ],
   "schoolYears": [
@@ -102796,8 +102832,15 @@
     },
     {
       "academicYear": "2027-2028",
-      "status": "pending",
-      "note": "Šī mācību gada brīvdienu datumi vēl nav pārbaudīti oficiālajā avotā."
+      "status": "verified",
+      "note": "Otrajā semestrī skola var noteikt vēl vienu brīvdienu nedēļu 1. klasei.",
+      "start": "2027-09-01",
+      "endByGrade": {
+        "1-8,10-11": "2028-05-31",
+        "9": "2028-06-09",
+        "12": "2028-06-16"
+      },
+      "source": "https://likumi.lv/ta/id/372979-par-2027-2028-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-ka-ari-brivdienu-laiku"
     },
     {
       "academicYear": "2028-2029",
@@ -102835,7 +102878,7 @@
     },
     {
       "id": "school",
-      "title": "2026./2027. mācību gada noteikumi Nr. 768",
+      "title": "Skolas brīvlaiki un semestri līdz 2027. gada augustam",
       "url": "https://likumi.lv/ta/id/365210-noteikumi-par-20262027-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-un-brivdienu-laiku",
       "checked": "2026-10-22",
       "status": "verified"
@@ -102899,6 +102942,13 @@
       "checked": "2026-11-10",
       "edition": "2026",
       "status": "verified"
+    },
+    {
+      "id": "school-2028",
+      "title": "IZM lēmums par 2027./2028. mācību gadu",
+      "url": "https://likumi.lv/ta/id/372979-par-2027-2028-macibu-gada-un-macibu-semestru-sakuma-un-beigu-laiku-ka-ari-brivdienu-laiku",
+      "status": "verified",
+      "checked": "2026-12-20"
     }
   ],
   "assumptions": {

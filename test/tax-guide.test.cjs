@@ -1,15 +1,15 @@
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),api=require('../assets/tax-guide.js');
-test('salary matches the VID no-book example and independently calculated 2026 salary cases',()=>{
+test('salary matches the VID no-book example and independently calculated 2027 salary cases',()=>{
  const no=api.salary(900,{book:false});assert.equal(no.employee,94.5);assert.equal(no.income,205.4);assert.equal(no.net,600.1);
- const r=api.salary(1500);assert.equal(r.net,1140.41);assert.equal(r.income,202.09);assert.equal(r.total,1854.21);
- assert.equal(api.salary(1500,{dependents:1}).net,1204.16);
- assert.equal(api.salary(780).net,660.33);
+ const r=api.salary(1500);assert.equal(r.net,1145.51);assert.equal(r.income,196.99);assert.equal(r.total,1854.21);
+ assert.equal(api.salary(1500,{dependents:1}).net,1209.26);
+ assert.equal(api.salary(820).net,692.11);assert.equal(api.salary(1500).minimum,570);
  assert.equal(api.salary(500,{dependents:2}).income,0);
  const p=api.salary(1500,{status:'oldage'});assert.equal(p.employee,138.75);assert.equal(p.minimum,500);assert.equal(p.income,219.62);assert.equal(p.net,1141.63);assert.equal(p.employer,311.55);
  assert.equal(api.salary(1500,{status:'disability'}).employee,157.5);
  assert.equal(api.salary(1500,{status:'service'}).employee,146.4);
  assert.equal(api.salary(1500,{book:false,dependents:2,extra:154}).relief,0);
- assert.equal(api.salary(1500,{extra:120}).income,171.49);
+ assert.equal(api.salary(1500,{extra:120}).income,166.39);
  assert.throws(()=>api.salary(-1));assert.throws(()=>api.salary(9000));assert.throws(()=>api.salary(1500,{extra:999}));
 });
 test('inverse salary yields target cents and preserves the salary arithmetic across brackets',()=>{
@@ -31,4 +31,22 @@ test('tax page is discoverable, canonical, local, and connected to official paym
  const h=fs.readFileSync('_site/nodoklu-kalkulators/index.html','utf8');assert.equal((h.match(/<h1\b/g)||[]).length,1);assert(h.includes('href="https://kalendars365.lv/nodoklu-kalkulators/"'));assert(h.includes('href="https://eds.vid.gov.lv/"'));assert(h.includes('data-tax-dates'));assert(h.includes('VID veidlapu katalogs'));assert(h.includes('mēneša algas modelis'));
  const js=fs.readFileSync('assets/tax-guide.js','utf8');assert(!/fetch\(|localStorage|sendBeacon/.test(js));
  assert(fs.readFileSync('_site/sitemap.xml','utf8').includes('/nodoklu-kalkulators/'));assert(fs.readFileSync('_site/visi-riki/index.html','utf8').includes('/nodoklu-kalkulators/'));
+});
+
+test('exact half-cents are rounded at each deduction and the inverse remains monotonic',()=>{
+ assert.equal(api.salary(851).employee,89.36);
+ assert.equal(api.salary(869).employee,91.25);
+ assert.equal(api.salary(901).employee,94.61);
+ for(const status of ['standard','oldage','disability','service']){
+  const r=api.salary(0,{status});
+  let last=0;
+  for(let c=0;c<=877500;c+=13){
+   const s=api.salary(c/100,{status});
+   const employee=Math.round(c*Math.round(r.employeeRate*10000)/10000);
+   const income=Math.round(Math.max(0,c-employee-r.minimum*100)*2550/10000);
+   assert.equal(s.net,(c-employee-income)/100);
+   assert.ok(s.net>=last);
+   last=s.net;
+  }
+ }
 });

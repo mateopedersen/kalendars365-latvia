@@ -1,26 +1,22 @@
 {
   "schemaVersion": 1,
-  "contentPages": 939,
+  "contentPages": 979,
   "excludedPage": "/pilsetas-un-fotografijas/",
   "errorDocuments": [
     "/404.html",
     "/500.html"
   ],
-  "publicImageFiles": 9826,
-  "sitemapImages": 4681,
-  "imageReferences": 9917,
-  "imageSitemapBytes": 1387110,
+  "publicImageFiles": 10236,
+  "sitemapImages": 4771,
+  "imageReferences": 10019,
+  "imageSitemapBytes": 1403428,
   "pages": [
     {
       "url": "/",
-      "images": 125
+      "images": 124
     },
     {
       "url": "/adventes-kalendars/",
-      "images": 2
-    },
-    {
-      "url": "/adventes-kalendars/2026/",
       "images": 2
     },
     {
@@ -38,6 +34,22 @@
     {
       "url": "/adventes-kalendars/2030/",
       "images": 2
+    },
+    {
+      "url": "/adventes-kalendars/uzdevumi-berniem/",
+      "images": 3
+    },
+    {
+      "url": "/algas-pieauguma-kalkulators/",
+      "images": 1
+    },
+    {
+      "url": "/apsveikumi-dzimsanas-diena/",
+      "images": 1
+    },
+    {
+      "url": "/apsveikumi-varda-diena/",
+      "images": 1
     },
     {
       "url": "/astronomiskais-kalendars/",
@@ -113,6 +125,10 @@
     },
     {
       "url": "/atvalinajuma-planotajs/",
+      "images": 1
+    },
+    {
+      "url": "/atverto-durvju-dienas/",
       "images": 1
     },
     {
@@ -222,6 +238,10 @@
     {
       "url": "/blogs/ziemas-dienas-garums-latvija/",
       "images": 9
+    },
+    {
+      "url": "/ceturksnu-kalendars/",
+      "images": 1
     },
     {
       "url": "/copes-kalendars/",
@@ -464,6 +484,50 @@
       "images": 3
     },
     {
+      "url": "/drukajamas-veidnes/",
+      "images": 15
+    },
+    {
+      "url": "/drukajamas-veidnes/atvalinajumu-grafiks/",
+      "images": 13
+    },
+    {
+      "url": "/drukajamas-veidnes/darba-laika-uzskaites-tabele/",
+      "images": 13
+    },
+    {
+      "url": "/drukajamas-veidnes/edienkarte-nedelai/",
+      "images": 2
+    },
+    {
+      "url": "/drukajamas-veidnes/gimenes-budzets/",
+      "images": 2
+    },
+    {
+      "url": "/drukajamas-veidnes/kalendars-a4/",
+      "images": 3
+    },
+    {
+      "url": "/drukajamas-veidnes/lasisanas-dienasgramata/",
+      "images": 2
+    },
+    {
+      "url": "/drukajamas-veidnes/majasdarbu-planotajs/",
+      "images": 2
+    },
+    {
+      "url": "/drukajamas-veidnes/paradumu-kalendars/",
+      "images": 13
+    },
+    {
+      "url": "/drukajamas-veidnes/studiju-planotajs/",
+      "images": 2
+    },
+    {
+      "url": "/drukajamas-veidnes/uzkopsanas-grafiks/",
+      "images": 2
+    },
+    {
       "url": "/dzimsanas-dienu-kalendars/",
       "images": 4
     },
@@ -474,6 +538,10 @@
     {
       "url": "/gadalaiki/",
       "images": 8
+    },
+    {
+      "url": "/gadatirgi/",
+      "images": 1
     },
     {
       "url": "/garais-gads/",
@@ -502,6 +570,18 @@
     {
       "url": "/gimenes-kalendars/",
       "images": 1
+    },
+    {
+      "url": "/gmi-kalkulators/",
+      "images": 1
+    },
+    {
+      "url": "/gramatveza-kalendars/2027/",
+      "images": 1
+    },
+    {
+      "url": "/hokejs/2027/",
+      "images": 2
     },
     {
       "url": "/horoskopa-zimes-kalkulators/",
@@ -565,6 +645,10 @@
     },
     {
       "url": "/jaunmeness/",
+      "images": 1
+    },
+    {
+      "url": "/kalendara-neierakstitie-vardi/",
       "images": 1
     },
     {
@@ -864,11 +948,23 @@
       "images": 40
     },
     {
+      "url": "/kapusvetki/",
+      "images": 1
+    },
+    {
       "url": "/kontakti/",
       "images": 1
     },
     {
       "url": "/labojumi/",
+      "images": 1
+    },
+    {
+      "url": "/laika-joslas/",
+      "images": 1
+    },
+    {
+      "url": "/laika-kalkulators/",
       "images": 1
     },
     {
@@ -2316,6 +2412,10 @@
       "images": 1
     },
     {
+      "url": "/nedelu-skaititajs/",
+      "images": 1
+    },
+    {
       "url": "/nodoklu-kalkulators/",
       "images": 1
     },
@@ -2669,6 +2769,10 @@
     },
     {
       "url": "/pilnmeness/",
+      "images": 1
+    },
+    {
+      "url": "/pilsetas-svetki/",
       "images": 1
     },
     {
@@ -3028,6 +3132,10 @@
       "images": 3
     },
     {
+      "url": "/sejas-kalendars/darza-dienasgramata/",
+      "images": 2
+    },
+    {
       "url": "/sejas-kalendars/dilles/",
       "images": 3
     },
@@ -3050,6 +3158,10 @@
     {
       "url": "/sejas-kalendars/kiploki/",
       "images": 3
+    },
+    {
+      "url": "/sejas-kalendars/kirbji/",
+      "images": 1
     },
     {
       "url": "/sejas-kalendars/menesis/aprilis/",
@@ -3098,6 +3210,14 @@
     {
       "url": "/sejas-kalendars/menesis/septembris/",
       "images": 33
+    },
+    {
+      "url": "/sejas-kalendars/paprika/",
+      "images": 1
+    },
+    {
+      "url": "/sejas-kalendars/petunijas/",
+      "images": 1
     },
     {
       "url": "/sejas-kalendars/pupinas/",
@@ -3176,6 +3296,10 @@
       "images": 3
     },
     {
+      "url": "/skolas-brivlaiki/macibu-gada-planotajs/",
+      "images": 2
+    },
+    {
       "url": "/skolas-kalendars/",
       "images": 4
     },
@@ -3184,8 +3308,16 @@
       "images": 20
     },
     {
+      "url": "/stundas-likmes-kalkulators/",
+      "images": 1
+    },
+    {
       "url": "/stundu-saraksts/",
       "images": 1
+    },
+    {
+      "url": "/stundu-saraksts/a-b-nedelas/",
+      "images": 2
     },
     {
       "url": "/svetki-un-tradicijas/",
@@ -3704,7 +3836,27 @@
       "images": 1
     },
     {
+      "url": "/uznemsana-augstskolas/",
+      "images": 1
+    },
+    {
+      "url": "/uzvardu-kalendars/",
+      "images": 1
+    },
+    {
       "url": "/valsts-parbaudes-darbi/",
+      "images": 1
+    },
+    {
+      "url": "/valsts-parbaudes-darbi/12-klase/",
+      "images": 1
+    },
+    {
+      "url": "/valsts-parbaudes-darbi/9-klase/",
+      "images": 1
+    },
+    {
+      "url": "/valsts-parbaudes-darbi/monitoringa-darbi/",
       "images": 1
     },
     {
@@ -3760,7 +3912,15 @@
       "images": 5
     },
     {
+      "url": "/vecuma-kalkulators/",
+      "images": 1
+    },
+    {
       "url": "/visi-riki/",
+      "images": 1
+    },
+    {
+      "url": "/zelta-stunda/",
       "images": 1
     },
     {

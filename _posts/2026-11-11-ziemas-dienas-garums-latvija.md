@@ -9,7 +9,7 @@ author: Silvis Balodis
 date: '2026-11-11'
 reading_notes: false
 blog_slug: ziemas-dienas-garums-latvija
-og_image: "/assets/social-cards/v2/307951e36ebc8e80-977f104b42d9.jpg"
+og_image: "/assets/social-cards/v2/307951e36ebc8e80-187854749c32.jpg"
 og_image_width: 1200
 og_image_height: 630
 og_image_alt: Kā ieplānot ziemas gaišās stundas Latvijā | Kalendārs365 Latvijai

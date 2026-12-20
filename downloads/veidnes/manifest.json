@@ -1,0 +1,871 @@
+{
+  "annual": [
+    {
+      "label": "Vertikāli",
+      "pdf": "/downloads/veidnes/annual/kalendars-2027-v.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 38790,
+      "sha256": "d689f36b4cf10062147c7ab9fcc47bd2a62d780558e13a9899a6671051e00d1d",
+      "images": [
+        {
+          "src": "/downloads/veidnes/annual/kalendars-2027-v.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "cbee5120e884ac98171fb1580fe35f442d6257017e808bb5a466e76faf6a4413"
+        }
+      ]
+    },
+    {
+      "label": "Horizontāli",
+      "pdf": "/downloads/veidnes/annual/kalendars-2027-h.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 39085,
+      "sha256": "282e78e73e9802330610c98f8018b45a5e6fe99fd0d8eceb65d006b0268f43b3",
+      "images": [
+        {
+          "src": "/downloads/veidnes/annual/kalendars-2027-h.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "76cb3317323d86fedf91286ad01c388a5fb449f6c245cc068e3b33f75098a8c5"
+        }
+      ]
+    }
+  ],
+  "timesheet": [
+    {
+      "label": "Janvāris",
+      "pdf": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-01.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 32723,
+      "sha256": "5dd18d090b6e2f3efb539ec1a78ad51bc701bc08237bc513ba7277640e8c51e6",
+      "images": [
+        {
+          "src": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-01.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "312452c21bbf73dc8d2ba94b3dbf1e8d431d120cf75a64fc5b684d60302fb9df"
+        }
+      ]
+    },
+    {
+      "label": "Februāris",
+      "pdf": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-02.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 32550,
+      "sha256": "edf363ae5af10dbc673288be53235d8f445c46ca029204b3d75acbfbddebe604",
+      "images": [
+        {
+          "src": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-02.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "a0ff2a79c904808d23348c3e403cbfabd26d7c765d056c80f130ecb328f3b3f7"
+        }
+      ]
+    },
+    {
+      "label": "Marts",
+      "pdf": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-03.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 32435,
+      "sha256": "d1aebe73206a0a2defc47672ab94ea75f11bf22cf371fb52e5dbe52b5d9619ef",
+      "images": [
+        {
+          "src": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-03.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "39733ed1ca4d6ed980ec2304b0e731c7289005c99917a4819574c88aff990bb6"
+        }
+      ]
+    },
+    {
+      "label": "Aprīlis",
+      "pdf": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-04.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 32579,
+      "sha256": "20a6fc54874b4a12bcf7c5924c3b130834d8c04204aa81566d5993ec84cec09f",
+      "images": [
+        {
+          "src": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-04.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "67d242dcf0d2fe2673bdf0a1800e0e5cba521bb84cf851cf6ecc7f733e90705e"
+        }
+      ]
+    },
+    {
+      "label": "Maijs",
+      "pdf": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-05.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 32482,
+      "sha256": "412d1dadc9c5952d7aa31dc134ac878c5b7435362859c4408bd0432ebad2442f",
+      "images": [
+        {
+          "src": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-05.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "e8c24361b5299e3dc18331d69f1fb9001e61b92f1ee781bb6dcba88fc65487de"
+        }
+      ]
+    },
+    {
+      "label": "Jūnijs",
+      "pdf": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-06.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 32663,
+      "sha256": "05d3fefd04a9f9c08edcde2c86262e4ebad25b9ffa4342ad9858afec8ddff2d6",
+      "images": [
+        {
+          "src": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-06.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "2033661437b28a5457e7beb8f20cd2c6e0c43b622e704b66ebd73529cf58f29e"
+        }
+      ]
+    },
+    {
+      "label": "Jūlijs",
+      "pdf": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-07.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 32646,
+      "sha256": "03172c8abc694bfe1949ef189c8ccf4e8008545abae025f7b32526ca8a07ad8a",
+      "images": [
+        {
+          "src": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-07.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "b62a47582cafa021844c6803febef0f69d62fe75b0e2d9c9189fd15d7427aaac"
+        }
+      ]
+    },
+    {
+      "label": "Augusts",
+      "pdf": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-08.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 32389,
+      "sha256": "faeed63e8c01d2b746e255affc95fe373da212fbda0c15c0d87fc4ca2eedde67",
+      "images": [
+        {
+          "src": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-08.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "533fff54e3ff473c3761659bfad72594bf48f18a393963facf399dcc9a38596f"
+        }
+      ]
+    },
+    {
+      "label": "Septembris",
+      "pdf": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-09.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 32338,
+      "sha256": "3b3eaa54471235f862e948c9f3d1f5cdcc148f11f45ec4f9471dcb8b2b56a79e",
+      "images": [
+        {
+          "src": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-09.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "a50844fbb05fc293085380204f71b37a947f74547232a0f339a3590c39e0c5d5"
+        }
+      ]
+    },
+    {
+      "label": "Oktobris",
+      "pdf": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-10.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 32438,
+      "sha256": "25f710df20deb45d7d968ab1e84c549cdeba2d50f84128927f0da58a09a432b0",
+      "images": [
+        {
+          "src": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-10.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "baf766134e1a7998236f10c3659447580272f880a76c2342d429160fe914ebc5"
+        }
+      ]
+    },
+    {
+      "label": "Novembris",
+      "pdf": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-11.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 32401,
+      "sha256": "de868f55165b687dcd39698fb607db135a8fcf1a28b7ca5d2e1b0c706344a866",
+      "images": [
+        {
+          "src": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-11.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "58ae0e279c8cc9e6d967fabdb83bb70e9a162b13fcf6dc02199f40671aa349bb"
+        }
+      ]
+    },
+    {
+      "label": "Decembris",
+      "pdf": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-12.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 32452,
+      "sha256": "2f6c241582b7b4e83b587bfd697d11cd23f0f2fc5f6871af30c4c8855d98c22b",
+      "images": [
+        {
+          "src": "/downloads/veidnes/timesheet/darba-laika-uzskaites-tabele-2027-12.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "5d119affb51e46299fee8bd130804aa6e8d85d67e9533bc8741ece1c5564fdc3"
+        }
+      ]
+    }
+  ],
+  "leave": [
+    {
+      "label": "Janvāris",
+      "pdf": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-01.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33249,
+      "sha256": "7ac75affdfcd5fc127ccabccb3cbca4ffd0cae2f41c5da1355f22ceb7a51a8cc",
+      "images": [
+        {
+          "src": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-01.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "5e9c2599a2818ba4d154906772219638638cb499cbb54251b9b0ba74225ac25b"
+        }
+      ]
+    },
+    {
+      "label": "Februāris",
+      "pdf": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-02.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33109,
+      "sha256": "6f10506f792bd552e45a81be8f91fda32ec3622f49bc78e98b0221e59f964405",
+      "images": [
+        {
+          "src": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-02.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "951a45012aefdb9207a73a15750f5e76eec2ae3aa5b0b33613ef99f29c407d06"
+        }
+      ]
+    },
+    {
+      "label": "Marts",
+      "pdf": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-03.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33148,
+      "sha256": "d9d68b555d2761fbee85b0c2ca7585ad123e9c5883ee060759c6d52d349893ec",
+      "images": [
+        {
+          "src": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-03.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "ca5af5c8a43b562a1c0e68bc0bd401fedd4c8fc53f4c5636178f3421fc46b613"
+        }
+      ]
+    },
+    {
+      "label": "Aprīlis",
+      "pdf": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-04.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33158,
+      "sha256": "8354995547142440d782c10da0507c12b97a9245dadb50260bfe5ed9f5a65947",
+      "images": [
+        {
+          "src": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-04.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "54c70645125919181b1cd72bed71f13a54f12422fa2db23098ba94682a6789ba"
+        }
+      ]
+    },
+    {
+      "label": "Maijs",
+      "pdf": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-05.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33216,
+      "sha256": "6da18447f272cac3f7336893bd83fc3fdd20e1b267182840eb8c8ed699ec07a2",
+      "images": [
+        {
+          "src": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-05.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "6390395eba43f1d168a4833fdefb3911fb767699b88b328eb948e3e65f936854"
+        }
+      ]
+    },
+    {
+      "label": "Jūnijs",
+      "pdf": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-06.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33261,
+      "sha256": "98fd4d5b5b9da33bda8918ccb1461589db83be1dc02d657f32651e30b44c1489",
+      "images": [
+        {
+          "src": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-06.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "6188a810aa715ffc3449e24d959c1c6ce6623fa99f9d870697e1dc0982c53a4a"
+        }
+      ]
+    },
+    {
+      "label": "Jūlijs",
+      "pdf": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-07.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33145,
+      "sha256": "09331b771c2e00e0956830423af74828726705e076d41f838900242fa12a1aa7",
+      "images": [
+        {
+          "src": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-07.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "cc622fa6a1537a22c9c43ebcf98af73dd08d5aa433d61419ce604d373101d734"
+        }
+      ]
+    },
+    {
+      "label": "Augusts",
+      "pdf": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-08.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33116,
+      "sha256": "f38e63356ff3bacefc71c40c7e9639a1f74b669882db8d162a2d6fd223c8395f",
+      "images": [
+        {
+          "src": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-08.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "6363b30762265cb12a768ba304b340e4019b10b178ea588180cc746b5aabf107"
+        }
+      ]
+    },
+    {
+      "label": "Septembris",
+      "pdf": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-09.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33134,
+      "sha256": "cdd5c32689ea6931e191a9c081985ab170c857d4cef6302acddc7449f9281ef2",
+      "images": [
+        {
+          "src": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-09.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "80dbe0d056b3a41af9f84889607f032e11de2ccf8b6125fedf02b57326e0de52"
+        }
+      ]
+    },
+    {
+      "label": "Oktobris",
+      "pdf": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-10.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33157,
+      "sha256": "962cfb64cb7fd6750f757d4345283757d1b524d98f485379a33af55ae2e43279",
+      "images": [
+        {
+          "src": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-10.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "1a21ec1840fd310d841fe3ef165cb788e04930daa295be70a50c46d607f7b046"
+        }
+      ]
+    },
+    {
+      "label": "Novembris",
+      "pdf": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-11.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33206,
+      "sha256": "1073ab810c1b8058534ecd52c0fe84b20e76875d95be7172ac3bd2a9b6326da2",
+      "images": [
+        {
+          "src": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-11.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "3c2be97296ada283279574ca93c373a29e351c022800bdea7cb9b33c82e1e3d8"
+        }
+      ]
+    },
+    {
+      "label": "Decembris",
+      "pdf": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-12.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33183,
+      "sha256": "66355a249173bd0e3fdda76561eae0b3c2bb485ba6efa465d8fd28d3b0c02f07",
+      "images": [
+        {
+          "src": "/downloads/veidnes/leave/atvalinajumu-grafiks-2027-12.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "47104faba4579d50df11311ee4680f3bc060d2a91615b3d40da63978e33d5f94"
+        }
+      ]
+    }
+  ],
+  "study": [
+    {
+      "label": "A4",
+      "pdf": "/downloads/veidnes/study/studiju-planotajs.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 31629,
+      "sha256": "63b35aa4c7b4696010d78f9ece211202454c0cc9e610adaa245e58703da13a26",
+      "images": [
+        {
+          "src": "/downloads/veidnes/study/studiju-planotajs.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "902183f047076c08c6c3ac68299fc0cfd45d8e6bc8a1f6370fb69af1d8d3a9e3"
+        }
+      ]
+    }
+  ],
+  "ab": [
+    {
+      "label": "A4",
+      "pdf": "/downloads/veidnes/ab/stundu-saraksts-a-b-nedelas.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 31929,
+      "sha256": "6a2a3d6c2553229eb38901d7848d55554f6b3ebfefcbfd87526e57988be0c669",
+      "images": [
+        {
+          "src": "/downloads/veidnes/ab/stundu-saraksts-a-b-nedelas.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "dda9e133128b882937d51d4d97019efe492e40105389f1f82aae4acf0112cddb"
+        }
+      ]
+    }
+  ],
+  "books": [
+    {
+      "label": "A4",
+      "pdf": "/downloads/veidnes/books/lasisanas-dienasgramata.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 31863,
+      "sha256": "31831f2c54793596336a7602e77ef7fa2a678226d2218036f303e6f3c5ac5494",
+      "images": [
+        {
+          "src": "/downloads/veidnes/books/lasisanas-dienasgramata.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "7b02aa58c046fb4f57ebd403186a3663a4f39ac104cf401a6f1bda883ce0d5df"
+        }
+      ]
+    }
+  ],
+  "homework": [
+    {
+      "label": "A4",
+      "pdf": "/downloads/veidnes/homework/majasdarbu-planotajs.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 31674,
+      "sha256": "83e35d53d5f6bfad80a42d79d4f7c54002c76ade3bf0f0e2b31d9b2a73a939ef",
+      "images": [
+        {
+          "src": "/downloads/veidnes/homework/majasdarbu-planotajs.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "794e3f49cc242ba9abf3af66b00efaf7861a6ecb90cb9ff68ada3096cf6990f5"
+        }
+      ]
+    }
+  ],
+  "budget": [
+    {
+      "label": "A4",
+      "pdf": "/downloads/veidnes/budget/gimenes-budzets.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 32096,
+      "sha256": "6428f057a5bf91af069d4f89f81ea3e02e95b7f3ad8e3030b77a8a663cb2807a",
+      "images": [
+        {
+          "src": "/downloads/veidnes/budget/gimenes-budzets.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "2103b5aee5049e77c320fc8ee64051e41a96c35e1991856fa8b9b3dd77b32e1c"
+        }
+      ]
+    }
+  ],
+  "meals": [
+    {
+      "label": "A4",
+      "pdf": "/downloads/veidnes/meals/edienkarte-nedelai.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 32052,
+      "sha256": "365e104268349fea81802e37422f58f8f75e57da6ee58a7327562ef6bbc2a0be",
+      "images": [
+        {
+          "src": "/downloads/veidnes/meals/edienkarte-nedelai.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "733231d7247d3db69b9fb45929d7d09b36f9e65f74a5e10f9e302f4845a086e5"
+        }
+      ]
+    }
+  ],
+  "habits": [
+    {
+      "label": "Janvāris",
+      "pdf": "/downloads/veidnes/habits/paradumu-kalendars-2027-01.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33141,
+      "sha256": "240befbeb0ba05b8d80aceff60196fdb049cd388262554fb5a7f6155e0331598",
+      "images": [
+        {
+          "src": "/downloads/veidnes/habits/paradumu-kalendars-2027-01.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "71eee71f7e0faa9dc0e37a3e33d4986af54d351e578d39b7223ca5ef660845d6"
+        }
+      ]
+    },
+    {
+      "label": "Februāris",
+      "pdf": "/downloads/veidnes/habits/paradumu-kalendars-2027-02.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 32858,
+      "sha256": "007af0dc7262b805bcc9862ee7403fdc37df240a9bd001d2f96d428e3bcaed5a",
+      "images": [
+        {
+          "src": "/downloads/veidnes/habits/paradumu-kalendars-2027-02.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "4292248437ea2163b156cd656a7cf945bd31df06f6c424a1627ebeef09a4e43a"
+        }
+      ]
+    },
+    {
+      "label": "Marts",
+      "pdf": "/downloads/veidnes/habits/paradumu-kalendars-2027-03.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33034,
+      "sha256": "e528780c1120b05fa51aa7ede3b9e236d4c8bc42b46c5827d609b2dc54277e10",
+      "images": [
+        {
+          "src": "/downloads/veidnes/habits/paradumu-kalendars-2027-03.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "db1c70b33842ec986ccd5f192d685ac2d7d2e20a82f2449b399d22077f222e07"
+        }
+      ]
+    },
+    {
+      "label": "Aprīlis",
+      "pdf": "/downloads/veidnes/habits/paradumu-kalendars-2027-04.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 32909,
+      "sha256": "fe61dc9f12066639d330c0fb9dd8318e62811974be5cb3253f179fba241e336f",
+      "images": [
+        {
+          "src": "/downloads/veidnes/habits/paradumu-kalendars-2027-04.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "3c06bf077aec2c26ec13299837be496ae2b07195a0b17cdeaa34411c01e786d1"
+        }
+      ]
+    },
+    {
+      "label": "Maijs",
+      "pdf": "/downloads/veidnes/habits/paradumu-kalendars-2027-05.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33104,
+      "sha256": "f76d1687d55804db8b4ac0c96d3c358f08bde4cb4a2d6ddd13bbedc18212d36a",
+      "images": [
+        {
+          "src": "/downloads/veidnes/habits/paradumu-kalendars-2027-05.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "d0db824361a20658ee2767f4f7d0f01c59506eafd3ad00a6236b93bdbaf6ad3b"
+        }
+      ]
+    },
+    {
+      "label": "Jūnijs",
+      "pdf": "/downloads/veidnes/habits/paradumu-kalendars-2027-06.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33012,
+      "sha256": "9bc0647e703d7a575b53fe39c926693777ef474d130561720c166597d73b7904",
+      "images": [
+        {
+          "src": "/downloads/veidnes/habits/paradumu-kalendars-2027-06.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "58f09a52044d3f85747c32e2886241d8cc0ea06bdfa408fabee2bd90b4e4048c"
+        }
+      ]
+    },
+    {
+      "label": "Jūlijs",
+      "pdf": "/downloads/veidnes/habits/paradumu-kalendars-2027-07.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33030,
+      "sha256": "29fbb58cad99d9945fecb7f29d23f4dfac6a009dc7ed85db1ea692d18938a927",
+      "images": [
+        {
+          "src": "/downloads/veidnes/habits/paradumu-kalendars-2027-07.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "b8f67767f0e30ab65a9cda559887b04669a5afba2d44446f7a90f200af788325"
+        }
+      ]
+    },
+    {
+      "label": "Augusts",
+      "pdf": "/downloads/veidnes/habits/paradumu-kalendars-2027-08.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33005,
+      "sha256": "f2ac9686d14d8aca1e4269a4b61b7409cda2428d83d9592a4490776a0a9570c1",
+      "images": [
+        {
+          "src": "/downloads/veidnes/habits/paradumu-kalendars-2027-08.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "0d3954606a8c78b1bcc50574e3745d6ec51f51c3a7cd07aea0e6d4cbb2d242ac"
+        }
+      ]
+    },
+    {
+      "label": "Septembris",
+      "pdf": "/downloads/veidnes/habits/paradumu-kalendars-2027-09.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 32899,
+      "sha256": "8d7e73858a00f30ba7f6e4847e2fdfa5e989eaf26e065329822564aac35ba82e",
+      "images": [
+        {
+          "src": "/downloads/veidnes/habits/paradumu-kalendars-2027-09.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "6bdb5ca37d1c831dc61705d97588f4221df889eba23f00ad7d3816b6d6028ecf"
+        }
+      ]
+    },
+    {
+      "label": "Oktobris",
+      "pdf": "/downloads/veidnes/habits/paradumu-kalendars-2027-10.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33049,
+      "sha256": "fed1ed0351949fa4d3e3cb7f771674732375d20d37b80143a92f9d84b4a4cb15",
+      "images": [
+        {
+          "src": "/downloads/veidnes/habits/paradumu-kalendars-2027-10.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "01747b9af015b636a5d3170dda4b2134d2c4961710e3ef3b86e3452da1508258"
+        }
+      ]
+    },
+    {
+      "label": "Novembris",
+      "pdf": "/downloads/veidnes/habits/paradumu-kalendars-2027-11.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 32970,
+      "sha256": "554264f72a165be1aa55c2632d334b1a14692b7988352d42a00c5fecbd2be644",
+      "images": [
+        {
+          "src": "/downloads/veidnes/habits/paradumu-kalendars-2027-11.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "5de7c7ffb8afb192c8697bc89669f5e28aff2294246753a2bfdabb2b3831a681"
+        }
+      ]
+    },
+    {
+      "label": "Decembris",
+      "pdf": "/downloads/veidnes/habits/paradumu-kalendars-2027-12.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 33068,
+      "sha256": "971ebafdfd5420d920967478a4b33123c152f4729c1b5a8d403fce75f6a52c0b",
+      "images": [
+        {
+          "src": "/downloads/veidnes/habits/paradumu-kalendars-2027-12.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "b376c0d6e2f191389960a03577df2204e7ec8e14a0593014fba2982e2b26f2cb"
+        }
+      ]
+    }
+  ],
+  "garden": [
+    {
+      "label": "A4",
+      "pdf": "/downloads/veidnes/garden/darza-dienasgramata.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 31889,
+      "sha256": "f94a223d26108df87fee6cc10f9f00b70e3c7f8d4fbd172f02a91e5be6cad750",
+      "images": [
+        {
+          "src": "/downloads/veidnes/garden/darza-dienasgramata.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "96242a5b938df319f3f72bb3637cf8dc9f7e37917f214e3f01fbfc9aa96f3660"
+        }
+      ]
+    }
+  ],
+  "chores": [
+    {
+      "label": "A4",
+      "pdf": "/downloads/veidnes/chores/uzkopsanas-grafiks.pdf",
+      "pages": 1,
+      "width": 841.89,
+      "height": 595.28,
+      "bytes": 31764,
+      "sha256": "31f8568701bdd757d75084131559ca8355c2ddd2225c3d7612442e1bd9c9b4f3",
+      "images": [
+        {
+          "src": "/downloads/veidnes/chores/uzkopsanas-grafiks.webp",
+          "width": 1440,
+          "height": 1019,
+          "sha256": "a80c9278cca9ece89246dfbac764aab2fd0fe6918e2cafe0688d4f3a34cd3447"
+        }
+      ]
+    }
+  ],
+  "advent": [
+    {
+      "label": "A4",
+      "pdf": "/downloads/veidnes/advent/adventes-kalendars-uzdevumi-berniem.pdf",
+      "pages": 2,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 35974,
+      "sha256": "a10af1f75ab04a72366967dc67f5712143bf8bdee37ce7ae7a7b63f694e58452",
+      "images": [
+        {
+          "src": "/downloads/veidnes/advent/adventes-kalendars-uzdevumi-berniem.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "4f1d2398feac4d7365264feece4561ddd022ca89e577087b4d63161911b7333c"
+        },
+        {
+          "src": "/downloads/veidnes/advent/adventes-kalendars-uzdevumi-berniem-2.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "9f61fd2cabada5f349c5e0f9812e358f208722e3e24a1c3f4bd4062ed749f8d8"
+        }
+      ]
+    }
+  ],
+  "school": [
+    {
+      "label": "A4",
+      "pdf": "/downloads/veidnes/school/macibu-gada-planotajs.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 41156,
+      "sha256": "d8d3295867feca7ea15303fae93359a7f51c7d244177d61c76836015b81ef686",
+      "images": [
+        {
+          "src": "/downloads/veidnes/school/macibu-gada-planotajs.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "9d840f3c5f71892b0b663e5d2c3371bb94b621f5e1f05b95d347856162bda2ff"
+        }
+      ]
+    }
+  ],
+  "hockey": [
+    {
+      "label": "A4",
+      "pdf": "/downloads/veidnes/hockey/hokejs-2027.pdf",
+      "pages": 1,
+      "width": 595.28,
+      "height": 841.89,
+      "bytes": 32124,
+      "sha256": "023b4d2c9c921dbdae65434e778c75604ec12831953c2f886a09101093e9379f",
+      "images": [
+        {
+          "src": "/downloads/veidnes/hockey/hokejs-2027.webp",
+          "width": 1019,
+          "height": 1440,
+          "sha256": "b08fff5c0111f453a9c267789f9b8eff6a8976e2317be6f0f0c020fd07431e90"
+        }
+      ]
+    }
+  ]
+}

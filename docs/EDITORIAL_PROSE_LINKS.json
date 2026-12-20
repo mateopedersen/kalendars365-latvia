@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "scope": "Inline links within explanatory paragraphs, excluding navigation and recommendations",
-  "linkedPages": 914,
-  "linkOccurrences": 2300,
+  "linkedPages": 954,
+  "linkOccurrences": 2341,
   "pages": {
     "/": {
       "family": "hub",
@@ -16009,16 +16009,6 @@
         }
       ]
     },
-    "/adventes-kalendars/2026/": {
-      "family": "latvia_special",
-      "links": [
-        {
-          "paragraph": 3,
-          "text": "Adventes svētdienu pārskatā",
-          "url": "/svetki-un-tradicijas/advente/"
-        }
-      ]
-    },
     "/adventes-kalendars/2027/": {
       "family": "latvia_special",
       "links": [
@@ -16056,6 +16046,421 @@
           "paragraph": 3,
           "text": "Decembra mēneša lapā",
           "url": "/kalendars/2030/decembris/"
+        }
+      ]
+    },
+    "/drukajamas-veidnes/kalendars-a4/": {
+      "family": "lv_print",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Marta kalendārā",
+          "url": "/kalendars/2027/marts/"
+        }
+      ]
+    },
+    "/drukajamas-veidnes/darba-laika-uzskaites-tabele/": {
+      "family": "lv_print",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "laika kalkulatorā",
+          "url": "/laika-kalkulators/"
+        }
+      ]
+    },
+    "/drukajamas-veidnes/atvalinajumu-grafiks/": {
+      "family": "lv_print",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Lielā piektdiena",
+          "url": "/svetki-un-tradicijas/liela-piektdiena/"
+        }
+      ]
+    },
+    "/drukajamas-veidnes/studiju-planotajs/": {
+      "family": "lv_print",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "nedēļu skaitītājā",
+          "url": "/nedelu-skaititajs/"
+        }
+      ]
+    },
+    "/stundu-saraksts/a-b-nedelas/": {
+      "family": "lv_print",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "vienas nedēļas stundu sarakstā",
+          "url": "/stundu-saraksts/"
+        }
+      ]
+    },
+    "/drukajamas-veidnes/lasisanas-dienasgramata/": {
+      "family": "lv_print",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Mājasdarbu plānotājā",
+          "url": "/drukajamas-veidnes/majasdarbu-planotajs/"
+        }
+      ]
+    },
+    "/drukajamas-veidnes/majasdarbu-planotajs/": {
+      "family": "lv_print",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "pavasara brīvlaika",
+          "url": "/skolas-brivlaiki/2027/"
+        }
+      ]
+    },
+    "/drukajamas-veidnes/gimenes-budzets/": {
+      "family": "lv_print",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "ēdienkarti nedēļai",
+          "url": "/drukajamas-veidnes/edienkarte-nedelai/"
+        }
+      ]
+    },
+    "/drukajamas-veidnes/edienkarte-nedelai/": {
+      "family": "lv_print",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "ģimenes kalendārā",
+          "url": "/gimenes-kalendars/"
+        }
+      ]
+    },
+    "/drukajamas-veidnes/paradumu-kalendars/": {
+      "family": "lv_print",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Janvāra kalendārā",
+          "url": "/kalendars/2027/janvaris/"
+        }
+      ]
+    },
+    "/sejas-kalendars/darza-dienasgramata/": {
+      "family": "lv_print",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "datumu kalkulatorā",
+          "url": "/datumu-kalkulators/"
+        }
+      ]
+    },
+    "/drukajamas-veidnes/uzkopsanas-grafiks/": {
+      "family": "lv_print",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Ģimenes kalendārā",
+          "url": "/gimenes-kalendars/"
+        }
+      ]
+    },
+    "/adventes-kalendars/uzdevumi-berniem/": {
+      "family": "lv_print",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Adventes svētdienu kalendārā",
+          "url": "/svetki-un-tradicijas/advente/"
+        }
+      ]
+    },
+    "/skolas-brivlaiki/macibu-gada-planotajs/": {
+      "family": "lv_print",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "mācību gada kalendārā",
+          "url": "/skolas-brivlaiki/2027-28/"
+        }
+      ]
+    },
+    "/gramatveza-kalendars/2027/": {
+      "family": "lv_tool",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Jūnija darba dienu kalendārā",
+          "url": "/darba-dienu-kalendars/2027/junijs/"
+        }
+      ]
+    },
+    "/stundas-likmes-kalkulators/": {
+      "family": "lv_tool",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Darba laika tabelē",
+          "url": "/drukajamas-veidnes/darba-laika-uzskaites-tabele/"
+        }
+      ]
+    },
+    "/algas-pieauguma-kalkulators/": {
+      "family": "lv_tool",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "algas kalkulatorā",
+          "url": "/nodoklu-kalkulators/"
+        }
+      ]
+    },
+    "/gmi-kalkulators/": {
+      "family": "lv_tool",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Mājokļa pabalsta",
+          "url": "/pabalstu-izmaksas/majokla-pabalsts/"
+        }
+      ]
+    },
+    "/ceturksnu-kalendars/": {
+      "family": "lv_tool",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Lieldienu pārskatā",
+          "url": "/svetki-un-tradicijas/lieldienas/"
+        }
+      ]
+    },
+    "/vecuma-kalkulators/": {
+      "family": "lv_tool",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "garais gads",
+          "url": "/garais-gads/"
+        }
+      ]
+    },
+    "/nedelu-skaititajs/": {
+      "family": "lv_tool",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "2027. gada februāris",
+          "url": "/kalendars/2027/februaris/"
+        }
+      ]
+    },
+    "/laika-kalkulators/": {
+      "family": "lv_tool",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Pulksteņa pārgriešanas grafikā",
+          "url": "/pulkstena-pargriesana/"
+        }
+      ]
+    },
+    "/laika-joslas/": {
+      "family": "lv_tool",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "hokeja spēļu kalendāru",
+          "url": "/hokejs/2027/"
+        }
+      ]
+    },
+    "/zelta-stunda/": {
+      "family": "lv_tool",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Saullēkta un saulrieta tabulā",
+          "url": "/saullekts-saulriets/"
+        }
+      ]
+    },
+    "/hokejs/2027/": {
+      "family": "lv_guide",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Maija kalendārā",
+          "url": "/kalendars/2027/maijs/"
+        }
+      ]
+    },
+    "/pilsetas-svetki/": {
+      "family": "lv_guide",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Jūlija kalendārā",
+          "url": "/kalendars/2027/julijs/"
+        }
+      ]
+    },
+    "/kapusvetki/": {
+      "family": "lv_guide",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Ģimenes kalendārā",
+          "url": "/gimenes-kalendars/"
+        }
+      ]
+    },
+    "/gadatirgi/": {
+      "family": "lv_guide",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Aprīļa kalendārā",
+          "url": "/kalendars/2027/aprilis/"
+        }
+      ]
+    },
+    "/uznemsana-augstskolas/": {
+      "family": "lv_guide",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "studiju plānotājā",
+          "url": "/drukajamas-veidnes/studiju-planotajs/"
+        }
+      ]
+    },
+    "/atverto-durvju-dienas/": {
+      "family": "lv_guide",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "vidusskolas eksāmenu grafiku",
+          "url": "/valsts-parbaudes-darbi/12-klase/"
+        }
+      ]
+    },
+    "/valsts-parbaudes-darbi/9-klase/": {
+      "family": "lv_guide",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "mājasdarbu plānā",
+          "url": "/drukajamas-veidnes/majasdarbu-planotajs/"
+        }
+      ]
+    },
+    "/valsts-parbaudes-darbi/12-klase/": {
+      "family": "lv_guide",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Valsts pārbaudes darbu pārskatā",
+          "url": "/valsts-parbaudes-darbi/"
+        }
+      ]
+    },
+    "/valsts-parbaudes-darbi/monitoringa-darbi/": {
+      "family": "lv_guide",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Marta kalendārā",
+          "url": "/kalendars/2027/marts/"
+        }
+      ]
+    },
+    "/sejas-kalendars/paprika/": {
+      "family": "lv_guide",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Tomātu sējas ceļvedī",
+          "url": "/sejas-kalendars/tomati/"
+        }
+      ]
+    },
+    "/sejas-kalendars/petunijas/": {
+      "family": "lv_guide",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "dārza dienasgrāmatā",
+          "url": "/sejas-kalendars/darza-dienasgramata/"
+        }
+      ]
+    },
+    "/sejas-kalendars/kirbji/": {
+      "family": "lv_guide",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "Sējas kalendārā",
+          "url": "/sejas-kalendars/"
+        }
+      ]
+    },
+    "/uzvardu-kalendars/": {
+      "family": "lv_guide",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "kalendārā neierakstītajiem personvārdiem",
+          "url": "/kalendara-neierakstitie-vardi/"
+        }
+      ]
+    },
+    "/kalendara-neierakstitie-vardi/": {
+      "family": "lv_guide",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "maija vārda dienas",
+          "url": "/varda-dienas/maijs/"
+        }
+      ]
+    },
+    "/apsveikumi-varda-diena/": {
+      "family": "lv_guide",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "vārda dienu kalendārā",
+          "url": "/varda-dienas/"
+        }
+      ]
+    },
+    "/apsveikumi-dzimsanas-diena/": {
+      "family": "lv_guide",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "vecuma kalkulatorā",
+          "url": "/vecuma-kalkulators/"
+        }
+      ]
+    },
+    "/drukajamas-veidnes/": {
+      "family": "lv_hub",
+      "links": [
+        {
+          "paragraph": 3,
+          "text": "paradumu kalendāru",
+          "url": "/drukajamas-veidnes/paradumu-kalendars/"
+        },
+        {
+          "paragraph": 3,
+          "text": "tukšs kalendārs",
+          "url": "/tukss-kalendars/"
         }
       ]
     },

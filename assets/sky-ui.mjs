@@ -9,6 +9,7 @@ window.K365Sky=core;
 document.dispatchEvent(new CustomEvent('k365:skyready'));
 const cities=Array.isArray(window.K365Cities)?window.K365Cities:[];
 const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const liveDate=day=>globalThis.CalendarCore?.liveDateLabel?.(day)||formatDate(day);
 const clock=new Intl.DateTimeFormat('lv-LV',{timeZone:'Europe/Riga',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
 const zone=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Riga',timeZoneName:'short'});
 function moonPath(phase,lit){const radius=43,x=50,y=50,cos=1-2*lit,waxing=phase<.5;const terminator=Math.max(.01,Math.abs(cos)*radius),sweep=waxing?1:0;return `M ${x} ${y-radius} A ${radius} ${radius} 0 0 ${sweep} ${x} ${y+radius} A ${terminator} ${radius} 0 0 ${cos>0?(waxing?0:1):(waxing?1:0)} ${x} ${y-radius} Z`;}
@@ -48,15 +49,15 @@ function nextPhase(moment){
   const row=nextMainPhase(phases,new Date(minute*60000));
   const p=q('[data-sky-next-phase]');
   p.textContent=row
-    ? `Nākamā pamatfāze no izvēlētā laika: ${row.phase.toLocaleLowerCase('lv')}, ${formatDate(dateKey(row.date))} plkst. ${formatTime(row.date)}.`
-    : 'Šim laikam nākamā pamatfāze 2026.–2030. gada tabulā nav pieejama.';
+    ? `Nākamā pamatfāze no izvēlētā laika: ${row.phase.toLocaleLowerCase('lv')}, ${liveDate(dateKey(row.date))} plkst. ${formatTime(row.date)}.`
+    : 'Šim laikam tabulā nav pieejama nākamā pamatfāze.';
 }
 
 function dailyStrip(){
   const events = horizonEvents(sky,body);
   const holder = q('[data-sky-events]');
   holder.replaceChildren();
-  q('[data-sky-day]').textContent = `${city.name} · ${formatDate(day)}`;
+  q('[data-sky-day]').textContent = `${city.name} · ${liveDate(day)}`;
   const hint = q('[data-sky-hint]');
   if (!isMoon) {
     hint.textContent = `Dienas garums ${dailyText(sky.daylightMinutes)}. Izvēlies laiku, lai redzētu Saules virzienu.`;
@@ -101,7 +102,7 @@ function dailyStrip(){
 }
 function render(updateUrl=false,preserve=false){const previous=sky?instant():null;let warning='';try{sky=citySky(day,city);}catch(error){if(lastValid){({city,day,sky}=lastValid);select.value=city.id;dateInput.value=day;status(error.message);return;}warning=error.message+' Parādīta šodiena.';day=dateKey();sky=citySky(day,city);}lastValid={city,day,sky};stop();select.value=city.id;dateInput.value=day;
 qa('[data-sky-step]').forEach(b=>{b.disabled=day===(b.dataset.skyStep==='-1'?'1901-01-01':'2099-12-31');});
-q('[data-sky-place-name]').textContent=city.name;q('[data-sky-heading]').textContent=city.name+' · '+formatDate(day);
+q('[data-sky-place-name]').textContent=city.name;q('[data-sky-heading]').textContent=city.name+' · '+liveDate(day);
 q('[data-sky-zone]').textContent=sky.timeZone+' · '+((sky.end-sky.start)/3600000)+' h';const photo=q('[data-sky-photo]');photo.srcset=city.photo.srcset;photo.src=city.photo.src;photo.alt=city.photo.alt;qa('[data-sky-value]').forEach(el=>el.textContent=formatTime(sky.sun[el.dataset.skyValue]));q('[data-sky-daylight]').textContent=dailyText(sky.daylightMinutes);q('[data-sky-golden="morning"]').textContent=sky.sun.goldenMorningStart&&sky.sun.goldenHourEnd?formatTime(sky.sun.goldenMorningStart)+'–'+formatTime(sky.sun.goldenHourEnd):'Nav šajā datumā';q('[data-sky-golden="evening"]').textContent=sky.sun.goldenHour&&sky.sun.goldenEveningEnd?formatTime(sky.sun.goldenHour)+'–'+formatTime(sky.sun.goldenEveningEnd):'Nav šajā datumā';q('[data-sky-moon-rise]').textContent=eventLabel(sky.moon.rises,'Šajā dienā neuzlec',sky);q('[data-sky-moon-set]').textContent=eventLabel(sky.moon.sets,'Šajā dienā nenoriet',sky);q('[data-sky-phase]').textContent=sky.moon.name;q('[data-sky-illumination]').textContent=(sky.moon.fraction*100).toLocaleString('lv-LV',{useGrouping:false,maximumFractionDigits:1})+' % apgaismots';q('[data-sky-moon-path]').setAttribute('d',moonPath(sky.moon.phase,sky.moon.fraction));slider.max=Math.round((sky.end-sky.start)/60000)-1;minutes=live&&day===dateKey()?Math.max(0,Math.min(Number(slider.max),(Date.now()-sky.start)/60000)):(rigaInstant(day,12)-sky.start)/60000;if(preserve&&previous>=sky.start&&previous<sky.end)minutes=(previous-sky.start)/60000;if(Number.isFinite(requestedInstant)&&requestedInstant>=sky.start&&requestedInstant<sky.end){minutes=(requestedInstant-sky.start)/60000;live=false;}requestedInstant=NaN;slider.value=Math.max(0,Math.min(Number(slider.max),Math.round(minutes)));qa('[data-sun-moment]').forEach(button=>{const event=sky.sun[button.dataset.sunMoment];button.disabled=!event;const label=q('[data-sun-moment-time="'+button.dataset.sunMoment+'"]');if(label)label.textContent=formatTime(event);});dailyStrip();paintPath();updatePosition();document.dispatchEvent(new CustomEvent('k365:sky-datechange',{detail:{date:day,city:city.id}}));status(warning);if(updateUrl){const url=new URL(location.href);url.searchParams.set('date',day);url.searchParams.set('city',city.id);url.searchParams.delete('time');history.replaceState(null,'',url);}}
 const example=fixedCity&&document.querySelector('[data-example-date]');
 if(example){

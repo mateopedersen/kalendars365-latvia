@@ -11,14 +11,57 @@ function download(events,title,file){return globalThis.Calendar365Downloads.save
 
 const root=document.querySelector('[data-school-experience]');
 if(root){
-  const data=JSON.parse($(root,'[data-school-data]').textContent),school=data.school;
+  const data=JSON.parse($(root,'[data-school-data]').textContent);
+  let school=data.school;
   const year=$(root,'[data-school-year]'),grade=$(root,'[data-school-class]'),month=$(root,'[data-school-month]'),grid=$(root,'[data-school-month-grid]'),detail=$(root,'[data-school-day-detail]'),feedback=$(root,'[data-school-feedback]'),onlySaved=$(root,'[data-school-saved-only]');
   const incoming=new URL(location.href),setOption=(select,value)=>{if([...select.options].some(option=>option.value===value))select.value=value;};
   setOption(year,incoming.searchParams.get('macibu-gads'));setOption(grade,incoming.searchParams.get('klase'));
-  const storageKey='k365-school-breaks-saved-v1',allowed=new Set(school.breaks.map(item=>item.id));let saved=new Set();
-  try{const value=JSON.parse(localStorage.getItem(storageKey)||'[]');if(Array.isArray(value))saved=new Set(value.filter(id=>allowed.has(id)));}catch{}
-  let selected=D.todayRiga();if(selected<school.start||selected>school.end)selected=school.start;
-  const active=()=>year.value==='2026-27',currentGrade=()=>Number(grade.value);
+  let storageKey, saved=new Set(), selected;
+  const active=()=>Object.hasOwn(data.periods,year.value),currentGrade=()=>Number(grade.value);
+  function choosePeriod(){
+    if(!active())return;
+    school=data.periods[year.value];
+    storageKey='k365-school-breaks-'+year.value;
+    const allowed=new Set(school.breaks.map(b=>b.id));
+    saved=new Set();
+    try {
+      const value=JSON.parse(localStorage.getItem(storageKey)||'[]');
+      if(Array.isArray(value))saved=new Set(value.filter(id=>allowed.has(id)));
+    }catch{}
+    const today=D.todayRiga(), inRange=today>=school.start && today<=school.end;
+    selected=inRange?today:school.start;
+    const todayButton=$(root,'[data-school-today]');
+    todayButton.textContent=inRange?'Šodien':'Perioda sākums';
+    const m=new Date(school.start+'T12:00:00Z');
+    const fmt=new Intl.DateTimeFormat('lv-LV',{month:'long',timeZone:'UTC'});
+    month.replaceChildren();
+    while(m.toISOString().slice(0,10)<=school.end) {
+      const label=fmt.format(m);
+      month.add(new Option(label.charAt(0).toUpperCase()+label.slice(1)+' '+m.getUTCFullYear(),m.toISOString().slice(0,7)));
+      m.setUTCMonth(m.getUTCMonth()+1);
+    }
+    month.value=selected.slice(0,7);
+    const form=$(root,'[data-school-counter]');
+    const spring=school.breaks.find(b=>b.id==='spring');
+    for(const key of ['from','to']){
+      const input=form.elements[key];
+      input.min=school.start;input.max=school.end;
+      input.value=D.dateISO(D.addDays(key==='from'?spring.start:spring.end,key==='from'?-2:2));
+    }
+    const container=$(root,'[data-school-break-grid]');
+    for(const b of school.breaks){
+      const card=$(root,'[data-school-break="'+b.id+'"]');
+      container.append(card);
+      card.dataset.start=b.start;card.dataset.end=b.end;
+      $(card,'h3').textContent=b.label;
+      const time=$(card,'time');
+      time.dateTime=b.start;
+      time.textContent=D.dateLabel(b.start)+' – '+D.dateLabel(b.end);
+      $(card,'.school-break-duration strong').textContent=D.diffDays(b.start,b.end)+1;
+      $(card,'[data-school-export]').setAttribute('aria-label','Lejupielādēt ICS. '+b.label);
+    }
+  }
+  choosePeriod();
   const selectedPeriods=()=>C.periods(school,currentGrade());
   const csvButton=$(root,'[data-v2-school-csv]'),csvStatus=$(root,'[data-v2-school-status]');
   csvButton?.addEventListener('click',()=>{
@@ -26,10 +69,10 @@ if(root){
       if(!active())throw Error('Šim mācību gadam datumi vēl nav publicēti.');
       const ids=new Set($$(root,'[data-school-break]').filter(card=>!card.hidden).map(card=>card.dataset.schoolBreak));
       const periods=selectedPeriods().filter(item=>ids.has(item.id));if(!periods.length)throw Error('Atlasē nav brīvlaiku.');
-      const rows=[['Brīvlaiks','Sākums','Beigas','Kalendārās dienas','Klase','Avots'],...periods.map(item=>[item.label,item.start,item.end,D.diffDays(item.start,item.end)+1,currentGrade(),data.source.url])];
+      const rows=[['Brīvlaiks','Sākums','Beigas','Kalendārās dienas','Klase','Avots'],...periods.map(item=>[item.label,item.start,item.end,D.diffDays(item.start,item.end)+1,currentGrade(),item.source])];
       const cell=value=>'"'+String(value??'').replace(/^[\s]*[=+@-]/,match=>"'"+match).replaceAll('"','""')+'"';
       const text='\ufeff'+rows.map(row=>row.map(cell).join(',')).join('\r\n'),url=URL.createObjectURL(new Blob([text],{type:'text/csv;charset=utf-8'})),link=document.createElement('a');
-      link.href=url;link.download=`skolas-brivlaiki-${currentGrade()}-klase-2026-2027.csv`;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+      link.href=url;link.download=`skolas-brivlaiki-${currentGrade()}-klase-${year.value}.csv`;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
       csvStatus.textContent=`Sagatavoto brīvlaiku periodu skaits: ${periods.length}.`;
     }catch(error){csvStatus.textContent=error.message;}
   });
@@ -68,7 +111,7 @@ if(root){
     if(item.period&&item.holiday)detail.append(element('p',`Arī svētku brīvdiena: ${item.holiday.title}`));
     detail.append(element('p',item.kind==='study'?'Mācību pamatgrafiks; pārbaudi savas skolas paziņojumus.':item.kind==='unknown'?'Nenoteikts periods netiek uzskatīts par brīvlaiku.':'Datums attiecas uz pašlaik izvēlēto klasi.'));
     let source;
-    try{source=new URL(data.source.url);}catch{}
+    try{source=new URL(item.period?.source || (selected<'2027-09-01'?data.springSource:data.source.url));}catch{}
     if(source?.protocol==='https:'){
       const link=element('a','Oficiālais skolas datumu avots ↗');
       link.href=source.href;link.target='_blank';link.rel='noopener';
@@ -80,6 +123,9 @@ if(root){
   function render(){
     const valid=active(),ids=new Set(selectedPeriods().map(item=>item.id));
     $(root,'[data-school-pending]').hidden=valid;
+    $(root,'.school-official-badge').hidden=!valid;
+    if(csvButton)csvButton.disabled=!valid;
+    if(csvStatus)csvStatus.textContent='';
     ['.school-month-section','.school-planner','.school-universities'].forEach(selector=>$(root,selector).hidden=!valid);
     $(root,'[data-school-end]').textContent=valid?D.dateLabel(C.gradeEnd(school,currentGrade())):'Datumi vēl nav publicēti';
     const note=$(root,'[data-school-grade-note]');
@@ -94,19 +140,21 @@ if(root){
       dates.dateTime=next.start;
       nextRoot.replaceChildren(element('span',next.ongoing?'BRĪVLAIKS ŠOBRĪD':'NĀKAMAIS BRĪVLAIKS'),
         element('strong',next.label),dates,element('b',next.ongoing?'Oficiālais periods ir sācies':`Pēc ${next.daysUntil} dienām`));
+    }else if(valid){
+      nextRoot.replaceChildren(element('span','IZVĒLĒTAIS PERIODS'),element('strong',school.label),element('p','Šajā periodā klasei vairs nav gaidāmu brīvlaiku.'));
     }else{
       nextRoot.replaceChildren(element('span','NĀKAMAIS MĀCĪBU GADS'),element('strong','Datumi vēl nav publicēti'),element('p','Pārbaudīsim pēc oficiālā grafika publicēšanas.'));
     }
     $$ (root,'[data-school-export]').forEach(button=>button.disabled=!valid);
     if(valid){renderMonth();counter();}
   }
-  year.addEventListener('change',render);grade.addEventListener('change',render);onlySaved.addEventListener('change',render);
+  year.addEventListener('change',()=>{choosePeriod();render()});grade.addEventListener('change',render);onlySaved.addEventListener('change',render);
   month.addEventListener('change',()=>{if(!selected.startsWith(month.value))selected=month.value+'-01';renderMonth()});
   root.addEventListener('click',event=>{
     const save=event.target.closest('[data-school-save]');if(save){const id=save.dataset.schoolSave;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem(storageKey,JSON.stringify([...saved]));feedback.textContent='Izvēle saglabāta šajā pārlūkā.';}catch{feedback.textContent='Izvēle mainīta, bet pārlūka krātuve nav pieejama.'}render();return}
     const exporter=event.target.closest('[data-school-export]');if(exporter&&active()){
-      const id=exporter.dataset.schoolExport,events=selectedPeriods().filter(item=>id==='all'?(!onlySaved.checked||saved.has(item.id)):item.id===id).map(item=>({...item,id:`school-2026-27-${currentGrade()}-${item.id}`,scope:`${currentGrade()}. klase; ${item.scope||'Latvijas vispārējās izglītības pamatgrafiks'}`,source:data.source.url}));
-      if(!events.length){feedback.textContent='Vispirms atlasi vismaz vienu brīvlaiku.';return}download(events,`Skolas brīvlaiki · ${currentGrade()}. klase · 2026/27`,`kalendars365-skola-${currentGrade()}-klase-${id}-2026-2027.ics`);feedback.textContent='Kalendāra fails sagatavots.';return;
+      const id=exporter.dataset.schoolExport,events=selectedPeriods().filter(item=>id==='all'?(!onlySaved.checked||saved.has(item.id)):item.id===id).map(item=>({...item,id:`school-${year.value}-${currentGrade()}-${item.id}`,scope:`${currentGrade()}. klase; ${item.scope||'Latvijas vispārējās izglītības pamatgrafiks'}`,source:item.source}));
+      if(!events.length){feedback.textContent='Vispirms atlasi vismaz vienu brīvlaiku.';return}download(events,`Skolas brīvlaiki · ${currentGrade()}. klase · ${school.label}`,`kalendars365-skola-${currentGrade()}-klase-${id}-${year.value}.ics`);feedback.textContent='Kalendāra fails sagatavots.';return;
     }
     const step=event.target.closest('[data-school-month-step]');if(step){month.selectedIndex+=Number(step.dataset.schoolMonthStep);selected=month.value+'-01';renderMonth();return}
     const day=event.target.closest('[data-school-day]');if(day){selected=day.dataset.schoolDay;renderMonth();return}
@@ -121,7 +169,7 @@ if(root){
       printGrid.append(calendarCells());
       const legend=element('div',undefined,'school-calendar-legend');
       legend.append(element('span','Brīvlaiks','legend-break'),element('span','Svētku brīvdiena','legend-holiday'),element('span','Nedēļas nogale','legend-weekend'));
-      sheet.append(element('h1',month.selectedOptions[0].textContent),element('p',`${currentGrade()}. klase · Latvijas mācību kalendārs 2026./2027.`),weekdays,printGrid,legend,element('footer','Kalendārs365 · kalendars365.lv'));
+      sheet.append(element('h1',month.selectedOptions[0].textContent),element('p',`${currentGrade()}. klase · ${school.label}`),weekdays,printGrid,legend,element('footer','Kalendārs365 · kalendars365.lv'));
       document.body.append(sheet);document.body.classList.add('school-printing');
       window.addEventListener('afterprint',()=>{document.body.classList.remove('school-printing');sheet.remove()},{once:true});window.print();
     }
@@ -182,7 +230,7 @@ document.querySelectorAll('[data-university-explorer]').forEach(explorer=>{
     const calendar=data.calendars.find(item=>item.id===button.dataset.uniExport);if(!calendar)return;
     const events=calendar.events.map((item,index)=>({...item,id:`university-${calendar.id}-${index}-${item.start}`,scope:[calendar.institution,calendar.scope,item.scope].filter(Boolean).join('\n'),source:calendar.source.url})).filter(item=>kind.value==='all'||item.kind===kind.value);
     if(!events.length){$(explorer,'[data-uni-result]').textContent='Atlasītajam perioda veidam nav publicētu datumu.';return}
-    download(events,`${calendar.institution} · 2026/27`,`kalendars365-${calendar.id}-2026-2027.ics`);
+    download(events,`${calendar.institution} · 2027`,`kalendars365-${calendar.id}-2027.ics`);
     $(explorer,'[data-uni-result]').textContent=`Sagatavots ${calendar.institution} kalendārs: ${events.length} periodi.`;
   });render();
   if(incomingCard&&incoming.hash==='#study-'+institution&&!incomingCard.hidden)requestAnimationFrame(()=>incomingCard.scrollIntoView({block:'start'}));

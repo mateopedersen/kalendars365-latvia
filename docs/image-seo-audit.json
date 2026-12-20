@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "site": "_site",
   "totals": {
-    "pages": 942,
-    "imageElements": 58516,
-    "decorativeImages": 54095,
-    "lazyImages": 43888,
-    "descriptiveImages": 4421,
-    "highPriorityImages": 423,
-    "responsiveImages": 7259,
+    "pages": 982,
+    "imageElements": 59910,
+    "decorativeImages": 55270,
+    "lazyImages": 45638,
+    "descriptiveImages": 4640,
+    "highPriorityImages": 526,
+    "responsiveImages": 7459,
     "hiddenPrivateUploadSlots": 1
   },
-  "uniqueImageFiles": 4230,
+  "uniqueImageFiles": 4368,
   "errors": []
 }

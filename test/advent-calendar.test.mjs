@@ -36,7 +36,7 @@ test('progress is validated, per year, and gracefully handles unavailable storag
 test('every year has its own searchable source page, dates and canonical route',()=>{
  const route=JSON.parse(fs.readFileSync(new URL('../_data/routes.json',import.meta.url)));
  const bodies=[];
- for(const year of [2026,2027,2028,2029,2030]) {
+ for(const year of [2027,2028,2029,2030]) {
   const path=`/adventes-kalendars/${year}/`,r=route.find(x=>x['URL path']===path);assert(r);
   assert(r['Latvian title/topic'].includes(year));
   const text=fs.readFileSync(new URL(`../generated${path}index.html`,import.meta.url),'utf8');
@@ -45,5 +45,7 @@ test('every year has its own searchable source page, dates and canonical route',
   assert(text.includes('1. Advente'));assert(text.includes('4. Advente'));
   assert(text.includes(`${year}. GADA DATUMI`));bodies.push(text);
  }
- assert.equal(new Set(bodies).size,5);
+ assert.equal(new Set(bodies).size,4);
+ assert(!route.some(r=>r['URL path']==='/adventes-kalendars/2026/'));
+ assert(fs.readFileSync('_redirects','utf8').includes('/adventes-kalendars/2026/ /adventes-kalendars/2027/ 301'));
 });
