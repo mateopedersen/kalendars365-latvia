@@ -80,7 +80,8 @@ test('all current page-bound social covers and accepted calendar Image downloads
 test('robots and static response headers permit crawling all public image formats and pages', () => {
   const text = read(path.join(site, 'robots.txt'));
   assert.match(text, /User-agent: \*\nAllow: \/\n/);
-  assert.doesNotMatch(text, /^Disallow:\s*\S+/im);
+  assert.deepEqual(text.split(/\r?\n/).filter(line => /^\s*disallow\s*:/i.test(line)),
+    ['Disallow: /cdn-cgi/l/email-protection']);
   assert(text.includes('Sitemap: ' + origin + '/sitemap.xml'));
   assert(text.includes('Sitemap: ' + origin + '/image-sitemap.xml'));
   assert.doesNotMatch(read(path.join(site, '_headers')), /X-Robots-Tag:\s*[^\n]*(?:noindex|noimageindex|none)/i);
@@ -96,6 +97,11 @@ test('build guard rejects unintended noindex, unsafe URLs and missing images whi
     require 'fileutils'
     require File.expand_path('scripts/image_sitemap', Dir.pwd)
     raise unless CalendarIndexingPolicy.noindex?('/pilsetas-un-fotografijas/')
+    expected = File.read('_site/robots.txt')
+    raise if CalendarIndexingPolicy.public_crawl_blocked?(expected)
+    %w[/ /assets/ /downloads/ /cdn-cgi/ /kalendars/2027/].each do |path|
+      raise "Unsafe restriction accepted: #{path}" unless CalendarIndexingPolicy.public_crawl_blocked?(expected + "\n  Disallow: #{path}\n")
+    end
     begin
       CalendarIndexingPolicy.validate!('/kalendars/2027/', true)
       raise 'Noindex was accepted'

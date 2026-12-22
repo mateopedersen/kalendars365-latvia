@@ -7,6 +7,16 @@ module CalendarIndexingPolicy
   PHOTO_LICENSE_URL = '/pilsetas-un-fotografijas/'
   ERROR_URLS = %w[/404.html /500.html].freeze
   EXCLUDED_URLS = ([PHOTO_LICENSE_URL] + ERROR_URLS).freeze
+  # Cloudflare owns this email-obfuscation endpoint. Old links use fragments,
+  # which crawlers discard, so the bare URL has no document to index.
+  EMAIL_PROXY = '/cdn-cgi/l/email-protection'
+
+  def self.public_crawl_blocked?(robots)
+    robots.each_line.any? do |line|
+      path = line[/\A\s*disallow\s*:\s*([^\s#]+)/i, 1]
+      path && path != EMAIL_PROXY
+    end
+  end
 
   def self.noindex?(url)
     EXCLUDED_URLS.include?(url)

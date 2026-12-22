@@ -53,7 +53,7 @@ xml=File.read('_site/sitemap.xml');locs=xml.scan(/<loc>(.*?)<\/loc>/).flatten.ma
 expected=manifest.select{|r|r['indexable']}.map{|r|'https://kalendars365.lv'+r['url']}
 errors << 'sitemap differs' unless locs.sort==expected.sort
 robots=File.read('_site/robots.txt')
-errors << 'robots blocks public crawling' if robots.match?(/^Disallow:\s*\S+/i)
+errors << 'robots blocks public crawling' if CalendarIndexingPolicy.public_crawl_blocked?(robots)
 errors << 'image sitemap not advertised' unless robots.include?('Sitemap: https://kalendars365.lv/image-sitemap.xml')
 errors << 'missing image sitemap' unless File.file?('_site/image-sitemap.xml')
 search_rows=JSON.parse(File.read('assets/search-index.json'))

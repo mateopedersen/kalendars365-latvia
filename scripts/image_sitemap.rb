@@ -64,7 +64,7 @@ module CalendarImageSitemap
     raise 'Sitemaps require the public HTTPS origin' unless origin == 'https://kalendars365.lv'
 
     robots = File.read(File.join(site.dest, 'robots.txt'))
-    raise 'robots.txt blocks public content' if robots.match?(/^Disallow:\s*\S+/i)
+    raise 'robots.txt blocks public content' if CalendarIndexingPolicy.public_crawl_blocked?(robots)
     headers = File.read(File.join(site.dest, '_headers'))
     header_path = nil
     headers.each_line do |line|
