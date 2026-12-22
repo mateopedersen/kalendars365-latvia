@@ -68,3 +68,25 @@ test('photographs retain explicit attribution and all bound assets still match t
  assert.ok(photos.length>100);assert.equal(new Set(photos.map(p=>p.sourceUrl)).size,photos.length);
  for(const p of photos)for(const c of p.covers)assert.ok(catalog.pages[c.url].sources.some(s=>s.sourceUrl===p.sourceUrl));
 });
+
+test('retired bundles resolve directly to the CSS for each matching live page', () => {
+  const redirects = new Map(read('_site/_redirects').toString().trim().split('\n').map(r => r.split(' ')));
+  for (const [hash, page] of [
+    ['99795a64caf0d746873bda6d', 'meness-kalendars/2030'],
+    ['9cdd6aa08ef8e6a8ffc1ee66', 'darba-dienu-kalendars/2027'],
+    ['fbfed7a04fa1db16d5e6934f', 'darba-dienu-kalendars']
+  ]) {
+    const original = '/static/css/' + hash + '.css';
+    const to = redirects.get(original) || original;
+    assert.ok(!redirects.has(to));
+    assert.ok(read('_site/' + page + '/index.html').toString().includes('href="' + to + '"'));
+    assert.equal(to, '/static/css/' + sha(read('_site' + to)).slice(0, 24) + '.css');
+  }
+  for (const name of ['privacy-choice', 'consent-state']) {
+    const to = redirects.get('/assets/' + name + '.js');
+    assert.equal(to, '/legacy/' + name + '.js');
+    assert.doesNotMatch(read('_site' + to).toString(), /setItem|document\.cookie|adsbygoogle|sendBeacon|createElement/);
+    assert.ok(!read('_site/index.html').toString().includes(name + '.js'));
+  }
+  assert.equal(redirects.get('/lieto%C3%85%C2%A1anas-noteikumi/'), '/lieto%C5%A1anas-noteikumi/');
+});

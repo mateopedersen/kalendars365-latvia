@@ -908,6 +908,9 @@ redirects = [
   '/sikdatnes/ /sikdatnu-politika/ 301',
   '/lietošanas-noteikumi /lietošanas-noteikumi/ 301',
   '/lietosanas-noteikumi/ /lietošanas-noteikumi/ 301',
+  '/lieto%C3%85%C2%A1anas-noteikumi/ /lieto%C5%A1anas-noteikumi/ 301',
+  '/assets/privacy-choice.js /legacy/privacy-choice.js 302',
+  '/assets/consent-state.js /legacy/consent-state.js 302',
   '/darba-dienu-kalkulators/ /darba-laika-kalendars/ 301'
 ]
 # Legacy clients may keep the old image URL after the artwork itself changes.
