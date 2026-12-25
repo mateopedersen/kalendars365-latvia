@@ -100,7 +100,10 @@ export class Edition {
   if(!pending.length)return;
   const last=this.all('SELECT url,brief FROM stories ORDER BY updated DESC LIMIT 90').map(x=>({url:x.url,...parse(x.brief)}));
   for(const item of pending.slice(0,5)){
-   if(!eligible(item,now))continue;
+   if(!eligible(item,now)){
+    this.run("UPDATE entries SET mark='mention' WHERE url=?",item.url);
+    continue;
+   }
    const match=last.find(s=>s.url!==item.url&&overlap(s.title,item.title)>.58);
    if(match||this.env.blocked?.has(item.url)){
     this.run("UPDATE entries SET mark='related' WHERE url=?",item.url);

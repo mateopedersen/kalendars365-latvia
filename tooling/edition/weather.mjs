@@ -46,7 +46,7 @@ export function weatherStory(rows,from,now){
 }
 export async function regions(db,now){
  const from=Math.ceil(now/H)*H;
- const period=dayKey(now)+':'+from;
+ const period=db.env.EDITION_MODE+':'+dayKey(now)+':'+from;
  const slot=db.one("SELECT n FROM limits WHERE k='metPeriod'")?.n;
  if(slot===period||Number(db.one("SELECT n FROM limits WHERE k='metDue'")?.n)>now)return;
  db.run("INSERT OR REPLACE INTO limits VALUES('metDue',?)",now+12*60000);
