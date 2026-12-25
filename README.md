@@ -28,7 +28,7 @@ node test/print.test.cjs
 ruby scripts/verify_daily.rb
 ```
 
-The repository contains the real downloadable PDF/WebP files. Regeneration uses `scripts/generate_print.cjs` and the dependencies declared in `scripts/package.json` / `scripts/print-requirements.txt`. `scripts/verify_print.py` opens and checks the files.
+The repository contains the real downloadable PDF/WebP files. Regeneration uses `scripts/generate_print.cjs` and the dependencies declared in `scripts/package.json` / `scripts/print-requirements.txt`. `scripts/verify_print.py` opens and checks the files. From the repository root, install the print tools in a Python 3.12 virtual environment with `python -m pip install -r scripts/print-requirements.txt`. The [Pillow security backport](scripts/pillow/README.md) requires Python headers and a C compiler. Verify the installed build with `python scripts/pillow/verify.py`.
 
 See `STATUS.md`, `docs/SOURCES.md`, `docs/DATA_AUDIT.md`, `docs/PRINT_QA.md`, `docs/TEST_RESULTS.md` and `docs/WORKLOG.md` for evidence and known limits. Personal calendar data stays in the visitor's browser; no account or server database is required.
 

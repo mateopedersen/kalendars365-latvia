@@ -39,6 +39,14 @@ jobs:
           else
             echo 'Ruby compilation headers are already installed.'
           fi
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.12'
+      - name: Verify the print tools and Pillow security backport
+        run: |
+          python3 -m pip install -r scripts/print-requirements.txt
+          python3 -m pip check
+          python3 scripts/pillow/verify.py --audit
       - name: Build with verified Ruby 4.0.9
         run: bash scripts/cloudflare-build.sh
       - run: node test/date_core_test.cjs
