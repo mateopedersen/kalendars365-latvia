@@ -46,7 +46,7 @@ jobs:
             sha256: ab3a5abb89263a92a2e8b299dbb786c9f9d7b46593ba2d94c0ff63d8aadb9a15
     steps:
       - name: Read source without retaining repository credentials
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # Official v4, verified 2026-11-08
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - name: Fetch and verify official bundle with a public download fallback
