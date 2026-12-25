@@ -5,5 +5,5 @@ Jekyll::Hooks.register :site, :post_write, priority: :low do |site|
   download_routes = JSON.parse(File.read(File.join(site.source, 'lib/pdf-canonical-paths.json')))
   File.write(File.join(site.source, 'lib/pdf-canonical-paths.mjs'),
              "// Generated from lib/pdf-canonical-paths.json.\nexport default #{JSON.generate(download_routes)};\n")
-  AdvertisingRoutes.generate(root: site.source, output: site.dest, existing_routes: ['/api/*', '/horoskops/*', *download_routes])
+  AdvertisingRoutes.generate(root: site.source, output: site.dest, existing_routes: ['/api/*', '/horoskops/*', '/assets/fonts/DM-Sans-OFL.txt', *download_routes])
 end

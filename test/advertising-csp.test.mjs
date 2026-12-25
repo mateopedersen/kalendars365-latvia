@@ -63,7 +63,7 @@ test('generated Functions routing preserves APIs, horoscope handlers and exact P
  const routing=JSON.parse(fs.readFileSync(new URL('../_site/_routes.json',import.meta.url),'utf8'));
  assert.equal(routing.version,1);assert(routing.include.includes('/api/*'));assert(routing.include.includes('/horoskops/*'));
  assert(!routing.include.includes('/*'));assert(routing.include.length<=100);
- assert(!routing.include.some(path=>path.startsWith('/assets')));
+ assert.deepEqual(routing.include.filter(path=>path.startsWith('/assets')),['/assets/fonts/DM-Sans-OFL.txt']);
  for(const path of routing.include){
   assert(path.length<=100);
   const matching=routing.include.filter(p=>p===path || (p.endsWith('/*') && path.startsWith(p.slice(0,-1))));
@@ -90,4 +90,13 @@ test('selected lunar PDFs retain their bytes and get canonical metadata after ca
   const missing = new Response('missing', {status: 404});
   assert.equal(await onRequest({request: new Request(canonical), next: async () => missing}), missing);
  }
+});
+
+test('font license uses the stable canonical without touching other assets',async()=>{
+ const url='https://kalendars365.lv/assets/fonts/DM-Sans-OFL.txt';
+ const next=async()=>new Response('OFL',{headers:{'Content-Type':'text/plain; charset=utf-8'}});
+ const r=await onRequest({request:new Request(url+'?v=1'),next});
+ assert.equal(r.headers.get('Link'),'<' + url + '>; rel="canonical"');
+ assert.equal(await r.text(),'OFL');
+ assert.equal((await onRequest({request:new Request(url+'x'),next})).headers.get('Link'),null);
 });

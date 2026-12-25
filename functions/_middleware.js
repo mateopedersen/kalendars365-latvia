@@ -8,14 +8,16 @@ const canonicalDownloads = new Set(pdfCanonicalPaths);
 
 export async function onRequest(context) {
   const { hostname, pathname } = new URL(context.request.url);
-  if (!publicHosts.includes(hostname) || !canonicalDownloads.has(pathname) ||
+  const fontLicense = pathname === '/assets/fonts/DM-Sans-OFL.txt';
+  if (!publicHosts.includes(hostname) || (!fontLicense && !canonicalDownloads.has(pathname)) ||
       !['GET', 'HEAD'].includes(context.request.method)) {
     return advertisingResponse(context, publicPaths, publicHosts);
   }
 
   const response = await context.next();
   const isPdf = /^application\/pdf(?:;|$)/i.test(response.headers.get('Content-Type') || '');
-  if (response.status !== 304 && (!isPdf || ![200, 206].includes(response.status))) return response;
+  const expectedType = fontLicense ? /^text\/plain(?:;|$)/i.test(response.headers.get('Content-Type') || '') : isPdf;
+  if (response.status !== 304 && (!expectedType || ![200, 206].includes(response.status))) return response;
 
   // Add the canonical after the asset lookup so revalidation of the unchanged
   // PDF publishes the header even when the cached object predates it.
