@@ -1,0 +1,40 @@
+{
+  "totals": {
+    "p": 82,
+    "n": 35,
+    "a": 511,
+    "m": 4920,
+    "c": 1335
+  },
+  "records": 6883,
+  "lvGmcFallbackCodes": [
+    100101232,
+    100191601,
+    100199206,
+    100191193,
+    100101144,
+    100199134
+  ],
+  "sourceFiles": {
+    "vzd-geo.zip": "e3f1260b068df7ffcf4f6a3add8a9afe002cd6fd9c33349b4a12ee7392e73691",
+    "vzd0.csv": "28759d17a93d382f8a3fd1eee7916efee5d52f79e4b99df360adaaa027df9fd4",
+    "vzd2.csv": "3bb10fdb6db1f71d29bbe7cfbd33eb318c1852a2a9e364ab29c37fc765b41847",
+    "vzd4.csv": "840469013c2843e93d608c215d9d05eb619af285f7487bf5f48aeb7b7bd77c8d",
+    "vzd6.csv": "3b15243ac2f90369f6d7e8f239cf4da0b2d4ba53c0723f1ea30536da03b44b8b",
+    "lvgmc.csv": "5cfbcf74b2298c944c66776305b56694a09e41a4ae9779d626b95aebbf7c4d56",
+    "hyd4.csv": "e420297f54a572d6cae94ab5c7cc78b708ec731a0c4e83bd0ab57ea0bc8b8d52",
+    "hyd5.csv": "c483456125876709f3358bc760cf9c7ae7d105d6162fb63567df74b0c0320682",
+    "kl1.csv": "1d871d13c66dea629b177b25da145f01850c36de903ba6dcdfd6769b0add8c3f"
+  },
+  "updated": [
+    2026,
+    12,
+    25
+  ],
+  "catalogues": [
+    "varis-atvertie-dati",
+    "meteorologiskas-prognozes-apdzivotam-vietam-jaunaka-datu-kopa",
+    "klimatiskie-dati",
+    "hidrometeorologiskie-noverojumi"
+  ]
+}

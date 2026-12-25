@@ -91857,8 +91857,166 @@
       "sha256": "7525eb492961808ae86ea5d5f4f5919fc9d6272b19aa76a3af11e51be8b35da6",
       "bytes": 115658,
       "semanticFacts": {}
+    },
+    "/laikapstakli/": {
+      "url": "/laikapstakli/",
+      "title": "Laikapstākļi Latvijā",
+      "family": "weather_hub",
+      "src": "/assets/social-cards/v2/8339c2385db47c9f-e0c891d539c7.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "alt": "Laikapstākļi Latvijā | Kalendārs365 Latvijai",
+      "design": "studio",
+      "kicker": "LAIKA PROGNOZE",
+      "subtitle": "Stundas prognoze, nokrišņi un ceļu stāvoklis",
+      "year": 2027,
+      "month": null,
+      "titleLayout": {
+        "text": "Laikapstākļi Latvijā",
+        "size": 55,
+        "lines": [
+          "Laikapstākļi",
+          "Latvijā"
+        ],
+        "bounds": [
+          [
+            60.0,
+            184.0,
+            384.5,
+            240.0
+          ],
+          [
+            60.0,
+            248.0,
+            240.5,
+            300.5
+          ]
+        ],
+        "region": [
+          60,
+          184,
+          574,
+          444
+        ]
+      },
+      "subtitleLayout": {
+        "text": "Stundas prognoze, nokrišņi un ceļu stāvoklis",
+        "size": 20,
+        "lines": [
+          "Stundas prognoze, nokrišņi un ceļu stāvoklis"
+        ],
+        "bounds": [
+          [
+            62.0,
+            466.0,
+            471.0,
+            485.5
+          ]
+        ],
+        "region": [
+          62,
+          466,
+          574,
+          512
+        ]
+      },
+      "sources": [],
+      "artwork": [
+        "/assets/tools-art/weather.svg"
+      ],
+      "inputs": {
+        "/assets/calendar-data.json": "bd9168712d44cce342aa28b9de1490a7b5e2cae220ccba950e59786b2854789b",
+        "/assets/fonts/DM-Sans-Bold.ttf": "6193c6c4a9aeb329610cd1991a7c93c1d0d93100fc9901cd43b83ccbdda9cca7",
+        "/assets/fonts/DM-Sans-Regular.ttf": "2b54817aa66ccbb25aad65c70d1462ff3ddf7f93ecd93cf3a61c819ef33aff93",
+        "/assets/tools-art/weather.svg": "0cddfe6a48e3ebae4e8c5dcdd9146702bdd0478f6fb0aa62b7cf2a78061de165"
+      },
+      "panelSha256": "4526512b8a9b6899d28f4cf52f93c11b7039ee19fb8db62572f9e147e4d26711",
+      "pixelSha256": "e0c891d539c7f406f3498de12490f47dd3fbf20cb3a052c342bdd28daf37deb0",
+      "sha256": "71b6d8399fd8a1f93eb2981bf06ae6fa7fdba8e8b81ca84c052a7b2fcc025de6",
+      "bytes": 91164,
+      "semanticFacts": {}
+    },
+    "/zinas/": {
+      "url": "/zinas/",
+      "title": "Jaunākās ziņas Latvijā un pasaulē",
+      "family": "news_hub",
+      "src": "/assets/social-cards/v2/f1139771e1684955-7086dcff7048.jpg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/jpeg",
+      "alt": "Jaunākās ziņas Latvijā un pasaulē | Kalendārs365 Latvijai",
+      "design": "studio",
+      "kicker": "LATVIJAS AKTUALITĀTES",
+      "subtitle": "Sports, kultūra, satiksme un reģioni",
+      "year": 2027,
+      "month": null,
+      "titleLayout": {
+        "text": "Jaunākās ziņas Latvijā un pasaulē",
+        "size": 55,
+        "lines": [
+          "Jaunākās ziņas",
+          "Latvijā un pasaulē"
+        ],
+        "bounds": [
+          [
+            60.0,
+            184.0,
+            467.0,
+            240.0
+          ],
+          [
+            60.0,
+            248.0,
+            546.0,
+            300.5
+          ]
+        ],
+        "region": [
+          60,
+          184,
+          574,
+          444
+        ]
+      },
+      "subtitleLayout": {
+        "text": "Sports, kultūra, satiksme un reģioni",
+        "size": 20,
+        "lines": [
+          "Sports, kultūra, satiksme un reģioni"
+        ],
+        "bounds": [
+          [
+            62.0,
+            466.0,
+            385.5,
+            486.0
+          ]
+        ],
+        "region": [
+          62,
+          466,
+          574,
+          512
+        ]
+      },
+      "sources": [],
+      "artwork": [
+        "/assets/tools-art/bulletin.svg"
+      ],
+      "inputs": {
+        "/assets/calendar-data.json": "bd9168712d44cce342aa28b9de1490a7b5e2cae220ccba950e59786b2854789b",
+        "/assets/fonts/DM-Sans-Bold.ttf": "6193c6c4a9aeb329610cd1991a7c93c1d0d93100fc9901cd43b83ccbdda9cca7",
+        "/assets/fonts/DM-Sans-Regular.ttf": "2b54817aa66ccbb25aad65c70d1462ff3ddf7f93ecd93cf3a61c819ef33aff93",
+        "/assets/tools-art/bulletin.svg": "e66c1f04331625b81ca630b6d0b151047428b375a09d6a2e681736ad86aeb965"
+      },
+      "panelSha256": "63ea2f1255d0dce687cdfaf9275121400bed6597acfff5e6939345fe88cecf16",
+      "pixelSha256": "7086dcff70486457647f084b129b494ffc5970b226c4ce7f1fd6e18a21fd7adc",
+      "sha256": "f6a9a7e0c39cb917cf2e3e4db6199b2e4824f148d8004d827bbff7da5d7270d2",
+      "bytes": 105229,
+      "semanticFacts": {}
     }
   },
-  "rendererSha256": "a3c1a11773fb9d7d16d65d0633906ee8750109f2275db69fa766f177fe72ead2",
+  "rendererSha256": "503594d62e97aa90bf9b4e75a777dfbab3aac72e2d27ed1832198c3ab7d3ddbf",
   "prepareSha256": "b71def2a41d974954d125f05e9cd486b83aa52c379adc6dcb7facfee0768d3cd"
 }

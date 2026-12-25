@@ -2,17 +2,19 @@ import {shareServices,shareGroups,findShareServices} from './share-services.mjs'
 import {escapeShare as esc,safePublicUrl,safeShareImage,safeTemplateUrl,shareComposer,shareText,copyPayload} from './share-core.mjs';
 import {horoscopeShare,schoolBreakShare,universityShare} from './share-context.mjs';
 
+import {newsServices} from './zinas/networks.mjs';
+const extras=location.pathname.startsWith('/zinas/')?newsServices:[];
 let dialog,context,returnFocus,assetVersion,catalogPromise,openRevision=0;
 const localUrl=url=>{const u=new URL(url,location.origin);return u.pathname+u.search;};
 const icon=(id,size=23)=>`<svg width="${size}" height="${size}" aria-hidden="true"><use href="/assets/share-icons.svg?v=${assetVersion}#s-${id}"/></svg>`;
 const actionLabel=s=>s.method==='manual'?'Kopēt un atvērt':s.method==='direct'?'Atvērt kopīgošanu':s.method==='instance'?'Izvēlēties serveri':'Kopīgošanas rīks';
-const serviceById=id=>shareServices.find(s=>s.id===id);
+const serviceById=id=>shareServices.concat(extras).find(s=>s.id===id);
 const notice=message=>{dialog.querySelector('[data-share-status]').textContent=message;};
 function createDialog(){
  dialog=document.createElement('dialog');dialog.id='share-dialog';dialog.className='share-dialog';dialog.setAttribute('aria-labelledby','share-heading');
  dialog.innerHTML=`<header class="share-header"><div><span class="share-eyebrow">KALENDĀRS365 · LABĀK KOPĀ</span><h2 id="share-heading">Dalies ar noderīgo.</h2></div><button type="button" class="share-close" data-share-close aria-label="Aizvērt kopīgošanu">×</button></header>
  <div class="share-layout"><aside class="share-preview"><div class="share-cover"><img alt="" width="1200" height="630" data-share-cover></div><div class="share-preview-copy"><span class="share-pill" data-share-kind>Lapas saite</span><h3 data-share-title></h3><p data-share-context-note></p><div class="share-url-row"><input readonly aria-label="Publiskā kopīgošanas saite" data-share-url><button type="button" data-share-action="copy-link" aria-label="Kopēt saiti">${icon('copy-link',19)}</button></div><div class="share-quick"><button type="button" data-share-action="native">${icon('native',19)} Kopīgot ierīcē</button><button type="button" data-share-action="download">${icon('download',19)} Attēls</button></div><p class="share-private">${icon('copy-text',15)} <span data-share-privacy></span></p></div></aside>
- <section class="share-options" aria-label="Kopīgošanas iespējas"><div class="share-options-top"><label class="share-search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input type="search" placeholder="Meklē, piemēram, WhatsApp" aria-label="Meklēt kopīgošanas iespēju" autocomplete="off" data-share-search></label><div class="share-groups" role="group" aria-label="Filtrēt iespējas">${Object.entries(shareGroups).map(([id,name])=>`<button type="button" data-share-group="${id}" aria-pressed="${id==='all'}">${name}</button>`).join('')}</div><div class="share-count"><strong data-share-count>55 iespējas</strong><span>Izvēlies, kur vēlies dalīties</span></div></div><div class="share-grid" data-share-grid></div><section class="share-action-panel" data-share-panel hidden aria-label="Izvēlētās iespējas norādes"></section></section></div>
+ <section class="share-options" aria-label="Kopīgošanas iespējas"><div class="share-options-top"><label class="share-search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input type="search" placeholder="Meklē, piemēram, WhatsApp" aria-label="Meklēt kopīgošanas iespēju" autocomplete="off" data-share-search></label><div class="share-groups" role="group" aria-label="Filtrēt iespējas">${Object.entries(shareGroups).map(([id,name])=>`<button type="button" data-share-group="${id}" aria-pressed="${id==='all'}">${name}</button>`).join('')}</div><div class="share-count"><strong data-share-count>${shareServices.length+extras.length} iespējas</strong><span>Izvēlies, kur vēlies dalīties</span></div></div><div class="share-grid" data-share-grid></div><section class="share-action-panel" data-share-panel hidden aria-label="Izvēlētās iespējas norādes"></section></section></div>
  <footer class="share-footer"><p role="status" aria-live="polite" data-share-status>Izvēlies saiti, attēlu vai sev ērtāko lietotni.</p><span>55 iespējas · bez izsekošanas logrīkiem</span></footer>`;
  document.body.append(dialog);
  dialog.addEventListener('close',()=>{openRevision++;returnFocus?.focus({preventScroll:true});});
@@ -34,10 +36,10 @@ function createDialog(){
 }
 function renderServices(){
  const query=dialog.querySelector('[data-share-search]').value,group=dialog.querySelector('[data-share-group][aria-pressed="true"]').dataset.shareGroup;
- const services=findShareServices(query,group),grid=dialog.querySelector('[data-share-grid]');
+ const services=findShareServices(query,group).concat(extras.filter(s=>(group==="all"||s.group===group)&&s.name.toLowerCase().includes(query.trim().toLowerCase()))),grid=dialog.querySelector('[data-share-grid]');
  dialog.querySelector('[data-share-count]').textContent=`${services.length} ${services.length===1?'iespēja':'iespējas'}`;
  grid.innerHTML=services.map(s=>{
-  const contents=`<span class="share-service-icon" style="--service-color:${s.color}">${icon(s.id)}</span><span><strong>${esc(s.name)}</strong><small>${actionLabel(s)}</small></span>`;
+  const contents=`<span class="share-service-icon" style="--service-color:${s.color}">${icon(s.extra?"native":s.id)}</span><span><strong>${esc(s.name)}</strong><small>${actionLabel(s)}</small></span>`;
   const composer=s.method==='direct'?shareComposer(s,context):null;
   return composer?`<a class="share-service" href="${esc(composer)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(s.name)}: atvērt kopīgošanu jaunā cilnē">${contents}</a>`:`<button type="button" class="share-service" data-share-service="${s.id}">${contents}</button>`;
  }).join('')||'<p class="share-empty">Nekas nav atrasts. Pamēģini citu nosaukumu vai izvēlies visas iespējas.</p>';
@@ -47,7 +49,7 @@ function showService(service){
  if(!service)return;
  if(service.method==='manual'){
   const imageFirst=['instagram','tiktok','snapchat'].includes(service.id);
-  showPanel(`<div class="share-panel-heading"><span class="share-service-icon" style="--service-color:${service.color}">${icon(service.id)}</span><h3 tabindex="-1">${esc(service.name)}</h3></div><p>${imageFirst?'Saglabā attēlu, nokopē tekstu un pievieno tos savā ierakstā vai stāstā. Video lietotnē attēlu vari izmantot kā ieraksta pamatu.':'Nokopē saiti vai tekstu un ielīmē to izvēlētajā sarunā, ierakstā vai piezīmē.'} Šī vietne neatbalsta automātiski aizpildītu kopīgošanas saiti.</p><div class="share-panel-buttons"><button type="button" data-share-action="copy-text">${icon('copy-text',18)} Kopēt tekstu</button><button type="button" data-share-action="download">${icon('download',18)} Saglabāt attēlu</button><a href="${esc(service.website)}" target="_blank" rel="noopener noreferrer">Atvērt ${esc(service.name)} ↗</a></div>`);
+  showPanel(`<div class="share-panel-heading"><span class="share-service-icon" style="--service-color:${service.color}">${icon(service.extra?"native":service.id)}</span><h3 tabindex="-1">${esc(service.name)}</h3></div><p>${imageFirst?'Saglabā attēlu, nokopē tekstu un pievieno tos savā ierakstā vai stāstā. Video lietotnē attēlu vari izmantot kā ieraksta pamatu.':'Nokopē saiti vai tekstu un ielīmē to izvēlētajā sarunā, ierakstā vai piezīmē.'} Šī vietne neatbalsta automātiski aizpildītu kopīgošanas saiti.</p><div class="share-panel-buttons"><button type="button" data-share-action="copy-text">${icon('copy-text',18)} Kopēt tekstu</button><button type="button" data-share-action="download">${icon('download',18)} Saglabāt attēlu</button><a href="${esc(service.website)}" target="_blank" rel="noopener noreferrer">Atvērt ${esc(service.name)} ↗</a></div>`);
  }else if(service.method==='instance'){
   showPanel(`<h3 tabindex="-1">Tavs Mastodon serveris</h3><p>Ievadi servera domēnu. Ierakstu varēsi pārskatīt un publicēt savā kontā.</p><form data-share-instance><label>Servera domēns<input name="instance" type="text" placeholder="mastodon.social" autocomplete="off" required maxlength="253"></label><button type="submit">Sagatavot saiti</button><a data-instance-link hidden target="_blank" rel="noopener noreferrer">Atvērt Mastodon ↗</a></form>`);
  }else runAction(service.method);

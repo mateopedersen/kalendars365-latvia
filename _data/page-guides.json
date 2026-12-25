@@ -75855,6 +75855,123 @@
           }
         ]
       ]
+    },
+    "/laikapstakli/": {
+      "heading": "Kuru laiku izvēlēties pastaigai?",
+      "paragraphs": [
+        "Nokrišņu daudzums un to varbūtība atbild uz atšķirīgiem jautājumiem. Pirmais raksturo prognozēto ūdens slāni milimetros, bet otrais rāda, cik liela ir iespēja, ka konkrētajā intervālā būs nokrišņi. Ja pārgājiens ilgst divas stundas, apskati abas stundas, arī atpakaļceļu.",
+        "Dienas garums ir atkarīgs no datuma un vietas. Pat ja gaisa temperatūra divās pilsētās sakrīt, rietumos saule parasti riet vēlāk. Plānojot izbraucienu, izmanto agrāko saulrietu un atstāj laiku, lai paspētu atpakaļ arī tad, ja ceļš aizņem ilgāk.",
+        "Ja izvēlētajā dienā saule Liepājā riet plkst. 16.00 un līdz pieturai jāiet 25 minūtes, atpakaļceļš jāsāk līdz plkst. 15.35. Pieskaitot desmit minūšu rezervi, dodies prom jau plkst. 15.25."
+      ],
+      "sources": [
+        {
+          "url": "https://api.met.no/weatherapi/locationforecast/2.0/documentation",
+          "title": "MET Norway laikapstākļu dati"
+        }
+      ],
+      "icon": "sunrise",
+      "related": [
+        {
+          "url": "/saullekts-saulriets/",
+          "title": "Saules laiki Latvijas pilsētās"
+        }
+      ],
+      "caseHeading": "Cikos beigt pastaigu Liepājā, lai atgrieztos gaismā?",
+      "caseLinks": [
+        {
+          "text": "saule Liepājā riet",
+          "url": "/saullekts-saulriets/liepaja/"
+        }
+      ],
+      "linkedParagraphs": [
+        [
+          {
+            "text": "Nokrišņu daudzums un to varbūtība atbild uz atšķirīgiem jautājumiem. Pirmais raksturo prognozēto ūdens slāni milimetros, bet otrais rāda, cik liela ir iespēja, ka konkrētajā intervālā būs nokrišņi. Ja pārgājiens ilgst divas stundas, apskati abas stundas, arī atpakaļceļu."
+          }
+        ],
+        [
+          {
+            "text": "Dienas garums",
+            "url": "/dienas-garums/"
+          },
+          {
+            "text": " ir atkarīgs no datuma un vietas. Pat ja gaisa temperatūra divās pilsētās sakrīt, rietumos saule parasti riet vēlāk. Plānojot izbraucienu, izmanto "
+          },
+          {
+            "text": "agrāko saulrietu",
+            "url": "/saullekts-saulriets/"
+          },
+          {
+            "text": " un atstāj laiku, lai paspētu atpakaļ arī tad, ja ceļš aizņem ilgāk."
+          }
+        ],
+        [
+          {
+            "text": "Ja izvēlētajā dienā "
+          },
+          {
+            "text": "saule Liepājā riet",
+            "url": "/saullekts-saulriets/liepaja/"
+          },
+          {
+            "text": " plkst. 16.00 un līdz pieturai jāiet 25 minūtes, atpakaļceļš jāsāk līdz plkst. 15.35. Pieskaitot desmit minūšu rezervi, dodies prom jau plkst. 15.25."
+          }
+        ]
+      ]
+    },
+    "/zinas/": {
+      "heading": "Kurš datums ziņā ir svarīgākais?",
+      "paragraphs": [
+        "Ziņas publicēšanas brīdis un paziņotā notikuma datums var atšķirties. Piemēram, transporta uzņēmums par jaunu kustības grafiku mēdz informēt vairākas dienas iepriekš. Ceļam pieraksti pirmo dienu, kad mainās tieši tavs reiss, un pirms brauciena pārbaudi sarakstu.",
+        "Svētku dienās iestāžu un biļešu kasu darba laiks mēdz mainīties. Ja pasākumam jāpiesakās, noskaidro gan pieteikšanās termiņu, gan norises sākumu. Vairāku dienu pasākumā pārbaudi arī to, kurā datumā un vietā paredzēta tevi interesējošā daļa.",
+        "Ja koncerts ir svētku dienā un sākas plkst. 18.00, bet ceļš aizņem 40 minūtes un pie ieejas vajadzīgas vēl 15, izbrauc līdz plkst. 17.05. Pirms došanās pārbaudi brīvdienu kustības sarakstu."
+      ],
+      "sources": [],
+      "icon": "culture",
+      "related": [
+        {
+          "url": "/svetku-dienas/",
+          "title": "Svētku dienas Latvijā"
+        }
+      ],
+      "caseHeading": "Kad ieplānot izbraukšanu uz svētku koncertu?",
+      "caseLinks": [
+        {
+          "text": "svētku dienā",
+          "url": "/svetku-dienas/"
+        }
+      ],
+      "linkedParagraphs": [
+        [
+          {
+            "text": "Ziņas publicēšanas brīdis un paziņotā notikuma datums var atšķirties. Piemēram, transporta uzņēmums par jaunu kustības grafiku mēdz informēt vairākas dienas iepriekš. Ceļam pieraksti pirmo dienu, kad mainās tieši tavs reiss, un pirms brauciena pārbaudi sarakstu."
+          }
+        ],
+        [
+          {
+            "text": "Svētku dienās iestāžu un biļešu kasu darba laiks mēdz mainīties. Ja pasākumam jāpiesakās, noskaidro gan "
+          },
+          {
+            "text": "pieteikšanās termiņu",
+            "url": "/datumu-kalkulators/"
+          },
+          {
+            "text": ", gan norises sākumu. Vairāku dienu pasākumā pārbaudi arī to, kurā datumā un vietā paredzēta tevi interesējošā daļa."
+          }
+        ],
+        [
+          {
+            "text": "Ja koncerts ir "
+          },
+          {
+            "text": "svētku dienā",
+            "url": "/svetku-dienas/"
+          },
+          {
+            "text": " un sākas plkst. 18.00, bet ceļš aizņem 40 minūtes un pie ieejas vajadzīgas vēl 15, izbrauc līdz plkst. 17.05. Pirms došanās pārbaudi brīvdienu kustības sarakstu."
+          }
+        ]
+      ]
     }
   }
 }

@@ -6,8 +6,9 @@ require 'uri'
 
 module CalendarSeoContract
   ORIGIN = 'https://kalendars365.lv'
-  COLLECTIONS = %w[lv_hub year month_index week_index print_index print_month holiday_year holiday_month memorial_year lunar_year name_day_month blog_index].freeze
+  COLLECTIONS = %w[weather_hub news_hub lv_hub year month_index week_index print_index print_month holiday_year holiday_month memorial_year lunar_year name_day_month blog_index].freeze
   INTENTS = {
+    'weather_hub'=>'compare-local-weather', 'news_hub'=>'read-latvian-news',
     'lv_hub'=>'choose-template','lv_print'=>'download-template','lv_tool'=>'use-calendar-tool','lv_guide'=>'plan-activity',
     'year'=>'view-year', 'calendar_month'=>'view-month', 'month_index'=>'choose-month', 'print_index'=>'download-year', 'print_month'=>'download-month',
     'holiday_year'=>'find-holidays', 'holiday_month'=>'find-holidays', 'memorial_year'=>'find-commemorations', 'work_year'=>'calculate-workdays', 'work_month'=>'calculate-workdays',

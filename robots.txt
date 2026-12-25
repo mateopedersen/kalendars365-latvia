@@ -6,3 +6,6 @@ Allow: /
 Disallow: /cdn-cgi/l/email-protection
 Sitemap: {{ site.url }}/sitemap.xml
 Sitemap: {{ site.url }}/image-sitemap.xml
+Sitemap: {{ site.url }}/laikapstakli/karte.xml
+Sitemap: {{ site.url }}/zinas/karte.xml
+Sitemap: {{ site.url }}/zinas/jaunumi.xml

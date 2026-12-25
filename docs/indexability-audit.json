@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "contentPages": 979,
+  "contentPages": 981,
   "excludedPage": "/pilsetas-un-fotografijas/",
   "errorDocuments": [
     "/404.html",
     "/500.html"
   ],
-  "publicImageFiles": 10236,
-  "sitemapImages": 4771,
-  "imageReferences": 10019,
-  "imageSitemapBytes": 1403428,
+  "publicImageFiles": 10314,
+  "sitemapImages": 4797,
+  "imageReferences": 10063,
+  "imageSitemapBytes": 1408362,
   "pages": [
     {
       "url": "/",
@@ -965,6 +965,10 @@
     },
     {
       "url": "/laika-kalkulators/",
+      "images": 1
+    },
+    {
+      "url": "/laikapstakli/",
       "images": 1
     },
     {
@@ -3922,6 +3926,10 @@
     {
       "url": "/zelta-stunda/",
       "images": 1
+    },
+    {
+      "url": "/zinas/",
+      "images": 43
     },
     {
       "url": "/zodiaka-zimes/",

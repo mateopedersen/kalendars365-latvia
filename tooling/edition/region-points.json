@@ -1,0 +1,65 @@
+[
+ {
+  "slug": "riga",
+  "name": "Rīga",
+  "lat": 56.9475,
+  "lon": 24.10694,
+  "where": "Rīgā"
+ },
+ {
+  "slug": "liepaja",
+  "name": "Liepāja",
+  "lat": 56.50833,
+  "lon": 21.01111,
+  "where": "Liepājā"
+ },
+ {
+  "slug": "daugavpils",
+  "name": "Daugavpils",
+  "lat": 55.87139,
+  "lon": 26.51611,
+  "where": "Daugavpilī"
+ },
+ {
+  "slug": "jelgava",
+  "name": "Jelgava",
+  "lat": 56.65222,
+  "lon": 23.72444,
+  "where": "Jelgavā"
+ },
+ {
+  "slug": "ventspils",
+  "name": "Ventspils",
+  "lat": 57.38972,
+  "lon": 21.56444,
+  "where": "Ventspilī"
+ },
+ {
+  "slug": "madona",
+  "name": "Madona",
+  "lat": 56.85417,
+  "lon": 26.22056,
+  "where": "Madonā"
+ },
+ {
+  "slug": "valmiera",
+  "name": "Valmiera",
+  "lat": 57.53806,
+  "lon": 25.42306,
+  "where": "Valmierā"
+ },
+ {
+  "slug": "rezekne",
+  "name": "Rēzekne",
+  "lat": 56.50667,
+  "lon": 27.33083,
+  "where": "Rēzeknē"
+ },
+ {
+  "slug": "aluksne",
+  "name": "Alūksne",
+  "lat": 57.42389,
+  "lon": 27.05028,
+  "where": "Alūksnē"
+ }
+]

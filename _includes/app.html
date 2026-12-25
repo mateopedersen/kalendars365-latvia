@@ -4,6 +4,12 @@
   <div><h1>Latvijas kalendārs</h1><p>Atver datumu, lai apskatītu svētkus un vārda dienas vai pievienotu savu notikumu.</p></div>
   <a class="hero-create" href="/izveidot-kalendaru/"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span><strong>Izveido savu kalendāru</strong><small>Izvēlies fotogrāfiju un sagatavo lapu drukai.</small></span><svg class="icon hero-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
 </section>
+<nav class="today-lv" aria-label="Ziņas un laika prognoze">
+<a href="/laikapstakli/"><img width="42" height="42" src="/assets/tools-art/weather.svg" alt="">Laikapstākļi</a>
+<a href="/laikapstakli/riga/" data-front-weather>Laika prognoze Rīgā</a>
+<a href="/zinas/"><img width="42" height="42" src="/assets/tools-art/bulletin.svg" alt="">Ziņas</a>
+<a href="/zinas/jaunakas/" data-front-news>Jaunākās ziņas Latvijā un pasaulē</a></nav>
+<script type="module" src="/assets/zinas/home.mjs"></script>
 {% endif %}
 {% if page.family == 'iso_week' %}
 <nav class="week-contents" aria-label="Šajā nedēļā">

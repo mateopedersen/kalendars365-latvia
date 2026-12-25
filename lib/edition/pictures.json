@@ -1,0 +1,926 @@
+{
+ "flag":{
+  "src":"/assets/blog/flag-780.webp",
+  "alt":"Vējā plīvojošs Latvijas karmīnsarkanbaltsarkanais karogs pret zilām debesīm.",
+  "width":780,
+  "height":574
+ },
+ "monthly":{
+  "src":"/assets/blog/monthly-960.webp",
+  "alt":"Atvērts papīra mēneša kalendārs ar rokraksta piezīmēm.",
+  "width":960,
+  "height":643
+ },
+ "clock":{
+  "src":"/assets/blog/clock-960.webp",
+  "alt":"Rokā turēts mehānisks modinātājpulkstenis virs darba galda.",
+  "width":960,
+  "height":1438
+ },
+ "ligo":{
+  "src":"/assets/blog/ligo-960.webp",
+  "alt":"Līgo vakarā ar lāpu aizdedz augstā stabā paceltu pūdeli.",
+  "width":960,
+  "height":638
+ },
+ "flowers":{
+  "src":"/assets/blog/flowers-960.webp",
+  "alt":"Sarkanas magones stikla vāzē.",
+  "width":960,
+  "height":1380
+ },
+ "school":{
+  "src":"/assets/blog/school-960.webp",
+  "alt":"Olaines pirmās vidusskolas ēka un laukums ziemā.",
+  "width":960,
+  "height":540
+ },
+ "family":{
+  "src":"/assets/blog/family-960.webp",
+  "alt":"Piecu cilvēku ģimenes portrets zaļā dārzā.",
+  "width":960,
+  "height":640
+ },
+ "calculator":{
+  "src":"/assets/blog/calculator-960.webp",
+  "alt":"Zinātniskā kalkulatora ciparu un matemātisko funkciju taustiņu tuvplāns.",
+  "width":960,
+  "height":640
+ },
+ "jurmala":{
+  "src":"/assets/blog/jurmala-960.webp",
+  "alt":"Jūrmalas smilšu pludmale un vēsturiskā Emīlijas Rācenes peldu iestāde.",
+  "width":960,
+  "height":639
+ },
+ "burgundy-planner":{
+  "src":"/assets/blog/burgundy-planner-960.webp",
+  "alt":"Bordo plānotājs ar dzeltenu zīmuli.",
+  "width":960,
+  "height":638
+ },
+ "moon":{
+  "src":"/assets/blog/moon-512.webp",
+  "alt":"Mēness virsma Apollo 17 misijas arhīva fotogrāfijā",
+  "width":512,
+  "height":512
+ },
+ "summer":{
+  "src":"/assets/blog/summer-960.webp",
+  "alt":"Saule pie horizonta un akmeņaina Baltijas jūras piekraste.",
+  "width":960,
+  "height":720
+ },
+ "autumn":{
+  "src":"/assets/blog/autumn-960.webp",
+  "alt":"Brūnām lapām klāta taka un kaili koki pie Gaujas rudenī.",
+  "width":960,
+  "height":720
+ },
+ "winter":{
+  "src":"/assets/occasions/winter-960.webp",
+  "alt":"Apsniguši koki un Rīgas Kristus Piedzimšanas katedrāle ziemā",
+  "width":960,
+  "height":720
+ },
+ "ring-planner":{
+  "src":"/assets/blog/ring-planner-960.webp",
+  "alt":"Atvērta plānotāja lapas ar līnijām un metāla gredzeniem.",
+  "width":960,
+  "height":640
+ },
+ "easter":{
+  "src":"/assets/blog/easter-960.webp",
+  "alt":"Olas, sīpolu mizas un audums Lieldienu olu krāsošanai",
+  "width":960,
+  "height":655
+ },
+ "university":{
+  "src":"/assets/blog/university-1200.webp",
+  "alt":"Latvijas Universitātes centrālās ēkas fasāde Rīgā",
+  "width":1200,
+  "height":865
+ },
+ "riga":{
+  "src":"/assets/blog/riga-960.webp",
+  "alt":"Rīgas vecpilsētas jumti un Daugava, skats no Svētā Pētera baznīcas",
+  "width":960,
+  "height":623
+ },
+ "carrots":{
+  "src":"/assets/blog/carrots-960.webp",
+  "alt":"Burkānu saišķis ar zaļiem lakstiem",
+  "width":960,
+  "height":544
+ },
+ "tomatoes":{
+  "src":"/assets/blog/tomatoes-960.webp",
+  "alt":"Nogatavojušies sarkani tomāti ar kātiņiem",
+  "width":960,
+  "height":798
+ },
+ "perseids":{
+  "src":"/assets/blog/perseids-1200.webp",
+  "alt":"Meteora gaismas svītra zvaigžņotās debesīs virs tumšas kalnu un koku malas",
+  "width":1200,
+  "height":801
+ },
+ "latvijas-karogi":{
+  "src":"/assets/blog/latvijas-karogi-1200.webp",
+  "alt":"Divi Latvijas karogi vējā pie gaišas ēkas ar arkveida logiem.",
+  "width":1200,
+  "height":799
+ },
+ "jelgavas-stacija":{
+  "src":"/assets/blog/jelgavas-stacija-1200.webp",
+  "alt":"Jelgavas stacijas ēka ar arkveida logiem aiz laukuma un zaļa zāliena.",
+  "width":1200,
+  "height":675
+ },
+ "doma-pulkstenis":{
+  "src":"/assets/blog/doma-pulkstenis-1200.webp",
+  "alt":"Rīgas Doma torņa divas pulksteņa ciparnīcas un zeltīts gailis virs jumta.",
+  "width":1200,
+  "height":1800
+ },
+ "koru-estrade":{
+  "src":"/assets/blog/koru-estrade-1200.webp",
+  "alt":"Dziedātāji un klausītāji sarkanā gaismā Mežaparka estrādē.",
+  "width":1200,
+  "height":800
+ },
+ "moon-apollo17":{
+  "src":"/assets/astronomy/moon-apollo17.webp",
+  "alt":"Apollo 17 apkalpes fotografētais Mēness disks, 1972. gada 19. decembris.",
+  "width":1280,
+  "height":1273
+ },
+ "earth-apollo17":{
+  "src":"/assets/astronomy/earth-apollo17.webp",
+  "alt":"Zeme ar Āfriku un Antarktīdu, Apollo 17 apkalpes 1972. gada 7. decembra fotogrāfija.",
+  "width":1280,
+  "height":1280
+ },
+ "moon-keeler":{
+  "src":"/assets/astronomy/moon-keeler.webp",
+  "alt":"Mēness Kīlera krātera apkārtne, fotografēta Apollo 13 misijā.",
+  "width":1041,
+  "height":1043
+ },
+ "moon-bruce":{
+  "src":"/assets/astronomy/moon-bruce.webp",
+  "alt":"Mēness virsma Sinus Medii apkārtnē Apollo 10 fotogrāfijā.",
+  "width":1600,
+  "height":1600
+ },
+ "moon-artemis-earthrise":{
+  "src":"/assets/astronomy/moon-artemis-earthrise.webp",
+  "alt":"Mēness virsma un tālumā redzamā Zeme no Orion, Artemis I misija, 2022. gads.",
+  "width":1600,
+  "height":1200
+ },
+ "moon-apollo8-earthrise":{
+  "src":"/assets/astronomy/moon-apollo8-earthrise.webp",
+  "alt":"Zeme virs Mēness horizonta, Apollo 8 apkalpes fotogrāfija, 1968. gada 24. decembris.",
+  "width":1280,
+  "height":1280
+ },
+ "barikades":{
+  "src":"/assets/calendar-photos/barikades-800.webp",
+  "alt":"Betona barikāžu bloki Jēkaba ielā Rīgā.",
+  "width":800,
+  "height":561
+ },
+ "bralu-kapi":{
+  "src":"/assets/calendar-photos/bralu-kapi-800.webp",
+  "alt":"Mūžīgā uguns un Mātes Latvijas tēls Rīgas Brāļu kapos.",
+  "width":800,
+  "height":600
+ },
+ "svecites":{
+  "src":"/assets/calendar-photos/svecites-800.webp",
+  "alt":"Cilvēki iededz svecītes 11. novembra krastmalā Lāčplēša dienā 2014. gadā.",
+  "width":800,
+  "height":533
+ },
+ "karogi":{
+  "src":"/assets/calendar-photos/karogi-800.webp",
+  "alt":"Divi vertikāli Latvijas karogi pie ēkas ieejas.",
+  "width":800,
+  "height":600
+ },
+ "biblioteka":{
+  "src":"/assets/calendar-photos/biblioteka-800.webp",
+  "alt":"Latvijas Nacionālās bibliotēkas ēkas slīpā fasāde Rīgā.",
+  "width":800,
+  "height":450
+ },
+ "tornis":{
+  "src":"/assets/calendar-photos/tornis-800.webp",
+  "alt":"Dzintaru mežaparka skatu tornis starp priedēm Jūrmalā.",
+  "width":600,
+  "height":902
+ },
+ "ligo-uguns":{
+  "src":"/assets/calendar-photos/ligo-uguns-800.webp",
+  "alt":"Jāņu pūdeles iedegšana ar lāpu krēslā.",
+  "width":800,
+  "height":531
+ },
+ "kuka":{
+  "src":"/assets/calendar-photos/kuka-800.webp",
+  "alt":"Apaļa dzimšanas dienas kūka ar košiem ziediem uz sarkana šķīvja.",
+  "width":800,
+  "height":543
+ },
+ "pulkstenis":{
+  "src":"/assets/calendar-photos/pulkstenis-800.webp",
+  "alt":"Laimas pulkstenis un Brīvības piemineklis Rīgā 2012. gada vasarā.",
+  "width":800,
+  "height":1313
+ },
+ "tulpes":{
+  "src":"/assets/calendar-photos/tulpes-800.webp",
+  "alt":"Dzeltenas un sarkanas tulpes pavasara saulē.",
+  "width":800,
+  "height":1088
+ },
+ "abolziedi":{
+  "src":"/assets/calendar-photos/abolziedi-800.webp",
+  "alt":"Balts ābeles zieds ar sārtu malu zaļu lapu ielokā.",
+  "width":800,
+  "height":615
+ },
+ "piparkukas":{
+  "src":"/assets/calendar-photos/piparkukas-800.webp",
+  "alt":"Tikko ceptas piparkūkas uz cepamā papīra.",
+  "width":750,
+  "height":560
+ },
+ "rudens":{
+  "src":"/assets/calendar-photos/rudens-800.webp",
+  "alt":"Rudenīgi koki ezera krastā Heinolā, Somijā.",
+  "width":800,
+  "height":533
+ },
+ "saules-aptumsums":{
+  "src":"/assets/calendar-photos/saules-aptumsums-800.webp",
+  "alt":"Saules aptumsuma secīgi uzņēmumi 2008. gada 1. augustā Novosibirskā. Laiks attēlā norādīts pēc UTC.",
+  "width":800,
+  "height":455
+ },
+ "meness-aptumsums":{
+  "src":"/assets/calendar-photos/meness-aptumsums-800.webp",
+  "alt":"Sarkanīgais Mēness pilna aptumsuma laikā. Uzņemts Kalifornijā, ASV.",
+  "width":800,
+  "height":792
+ },
+ "perseidas":{
+  "src":"/assets/calendar-photos/perseidas-800.webp",
+  "alt":"Perseīdu meteori un Piena Ceļš virs Paranalas observatorijas Čīlē 2010. gadā.",
+  "width":800,
+  "height":533
+ },
+ "debesis":{
+  "src":"/assets/calendar-photos/debesis-800.webp",
+  "alt":"Zvaigžņotās debesis un gaismas svītras virs kalniem Mohaves tuksnesī, ASV.",
+  "width":800,
+  "height":552
+ },
+ "kafija":{
+  "src":"/assets/calendar-photos/kafija-800.webp",
+  "alt":"Uz gaiša šķīvīša nolikta kafijas tasīte ar karotīti.",
+  "width":800,
+  "height":600
+ },
+ "ragavas":{
+  "src":"/assets/calendar-photos/ragavas-800.webp",
+  "alt":"Brauciens ar vadāmām ragavām pa sniegu Somijā.",
+  "width":800,
+  "height":560
+ },
+ "krasotas-olas":{
+  "src":"/assets/calendar-photos/krasotas-olas-800.webp",
+  "alt":"Krāsotas Lieldienu olas groziņā.",
+  "width":800,
+  "height":800
+ },
+ "roze":{
+  "src":"/assets/calendar-photos/roze-800.webp",
+  "alt":"Rozā zieds un pumpuri uz krokainās rozes zara.",
+  "width":800,
+  "height":1067
+ },
+ "kanelmaizites":{
+  "src":"/assets/calendar-photos/kanelmaizites-800.webp",
+  "alt":"Kanēļmaizītes ar cukura graudiņiem uz cepamā papīra.",
+  "width":800,
+  "height":600
+ },
+ "margrietina":{
+  "src":"/assets/calendar-photos/margrietina-800.webp",
+  "alt":"Balts pīpenes zieds ar dzeltenu vidu.",
+  "width":800,
+  "height":727
+ },
+ "berzs":{
+  "src":"/assets/calendar-photos/berzs-800.webp",
+  "alt":"Zaļš bērza vainags uz zilu debesu fona.",
+  "width":800,
+  "height":1070
+ },
+ "vasaras-ezers":{
+  "src":"/assets/calendar-photos/vasaras-ezers-800.webp",
+  "alt":"Mežaina sala un Saimes ezera smilšainais krasts Somijā.",
+  "width":800,
+  "height":533
+ },
+ "maize":{
+  "src":"/assets/calendar-photos/maize-800.webp",
+  "alt":"Maizes klaips un divas nogrieztas šķēles.",
+  "width":800,
+  "height":533
+ },
+ "garais-gads":{
+  "src":"/assets/calendar-photos/garais-gads-800.webp",
+  "alt":"Atvērts nedēļas plānotājs ar 29. februāri un marta pirmajām dienām.",
+  "width":800,
+  "height":533
+ },
+ "jelgava-ice":{
+  "src":"/assets/event-guides/jelgava-ice-960.webp",
+  "alt":"Caurspīdīga ledus skulptūra ar izgrebtām līnijām un kokiem fonā",
+  "width":500,
+  "height":781
+ },
+ "riga-marathon":{
+  "src":"/assets/event-guides/riga-marathon-960.webp",
+  "alt":"Skrējēju pūlis Rīgas maratona starta zonā Daugavas krastmalā",
+  "width":960,
+  "height":516
+ },
+ "event-city-riga":{
+  "src":"/assets/cities/riga-960.webp",
+  "alt":"Rīgas vecpilsētas jumti un Daugava, skats no Svētā Pētera baznīcas",
+  "width":960,
+  "height":623
+ },
+ "event-riga-night":{
+  "src":"/assets/cities-night/riga-night-b42caec573cd.webp",
+  "alt":"Rīga pēc saulrieta",
+  "width":1200,
+  "height":675
+ },
+ "event-city-liepaja":{
+  "src":"/assets/cities/liepaja-960.webp",
+  "alt":"Liepājas centrs un Svētā Jāzepa katedrāle skatā no augšas",
+  "width":960,
+  "height":719
+ },
+ "event-city-cesis":{
+  "src":"/assets/cities/cesis-960.webp",
+  "alt":"Cēsu vecpilsētas jumti un baznīcas tornis skatā no augšas",
+  "width":960,
+  "height":640
+ },
+ "independence":{
+  "src":"/assets/occasions/independence-960.webp",
+  "alt":"Saeimas Prezidija pārstāves noliek ziedus pie Brīvības pieminekļa",
+  "width":960,
+  "height":640
+ },
+ "christmas":{
+  "src":"/assets/occasions/christmas-960.webp",
+  "alt":"Ziemassvētku tirdziņa namiņi un egle Rīgas vecpilsētas laukumā",
+  "width":960,
+  "height":723
+ },
+ "forest":{
+  "src":"/assets/tradition-covers/tradition-pasaules-vides-diena-823843211c84-640.webp",
+  "alt":"Augstas priedes un zaļa meža zemsedze pie Sietiņieža",
+  "width":640,
+  "height":360
+ },
+ "rtu":{
+  "src":"/assets/universities/rtu.jpg",
+  "alt":"Rīgas Tehniskās universitātes galvenās pilsētiņas fasāde Ķīpsalā",
+  "width":1280,
+  "height":853
+ },
+ "event-city-ventspils":{
+  "src":"/assets/cities/ventspils-960.webp",
+  "alt":"Ventspils Livonijas ordeņa pils un ostas krastmala skatā no augšas",
+  "width":960,
+  "height":720
+ },
+ "language":{
+  "src":"/assets/occasions/language-960.webp",
+  "alt":"Atvērts oriģinālais Dainu skapis Latvijas Nacionālajā bibliotēkā",
+  "width":960,
+  "height":1280
+ },
+ "melna-piektdiena":{
+  "src":"/assets/event-guides/melna-piektdiena-960.webp",
+  "alt":"Veikala skatlogs ar Melnās piektdienas uzrakstu un divām atlaižu zīmēm.",
+  "width":960,
+  "height":720
+ },
+ "kiberpirmdiena":{
+  "src":"/assets/event-guides/kiberpirmdiena-960.webp",
+  "alt":"Pircēja rokas ar maksājumu karti pie klēpjdatora.",
+  "width":960,
+  "height":640
+ },
+ "lv-riga":{
+  "src":"/assets/cities/riga-960.webp",
+  "alt":"Rīgas vecpilsētas jumti un Daugava, skats no Svētā Pētera baznīcas",
+  "width":960,
+  "height":623
+ },
+ "lv-daugavpils":{
+  "src":"/assets/cities/daugavpils-960.webp",
+  "alt":"Daugavpils luterāņu baznīca pilsētas ielu krustojumā",
+  "width":960,
+  "height":638
+ },
+ "lv-liepaja":{
+  "src":"/assets/cities/liepaja-960.webp",
+  "alt":"Liepājas centrs un Svētā Jāzepa katedrāle skatā no augšas",
+  "width":960,
+  "height":719
+ },
+ "lv-jelgava":{
+  "src":"/assets/cities/jelgava-960.webp",
+  "alt":"Jelgavas pilsētas ēkas un baznīcu torņi starp zaļiem kokiem",
+  "width":960,
+  "height":720
+ },
+ "lv-jurmala":{
+  "src":"/assets/cities/jurmala-960.webp",
+  "alt":"Emīlijas Rācenes peldu iestādes ēka Jūrmalas pludmalē",
+  "width":960,
+  "height":639
+ },
+ "lv-ventspils":{
+  "src":"/assets/cities/ventspils-960.webp",
+  "alt":"Ventspils Livonijas ordeņa pils un ostas krastmala skatā no augšas",
+  "width":960,
+  "height":720
+ },
+ "lv-rezekne":{
+  "src":"/assets/cities/rezekne-960.webp",
+  "alt":"Rēzeknes pilsēta, zaļie kvartāli un ezers skatā no gaisa",
+  "width":960,
+  "height":517
+ },
+ "lv-valmiera":{
+  "src":"/assets/cities/valmiera-960.webp",
+  "alt":"Valmieras Svētā Sīmaņa baznīca koku ieskautā laukumā",
+  "width":960,
+  "height":702
+ },
+ "lv-ogre":{
+  "src":"/assets/cities/ogre-960.webp",
+  "alt":"Ogres dzīvojamie kvartāli un dzelzceļš skatā no augšas",
+  "width":960,
+  "height":640
+ },
+ "lv-jekabpils":{
+  "src":"/assets/cities/jekabpils-960.webp",
+  "alt":"Pulkstenis Jēkabpils Vecpilsētas laukumā",
+  "width":960,
+  "height":720
+ },
+ "lv-adazi":{
+  "src":"/assets/cities/adazi-960.webp",
+  "alt":"Ādažu centrs, Gaujas līkums un apkārtējā ainava skatā no augšas",
+  "width":960,
+  "height":639
+ },
+ "lv-ainazi":{
+  "src":"/assets/cities/ainazi-960.webp",
+  "alt":"Ainažu Ziemeļu mols un smilšainais jūras krasts",
+  "width":960,
+  "height":720
+ },
+ "lv-aizkraukle":{
+  "src":"/assets/cities/aizkraukle-960.webp",
+  "alt":"Lāčplēša iela un dzīvojamās ēkas Aizkrauklē",
+  "width":960,
+  "height":449
+ },
+ "lv-aizpute":{
+  "src":"/assets/cities/aizpute-960.webp",
+  "alt":"Tebras upe un apstādījumi Aizputē",
+  "width":960,
+  "height":720
+ },
+ "lv-akniste":{
+  "src":"/assets/cities/akniste-960.webp",
+  "alt":"Aknīstes skolas ēka ar zālienu un kokiem",
+  "width":960,
+  "height":541
+ },
+ "lv-aloja":{
+  "src":"/assets/cities/aloja-960.webp",
+  "alt":"Alojas luterāņu baznīca ar baltām sienām un zaļu torņa smaili",
+  "width":960,
+  "height":720
+ },
+ "lv-aluksne":{
+  "src":"/assets/cities/aluksne-960.webp",
+  "alt":"Alūksnes Jaunā pils ar torņiem un zālienu priekšplānā",
+  "width":640,
+  "height":480
+ },
+ "lv-ape":{
+  "src":"/assets/cities/ape-960.webp",
+  "alt":"Apes centra iela ar vēsturiskām ēkām",
+  "width":960,
+  "height":552
+ },
+ "lv-auce":{
+  "src":"/assets/cities/auce-960.webp",
+  "alt":"Raiņa iela Aucē ar vēsturisku ķieģeļu ēku",
+  "width":909,
+  "height":682
+ },
+ "lv-baldone":{
+  "src":"/assets/cities/baldone-960.webp",
+  "alt":"Baldones Baltā pils un tās parks",
+  "width":960,
+  "height":540
+ },
+ "lv-balozi":{
+  "src":"/assets/cities/balozi-960.webp",
+  "alt":"Rīgas iela Baložos ar apstādījumiem un dzīvojamām ēkām",
+  "width":960,
+  "height":720
+ },
+ "lv-balvi":{
+  "src":"/assets/cities/balvi-960.webp",
+  "alt":"Bērzpils iela Balvos ar gājēju pāreju un gaišām ēkām",
+  "width":960,
+  "height":720
+ },
+ "lv-bauska":{
+  "src":"/assets/cities/bauska-960.webp",
+  "alt":"Bauskas pils Mūsas krastā",
+  "width":960,
+  "height":708
+ },
+ "lv-broceni":{
+  "src":"/assets/cities/broceni-960.webp",
+  "alt":"Brocēnu pilsētas ēkas aiz ezera",
+  "width":960,
+  "height":720
+ },
+ "lv-carnikava":{
+  "src":"/assets/cities/carnikava-960.webp",
+  "alt":"Carnikavas dzelzceļa stacijas koka ēka",
+  "width":960,
+  "height":653
+ },
+ "lv-cesis":{
+  "src":"/assets/cities/cesis-960.webp",
+  "alt":"Cēsu vecpilsētas jumti un baznīcas tornis skatā no augšas",
+  "width":960,
+  "height":640
+ },
+ "lv-cesvaine":{
+  "src":"/assets/cities/cesvaine-960.webp",
+  "alt":"Cesvaines pils ar akmens fasādi un torņiem",
+  "width":960,
+  "height":727
+ },
+ "lv-dagda":{
+  "src":"/assets/cities/dagda-960.webp",
+  "alt":"Dagdas pašvaldības ēka pie pilsētas laukuma",
+  "width":960,
+  "height":540
+ },
+ "lv-dobele":{
+  "src":"/assets/cities/dobele-960.webp",
+  "alt":"Dobeles centra panorāma ar dīķi un apstādījumiem",
+  "width":960,
+  "height":640
+ },
+ "lv-durbe":{
+  "src":"/assets/cities/durbe-960.webp",
+  "alt":"Durbes luterāņu baznīca ar sarkanu jumtu",
+  "width":960,
+  "height":720
+ },
+ "lv-grobina":{
+  "src":"/assets/cities/grobina-960.webp",
+  "alt":"Grobiņas iela un baptistu draudzes lūgšanu nams",
+  "width":960,
+  "height":638
+ },
+ "lv-gulbene":{
+  "src":"/assets/cities/gulbene-960.webp",
+  "alt":"Vecgulbenes muižas ēka un zaļš zāliens",
+  "width":960,
+  "height":720
+ },
+ "lv-iecava":{
+  "src":"/assets/cities/iecava-960.webp",
+  "alt":"Iecavas pilsētas centrs pavasarī skatā no augšas",
+  "width":960,
+  "height":720
+ },
+ "lv-ikskile":{
+  "src":"/assets/cities/ikskile-960.webp",
+  "alt":"Skolas iela Ikšķilē ar satiksmes apli un pilsētas ēkām",
+  "width":960,
+  "height":640
+ },
+ "lv-ilukste":{
+  "src":"/assets/cities/ilukste-960.webp",
+  "alt":"Ilūkstes centrs ar baznīcu, soliņiem un puķu dobēm",
+  "width":960,
+  "height":643
+ },
+ "lv-jaunjelgava":{
+  "src":"/assets/cities/jaunjelgava-960.webp",
+  "alt":"Lauvas skulptūra un vēsturiskā domes ēka Jaunjelgavā",
+  "width":960,
+  "height":636
+ },
+ "lv-kandava":{
+  "src":"/assets/cities/kandava-960.webp",
+  "alt":"Kandavas vecpilsētas jumti zaļā ainavā skatā no augšas",
+  "width":960,
+  "height":542
+ },
+ "lv-karsava":{
+  "src":"/assets/cities/karsava-960.webp",
+  "alt":"Kārsavas katoļu baznīca ar kokiem un laukumu priekšplānā",
+  "width":960,
+  "height":720
+ },
+ "lv-koknese":{
+  "src":"/assets/cities/koknese-960.webp",
+  "alt":"Kokneses pilsdrupas Daugavas krastā",
+  "width":960,
+  "height":634
+ },
+ "lv-kraslava":{
+  "src":"/assets/cities/kraslava-960.webp",
+  "alt":"Krāslavas pilsētas centrs ar laukumu un gaišām ēkām",
+  "width":960,
+  "height":438
+ },
+ "lv-kuldiga":{
+  "src":"/assets/cities/kuldiga-960.webp",
+  "alt":"Kuldīgas ķieģeļu tilts pār Ventu",
+  "width":960,
+  "height":543
+ },
+ "lv-kegums":{
+  "src":"/assets/cities/kegums-960.webp",
+  "alt":"Ķeguma baznīca ar sarkanu jumtu un apstādījumiem",
+  "width":960,
+  "height":640
+ },
+ "lv-kekava":{
+  "src":"/assets/cities/kekava-960.webp",
+  "alt":"Doles-Ķekavas Svētās Annas baznīca",
+  "width":960,
+  "height":720
+ },
+ "lv-lielvarde":{
+  "src":"/assets/cities/lielvarde-960.webp",
+  "alt":"Andreja Pumpura Lielvārdes muzeja ēka starp kokiem",
+  "width":960,
+  "height":692
+ },
+ "lv-ligatne":{
+  "src":"/assets/cities/ligatne-960.webp",
+  "alt":"Līgatnes kultūras centrs un bibliotēka pie zaļa laukuma",
+  "width":960,
+  "height":625
+ },
+ "lv-limbazi":{
+  "src":"/assets/cities/limbazi-960.webp",
+  "alt":"Limbažu vecpilsētas laukums ar vēsturiskām ēkām",
+  "width":960,
+  "height":640
+ },
+ "lv-livani":{
+  "src":"/assets/cities/livani-960.webp",
+  "alt":"Līvānu centra iela ar ēkām un kokiem",
+  "width":960,
+  "height":640
+ },
+ "lv-lubana":{
+  "src":"/assets/cities/lubana-960.webp",
+  "alt":"Oskara Kalpaka iela Lubānā skatā no augšas",
+  "width":960,
+  "height":539
+ },
+ "lv-ludza":{
+  "src":"/assets/cities/ludza-960.webp",
+  "alt":"Ludzas vecpilsētas jumti un pilsdrupas",
+  "width":960,
+  "height":720
+ },
+ "lv-madona":{
+  "src":"/assets/cities/madona-960.webp",
+  "alt":"Madonas pilsētas centrs skatā no augšas",
+  "width":960,
+  "height":720
+ },
+ "lv-mazsalaca":{
+  "src":"/assets/cities/mazsalaca-960.webp",
+  "alt":"Baznīcas iela Mazsalacā ar ķieģeļu un koka ēkām",
+  "width":960,
+  "height":720
+ },
+ "lv-marupe":{
+  "src":"/assets/cities/marupe-960.webp",
+  "alt":"Mārupes dzīvojamās ēkas pie Zeltrītu ielas",
+  "width":960,
+  "height":619
+ },
+ "lv-olaine":{
+  "src":"/assets/cities/olaine-960.webp",
+  "alt":"Olaines pirmās vidusskolas ēka un laukums tās priekšā",
+  "width":960,
+  "height":540
+ },
+ "lv-pavilosta":{
+  "src":"/assets/cities/pavilosta-960.webp",
+  "alt":"Pāvilostas iela ar koka namiem un Latvijas karogiem",
+  "width":960,
+  "height":640
+ },
+ "lv-piltene":{
+  "src":"/assets/cities/piltene-960.webp",
+  "alt":"Piltenes pilsdrupas un baznīcas tornis",
+  "width":960,
+  "height":720
+ },
+ "lv-plavinas":{
+  "src":"/assets/cities/plavinas-960.webp",
+  "alt":"Pļaviņu baznīca un pilsētas kvartāli skatā no augšas",
+  "width":960,
+  "height":720
+ },
+ "lv-preili":{
+  "src":"/assets/cities/preili-960.webp",
+  "alt":"Preiļu katoļu baznīca aiz rudens kokiem",
+  "width":960,
+  "height":727
+ },
+ "lv-priekule":{
+  "src":"/assets/cities/priekule-960.webp",
+  "alt":"Vēsturiskie vārti Priekulē ar puķu dobēm priekšplānā",
+  "width":960,
+  "height":636
+ },
+ "lv-rujiena":{
+  "src":"/assets/cities/rujiena-960.webp",
+  "alt":"Rūjienas pašvaldības ēka un pilsētas iela",
+  "width":960,
+  "height":720
+ },
+ "lv-sabile":{
+  "src":"/assets/cities/sabile-960.webp",
+  "alt":"Sabiles pilsēta zaļā Abavas senlejas ainavā",
+  "width":960,
+  "height":720
+ },
+ "lv-salacgriva":{
+  "src":"/assets/cities/salacgriva-960.webp",
+  "alt":"Vēsturiskās koka un ķieģeļu ēkas Salacgrīvā",
+  "width":960,
+  "height":720
+ },
+ "lv-salaspils":{
+  "src":"/assets/cities/salaspils-960.webp",
+  "alt":"Salaspils dzīvojamie kvartāli un stadions skatā no augšas",
+  "width":640,
+  "height":425
+ },
+ "lv-saldus":{
+  "src":"/assets/cities/saldus-960.webp",
+  "alt":"Saldus centra laukums ar apstādījumiem un vēsturiskām ēkām",
+  "width":960,
+  "height":476
+ },
+ "lv-saulkrasti":{
+  "src":"/assets/cities/saulkrasti-960.webp",
+  "alt":"Inčupes ieteka jūrā un Saulkrastu pludmale",
+  "width":960,
+  "height":720
+ },
+ "lv-seda":{
+  "src":"/assets/cities/seda-960.webp",
+  "alt":"Sedas skolas ēka ar gaišu fasādi un kolonām",
+  "width":960,
+  "height":608
+ },
+ "lv-sigulda":{
+  "src":"/assets/cities/sigulda-960.webp",
+  "alt":"Siguldas Jaunā pils ar zālienu un kokiem",
+  "width":960,
+  "height":601
+ },
+ "lv-skrunda":{
+  "src":"/assets/cities/skrunda-960.webp",
+  "alt":"Skrundas baznīca starp kokiem",
+  "width":960,
+  "height":720
+ },
+ "lv-smiltene":{
+  "src":"/assets/cities/smiltene-960.webp",
+  "alt":"Baznīcas laukums Smiltenē ar puķu dobēm un baznīcu",
+  "width":960,
+  "height":719
+ },
+ "lv-staicele":{
+  "src":"/assets/cities/staicele-960.webp",
+  "alt":"Staiceles iela ar krāsainām koka mājām",
+  "width":960,
+  "height":720
+ },
+ "lv-stende":{
+  "src":"/assets/cities/stende-960.webp",
+  "alt":"Stendes iela un vēsturiska ēka ar sarkanu jumtu",
+  "width":960,
+  "height":720
+ },
+ "lv-strenci":{
+  "src":"/assets/cities/strenci-960.webp",
+  "alt":"Rīgas iela Strenčos ar ķieģeļu un koka ēkām",
+  "width":960,
+  "height":640
+ },
+ "lv-subate":{
+  "src":"/assets/cities/subate-960.webp",
+  "alt":"Subates Tirgus laukums ar kokiem un vēsturisku apbūvi",
+  "width":960,
+  "height":544
+ },
+ "lv-talsi":{
+  "src":"/assets/cities/talsi-960.webp",
+  "alt":"Talsu pilsētas ēkas un baznīca ezera krastā",
+  "width":960,
+  "height":720
+ },
+ "lv-tukums":{
+  "src":"/assets/cities/tukums-960.webp",
+  "alt":"Tukuma centrs ar akmeni, puķu dobēm un vēsturiskām ēkām",
+  "width":960,
+  "height":720
+ },
+ "lv-valdemarpils":{
+  "src":"/assets/cities/valdemarpils-960.webp",
+  "alt":"Valdemārpils ēkas un baznīca skatā no augšas",
+  "width":960,
+  "height":720
+ },
+ "lv-valka":{
+  "src":"/assets/cities/valka-960.webp",
+  "alt":"Valkas baznīca un apstādījumi",
+  "width":960,
+  "height":640
+ },
+ "lv-vangazi":{
+  "src":"/assets/cities/vangazi-960.webp",
+  "alt":"Vangažu baznīca ar dzeltenu fasādi starp kokiem",
+  "width":960,
+  "height":720
+ },
+ "lv-varaklani":{
+  "src":"/assets/cities/varaklani-960.webp",
+  "alt":"Varakļānu pils un zāliens tās priekšā",
+  "width":960,
+  "height":522
+ },
+ "lv-viesite":{
+  "src":"/assets/cities/viesite-960.webp",
+  "alt":"Viesītes kultūras pils un apsniguši apstādījumi",
+  "width":960,
+  "height":638
+ },
+ "lv-vilaka":{
+  "src":"/assets/cities/vilaka-960.webp",
+  "alt":"Viļakas ceļš un pilsētas baznīcu torņi tālumā",
+  "width":960,
+  "height":654
+ },
+ "lv-vilani":{
+  "src":"/assets/cities/vilani-960.webp",
+  "alt":"Viļānu Svētā Miķeļa baznīca un klosteris ar skulptūru priekšplānā",
+  "width":960,
+  "height":640
+ },
+ "lv-zilupe":{
+  "src":"/assets/cities/zilupe-960.webp",
+  "alt":"Zilupes katoļu baznīca aiz žoga un kokiem",
+  "width":960,
+  "height":720
+ }
+}

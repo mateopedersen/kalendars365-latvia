@@ -15,6 +15,7 @@ module CalendarSitemap
   MAX_URLS = 50_000
   MAX_BYTES = 50 * 1024 * 1024
   FILES = %w[sitemap.xml image-sitemap.xml].freeze
+  EDITIONS = %w[laikapstakli/karte.xml zinas/karte.xml zinas/jaunumi.xml].freeze
   module_function
 
   def absolute(path)
@@ -59,7 +60,7 @@ module CalendarSitemap
     File.write(File.join(source, 'sitemap.xml'), "---\nlayout: null\n---\n" + page_xml(manifest))
     robots = +"---\nlayout: null\n---\nUser-agent: *\nAllow: /\n"
     robots << "Disallow: #{CalendarIndexingPolicy::EMAIL_PROXY}\n"
-    FILES.each { |name| robots << "Sitemap: {{ site.url }}/#{name}\n" }
+    (FILES+EDITIONS).each { |name| robots << "Sitemap: {{ site.url }}/#{name}\n" }
     File.write(File.join(source, 'robots.txt'), robots)
   end
 

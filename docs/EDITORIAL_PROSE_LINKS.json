@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "scope": "Inline links within explanatory paragraphs, excluding navigation and recommendations",
-  "linkedPages": 954,
-  "linkOccurrences": 2341,
+  "linkedPages": 956,
+  "linkOccurrences": 2346,
   "pages": {
     "/": {
       "family": "hub",
@@ -16476,6 +16476,41 @@
           "paragraph": 3,
           "text": "2030. gada decembri",
           "url": "/kalendars/2030/decembris/"
+        }
+      ]
+    },
+    "/laikapstakli/": {
+      "family": "weather_hub",
+      "links": [
+        {
+          "paragraph": 2,
+          "text": "Dienas garums",
+          "url": "/dienas-garums/"
+        },
+        {
+          "paragraph": 2,
+          "text": "agrāko saulrietu",
+          "url": "/saullekts-saulriets/"
+        },
+        {
+          "paragraph": 3,
+          "text": "saule Liepājā riet",
+          "url": "/saullekts-saulriets/liepaja/"
+        }
+      ]
+    },
+    "/zinas/": {
+      "family": "news_hub",
+      "links": [
+        {
+          "paragraph": 2,
+          "text": "pieteikšanās termiņu",
+          "url": "/datumu-kalkulators/"
+        },
+        {
+          "paragraph": 3,
+          "text": "svētku dienā",
+          "url": "/svetku-dienas/"
         }
       ]
     }

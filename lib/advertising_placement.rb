@@ -6,11 +6,11 @@ module AdvertisingPlacement
   GROUPS = {
     'calendar' => %w[year calendar_month month_index print_index print_month lv_print],
     'week' => %w[week_index iso_week],
-    'sky' => %w[lunar_year lunar_month moon_city sun_city sky_hub],
+    'sky' => %w[weather_hub lunar_year lunar_month moon_city sun_city sky_hub],
     'holidays' => %w[holiday_year holiday_month long_weekends memorial_year occasion latvia_cultural],
     'work' => %w[work_month work_year school_year_calendar school_academic lv_tool],
     'names' => %w[name_calendar name_day_month],
-    'guides' => %w[blog_article blog_index event_guide garden garden_month horoscope benefit_guide lv_guide],
+    'guides' => %w[news_hub blog_article blog_index event_guide garden garden_month horoscope benefit_guide lv_guide],
     'directory' => %w[hub latvia_special city_photos lv_hub]
   }.freeze
   # Only the public path chooses this mode. Never inspect inputs, birth data,

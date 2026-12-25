@@ -196,7 +196,21 @@ def audit(site, source, today=None):
     robots = RobotFileParser()
     robots.parse(robots_text.splitlines())
     declared = re.findall(r'^Sitemap:\s*(\S+)\s*$', robots_text, re.M | re.I)
-    if sorted(declared) != sorted(ORIGIN + '/' + name for name in files):
+    # Directory pages are rendered on demand by the public site. Their XML
+    # files are checked separately so static page and image coverage stay exact.
+    rolling = ()
+    if (source / 'assets/laiks/vietas.json').is_file() or (source / 'scripts/izdevums.rb').is_file():
+        rolling = ('laikapstakli/karte.xml','zinas/karte.xml','zinas/jaunumi.xml')
+        try:
+            points = json.loads((source / 'assets/laiks/vietas.json').read_text())
+            expected_places = {ORIGIN+'/laikapstakli/'+p[1]+'/' for p in points}
+            tree = ET.parse(site / rolling[0])
+            paths = [v.text for v in tree.findall(S+'url/'+S+'loc')]
+            if len(paths)!=len(points) or len(paths)!=len(expected_places) or set(paths)!=expected_places or not 0<len(paths)<=50000:
+                fail('place-sitemap-coverage')
+        except Exception as exc:
+            fail('place-sitemap',detail=exc)
+    if sorted(declared) != sorted(ORIGIN + '/' + name for name in [*files,*rolling]):
         fail('robots-discovery', detail=declared)
     redirects = []
     for line in (site / '_redirects').read_text().splitlines():

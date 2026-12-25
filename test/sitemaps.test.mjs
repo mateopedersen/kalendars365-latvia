@@ -19,7 +19,7 @@ test('sitemap generation is deterministic and preserves meaningful revision date
   Dir.mktmpdir do |dir|
     CalendarSitemap.write_source!(rows,source:dir)
     raise 'Source and XML differ' unless File.read(File.join(dir,'sitemap.xml')).end_with?(first)
-    raise 'Missing robot discovery' unless File.read(File.join(dir,'robots.txt')).scan('Sitemap:').length==2
+    raise 'Missing robot discovery' unless File.read(File.join(dir,'robots.txt')).lines.grep(/^Sitemap:/).map { |line| line.strip.split('/').drop(1).join('/') }.sort == %w[sitemap.xml image-sitemap.xml laikapstakli/karte.xml zinas/karte.xml zinas/jaunumi.xml].sort
   end
   [rows+[rows.first], [rows.first.merge('lastmod'=>'2026-11-09')], [rows.first.merge('significantModifiedAt'=>'2030-01-01','lastmod'=>'2030-01-01')],
    [rows.first.merge('indexable'=>false)], [rows.first.merge('indexable'=>'true')], [rows.first.merge('canonicalPath'=>'/other/')],

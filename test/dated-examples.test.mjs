@@ -100,7 +100,9 @@ test('each local exercise opens its date and describes a measured event at the s
 test('each public non-blog route shows its own question, complete worked answer and destination links once',()=>{
   const pages=routes.filter(({url})=>!url.startsWith('/blogs/'));
   const additions=pages.filter(p=>p.family.startsWith('lv_'));
-  assert.equal(pages.length,913+additions.length);
+  const live=pages.filter(p=>['news_hub','weather_hub'].includes(p.family));
+  assert.deepEqual(live.map(p=>p.url).sort(),['/laikapstakli/','/zinas/']);
+  assert.equal(pages.length,913+additions.length+live.length);
   assert.ok(!pages.some(p=>p.url==='/adventes-kalendars/2026/'));
   const destinations=new Set(routes.map(r=>r.url)),titles=new Set(),answers=new Set();
   // Source copy is plain text. Let the HTML parser interpret entities once,

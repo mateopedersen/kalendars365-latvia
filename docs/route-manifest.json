@@ -13362,12 +13362,12 @@
     "indexable": false,
     "status": "owner_noindex",
     "description": "Latvijas pilsētu, svētku, festivālu, augstskolu un kultūraugu fotogrāfijas ar autoriem, avota failiem un licencēm.",
-    "lastmod": "2026-12-20",
+    "lastmod": "2026-12-25",
     "canonicalPath": "/pilsetas-un-fotografijas/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-20"
+    "significantModifiedAt": "2026-12-25"
   },
   {
     "url": "/blogs/",
@@ -13743,5 +13743,35 @@
     "pageType": "WebPage",
     "primaryIntent": "read-guide",
     "significantModifiedAt": "2026-12-16"
+  },
+  {
+    "url": "/laikapstakli/",
+    "family": "weather_hub",
+    "title": "Laikapstākļi Latvijā",
+    "description": "Laika prognoze 15 dienām Latvijas pilsētās, novados, pagastos un ciemos. Salīdzini divas vietas, apskati nokrišņus, vēju, gaisa kvalitāti un ceļu stāvokli.",
+    "indexable": true,
+    "status": "ready",
+    "lastmod": "2026-12-25",
+    "contentSha256": "374836c83b3ee79431e8e9399a2bda4187183ec407b4e50ebc5d76fd95cb1e24",
+    "canonicalPath": "/laikapstakli/",
+    "locale": "lv-LV",
+    "pageType": "CollectionPage",
+    "primaryIntent": "compare-local-weather",
+    "significantModifiedAt": "2026-12-25"
+  },
+  {
+    "url": "/zinas/",
+    "family": "news_hub",
+    "title": "Jaunākās ziņas Latvijā un pasaulē",
+    "description": "Latvijas un pasaules ziņas, sporta notikumi, kultūra un satiksme. Pārbaudi, kad gaidāmas pārmaiņas, kur tās skars iedzīvotājus un kā plānot savu dienu.",
+    "indexable": true,
+    "status": "ready",
+    "lastmod": "2026-12-25",
+    "contentSha256": "56d9e15af3d0350dadd506c8a76483efb7e8821e5b78328c31c3f9b5fe56ba2f",
+    "canonicalPath": "/zinas/",
+    "locale": "lv-LV",
+    "pageType": "CollectionPage",
+    "primaryIntent": "read-latvian-news",
+    "significantModifiedAt": "2026-12-25"
   }
 ]

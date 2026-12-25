@@ -43,6 +43,7 @@ require_relative 'name_calendar_components'
 require_relative 'latvia_topics'
 require_relative 'page_reading_notes'
 require_relative 'period_finder_components'
+require_relative 'izdevums'
 require_relative 'practical_plans'
 require_relative 'blog_components'
 require_relative 'internal_navigation'
@@ -840,6 +841,7 @@ manifest << {url:'/pilsetas-un-fotografijas/',title:'Fotogrāfijas un licences',
 end
 File.write('_data/page-guides.json',JSON.pretty_generate({schemaVersion:1,locale:'lv-LV',editorial:{aiAssisted:true,nativeEditorReviewed:false},pages:READING_NOTES.pages})+"\n")
 manifest.concat(BlogComponents.generate(ROOT) { |url| social_cover_frontmatter(url) })
+manifest.concat(Izdevums.build(READING_NOTES.pages,revision_date) { |url| social_cover_frontmatter(url) })
 manifest.map!{|record|CalendarSeoContract.enrich(record).transform_keys(&:to_sym)}
 unmatched_cases = ReadingCases::ALL.keys - READING_NOTES.pages.keys
 abort "Unknown editorial routes: #{unmatched_cases.join(', ')}" unless unmatched_cases.empty?

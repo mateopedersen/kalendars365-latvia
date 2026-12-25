@@ -14701,6 +14701,36 @@
         "srcset": "/assets/related-previews/42361990465e745588a43761-240.webp 240w, /assets/related-previews/50ce6e2fb178ff23556d425f-480.webp 480w"
       }
     },
+    "/laikapstakli/": {
+      "title": "Laikapstākļi Latvijā",
+      "description": "Laika prognoze 15 dienām Latvijas pilsētās, novados, pagastos un ciemos. Salīdzini divas vietas, apskati nokrišņus, vēju, gaisa kvalitāti un ceļu stāvokli.",
+      "type": "tool",
+      "kicker": "Ikdienas rīks",
+      "cta": "Atvērt rīku",
+      "scope": null,
+      "minutes": null,
+      "image": {
+        "src": "/assets/related-previews/46b9885050129b084f5e7e80-240.webp",
+        "width": 240,
+        "height": 126,
+        "srcset": "/assets/related-previews/46b9885050129b084f5e7e80-240.webp 240w, /assets/related-previews/797ca90c77dda7928348a5e6-480.webp 480w"
+      }
+    },
+    "/zinas/": {
+      "title": "Jaunākās ziņas Latvijā un pasaulē",
+      "description": "Latvijas un pasaules ziņas, sporta notikumi, kultūra un satiksme. Pārbaudi, kad gaidāmas pārmaiņas, kur tās skars iedzīvotājus un kā plānot savu dienu.",
+      "type": "tool",
+      "kicker": "Ikdienas rīks",
+      "cta": "Atvērt rīku",
+      "scope": null,
+      "minutes": null,
+      "image": {
+        "src": "/assets/related-previews/f5b3db19e123c06bc381681b-240.webp",
+        "width": 240,
+        "height": 126,
+        "srcset": "/assets/related-previews/f5b3db19e123c06bc381681b-240.webp 240w, /assets/related-previews/f7f0401344eba838d779fc61-480.webp 480w"
+      }
+    },
     "/404.html": {
       "title": "Lapa nav atrasta",
       "description": "Lapa nav atrasta",

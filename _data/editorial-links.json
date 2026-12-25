@@ -605,6 +605,26 @@
         "text": "vietas sējas un pārbaudes pieraksts",
         "url": "/blogs/pavasara-seja-latvija-darza-plans/"
       }
+    ],
+    "/laikapstakli/": [
+      {
+        "text": "Dienas garums",
+        "url": "/dienas-garums/"
+      },
+      {
+        "text": "agrāko saulrietu",
+        "url": "/saullekts-saulriets/"
+      }
+    ],
+    "/zinas/": [
+      {
+        "text": "Svētku dienās",
+        "url": "/svetku-dienas/"
+      },
+      {
+        "text": "pieteikšanās termiņu",
+        "url": "/datumu-kalkulators/"
+      }
     ]
   },
   "families": {

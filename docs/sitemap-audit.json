@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "scope": "local built files; no external requests",
   "origin": "https://kalendars365.lv",
-  "pageUrls": 979,
-  "indexablePages": 979,
-  "htmlDocuments": 982,
-  "imagePages": 979,
-  "uniqueImages": 4771,
-  "imageReferences": 10019,
+  "pageUrls": 981,
+  "indexablePages": 981,
+  "htmlDocuments": 984,
+  "imagePages": 981,
+  "uniqueImages": 4797,
+  "imageReferences": 10063,
   "excluded": [
     "/404.html",
     "/500.html",
@@ -15,12 +15,12 @@
   ],
   "files": {
     "sitemap.xml": {
-      "bytes": 104000,
-      "sha256": "57023d8f087b3e52902dfc737c24f4bd0eb9d616bbce91bf5f5de0ff3ef42d0b"
+      "bytes": 104175,
+      "sha256": "f35fc332e3bde350634329e2bb605dfa4c9cc39eab55770244e216370a39dd90"
     },
     "image-sitemap.xml": {
-      "bytes": 1403428,
-      "sha256": "530a220718f0aae450d1ff5327c32554e47b9d981b096253106ed4627978ef23"
+      "bytes": 1408362,
+      "sha256": "b9527cabcb9e74284569796176262830686e339269684ea1499b1763ad16bb1d"
     }
   },
   "families": {
@@ -50,6 +50,7 @@
     "moon_city": 82,
     "name_calendar": 20,
     "name_day_month": 12,
+    "news_hub": 1,
     "occasion": 49,
     "print_index": 4,
     "print_month": 48,
@@ -57,6 +58,7 @@
     "school_year_calendar": 4,
     "sky_hub": 1,
     "sun_city": 82,
+    "weather_hub": 1,
     "week_index": 4,
     "work_month": 48,
     "work_year": 4,

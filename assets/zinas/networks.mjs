@@ -1,0 +1,9 @@
+const extra={
+social:'MeWe|mewe.com Pixelfed|pixelfed.org Flickr|www.flickr.com Plurk|www.plurk.com XING|www.xing.com LiveJournal|www.livejournal.com Diaspora|diasporafoundation.org Mixi|mixi.jp Lemmy|join-lemmy.org Friendica|friendi.ca Hubzilla|hubzilla.org Minds|www.minds.com Gab|gab.com Nextdoor|nextdoor.com Truth_Social|truthsocial.com YouTube|www.youtube.com Twitch|www.twitch.tv Vimeo|vimeo.com Dailymotion|www.dailymotion.com Imgur|imgur.com Behance|www.behance.net Dribbble|dribbble.com DeviantArt|www.deviantart.com Patreon|www.patreon.com Ko-fi|ko-fi.com Quora|www.quora.com Strava|www.strava.com Goodreads|www.goodreads.com Product_Hunt|www.producthunt.com DEV|dev.to Hashnode|hashnode.com GitHub|github.com GitLab|gitlab.com Disqus|disqus.com Letterboxd|letterboxd.com',
+messages:'Threema|web.threema.ch Element|app.element.io Mattermost|mattermost.com Zoom|zoom.us Wire|app.wire.com GroupMe|web.groupme.com Rocket.Chat|www.rocket.chat Zulip|zulip.com Google_Classroom|classroom.google.com',
+email:'Proton_Mail|mail.proton.me Fastmail|app.fastmail.com Zoho_Mail|mail.zoho.com Tuta|app.tuta.com GMX|www.gmx.com AOL_Mail|mail.aol.com iCloud_Mail|www.icloud.com/mail Inbox.lv|www.inbox.lv',
+save:'Trello|trello.com Asana|app.asana.com Todoist|app.todoist.com Google_Keep|keep.google.com Google_Docs|docs.google.com Diigo|www.diigo.com Miro|miro.com Coda|coda.io ClickUp|app.clickup.com Airtable|airtable.com Milanote|app.milanote.com Wakelet|wakelet.com Padlet|padlet.com Feedly|feedly.com Inoreader|www.inoreader.com'};
+export const newsServices=Object.entries(extra).flatMap(([group,items])=>items.split(' ').map(pair=>{
+ const [label,host]=pair.split('|');
+ return {id:'more-'+label.toLowerCase().replace(/\W/g,''),name:label.replaceAll('_',' '),website:'https://'+host+'/',method:'manual',color:'#801932',group,extra:true};
+}));

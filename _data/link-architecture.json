@@ -140,7 +140,9 @@
     "/kalendara-neierakstitie-vardi/": "/varda-dienas/",
     "/apsveikumi-varda-diena/": "/varda-dienas/",
     "/apsveikumi-dzimsanas-diena/": "/dzimsanas-dienu-kalendars/",
-    "/drukajamas-veidnes/": "/pdf-kalendari/"
+    "/drukajamas-veidnes/": "/pdf-kalendari/",
+    "/laikapstakli/": "/",
+    "/zinas/": "/"
   },
   "labels": {
     "/": "Sākums",
@@ -258,7 +260,9 @@
     "/kalendara-neierakstitie-vardi/": "Neierakstīto vārdu diena",
     "/apsveikumi-varda-diena/": "Vārda dienas kartītes",
     "/apsveikumi-dzimsanas-diena/": "Dzimšanas dienas kartītes",
-    "/drukajamas-veidnes/": "A4 veidnes"
+    "/drukajamas-veidnes/": "A4 veidnes",
+    "/laikapstakli/": "Laikapstākļi",
+    "/zinas/": "Ziņas"
   },
   "related": {
     "/": [
@@ -1105,6 +1109,18 @@
       "/drukajamas-veidnes/kalendars-a4/",
       "/drukajamas-veidnes/darba-laika-uzskaites-tabele/",
       "/skolas-brivlaiki/macibu-gada-planotajs/"
+    ],
+    "/laikapstakli/": [
+      "/saullekts-saulriets/",
+      "/dienas-garums/",
+      "/gadalaiki/",
+      "/zinas/"
+    ],
+    "/zinas/": [
+      "/laikapstakli/",
+      "/blogs/",
+      "/svetku-dienas/",
+      "/darba-dienu-kalendars/"
     ]
   },
   "discover": {

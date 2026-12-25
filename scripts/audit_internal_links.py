@@ -102,6 +102,8 @@ def local_target(source, href):
 
 
 def audit(root, base=None):
+    routes = root.parent / 'docs/live-routes.json'
+    live_paths = set(json.loads(routes.read_text())) if routes.is_file() else set()
     pages = {}
     for path in sorted(root.rglob('*.html')):
         parser = PageParser()
@@ -153,6 +155,13 @@ def audit(root, base=None):
                     if link['area'] not in ('header', 'footer', 'breadcrumb', 'shared-related', 'interface'):
                         contextual[path].add(source)
                         context_graph[source].add(path)
+            elif path in live_paths:
+                if not (link['text'].strip() or link['ariaLabel'].strip()):
+                    empty.append({'source': source, 'target': path, 'area': link['area']})
+                if fragment and fragment.startswith('salidzinat?'):
+                    params = urllib.parse.parse_qs(fragment.split('?',1)[1])
+                    if any('/laikapstakli/'+params.get(k,[''])[0]+'/' not in live_paths for k in ['a','b']):
+                        fragments.append({'source': source, 'target': path, 'fragment': fragment, 'area': link['area']})
             elif not (path.startswith(('/api/', '/cdn-cgi/')) or (root / path.lstrip('/')).is_file()):
                 broken.append({'source': source, 'href': link['href'], 'target': path, 'area': link['area']})
     def distances(edges):

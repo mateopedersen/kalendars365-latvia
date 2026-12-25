@@ -62,6 +62,7 @@ class PracticalPlans
   end
 
   def for_route(url, family)
+    return Izdevums::SECTIONS.fetch(family).fetch(:plan) if defined?(Izdevums) && Izdevums::SECTIONS.key?(family)
     return LatviaTopics.example(url) if family.start_with?('lv_')
     parts = url.split('/').drop(1)
     year = parts[1].to_i

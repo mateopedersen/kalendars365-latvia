@@ -979,3 +979,5 @@ url,family,indexable,result,errors
 /blogs/tomatu-seja-un-izstadisana-latvija/,blog_article,true,pass,""
 /blogs/rudens-latvija-gadalaiki-un-izbraucieni/,blog_article,true,pass,""
 /blogs/ziemas-dienas-garums-latvija/,blog_article,true,pass,""
+/laikapstakli/,weather_hub,true,pass,""
+/zinas/,news_hub,true,pass,""

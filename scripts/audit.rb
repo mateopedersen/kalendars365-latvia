@@ -7,6 +7,7 @@ require 'set'
 require_relative 'indexing_policy'
 root=File.expand_path('..',__dir__);Dir.chdir(root)
 manifest=JSON.parse(File.read('docs/route-manifest.json'))
+edge_paths=JSON.parse(File.read('docs/live-routes.json')).to_set
 errors=[];rows=[];titles={};descs={};allfiles=Dir.glob('_site/**/*').select{|p|File.file?(p)}
 manifest.each do |r|
  path=r['url']=='/' ? '_site/index.html' : "_site#{r['url']}index.html"
@@ -37,7 +38,7 @@ manifest.each do |r|
   next if target.empty? || !target.start_with?('/') || target.start_with?('//')
   target=URI::DEFAULT_PARSER.unescape(target)
   candidates=["_site#{target}","_site#{target}index.html","_site#{target}/index.html"]
-  faults << "missing internal #{target}" unless candidates.any?{|c|File.file?(c)}
+  faults << "missing internal #{target}" unless edge_paths.include?(target) || candidates.any?{|c|File.file?(c)}
  end
  rows<<[r['url'],r['family'],r['indexable'],faults.empty? ? 'pass' : 'fail',faults.uniq.join('; ')]
  errors.concat(faults.map{|x|"#{r['url']}: #{x}"})
