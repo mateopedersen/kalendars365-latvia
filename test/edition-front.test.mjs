@@ -54,3 +54,21 @@ test('The illustrated front stylesheet and font only load on the news homepage',
  assert.match(render('/zinas/'),/avize\.css/);
  assert.doesNotMatch(render('/zinas/latvija/'),/avize\.css|Literata-Press/);
 });
+
+import {story} from '../lib/edition/render.mjs';
+import {toolsFor} from '../lib/edition/content.mjs';
+
+test('Source panels retain each link, the correction route and exact photo credit',()=>{
+ const d=combine();
+ for(const a of manual.values()){
+  const html=story(a,d),panel=html.split('<section class="zn-sources"')[1].split('</section>')[0];
+  assert.ok(!html.includes('Kā veidojam ziņas'));
+  assert.ok(!panel.includes('/redakcijas-politika/'));
+  assert.equal(panel.match(/<li>/g)?.length,a.links.length,a.slug);
+  for(const [url] of [...toolsFor(a),...a.links])assert.ok(panel.includes('href="'+url.replaceAll('&','&amp;')+'"'),a.slug);
+  assert.ok(panel.includes('href="/labojumi/"'));
+  assert.ok(panel.includes('href="/pilsetas-un-fotografijas/#'+cover(a).credit+'"'));
+ }
+ const [article]=manual.values();
+ assert.ok(story({...article,auto:true},d).includes('Raksts sagatavots automātiski.'));
+});
