@@ -169,9 +169,11 @@ test('Kopīgošanas oriģināli, lasīšanas laiks un jautājumu navigācija',as
  const byline=html.split('class="zn-byline"')[1].split('class="zn-actions"')[0];
  assert.doesNotMatch(byline.replace(/<[^>]+>/g,''),/plkst|\d{1,2}:\d{2}/);
  assert.equal(byline.match(/<time /g)?.length,1);
- const home=fs.readFileSync('assets/zinas/home.mjs','utf8');
- assert.match(home,/mark.textContent=calendarDay.format\(first.day\);/);
- assert.doesNotMatch(home,/hour:|minute:/);
+ const page=fs.readFileSync('_includes/app.html','utf8');
+ const home=page.match(/<nav class="today-lv"[^>]*>([\s\S]*?)<\/nav>/)[1];
+ assert.deepEqual([...home.matchAll(/href="([^"]+)"/g)].map(m=>m[1]),['/zinas/','/laikapstakli/']);
+ assert.equal(home.replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim(),'Ziņas Laikapstākļi');
+ assert.doesNotMatch(page,/data-front-|\/zinas\/home\.mjs/);
  assert(html.includes('data-share-kind="topic"'));
  for(const [id,sha] of Object.entries({
   whatsapp:'f7b1311db718533e671645f57cd94b92f0e006e61d7e6581a80675fc5a478fc4',

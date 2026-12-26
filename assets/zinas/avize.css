@@ -203,3 +203,6 @@
  .zn-paper .zn-card :is(h2,h3){font-size:1.02rem}
 }
 @media print{.zn.zn-paper .zn-subjects,.zn-paper .zn-titlepage label,.zn-more-links{display:none}}
+.zn-paper .zn-rail h2 a{color:inherit;font:inherit;text-decoration:none}
+.zn-paper .zn-rail h2 a:hover{text-decoration:underline;text-underline-offset:4px}
+.zn.zn-paper .zn-quick a[href="/zinas/jaunakas/"]{background:#f7eaeb;color:var(--wine)}

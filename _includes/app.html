@@ -5,24 +5,9 @@
   <a class="hero-create" href="/izveidot-kalendaru/"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg><span><strong>Izveido savu kalendāru</strong><small>Izvēlies fotogrāfiju un sagatavo lapu drukai.</small></span><svg class="icon hero-arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
 </section>
 <nav class="today-lv" aria-label="Ziņas un laika prognoze">
-  <div class="today-box today-sky">
-    <a class="today-hub" href="/laikapstakli/">
-      <span class="today-art" data-front-sky aria-hidden="true"><img width="56" height="56" src="/assets/tools-art/weather.svg" alt=""></span>
-      <span>Laikapstākļi</span>
-    </a>
-    <a class="today-info" href="/laikapstakli/riga/" data-front-weather><span>Laika prognoze Rīgā</span></a>
-    <small data-front-source hidden>MET Norway</small>
-  </div>
-  <div class="today-box today-paper">
-    <a class="today-hub" href="/zinas/">
-      <span class="today-art"><img width="56" height="56" src="/assets/zinas/avize.svg" alt=""></span>
-      <span>Ziņas</span>
-    </a>
-    <a class="today-info" href="/zinas/jaunakas/" data-front-news><span>Jaunākās ziņas Latvijā un pasaulē</span></a>
-    <time data-front-time hidden></time>
-  </div>
+  <a class="today-paper" href="/zinas/"><img width="44" height="44" src="/assets/zinas/avize.svg" alt=""><span>Ziņas</span></a>
+  <a class="today-sky" href="/laikapstakli/"><img width="44" height="44" src="/assets/tools-art/weather.svg" alt=""><span>Laikapstākļi</span></a>
 </nav>
-<script type="module" src="/assets/zinas/home.mjs?v={{ site.data.build.asset_version }}"></script>
 {% endif %}
 {% if page.family == 'iso_week' %}
 <nav class="week-contents" aria-label="Šajā nedēļā">

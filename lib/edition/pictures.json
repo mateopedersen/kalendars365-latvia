@@ -2212,5 +2212,68 @@
   "archive":true,
   "preview":"/assets/zinas/foto/vergales-pamatskola-480.jpg",
   "previewWidth":480
+ },
+ "foto-kristers-tobers":{
+  "src":"/assets/zinas/foto/kristers-tobers.jpg",
+  "alt":"Latvijas futbolists Kristers Tobers valstsvienības kreklā ar kapteiņa apsēju 2023. gada jūnijā.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/kristers-tobers-480.jpg",
+  "previewWidth":480
+ },
+ "foto-garsvainais-kakis":{
+  "src":"/assets/zinas/foto/garsvainais-kakis.jpg",
+  "alt":"Garspalvains balts kaķis ar tumšu muguru guļ istabā uz grīdas. Ilustratīvs attēls.",
+  "width":1280,
+  "height":720,
+  "archive":true,
+  "preview":"/assets/zinas/foto/garsvainais-kakis-480.jpg",
+  "previewWidth":480
+ },
+ "foto-nikola-jokics":{
+  "src":"/assets/zinas/foto/nikola-jokics.jpg",
+  "alt":"Denveras “Nuggets” basketbolists Nikola Jokičs gatavojas soda metienam 2020. gadā.",
+  "width":948,
+  "height":1291,
+  "archive":true,
+  "preview":"/assets/zinas/foto/nikola-jokics-480.jpg",
+  "previewWidth":480
+ },
+ "foto-viktors-vembanjama":{
+  "src":"/assets/zinas/foto/viktors-vembanjama.jpg",
+  "alt":"Viktors Vembanjama Sanantonio “Spurs” melnajā spēļu kreklā 2024. gada decembrī.",
+  "width":1080,
+  "height":1440,
+  "archive":true,
+  "preview":"/assets/zinas/foto/viktors-vembanjama-480.jpg",
+  "previewWidth":480
+ },
+ "foto-ogres-kalna-pamatskola":{
+  "src":"/assets/zinas/foto/ogres-kalna-pamatskola.jpg",
+  "alt":"Ogres Kalna pamatskolas ēka ar zilajiem un zaļajiem fasādes laukumiem 2025. gada augustā.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/ogres-kalna-pamatskola-480.jpg",
+  "previewWidth":480
+ },
+ "foto-iecavas-baznica":{
+  "src":"/assets/zinas/foto/iecavas-baznica.jpg",
+  "alt":"Iecavas luterāņu baznīcas tornis un sarkanais jumts aiz kailiem kokiem 2001. gada februārī.",
+  "width":1024,
+  "height":768,
+  "archive":true,
+  "preview":"/assets/zinas/foto/iecavas-baznica-480.jpg",
+  "previewWidth":480
+ },
+ "foto-sems-altmens":{
+  "src":"/assets/zinas/foto/sems-altmens.jpg",
+  "alt":"Sems Altmens uz skatuves tehnoloģiju konferencē Sanfrancisko 2019. gada oktobrī.",
+  "width":1280,
+  "height":1281,
+  "archive":true,
+  "preview":"/assets/zinas/foto/sems-altmens-480.jpg",
+  "previewWidth":480
  }
 }

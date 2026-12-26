@@ -1720,5 +1720,89 @@
     "sha256": "5657852b9cb814d82b8b1c01c2308a950430a65ae5b2e3498625abe1e5b6db8a",
     "previewSha256": "4b7395e9ecc1b0b5dbff0666cc5e8f896ddfd4023e54591ffdee7afd6e51836d",
     "originalSha256": "4d7a81629d732fc6c51ee1240ed2023fd8480d2b7822fcd4712f797f67f047be"
+  },
+  "foto-kristers-tobers": {
+    "src": "/assets/zinas/foto/kristers-tobers.jpg",
+    "preview": "/assets/zinas/foto/kristers-tobers-480.jpg",
+    "alt": "Latvijas futbolists Kristers Tobers valstsvienības kreklā ar kapteiņa apsēju 2023. gada jūnijā.",
+    "author": "Latvijas Futbola federācija",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latvia_national_team_captain_Kristers_Tobers.jpg",
+    "sha256": "06a38648e7042b3ddfbe9cf041f2f82c8313bc94e4778bcb1899f1830d341f94",
+    "previewSha256": "00a7c2b7f7b681386d16036cdad09ad36c326afc9cbd485885e5a5a8e0b877b8",
+    "originalSha256": "970f151b19a284c4a8ef2b56dd35f3f1b7b162aa8154a901ec6b275954975f81"
+  },
+  "foto-garsvainais-kakis": {
+    "src": "/assets/zinas/foto/garsvainais-kakis.jpg",
+    "preview": "/assets/zinas/foto/garsvainais-kakis-480.jpg",
+    "alt": "Garspalvains balts kaķis ar tumšu muguru guļ istabā uz grīdas. Ilustratīvs attēls.",
+    "author": "Pilarbini",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_domestic_longhair_cat.jpg",
+    "sha256": "35e39c736e9c0b5fa0110fe5daf8a325aefde76c9371c24fc8968438bb26605a",
+    "previewSha256": "9894f7b61a7a4ceab7510e2fa6a5966fa759058f7101d4328bbc858affffc81a",
+    "originalSha256": "d07f460062d6c1d333139a5c3b4a89a8f0186e734a87893dfd35939e6dd1b9ff"
+  },
+  "foto-nikola-jokics": {
+    "src": "/assets/zinas/foto/nikola-jokics.jpg",
+    "preview": "/assets/zinas/foto/nikola-jokics-480.jpg",
+    "alt": "Denveras “Nuggets” basketbolists Nikola Jokičs gatavojas soda metienam 2020. gadā.",
+    "author": "All-Pro Reels",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikola_Jokic_free_throw_(cropped).jpg",
+    "sha256": "4be4dccb8947ca988e126189315d613be24c29f78d711d6837238d0172358430",
+    "previewSha256": "4a168b0303a927b3a51a7d90e5e2327d370dbea35378dd6d0cd9c952e622bf23",
+    "originalSha256": "c9d324c7799f021c6f29307091fb6f8fc32ad5be1023a9c9d19c59b9e575fee7"
+  },
+  "foto-viktors-vembanjama": {
+    "src": "/assets/zinas/foto/viktors-vembanjama.jpg",
+    "preview": "/assets/zinas/foto/viktors-vembanjama-480.jpg",
+    "alt": "Viktors Vembanjama Sanantonio “Spurs” melnajā spēļu kreklā 2024. gada decembrī.",
+    "author": "Frenchieinportland",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg",
+    "sha256": "7884f37df9ebd67df327d4763192cb784d9d393fa5d7a984e7696953dd976ca3",
+    "previewSha256": "21f6229fce3a544719f17a2cf10e3819590e324bf09a037e1c38716ddfa0e6a6",
+    "originalSha256": "0334657e117ec9701a600279e0a3fe4cc6efd983f9a66a249a02cb95a1b8a38a"
+  },
+  "foto-ogres-kalna-pamatskola": {
+    "src": "/assets/zinas/foto/ogres-kalna-pamatskola.jpg",
+    "preview": "/assets/zinas/foto/ogres-kalna-pamatskola-480.jpg",
+    "alt": "Ogres Kalna pamatskolas ēka ar zilajiem un zaļajiem fasādes laukumiem 2025. gada augustā.",
+    "author": "Lasks",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogres_Kalna_pamatskola.jpg",
+    "sha256": "c7de5e2e9c8c92c2b03ac4a1fdd80dd104f390858983a063de16745499e8f790",
+    "previewSha256": "9fc29af41527ad4e05297ae88afdda22aab07a3053f41aaddc928ceedf07373f",
+    "originalSha256": "c1c95e0521f331195e00b505bd4f6130b2aacf17be64a115b8e236444594fdbb"
+  },
+  "foto-iecavas-baznica": {
+    "src": "/assets/zinas/foto/iecavas-baznica.jpg",
+    "preview": "/assets/zinas/foto/iecavas-baznica-480.jpg",
+    "alt": "Iecavas luterāņu baznīcas tornis un sarkanais jumts aiz kailiem kokiem 2001. gada februārī.",
+    "author": "J. Sedols",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iecavas_bazn%C4%ABca_2001-02-11.jpg",
+    "sha256": "bf45cc986bbfd699a750ed53e740f6e260e8ca331accb90f8a7786dd88438010",
+    "previewSha256": "319b0eb4f02174b0caabfadfcef1d14dd23e1e85abeb4dc4407f01757144b04a",
+    "originalSha256": "e33206b9bab0a9d92949942712f430a6de0b05b6df56745ef2603d013b48127f"
+  },
+  "foto-sems-altmens": {
+    "src": "/assets/zinas/foto/sems-altmens.jpg",
+    "preview": "/assets/zinas/foto/sems-altmens-480.jpg",
+    "alt": "Sems Altmens uz skatuves tehnoloģiju konferencē Sanfrancisko 2019. gada oktobrī.",
+    "author": "TechCrunch",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sam_Altman_CropEdit_James_Tamim.jpg",
+    "sha256": "85ac73d02a12c7b61b841e4308dd81b29c4cacccb895049400f787dd73da1c16",
+    "previewSha256": "9c6b8f0174a373ca7e1542d63542ef6deff3d944578e1c64576f1956de0ec0db",
+    "originalSha256": "05965eabc8934bccfa7585eefe70c09975f5e6d6f862bf7686f0505d7cebe2a3"
   }
 }

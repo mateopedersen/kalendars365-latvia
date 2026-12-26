@@ -127,7 +127,7 @@
 .zn-reading h3:after{content:"";flex:1;border-top:1px solid #e9ddd5}
 .zn-story .zn-references{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:0 26px;counter-reset:source}
 .zn-story .zn-references li{padding:0;min-width:0;display:flex;counter-increment:source;margin:0;border-bottom:1px solid #ece4df}
-.zn-story .zn-references li a{flex:1;display:grid;align-items:center;gap:9px;grid-template-columns:auto minmax(0,1fr) auto;padding:10px 0;font-size:.963rem}
+.zn-story .zn-references li a{flex:1;display:grid;align-items:center;gap:9px;grid-template-columns:auto minmax(0,1fr);padding:10px 0;font-size:.963rem}
 .zn-references li a:before{content:counter(source,decimal-leading-zero);font-size:.8rem;font-variant-numeric:tabular-nums;color:#8d344a;font-weight:750}
 .zn-references li a>span>span{display:block;font-size:.91rem;color:#594d50;font-weight:500;margin-top:.1em}
 .zn-references b{font-weight:750}
@@ -394,3 +394,15 @@
 .zn .zn-game-info details a+a{border-top:1px solid #e4dadd}
 .zn .zn-game-info details time{font-weight:680;color:#66414d}
 .zn .zn-game-info a:hover{color:#68132d;text-decoration:underline}
+.zn .zn-story .zn-apply{margin:1.35rem 0;padding:clamp(.9rem,2.8vw,1.45rem);background:#f8f5ee;border-radius:5px;border-block:1px solid #e4d9cb;color:#302629;overflow-wrap:anywhere}
+.zn .zn-story .zn-apply h2{font-size:clamp(1.24rem,3vw,1.45rem);line-height:1.25;letter-spacing:-.012em;margin:0 0 .5rem}
+.zn-apply .zn-term{margin:.3em 0 .6em;font-size:1rem;font-weight:750;color:#81253b}
+.zn .zn-apply ol{padding:0 0 0 1.3em;font-size:1.025rem;line-height:1.55;margin:.65rem 0 1rem}
+.zn-apply li+li{margin-top:.48em}.zn-apply li::marker{color:#85203b;font-weight:800}
+.zn-apply .zn-actions{display:flex;align-items:flex-start;flex-direction:column;gap:4px}
+.zn .zn-story .zn-apply a{display:inline-flex;align-items:center;min-height:44px;font-size:.98rem;line-height:1.35;color:#7b1631;text-decoration:underline;text-underline-offset:.17em;max-width:100%}
+.zn .zn-story .zn-apply strong{font-weight:800;color:inherit}
+.zn .zn-story .zn-apply .zn-actions a:first-child{background:#811a36;color:white;border-radius:7px;padding:10px 16px;text-decoration:none}
+.zn .zn-story .zn-apply a:is(:hover,:focus-visible){outline:2px solid #85294a;outline-offset:3px}
+.zn .zn-quick a[href="/zinas/jaunakas/"]:not([aria-current]){background:#f9edef;color:#821a34}
+.zn .zn-quick a[href="/zinas/jaunakas/"]:hover{text-decoration:underline;text-underline-offset:4px}

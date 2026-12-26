@@ -13,7 +13,12 @@ async function doc(p){
  const s=await get(p);
  assert.equal(s.match(/<h1[ >]/g)?.length,1,p);
  assert(s.includes('rel="canonical" href="'+origin+p+'"'),p);
- if(p==='/')assert(s.includes('data-front-weather')&&s.includes('data-front-news'));
+ if(p==='/'){
+  const shortcuts=s.match(/<nav class="today-lv"[^>]*>([\s\S]*?)<\/nav>/)[1];
+  assert.deepEqual([...shortcuts.matchAll(/href="([^"]+)"/g)].map(m=>m[1]),['/zinas/','/laikapstakli/']);
+  assert.equal(shortcuts.replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim(),'Ziņas Laikapstākļi');
+  assert.doesNotMatch(s,/data-front-|\/zinas\/home\.mjs/);
+ }
  if(/^\/zinas\/.+\/.+\/$/.test(p))assert(s.includes('data-share-open')&&s.includes('data-save'));
  if(/^\/laikapstakli\/.+\/$/.test(p))assert(s.includes('MET Norway'));
  for(const m of s.matchAll(/<script type="application\/ld\+json">([\s\S]+?)<\/script>/g))JSON.parse(m[1]);
