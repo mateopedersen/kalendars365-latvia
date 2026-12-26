@@ -40,49 +40,78 @@ if(root){
  if(menu){
   const search=menu.querySelector('[data-topic-search]'),handle=menu.querySelector('summary');
   const sport=root.querySelector('[data-sport-list]');
-  const groups=[...menu.querySelectorAll('[data-topic-group]')];
-  const filterTopics=()=>{
-   const words=fold(search.value.trim()).split(/\s+/).filter(Boolean);
-   for(const group of groups){
-    const groupName=group.querySelector('strong').textContent;
-    for(const link of group.querySelectorAll('[data-topic]')){
-     const text=fold([groupName,link.dataset.topic,link.querySelector('span').textContent].join(' '));
-     link.hidden=!words.every(q=>text.includes(q));
-    }
-    group.hidden=!group.querySelector('[data-topic]:not([hidden])');
-   }
-   for(const section of menu.querySelectorAll('[data-topic-set]'))section.hidden=!section.querySelector('[data-topic-group]:not([hidden])');
-   menu.querySelector('[data-topic-empty]').hidden=!!menu.querySelector('[data-topic]:not([hidden])');
+  const sets=[...menu.querySelectorAll('[data-topic-set]')];
+  const panel=menu.querySelector('.zn-menu'),tabs=panel.querySelector('[data-topic-tabs]');
+  const buttons=[...tabs.querySelectorAll('button')];
+  const aliases={
+   'motoru-sports':'formula 1 f1 pirma formula autosports rallijs motocikli',
+   nba:'basketbols',hokejs:'nhl',futbols:'virsliga',kultura:'koncerti teātris kino',
+   tehnologijas:'mākslīgais intelekts chatgpt claude',laikapstakli:'laiks prognoze',
+   'renes-sports':'bobslejs skeletons kamaniņas',ekonomika:'nauda alga nodokļi',izklaide:'slavenības'
   };
+  let selected=panel.dataset.openSet;
+  function filterTopics(){
+   const words=fold(search.value.trim()).split(/\s+/).filter(Boolean);
+   panel.toggleAttribute('data-searching',!!words.length);
+   for(const button of buttons)button.setAttribute('aria-pressed',String(!words.length&&button.dataset.topicTab===selected));
+   for(const set of sets){
+    for(const group of set.querySelectorAll('[data-topic-group]')){
+     const name=group.querySelector('strong').textContent;
+     for(const link of group.querySelectorAll('[data-topic]')){
+      const key=link.dataset.topic;
+      const text=fold([name,key,link.querySelector('span').textContent,aliases[key]].join(' '));
+      link.hidden=!words.every(q=>text.includes(q));
+     }
+     group.hidden=!group.querySelector('[data-topic]:not([hidden])');
+    }
+    set.hidden=words.length?!set.querySelector('[data-topic-group]:not([hidden])'):set.dataset.topicSet!==selected;
+   }
+   panel.querySelector('[data-topic-unions]').hidden=!!words.length;
+   panel.querySelector('[data-topic-empty]').hidden=sets.some(s=>!s.hidden);
+   sport?.setAttribute('aria-expanded',String(menu.open&&!sets[1].hidden));
+  }
+  const select=k=>{selected=k;search.value='';filterTopics()};
+  tabs.hidden=false;
+  panel.dataset.ready='';
   menu.querySelector('[data-topic-field]').hidden=false;
+  for(const b of buttons)b.addEventListener('click',()=>select(b.dataset.topicTab));
   search.addEventListener('input',filterTopics);
   search.addEventListener('keydown',ev=>{
-   if(ev.key==='Enter'&&menu.querySelectorAll('[data-topic]:not([hidden])').length===1){
-    ev.preventDefault();menu.querySelector('[data-topic]:not([hidden])').click();
-   }
+   const hits=panel.querySelectorAll('[data-topic-set]:not([hidden]) [data-topic]:not([hidden])');
+   if(ev.key==='Enter'&&hits.length===1){ev.preventDefault();hits[0].click()}
   });
   menu.addEventListener('toggle',()=>{
-   if(!menu.open){search.value='';filterTopics()}
-   sport?.setAttribute('aria-expanded',String(menu.open));
+   if(!menu.open)select(panel.dataset.openSet);
+   else filterTopics();
   });
   menu.addEventListener('keydown',ev=>{
    if(ev.key==='Escape'){
     ev.preventDefault();
-    if(search.value){search.value='';filterTopics();return;}
+    if(search.value){select(selected);search.focus();return}
     menu.open=false;handle.focus();
    }
   });
   function allSports(){
-   search.value='';filterTopics();menu.open=true;
-   const section=menu.querySelector('[data-topic-set="sport"]');
-   section.querySelector('a').focus({preventScroll:true});
-   section.scrollIntoView({block:'start',behavior:'instant'});
+   menu.open=true;select('sport');
+   sets[1].querySelector('a')?.focus({preventScroll:true});
+   panel.scrollIntoView({block:'start',behavior:'instant'});
   }
   if(sport){
-   sport.setAttribute('aria-expanded','false');sport.setAttribute('aria-controls',menu.id);
+   sport.setAttribute('aria-controls',menu.id);
    sport.addEventListener('click',ev=>{if(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;ev.preventDefault();allSports()});
-   if(location.hash==='#sporta-veidi')allSports();
   }
+  function jump(){
+   if(location.hash==='#sporta-veidi')allSports();
+   const fed=root.querySelector('#federacijas');
+   if(fed&&location.hash==='#federacijas'){
+    menu.open=false;fed.open=true;fed.scrollIntoView({block:'start',behavior:'instant'});
+   }
+  }
+  filterTopics();jump();
+  addEventListener('hashchange',jump);
+  menu.querySelector('a[href="/zinas/sports/#federacijas"]')?.addEventListener('click',ev=>{
+   if(!ev.metaKey&&!ev.ctrlKey&&location.hash==='#federacijas')jump();
+  });
  }
  const field=root.querySelector('[data-zn-search]');
  if(field){

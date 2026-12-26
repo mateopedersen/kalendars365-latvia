@@ -23,15 +23,6 @@
 .zn-titlepage label:focus-within{outline:2px solid var(--wine);outline-offset:1px}
 .zn-titlepage input[type=search]{flex:1;min-width:0;width:100%;outline:none;border:0;min-height:44px;padding:7px 8px 7px 3px;font-size:1rem;color:var(--ink);appearance:none}
 .zn-titlepage input::placeholder{color:#67595f;opacity:1}
-.zn.zn-paper .zn-departments{border:0;border-radius:0;border-block:2px solid var(--wine);border-bottom-width:1px;padding:0;background:transparent;box-shadow:none}
-.zn-paper .zn-quick{gap:0}
-.zn.zn-paper .zn-quick a,.zn.zn-paper .zn-all summary{gap:.46em;min-height:49px;border-radius:0;padding:.48em .66em;color:var(--ink);font-size:clamp(.86rem,1.07vw,1rem);font-weight:750}
-.zn-paper .zn-quick svg{color:var(--wine)}
-.zn.zn-paper .zn-quick a:hover{background:#f4e8e7;color:var(--wine)}
-.zn.zn-paper .zn-all summary{background:var(--wine);color:#fff;padding-inline:1.1rem}
-.zn-paper .zn-all[open] summary{margin:0}
-.zn-paper .zn-all summary:hover{background:#67112b}
-.zn-paper .zn-menu{background:var(--paper)}
 .zn-paper [data-edition]{margin-top:var(--gap)}
 .zn-paper [data-refresh]:not(:empty){padding:12px 0 0}
 .zn-paper [data-results]:not([hidden]){margin-top:20px}
@@ -171,8 +162,6 @@
  .zn.zn-paper .zn-columns-news .zn-card:first-child footer{margin-left:0}
 }
 @media(max-width:680px){
- .zn.zn-paper .zn-quick a,.zn.zn-paper .zn-all summary{padding:7px 2px;min-height:54px;font-size:.84rem}
- .zn.zn-paper .zn-all[open] summary{padding:7px 12px}
  .zn-paper .zn-subjects{grid-template-columns:repeat(2,minmax(0,1fr));padding-block:4px}
  .zn-subjects a:nth-child(3n+1):before{display:block}
  .zn-subjects a:nth-child(odd):before{display:none}
@@ -205,4 +194,3 @@
 @media print{.zn.zn-paper .zn-subjects,.zn-paper .zn-titlepage label,.zn-more-links{display:none}}
 .zn-paper .zn-rail h2 a{color:inherit;font:inherit;text-decoration:none}
 .zn-paper .zn-rail h2 a:hover{text-decoration:underline;text-underline-offset:4px}
-.zn.zn-paper .zn-quick a[href="/zinas/jaunakas/"]{background:#f7eaeb;color:var(--wine)}
