@@ -11,7 +11,7 @@ export function indexPlaces(source) {
   for(const p of all){
     const parent=byId.get(p.parent),region=byId.get(parent?.parent);
     p.label=[p.name,parent?.name,region?.name].filter(Boolean).join(', ');
-    p.key=normalize(p.name);p.search=normalize(p.label);
+    p.key=normalize(p.name);p.search=normalize(p.label);p.alias=normalize(p.slug);
   }
   all.sort((a,b)=>a.label.localeCompare(b.label,'lv'));
   return {all,byId,bySlug};
@@ -23,12 +23,14 @@ export function getPlaces() {
   return catalogue;
 }
 export function matches(index,value,limit=12,exclude='') {
-  const q=normalize(value),parts=q.split(' ');
+  const text=normalize(value);
+  const q=normalize(text.replace(/\b(?:laikapstakl\w*|laika prognoze|laiks|sodien|rit|temperatura|prognoze|weather|forecast|(?:15|30|45|90) dien(?:as|am|u))\b/g,' '));
+  const parts=q.split(' ');
   if(!q)return [];
   const out=[];
   for(const p of index.all) {
-    if(p.slug===exclude||!parts.every(t=>p.search.includes(t)))continue;
-    const rank=p.search===q||p.key===q?0:p.key.startsWith(q)?1:p.search.startsWith(q)?2:p.key.startsWith(parts[0])?3:p.key.includes(q)?4:5;
+    if(p.slug===exclude||!parts.every(t=>p.search.includes(t)||p.alias.includes(t)))continue;
+    const rank=p.search===q||p.key===q||p.alias===q?0:p.key.startsWith(q)?1:p.search.startsWith(q)?2:p.key.startsWith(parts[0])?3:p.key.includes(q)?4:5;
     out.push([rank*10+'pnacm'.indexOf(p.kind),p]);
   }
   return out.sort((a,b)=>a[0]-b[0]).slice(0,limit).map(row=>row[1]);
@@ -54,7 +56,7 @@ export function enableSearch(scope=document) {
       if(key!==input.value.trim()||!input.isConnected)return;
       if(!index){status.textContent='Sarakstu neizdevās ielādēt. Mēģini vēlreiz.';list.hidden=true;return;}
       const rows=matches(index,key,14,form.dataset.exclude);
-      const q=normalize(key),exact=rows.filter(t=>[t.key,t.search].includes(q));
+      const q=normalize(key),exact=rows.filter(t=>[t.key,t.search,t.alias].includes(q));
       if(submit&&(rows.length===1||exact.length===1)){choose(exact[0]||rows[0]);return;}
       list.hidden=!rows.length;
       status.textContent=!rows.length?'Šāda vieta nav atrasta. Pārbaudi nosaukumu vai ieraksti pagastu.':submit?'Izvēlies vietu no saraksta.':'';

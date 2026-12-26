@@ -35,7 +35,7 @@ if(root){
  statusEl.textContent=add?'Raksts saglabāts šajā pārlūkā.':'Raksts noņemts no saraksta.';
  }catch{statusEl.textContent='Neizdevās saglabāt. Pārbaudi pārlūka krātuvi.'}
  });
- const fold=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+ const fold=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim().replace(/\b(?:eurovision|eurovizija)\b/g,'eirovizija').replace(/\b(?:formulas?|f) 1\b/g,'f1');
  const menu=root.querySelector('[data-topics]');
  if(menu){
   const search=menu.querySelector('[data-topic-search]'),handle=menu.querySelector('summary');

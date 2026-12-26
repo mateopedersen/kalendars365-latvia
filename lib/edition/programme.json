@@ -74,6 +74,19 @@
       }
     ]
   },
+  "eirovizija-2027-burgasa-latvija-datumi-biletes-supernova-kur-skatities": {
+    "events": [
+      {
+        "date": "2027-02-06",
+        "name": "“Supernova 2027”. Lielais fināls un superfināls",
+        "price": "No 23 € · arēnas servisa maksa 2,50 € par biļeti",
+        "source": "https://www.bilesuparadize.lv/lv/location/128?page=1",
+        "ticket": "https://www.bilesuparadize.lv/lv/event/175955",
+        "time": "21:00",
+        "venue": "“Xiaomi Arēna”, Rīga"
+      }
+    ]
+  },
   "gints-zilbalodis-limbo-animacijas-filma-eurimages-pusmiljons-pirmizrade-2028": {
     "broadcast": {
       "event": "Ginta Zilbaloža “Limbo” pirmizrāde 2028. gadā",
@@ -633,6 +646,103 @@
       "status": "unconfirmed",
       "streams": []
     }
+  },
+  "supernova-2027-mezonigie-dueli-balss-instagram-radio-pieci-dalibnieki-laiki": {
+    "broadcast": {
+      "event": "“Supernova 2027”. Mežonīgie dueļi",
+      "note": "Tiešraides saite paredzēta janvāra radio konkursam. 6. februāra pasākumam Rīgā ir atsevišķa programma.",
+      "sources": [
+        "https://info.lsm.lv/medijiem/dziesmu-duelos-par-vel-vienu-vietu-konkursa-supernova-sacentisies-astoni-dalibnieki.id376866",
+        "https://www.lsm.lv/raksts/kultura/izklaide/07.12.2026-dziesmu-duelos-klausitaji-noteiks-vel-vienu-konkursa-supernova-finalistu.a675101/",
+        "https://telpa.lsm.lv/live,8247/latvijas-radio-5,6379288",
+        "https://www.lsm.lv/raksts/kultura/izklaide/19.11.2026-supernova-2027-ka-atlasiti-konkursa-dalibnieki-un-kas-mainijies-finala-norise.a672389/",
+        "https://www.bilesuparadize.lv/lv/event/175955"
+      ],
+      "status": "confirmed",
+      "streams": [
+        {
+          "access": "Radio tiešraide LSM TELPA līdz plkst. 18.00. Balsošana “Instagram” no 17.45 līdz 18.00.",
+          "channel": "Latvijas Radio 5",
+          "date": "2027-01-05",
+          "event": "“Mežonīgie dueļi”. 1. ceturtdaļfināls",
+          "kind": "live",
+          "source": "https://info.lsm.lv/medijiem/dziesmu-duelos-par-vel-vienu-vietu-konkursa-supernova-sacentisies-astoni-dalibnieki.id376866",
+          "time": "17:00",
+          "url": "https://telpa.lsm.lv/live,8247/latvijas-radio-5,6379288"
+        },
+        {
+          "access": "Radio tiešraide LSM TELPA līdz plkst. 18.00. Balsošana “Instagram” no 17.45 līdz 18.00.",
+          "channel": "Latvijas Radio 5",
+          "date": "2027-01-06",
+          "event": "“Mežonīgie dueļi”. 2. ceturtdaļfināls",
+          "kind": "live",
+          "source": "https://info.lsm.lv/medijiem/dziesmu-duelos-par-vel-vienu-vietu-konkursa-supernova-sacentisies-astoni-dalibnieki.id376866",
+          "time": "17:00",
+          "url": "https://telpa.lsm.lv/live,8247/latvijas-radio-5,6379288"
+        },
+        {
+          "access": "Radio tiešraide LSM TELPA līdz plkst. 18.00. Balsošana “Instagram” no 17.45 līdz 18.00.",
+          "channel": "Latvijas Radio 5",
+          "date": "2027-01-07",
+          "event": "“Mežonīgie dueļi”. 3. ceturtdaļfināls",
+          "kind": "live",
+          "source": "https://info.lsm.lv/medijiem/dziesmu-duelos-par-vel-vienu-vietu-konkursa-supernova-sacentisies-astoni-dalibnieki.id376866",
+          "time": "17:00",
+          "url": "https://telpa.lsm.lv/live,8247/latvijas-radio-5,6379288"
+        },
+        {
+          "access": "Radio tiešraide LSM TELPA līdz plkst. 18.00. Balsošana “Instagram” no 17.45 līdz 18.00.",
+          "channel": "Latvijas Radio 5",
+          "date": "2027-01-08",
+          "event": "“Mežonīgie dueļi”. 4. ceturtdaļfināls",
+          "kind": "live",
+          "source": "https://info.lsm.lv/medijiem/dziesmu-duelos-par-vel-vienu-vietu-konkursa-supernova-sacentisies-astoni-dalibnieki.id376866",
+          "time": "17:00",
+          "url": "https://telpa.lsm.lv/live,8247/latvijas-radio-5,6379288"
+        },
+        {
+          "access": "Radio tiešraide LSM TELPA līdz plkst. 18.00. Balsošana “Instagram” no 17.45 līdz 18.00.",
+          "channel": "Latvijas Radio 5",
+          "date": "2027-01-11",
+          "event": "“Mežonīgie dueļi”. 1. pusfināls",
+          "kind": "live",
+          "source": "https://info.lsm.lv/medijiem/dziesmu-duelos-par-vel-vienu-vietu-konkursa-supernova-sacentisies-astoni-dalibnieki.id376866",
+          "time": "17:00",
+          "url": "https://telpa.lsm.lv/live,8247/latvijas-radio-5,6379288"
+        },
+        {
+          "access": "Radio tiešraide LSM TELPA līdz plkst. 18.00. Balsošana “Instagram” no 17.45 līdz 18.00.",
+          "channel": "Latvijas Radio 5",
+          "date": "2027-01-12",
+          "event": "“Mežonīgie dueļi”. 2. pusfināls",
+          "kind": "live",
+          "source": "https://info.lsm.lv/medijiem/dziesmu-duelos-par-vel-vienu-vietu-konkursa-supernova-sacentisies-astoni-dalibnieki.id376866",
+          "time": "17:00",
+          "url": "https://telpa.lsm.lv/live,8247/latvijas-radio-5,6379288"
+        },
+        {
+          "access": "Radio tiešraide LSM TELPA līdz plkst. 18.00. Balsošana “Instagram” no 17.45 līdz 18.00.",
+          "channel": "Latvijas Radio 5",
+          "date": "2027-01-13",
+          "event": "“Mežonīgie dueļi”. Fināls",
+          "kind": "live",
+          "source": "https://info.lsm.lv/medijiem/dziesmu-duelos-par-vel-vienu-vietu-konkursa-supernova-sacentisies-astoni-dalibnieki.id376866",
+          "time": "17:10",
+          "url": "https://telpa.lsm.lv/live,8247/latvijas-radio-5,6379288"
+        }
+      ]
+    },
+    "events": [
+      {
+        "date": "2027-02-06",
+        "name": "“Supernova 2027”. Lielais fināls un superfināls",
+        "price": "No 23 € · arēnas servisa maksa 2,50 € par biļeti",
+        "source": "https://www.bilesuparadize.lv/lv/location/128?page=1",
+        "ticket": "https://www.bilesuparadize.lv/lv/event/175955",
+        "time": "21:00",
+        "venue": "“Xiaomi Arēna”, Rīga"
+      }
+    ]
   },
   "tv3-jaungada-sovs-zvaigznu-kalendars-2027-jelgava-programma-vecgada-vakara": {
     "broadcast": {

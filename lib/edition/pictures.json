@@ -2572,5 +2572,50 @@
   "archive":true,
   "preview":"/assets/zinas/foto/eiro-banknotes-alga-480.jpg",
   "previewWidth":480
+ },
+ "foto-xiaomi-arena-vakara":{
+  "src":"/assets/zinas/foto/xiaomi-arena-vakara.jpg",
+  "alt":"“Xiaomi Arēna” Rīgā vakara apgaismojumā. Šeit 6. februārī notiks “Supernovas” fināls.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/xiaomi-arena-vakara-480.jpg",
+  "previewWidth":480
+ },
+ "foto-arena-burgasa":{
+  "src":"/assets/zinas/foto/arena-burgasa.jpg",
+  "alt":"“Arena Burgas” ēka ar lokveida jumtu Bulgārijā. Te 2027. gada maijā notiks Eirovīzija.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/arena-burgasa-480.jpg",
+  "previewWidth":480
+ },
+ "foto-formula-viens-malaizija":{
+  "src":"/assets/zinas/foto/formula-viens-malaizija.jpg",
+  "alt":"Pirmās formulas mašīnas Malaizijā 2010. gada “Grand Prix” pirmajā aplī. Arhīva foto.",
+  "width":1280,
+  "height":612,
+  "archive":true,
+  "preview":"/assets/zinas/foto/formula-viens-malaizija-480.jpg",
+  "previewWidth":480
+ },
+ "foto-spilberga-no-augsa":{
+  "src":"/assets/zinas/foto/spilberga-no-augsa.jpg",
+  "alt":"Austrijas “Red Bull Ring” trase Špīlbergā no augšas 2022. gadā.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/spilberga-no-augsa-480.jpg",
+  "previewWidth":480
+ },
+ "foto-spidveja-brauciens":{
+  "src":"/assets/zinas/foto/spidveja-brauciens.jpg",
+  "alt":"Divi spīdveja braucēji cīnās par pozīciju līkumā. Arhīva foto.",
+  "width":1280,
+  "height":927,
+  "archive":true,
+  "preview":"/assets/zinas/foto/spidveja-brauciens-480.jpg",
+  "previewWidth":480
  }
 }

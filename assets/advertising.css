@@ -28,6 +28,9 @@ main .ad-placement-label {
   letter-spacing: .04em;
   margin-block-end: 8px;
 }
+/* A loaded creative may retain its pre-rotation width for a moment.
+   Keep it accessible inside its slot without widening the entire page. */
+main .ad-placement:has(.adsbygoogle) { overflow-x: auto; }
 main .ad-placement[hidden] { display: none !important; }
 main .ad-placement[data-reserve] { min-block-size: 276px; }
 main .ad-placement .adsbygoogle { background: transparent; text-decoration: none; }

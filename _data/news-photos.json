@@ -2200,5 +2200,65 @@
     "sha256": "72ce0941d1203c28062359db9fcf8dbef14b05b7528414a5bfa2e9c24b577f1e",
     "previewSha256": "093ea96c3ed863461102b53b780bfbffa45ef37917d7f3e1ebaecaa2dc56769d",
     "originalSha256": "2b6121a7c9c37a87abb58a9f0b7051492c03a04c8cdf74c26ed16bf9041555a6"
+  },
+  "foto-xiaomi-arena-vakara": {
+    "src": "/assets/zinas/foto/xiaomi-arena-vakara.jpg",
+    "preview": "/assets/zinas/foto/xiaomi-arena-vakara-480.jpg",
+    "alt": "“Xiaomi Arēna” Rīgā vakara apgaismojumā. Šeit 6. februārī notiks “Supernovas” fināls.",
+    "author": "AliseArena",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:XIAOMI_ARENA.jpg",
+    "sha256": "006bfa62fa951cc2e597c5aa4d0181a39db005b93aea9eaac2ccc16fd49cf218",
+    "previewSha256": "78b8a20769dd731f085ef328a5e7bb1d3402b944873699fec1d487e5a22838dd",
+    "originalSha256": "9d830afbcd3fc96a08ba0952ffbe0b94d824d6cd7500940c9ccfda9038f48169"
+  },
+  "foto-arena-burgasa": {
+    "src": "/assets/zinas/foto/arena-burgasa.jpg",
+    "preview": "/assets/zinas/foto/arena-burgasa-480.jpg",
+    "alt": "“Arena Burgas” ēka ar lokveida jumtu Bulgārijā. Te 2027. gada maijā notiks Eirovīzija.",
+    "author": "Olos88",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arena_Burgas.jpg",
+    "sha256": "b950ac551bec01c54bf4a85241e18f8ec8215f2c18fea69f54ab4de89de48c90",
+    "previewSha256": "bcf4d94fcd6bef5ac1eb0054e33e809e347625fb32758bd786c6624a5276c598",
+    "originalSha256": "96298a8a81decf5a645f4858bafcc5c32dad9f6a989b5995f59401e4f1743f6a"
+  },
+  "foto-formula-viens-malaizija": {
+    "src": "/assets/zinas/foto/formula-viens-malaizija.jpg",
+    "preview": "/assets/zinas/foto/formula-viens-malaizija-480.jpg",
+    "alt": "Pirmās formulas mašīnas Malaizijā 2010. gada “Grand Prix” pirmajā aplī. Arhīva foto.",
+    "author": "Morio",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2010_Malaysian_GP_opening_lap.jpg",
+    "sha256": "58b99975031a1c8cdbcbe58a250776c1c976ea3c2db565c0950813a3a3eede12",
+    "previewSha256": "97551020afd6bdc865a1b4ec1e79fb878a4fbda243493736d21281bebb4d73cb",
+    "originalSha256": "f668a435d4cbc92d9693999739808d7543563defbe58c42793a04605a6760c0b"
+  },
+  "foto-spilberga-no-augsa": {
+    "src": "/assets/zinas/foto/spilberga-no-augsa.jpg",
+    "preview": "/assets/zinas/foto/spilberga-no-augsa-480.jpg",
+    "alt": "Austrijas “Red Bull Ring” trase Špīlbergā no augšas 2022. gadā.",
+    "author": "Vanessa Machelett",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luftaufnahme_(c)Red_Bull_Ring.jpg",
+    "sha256": "bc31d82eb1a7c4429e3cfacdb92cb288fca0abfc0b7f4b3737fefae36127986f",
+    "previewSha256": "29e75f4ca9408b05bcd5f2a179ab7ef0c971f929b9a300aecfeb3d84a9b98cc0",
+    "originalSha256": "59975194535240ba061d862c1b7ce8a805747d65b2f7891311e68e02cd79a663"
+  },
+  "foto-spidveja-brauciens": {
+    "src": "/assets/zinas/foto/spidveja-brauciens.jpg",
+    "preview": "/assets/zinas/foto/spidveja-brauciens-480.jpg",
+    "alt": "Divi spīdveja braucēji cīnās par pozīciju līkumā. Arhīva foto.",
+    "author": "Wisniowy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_S%C3%B3wka_wisniowy.JPG",
+    "sha256": "92304b775f6a287bc5381faa91ed3b85821daac7029261f11d82bf48950a7f3c",
+    "previewSha256": "4363248b6dda98dc06cbed4a6a3476b6894788a335565c46bec8bdbcf4519877",
+    "originalSha256": "bf48b72bd3e5673268a9b51b9fc5c6fab410b638b8abbd5c8e3189b999446c85"
   }
 }

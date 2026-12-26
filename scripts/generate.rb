@@ -898,6 +898,9 @@ DATA.fetch('holidays',[]).each do |holiday|
  search_pages << {url:"/kalendars/#{date.year}/#{SLUGS[date.month-1]}/?date=#{date.iso8601}",title:"#{holiday['title']} #{date.year}",kind:'Kalendāra diena',description:"#{date.day}. #{GEN[date.month-1]} #{date.year} · #{holiday['dayOff'] ? 'Brīvdiena' : 'Atzīmējama diena'}",keywords:"svētki #{date.day} #{MONTHS[date.month-1]} #{date.iso8601}"}
 end
 File.write('assets/search-index.json',JSON.generate(search_pages))
+# The editorial archive is served by Pages Functions, outside the Jekyll manifest.
+# Keep it separate so it can refresh independently of the calendar.
+system('node', 'scripts/search-catalog.mjs', exception: true)
 File.write('docs/route-manifest.json',JSON.pretty_generate(manifest))
 exit if PREPARING_SOCIAL_COVERS
 File.write('_data/page-revisions.json',JSON.pretty_generate(page_revisions)+"\n")
