@@ -32,7 +32,13 @@ export function safePublicUrl(input,{date,view,year,month}={}){
  }
  return url.href;
 }
-export function safeShareImage(input){const u=new URL(input,ORIGIN);if(u.origin!==ORIGIN||!u.pathname.startsWith('/assets/')&&!u.pathname.startsWith('/downloads/')||!/[.](?:jpe?g|png|webp|svg)$/i.test(u.pathname))throw new TypeError('Unsupported image');u.search='';u.hash='';return u.href;}
+const editionPoster=/^\/(?:zinas\/(?:[a-z0-9-]+\/){0,2}|laikapstakli\/(?:[a-z-]+\/)?)og-[a-z0-9]{1,7}\.png$/;
+export function safeShareImage(input){
+ const u=new URL(input,ORIGIN);
+ const staticImage=/^\/(?:assets|downloads)\/.*[.](?:jpe?g|png|webp|svg)$/i.test(u.pathname);
+ if(u.origin!==ORIGIN||u.username||u.password||!(staticImage||editionPoster.test(u.pathname)))throw new TypeError('Unsupported image');
+ u.search='';u.hash='';return u.href;
+}
 export function safeTemplateUrl(input){const u=new URL(input,ORIGIN);if(u.origin!==ORIGIN||!u.pathname.startsWith('/downloads/')||!/[.](?:pdf|webp|png|jpg)$/i.test(u.pathname))throw new TypeError('Unsupported calendar file');u.search='';u.hash='';return u.href;}
 export function shareText(context){return `${String(context.title||'Kalendārs365').slice(0,240)}\n${context.url}`;}
 export function shareComposer(service,context,instance=''){
@@ -42,9 +48,10 @@ export function shareComposer(service,context,instance=''){
  case 'x':return make('https://x.com/intent/tweet',{url:u,text:title});
  case 'whatsapp':{
   const version=/^(?:https:\/\/kalendars365\.lv)?\/assets\/social-cards\/v2\/[a-f0-9]{16}-([a-f0-9]{12})\.jpg$/.exec(context.image)?.[1];
-  if(!version)return make('https://wa.me/',{text});
+  const variant=version||String(context.image||'').match(/\/og-([a-z0-9]{1,7})\.png$/)?.[1];
+  if(!variant)return make('https://wa.me/',{text});
   const link=new URL(u);
-  link.searchParams.set('og',version);
+  link.searchParams.set('og',variant);
   return make('https://wa.me/',{text:shareText({...context,url:link.href})});
  }
  case 'telegram':return make('https://t.me/share/url',{url:u,text:title});

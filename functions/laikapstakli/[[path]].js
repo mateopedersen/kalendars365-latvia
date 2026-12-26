@@ -1,4 +1,5 @@
-import {places,children,placeData,url} from '../../lib/lv-weather/places.mjs';
+import {countryCard,weatherCard,posterResponse,social} from '../../lib/edition/social.mjs';
+import {places,children,placeData,url,ancestors,kindName} from '../../lib/lv-weather/places.mjs';
 import {imageResponse} from '../../lib/lv-weather/visual.mjs';
 import {latestItems,weatherNews} from '../../lib/lv-weather/news.mjs';
 import datasets from '../../lib/lv-weather/datasets.cjs';
@@ -6,7 +7,7 @@ import {currentConditions} from '../../lib/lv-weather/conditions.mjs';
 import {forecast} from '../../lib/lv-weather/met.mjs';
 import {periods} from '../../assets/laiks/core.mjs';
 import {modelFor,docTitle,description,detailPage,crumbs} from '../../assets/laiks/page.mjs';
-import {redirect,send,shell,temporary,unsupported} from '../../lib/edition/shell.mjs';
+import {redirect,send,shell,temporary,unsupported,shareHub} from '../../lib/edition/shell.mjs';
 
 export async function onRequest(ctx){
  const path=new URL(ctx.request.url).pathname;
@@ -16,12 +17,19 @@ export async function onRequest(ctx){
    if(!place)return new Response(null,{status:404});
    return unsupported(ctx)||imageResponse(ctx,place);
  }
- const slug=path.match(/^\/laikapstakli\/([a-z-]+)\/?$/)?.[1];
+ const png=path.match(/^\/laikapstakli\/(?:([a-z-]+)\/)?og-[a-z0-9]{1,7}\.png$/);
+ if(path==='/laikapstakli/'||png&&!png[1]){
+   const hub='/laikapstakli/',card=countryCard(datasets.geo.points);
+   return unsupported(ctx)||(png?posterResponse(ctx,hub,card):shareHub(ctx,hub,social(hub,card)));
+ }
+ const slug=png?.[1]||path.match(/^\/laikapstakli\/([a-z-]+)\/?$/)?.[1];
  const p=places.get(slug);
  if(!p)return ctx.next();
  const blocked=unsupported(ctx); if(blocked)return blocked;
- if(path!==url(p))return redirect(ctx,url(p));
+ if(!png&&path!==url(p))return redirect(ctx,url(p));
  try{
+   const card=weatherCard(p,ancestors(p),datasets.geo.points[p.slug],kindName[p.kind]);
+   if(png)return await posterResponse(ctx,url(p),card);
    // Read only fresh local cache entries in parallel with the core forecast.
    // A cold CAMS/LVC server must never delay the first byte of the page.
    let ready={};
@@ -34,7 +42,7 @@ export async function onRequest(ctx){
    // A form submission works before hydration, with no script, and on slow mobile connections.
    const days=Number(new URL(ctx.request.url).searchParams.get('dienas'));
    const period=periods.includes(days)?days:5;
-   return send(ctx,base,{title:docTitle(meta),description:description(view),path,crumbs:crumbs(meta),place:p,climate:meta,
+   return send(ctx,base,{title:docTitle(meta),description:description(view),path,share:social(path,card),crumbs:crumbs(meta),place:p,climate:meta,
      body:detailPage(view,children.get(p.code)||[],extra,datasets,period)},Math.min(weather.hourly?180:30,Math.max(1,3600-Math.floor(view.now/1000)%3600)));
  }catch(err){console.error('Weather page',err.message);return temporary();}
 }

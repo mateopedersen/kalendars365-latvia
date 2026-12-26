@@ -5,6 +5,7 @@ export LC_ALL=C.UTF-8
 export RUBYOPT=-EUTF-8:UTF-8
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 npm ci --prefix tooling/critical-css --ignore-scripts --no-audit --no-fund
+npm ci --prefix tooling/social-cards --ignore-scripts --no-audit --no-fund
 source scripts/bootstrap-ruby.sh
 
 # The platform's initial Ruby only starts the build; the site uses 4.0.9.
@@ -18,4 +19,5 @@ export BUNDLE_FROZEN=true
 bundle _4.0.20_ install --jobs 2 --retry 3
 bundle _4.0.20_ exec ruby scripts/generate.rb
 JEKYLL_ENV=production bundle _4.0.20_ exec jekyll build --trace
-node --test test/social-covers.test.cjs
+node tooling/social-cards/edition.mjs --site
+node --test test/social-covers.test.cjs test/edition-social.test.mjs

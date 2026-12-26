@@ -1,6 +1,7 @@
 import {topics,newsName,manual,retired,directories,combine,service,editionData,isIn,cover} from '../../lib/edition/content.mjs';
 import {newsHub,story} from '../../lib/edition/render.mjs';
-import {articleUrl,topicUrl,focus} from '../../lib/edition/topics.mjs';
+import {newsCard,posterResponse,social} from '../../lib/edition/social.mjs';
+import {articleUrl,topicUrl,focus,isBeat} from '../../lib/edition/topics.mjs';
 import {absolute,shell,send,unsupported,redirect,temporary} from '../../lib/edition/shell.mjs';
 import {et as esc} from '../../assets/laiks/core.mjs';
 const iso=ms=>new Date(ms).toISOString();
@@ -22,7 +23,8 @@ async function xml(ctx,path,d){
 }
 export async function onRequest(ctx){
  const blocked=unsupported(ctx);if(blocked)return blocked;
- const raw=new URL(ctx.request.url).pathname,path=raw.endsWith('/')?raw:raw+'/';
+ const raw=new URL(ctx.request.url).pathname,png=/\/og-[a-z0-9]{1,7}\.png$/.test(raw);
+ const path=png?raw.slice(0,raw.lastIndexOf('/')+1):raw.endsWith('/')?raw:raw+'/';
  try{
  if(/^\/zinas\/(karte|jaunumi|rss)\.xml$/.test(raw))return await xml(ctx,raw,await editionData(ctx));
  if(retired.has(path)){
@@ -38,14 +40,17 @@ export async function onRequest(ctx){
  if(!a)return temporary();
  if(a.missing||articleUrl(a)!==path)return ctx.next();
  }
- if(raw!==path)return redirect(ctx,path);
- const [base,d]=await Promise.all([shell(ctx,'/zinas/'),editionData(ctx)]);
+ if(!png&&raw!==path)return redirect(ctx,path);
  const title=a?.title||topics[k]||newsName;
+ const [base,d]=await Promise.all([png?null:shell(ctx,'/zinas/'),png&&a?null:editionData(ctx)]);
+ const selected=a?[]:(k==='dienas-kopsavilkums'?d.daily:d.all.filter(b=>isIn(b,k))).slice(0,30);
+ const photo=cover(a||selected[0]||{section:k});
+ const card=newsCard(title,a,photo,isBeat(k)?'Sports':k?'Kalendārs365.lv':'Latvija');
+ if(png)return await posterResponse(ctx,path,card);
  const crumbs=[['/','Sākums'],['/zinas/','Ziņas']];
  if(a)crumbs.push([topicUrl(a.section),topics[a.section]]);
  if(a||k)crumbs.push([path,title]);
- const selected=(k==='dienas-kopsavilkums'?d.daily:d.all.filter(b=>isIn(b,k))).slice(0,30);
  const items=selected.map(b=>[articleUrl(b),b.title]);
- return send(ctx,base,{path,title,crumbs,description:a?.lead||focus[k]||title+' · Kalendārs365 ziņas un praktiski padomi Latvijā.',body:a?story(a,d):newsHub(d,k),cover:cover(a||selected[0]||{section:k}),...(a?{article:{...a,label:topics[a.section]}}:{items,...(k==='saglabatie'||!items.length?{robots:'noindex,follow',items:[]}:{})})},60);
+ return send(ctx,base,{path,title,crumbs,description:a?.lead||focus[k]||title+' · Kalendārs365 ziņas un praktiski padomi Latvijā.',body:a?story(a,d):newsHub(d,k),cover:photo,share:social(path,card),...(a?{article:{...a,label:topics[a.section]}}:{items,...(k==='saglabatie'||!items.length?{robots:'noindex,follow',items:[]}:{})})},60);
  }catch(err){console.error('Ziņas',err.message);return temporary();}
 }
