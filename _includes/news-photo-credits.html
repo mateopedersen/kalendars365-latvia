@@ -1,9 +1,16 @@
-<section id="zinu-fotografijas">
+<section id="zinu-fotografijas" class="content-card university-photo-credits">
   <h2>Ziņu arhīva fotogrāfijas</h2>
-  <p>Attēli atlasīti no Wikimedia Commons. Lapas izkārtojumam pielāgots izmērs, saspiešana un kartītēs redzamais kadrējums. Katram attēlam saglabāti zemāk norādītie licences nosacījumi.</p>
-  {% for row in site.data.news-photos %}{% assign item = row[1] %}
-  <article id="zinas-{{ row[0] }}" class="license-card">
-    <h3>{{ item.alt }}</h3><p>{{ item.author }} · <a href="{{ item.sourceUrl }}">Wikimedia Commons</a> · <a href="{{ item.licenseUrl }}">{{ item.license }}</a></p>
-  </article>
-  {% endfor %}
+  <p>Arhīva foto rāda raksta tēmu, cilvēku vai vietu citā laikā. Attēli iegūti no Wikimedia Commons. Mainīts failu izmērs un saspiešana, kartītēs pielāgots kadrējums. Katras fotogrāfijas versijām piemēro pie tās norādīto licenci.</p>
+  <div class="photo-catalog">
+    {% for row in site.data.news-photos %}{% assign item = row[1] %}
+    <article id="zinas-{{ row[0] | escape }}">
+      <img src="{{ item.preview | default: item.src | escape }}" alt="" width="480" height="300" loading="lazy" decoding="async">
+      <div>
+        <h3>{{ item.alt | escape }}</h3>
+        <p>{{ item.author | escape }}</p>
+        <p><a href="{{ item.sourceUrl | escape }}">Avota attēls Wikimedia Commons</a> · <a href="{{ item.licenseUrl | escape }}">{{ item.license | escape }}</a></p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
 </section>

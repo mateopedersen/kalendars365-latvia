@@ -13362,12 +13362,12 @@
     "indexable": false,
     "status": "owner_noindex",
     "description": "Latvijas pilsētu, svētku, festivālu, augstskolu un kultūraugu fotogrāfijas ar autoriem, avota failiem un licencēm.",
-    "lastmod": "2026-12-25",
+    "lastmod": "2026-12-26",
     "canonicalPath": "/pilsetas-un-fotografijas/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-25"
+    "significantModifiedAt": "2026-12-26"
   },
   {
     "url": "/blogs/",
@@ -13751,13 +13751,13 @@
     "description": "Laika prognoze 15 dienām Latvijas pilsētās, novados, pagastos un ciemos. Salīdzini divas vietas, apskati nokrišņus, vēju, gaisa kvalitāti un ceļu stāvokli.",
     "indexable": true,
     "status": "ready",
-    "lastmod": "2026-12-25",
-    "contentSha256": "374836c83b3ee79431e8e9399a2bda4187183ec407b4e50ebc5d76fd95cb1e24",
+    "lastmod": "2026-12-26",
+    "contentSha256": "6c4867ad2eb32aca24849d8402dfb6751e7c37d3d2ffe37ace97cf72d7f72f67",
     "canonicalPath": "/laikapstakli/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "compare-local-weather",
-    "significantModifiedAt": "2026-12-25"
+    "significantModifiedAt": "2026-12-26"
   },
   {
     "url": "/zinas/",
@@ -13767,7 +13767,7 @@
     "indexable": true,
     "status": "ready",
     "lastmod": "2026-12-26",
-    "contentSha256": "2e8e7ecbc4a62471ce246a61a0da18551bf33e57ac7669dd12405334d1573584",
+    "contentSha256": "8ed84149e7655aae4fc3432b0a361a2ef70643362d3657151113f49ec777acdb",
     "canonicalPath": "/zinas/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",

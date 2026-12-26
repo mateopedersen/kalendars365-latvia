@@ -39,14 +39,14 @@ import {paragraphs} from '../lib/edition/links.mjs';
 import {articleUrl,dayKey} from '../lib/edition/topics.mjs';
 import {toolsFor} from '../lib/edition/content.mjs';
 test('Daily summary handles midnight, no overnight data and the return of the first new report',()=>{
- const first=[...manual.values()][0],midnight=Date.parse('2026-12-26T22:00:00Z');
+ const first=[...manual.values()][0],midnight=Date.parse('2030-12-26T22:00:00Z');
  const a={...first,slug:'tests-jauns-raksts',published:midnight-1,updated:midnight-1};
  const before=combine({items:[a]},midnight+100);
- assert.equal(dayKey(before.summaryDay),'2026-12-26');
+ assert.equal(dayKey(before.summaryDay),'2030-12-26');
  assert(newsHub(before,'dienas-kopsavilkums').includes('Pēdējais apkopojums'));
  const b={...a,slug:'tests-nakamais',published:midnight+20,updated:midnight+20};
  const after=combine({items:[a,b]},midnight+100);
- assert.equal(dayKey(after.summaryDay),'2026-12-27');
+ assert.equal(dayKey(after.summaryDay),'2030-12-27');
  assert.equal(after.daily.length,1);
  assert(newsHub(after,'dienas-kopsavilkums').includes(articleUrl(b)));
 });
@@ -67,4 +67,31 @@ test('No lunar suggestions on a monthly payment or accidental source markup',()=
  assert(inline('2027. gada 2. janvārī').includes('href="/kalendars/2027/janvaris/"'));
  assert(!inline('Ziemassvētki <img>').includes('<img>'));
  assert(inline('NASA & dati').includes('NASA</a> &amp; dati'));
+});
+
+import {createHash} from 'node:crypto';
+import {sections,beats} from '../lib/edition/topics.mjs';
+test('News, search, topics and old automatic editions always use a local photograph',()=>{
+ const db=JSON.parse(fs.readFileSync('_data/news-photos.json'));
+ for(const [id,entry] of Object.entries(db)){
+  const p=cover({photo:id});
+  assert.equal(p.src,entry.src);assert.equal(p.alt,entry.alt);
+  assert.equal(p.credit,'zinas-'+id);
+  assert(entry.author&&entry.license&&entry.licenseUrl.startsWith('https://')&&entry.sourceUrl.startsWith('https://'));
+  for(const [path,sha] of [[p.src,entry.sha256],[p.preview,entry.previewSha256]]){
+   if(!path){assert.equal(entry.preview,undefined);continue}
+   assert.equal(createHash('sha256').update(fs.readFileSync('.'+path)).digest('hex'),sha,path);
+  }
+ }
+ const all=[...manual.values(),...Object.keys(sections).map(section=>({section,photo:'i-retired'})),...Object.keys(beats).map(beat=>({beat,section:'sports'}))];
+ for(const a of all){
+  const pic=cover(a);assert.match(pic.src,/^\/assets\/.+\.(jpg|webp)$/);
+  assert(pic.width>0&&pic.height>0&&pic.alt&&pic.credit&&fs.existsSync('.'+pic.src),pic.src);
+ }
+ assert(!newsHub().includes('-cover.png'));
+});
+test('Selected words link to a cited page or another local story and never to untrusted markup',()=>{
+ const p=paragraphs({links:[['https://example.org/news','Report']],anchors:[['Lorem',0],['Ipsum','/zinas/sports/'],['Other','//example.org/'],['Foo','javascript:alert(1)'],['No',88]],highlights:['Lorem','Ipsum']});
+ assert.equal(p('Lorem & Ipsum Other Foo No'),'<strong><a class="zn-inline" href="https://example.org/news">Lorem</a></strong> &amp; <strong><a class="zn-inline" href="/zinas/sports/">Ipsum</a></strong> Other Foo No');
+ assert.equal(p('Lorem Ipsum'),'Lorem Ipsum');
 });

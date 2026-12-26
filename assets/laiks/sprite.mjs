@@ -52,7 +52,11 @@ export const weatherSprite=`<svg xmlns="http://www.w3.org/2000/svg" width="0" he
   <symbol id="k365-wx-moon" viewBox="0 0 64 64"><use href="#k365-wx-lunar"/></symbol>
   <symbol id="k365-wx-part-night" viewBox="0 0 64 64"><use href="#k365-wx-lunar" transform="translate(17 -2) scale(.79)"/><use href="#k365-wx-lightCloud" transform="translate(0 15) scale(.92)"/></symbol>
   <symbol id="k365-wx-part" viewBox="0 0 64 64"><use href="#k365-wx-solar" transform="translate(19 -2) scale(.71)"/><use href="#k365-wx-lightCloud" transform="translate(0 15) scale(.92)"/></symbol>
-  <symbol id="k365-wx-cloud" viewBox="0 0 64 64"><use href="#k365-wx-lightCloud" transform="translate(0 5)"/></symbol>
+  <symbol id="k365-wx-cloud" viewBox="0 0 64 64">
+    <use href="#k365-wx-rainCloud" transform="translate(16 2) scale(.79)"/>
+    <use href="#k365-wx-lightCloud" transform="translate(-1 13) scale(.89)"/>
+    <path d="M9 38c1-2.6 3.7-4 7-4M43 34q4 .3 6 4" stroke="#fff" stroke-width="1.8" stroke-linecap="round" fill="none" opacity=".9"/>
+  </symbol>
   <symbol id="k365-wx-rain" viewBox="0 0 64 64"><use href="#k365-wx-rainCloud" transform="translate(1 -1) scale(.96)"/><use href="#k365-wx-rainDrop" transform="translate(18 43)"/><use href="#k365-wx-rainDrop" transform="translate(32 46)"/><use href="#k365-wx-rainDrop" transform="translate(46 43)"/></symbol>
   <symbol id="k365-wx-snow" viewBox="0 0 64 64"><use href="#k365-wx-lightCloud" transform="translate(1 -1) scale(.96)"/><use href="#k365-wx-flake" transform="translate(17 50)"/><use href="#k365-wx-flake" transform="translate(32 55)"/><use href="#k365-wx-flake" transform="translate(47 50)"/></symbol>
   <symbol id="k365-wx-sleet" viewBox="0 0 64 64"><use href="#k365-wx-rainCloud" transform="translate(1 -1) scale(.96)"/><use href="#k365-wx-flake" transform="translate(16 50)"/><use href="#k365-wx-rainDrop" transform="translate(32 46)"/><use href="#k365-wx-flake" transform="translate(48 50)"/></symbol>

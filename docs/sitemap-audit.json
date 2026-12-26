@@ -6,8 +6,8 @@
   "indexablePages": 981,
   "htmlDocuments": 984,
   "imagePages": 981,
-  "uniqueImages": 4783,
-  "imageReferences": 10053,
+  "uniqueImages": 4807,
+  "imageReferences": 10069,
   "excluded": [
     "/404.html",
     "/500.html",
@@ -16,11 +16,11 @@
   "files": {
     "sitemap.xml": {
       "bytes": 104175,
-      "sha256": "568a762f87b2a9231055e6fc9860735772ac3a9325396ae565b2591d6a939173"
+      "sha256": "c065e2231ee9ff1f593d13b61943eba1e98f3f40f44a5e087557e76c79a1365f"
     },
     "image-sitemap.xml": {
-      "bytes": 1407276,
-      "sha256": "e2e8fa09a3d1b596004d342adf677952ea5308894493a4dedbb12a3f3e19d1f0"
+      "bytes": 1409038,
+      "sha256": "1da3845e3d5f724b8a69ac4f5b104dbe1e688141675a921044cbd49316100ca4"
     }
   },
   "families": {

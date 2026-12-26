@@ -943,5 +943,995 @@
   "width":278,
   "height":412,
   "archive":true
+ },
+ "foto-bostona-maiami":{
+  "src":"/assets/zinas/foto/bostona-maiami.jpg",
+  "alt":"Bostonas “Celtics” un Maiami “Heat” spēle skatītāju pilnā zālē 2006. gada 16. aprīlī.",
+  "width":1024,
+  "height":649,
+  "archive":true,
+  "preview":"/assets/zinas/foto/bostona-maiami-480.jpg",
+  "previewWidth":480
+ },
+ "foto-carlzs-nansledana":{
+  "src":"/assets/zinas/foto/carlzs-nansledana.jpg",
+  "alt":"Karalis Čārlzs III kopā ar Kīru Stārmeru un Andželu Reineri Nansledanā 2025. gada februārī.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/carlzs-nansledana-480.jpg",
+  "previewWidth":480
+ },
+ "foto-kijivas-stadions":{
+  "src":"/assets/zinas/foto/kijivas-stadions.jpg",
+  "alt":"Kijivas Olimpiskā stadiona skrejceļš un tribīnes zem jumta konstrukcijas.",
+  "width":1024,
+  "height":682,
+  "archive":true,
+  "preview":"/assets/zinas/foto/kijivas-stadions-480.jpg",
+  "previewWidth":480
+ },
+ "foto-asares-grantscels":{
+  "src":"/assets/zinas/foto/asares-grantscels.jpg",
+  "alt":"Grants ceļš starp kokiem un laukiem Asares pagastā.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/asares-grantscels-480.jpg",
+  "previewWidth":480
+ },
+ "foto-autobuss-pietura":{
+  "src":"/assets/zinas/foto/autobuss-pietura.jpg",
+  "alt":"Rīgas pilsētas autobuss pie pieturas ar stiklotu nojumi.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/autobuss-pietura-480.jpg",
+  "previewWidth":480
+ },
+ "foto-krastmala":{
+  "src":"/assets/zinas/foto/krastmala.jpg",
+  "alt":"Automašīnas 11. novembra krastmalā Rīgā, blakus Daugavai.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/krastmala-480.jpg",
+  "previewWidth":480
+ },
+ "foto-tramvajs":{
+  "src":"/assets/zinas/foto/tramvajs.jpg",
+  "alt":"Rīgas 1. maršruta tramvajs un pieturvieta blakus sliedēm.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/tramvajs-480.jpg",
+  "previewWidth":480
+ },
+ "foto-centraltirgus":{
+  "src":"/assets/zinas/foto/centraltirgus.jpg",
+  "alt":"Rīgas Centrāltirgus paviljoni skatā no augšas, aiz tiem redzama Daugava.",
+  "width":1280,
+  "height":645,
+  "archive":true,
+  "preview":"/assets/zinas/foto/centraltirgus-480.jpg",
+  "previewWidth":480
+ },
+ "foto-vacu-gimnazija":{
+  "src":"/assets/zinas/foto/vacu-gimnazija.jpg",
+  "alt":"Rīgas Valsts vācu ģimnāzijas ēka ziemā aiz koku rindas.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/vacu-gimnazija-480.jpg",
+  "previewWidth":480
+ },
+ "foto-satiksme":{
+  "src":"/assets/zinas/foto/satiksme.jpg",
+  "alt":"Zilbalts garais autobuss pieturā Rīgas centrā.",
+  "width":1280,
+  "height":954,
+  "archive":true,
+  "preview":"/assets/zinas/foto/satiksme-480.jpg",
+  "previewWidth":480
+ },
+ "foto-imanta":{
+  "src":"/assets/zinas/foto/imanta.jpg",
+  "alt":"Daudzstāvu namu rinda Anniņmuižas bulvārī Imantā.",
+  "width":1000,
+  "height":667,
+  "archive":true,
+  "preview":"/assets/zinas/foto/imanta-480.jpg",
+  "previewWidth":480
+ },
+ "foto-handbola-bumba":{
+  "src":"/assets/zinas/foto/handbola-bumba.jpg",
+  "alt":"Zili dzeltena handbola bumba uz sporta zāles parketa pie sarkanās līnijas.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/handbola-bumba-480.jpg",
+  "previewWidth":480
+ },
+ "foto-norvegijas-handbols":{
+  "src":"/assets/zinas/foto/norvegijas-handbols.jpg",
+  "alt":"Norvēģijas vīriešu handbola izlase pirms spēles 2026. gada novembrī.",
+  "width":1280,
+  "height":717,
+  "archive":true,
+  "preview":"/assets/zinas/foto/norvegijas-handbols-480.jpg",
+  "previewWidth":480
+ },
+ "foto-virsliga":{
+  "src":"/assets/zinas/foto/virsliga.jpg",
+  "alt":"Cīņa par bumbu FK “Rīga” un FK “Ventspils” Latvijas virslīgas spēlē 2008. gadā.",
+  "width":1280,
+  "height":905,
+  "archive":true,
+  "preview":"/assets/zinas/foto/virsliga-480.jpg",
+  "previewWidth":480
+ },
+ "foto-izlases-futbols":{
+  "src":"/assets/zinas/foto/izlases-futbols.jpg",
+  "alt":"Latvijas futbolisti spēlē pret Šveici 2009. gadā.",
+  "width":799,
+  "height":768,
+  "archive":true,
+  "preview":"/assets/zinas/foto/izlases-futbols-480.jpg",
+  "previewWidth":480
+ },
+ "foto-telpu-futbols":{
+  "src":"/assets/zinas/foto/telpu-futbols.jpg",
+  "alt":"Argentīnas un Ēģiptes jauniešu telpu futbola spēle 2018. gadā.",
+  "width":1280,
+  "height":736,
+  "archive":true,
+  "preview":"/assets/zinas/foto/telpu-futbols-480.jpg",
+  "previewWidth":480
+ },
+ "foto-fiba-tribines":{
+  "src":"/assets/zinas/foto/fiba-tribines.jpg",
+  "alt":"Liels Latvijas karogs līdzjutēju tribīnēs 2023. gada Pasaules kausa spēlē pret Spāniju.",
+  "width":1280,
+  "height":720,
+  "archive":true,
+  "preview":"/assets/zinas/foto/fiba-tribines-480.jpg",
+  "previewWidth":480
+ },
+ "foto-latvija-somija":{
+  "src":"/assets/zinas/foto/latvija-somija.jpg",
+  "alt":"Latvijas un Somijas hokeja izlašu pārbaudes spēle skatā no tribīnēm.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/latvija-somija-480.jpg",
+  "previewWidth":480
+ },
+ "foto-tiesnesi":{
+  "src":"/assets/zinas/foto/tiesnesi.jpg",
+  "alt":"Četri hokeja tiesneši melnbaltos svītrainos kreklos Kanādā.",
+  "width":1280,
+  "height":976,
+  "archive":true,
+  "preview":"/assets/zinas/foto/tiesnesi-480.jpg",
+  "previewWidth":480
+ },
+ "foto-volejbols":{
+  "src":"/assets/zinas/foto/volejbols.jpg",
+  "alt":"Spānijas volejbolista uzbrukums pret Portugāles izlases bloku pie tīkla.",
+  "width":1280,
+  "height":1024,
+  "archive":true,
+  "preview":"/assets/zinas/foto/volejbols-480.jpg",
+  "previewWidth":480
+ },
+ "foto-pludmales-volejbols":{
+  "src":"/assets/zinas/foto/pludmales-volejbols.jpg",
+  "alt":"Tribīnes ap smilšu laukumu 2017. gada Eiropas čempionātā pludmales volejbolā.",
+  "width":920,
+  "height":513,
+  "archive":true,
+  "preview":"/assets/zinas/foto/pludmales-volejbols-480.jpg",
+  "previewWidth":480
+ },
+ "foto-bobslejs":{
+  "src":"/assets/zinas/foto/bobslejs.jpg",
+  "alt":"Kanādas četrinieks Vinterbergas virāžā 2015. gada pasaules čempionātā.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/bobslejs-480.jpg",
+  "previewWidth":480
+ },
+ "foto-vinterberga":{
+  "src":"/assets/zinas/foto/vinterberga.jpg",
+  "alt":"Apgaismots ledus trases devītais līkums Vinterbergā.",
+  "width":1024,
+  "height":768,
+  "archive":true,
+  "preview":"/assets/zinas/foto/vinterberga-480.jpg",
+  "previewWidth":480
+ },
+ "foto-skeletons":{
+  "src":"/assets/zinas/foto/skeletons.jpg",
+  "alt":"Skeletonists trasē 2020. gada pasaules čempionāta pirmajā braucienā.",
+  "width":1280,
+  "height":871,
+  "archive":true,
+  "preview":"/assets/zinas/foto/skeletons-480.jpg",
+  "previewWidth":480
+ },
+ "foto-siguldas-trase":{
+  "src":"/assets/zinas/foto/siguldas-trase.jpg",
+  "alt":"Siguldas bobsleja un kamaniņu trases zemākā starta vieta ziemā.",
+  "width":1024,
+  "height":768,
+  "archive":true,
+  "preview":"/assets/zinas/foto/siguldas-trase-480.jpg",
+  "previewWidth":480
+ },
+ "foto-sprinta-finiss":{
+  "src":"/assets/zinas/foto/sprinta-finiss.jpg",
+  "alt":"Skrējējas šķērso 100 metru finiša līniju sacensībās Cīrihē 2007. gadā.",
+  "width":1280,
+  "height":856,
+  "archive":true,
+  "preview":"/assets/zinas/foto/sprinta-finiss-480.jpg",
+  "previewWidth":480
+ },
+ "foto-peldesanas-starts":{
+  "src":"/assets/zinas/foto/peldesanas-starts.jpg",
+  "alt":"Peldētāji uz starta paaugstinājumiem pirms stafetes Pekinā 2008. gadā.",
+  "width":1280,
+  "height":857,
+  "archive":true,
+  "preview":"/assets/zinas/foto/peldesanas-starts-480.jpg",
+  "previewWidth":480
+ },
+ "foto-baseins":{
+  "src":"/assets/zinas/foto/baseins.jpg",
+  "alt":"Peldbaseina celiņi un starta mala Hamburgas sacensībās 2007. gadā.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/baseins-480.jpg",
+  "previewWidth":480
+ },
+ "foto-ziemas-rallijs":{
+  "src":"/assets/zinas/foto/ziemas-rallijs.jpg",
+  "alt":"“Peugeot 206 WRC” sniegotā pagriezienā 2003. gada Zviedrijas rallijā.",
+  "width":1024,
+  "height":768,
+  "archive":true,
+  "preview":"/assets/zinas/foto/ziemas-rallijs-480.jpg",
+  "previewWidth":480
+ },
+ "foto-basketbola-bumba":{
+  "src":"/assets/zinas/foto/basketbola-bumba.jpg",
+  "alt":"Oranža Eirolīgas basketbola bumba ar melnām rievām.",
+  "width":1280,
+  "height":1280,
+  "archive":true,
+  "preview":"/assets/zinas/foto/basketbola-bumba-480.jpg",
+  "previewWidth":480
+ },
+ "foto-florbols":{
+  "src":"/assets/zinas/foto/florbols.jpg",
+  "alt":"Čehijas un Somijas florbolisti pie bumbiņas 2018. gada pasaules čempionātā.",
+  "width":1280,
+  "height":1076,
+  "archive":true,
+  "preview":"/assets/zinas/foto/florbols-480.jpg",
+  "previewWidth":480
+ },
+ "foto-ukrainas-karogs":{
+  "src":"/assets/zinas/foto/ukrainas-karogs.jpg",
+  "alt":"Ukrainas karoga pacelšana Čerkasu apgabalā Valsts karoga dienā.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/ukrainas-karogs-480.jpg",
+  "previewWidth":480
+ },
+ "foto-drons":{
+  "src":"/assets/zinas/foto/drons.jpg",
+  "alt":"Gaisā pacelts četru rotoru drons ar kameru.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/drons-480.jpg",
+  "previewWidth":480
+ },
+ "foto-glikozes-sensors":{
+  "src":"/assets/zinas/foto/glikozes-sensors.jpg",
+  "alt":"“FreeStyle Libre 2” glikozes sensora apakšdaļas tuvplāns.",
+  "width":1280,
+  "height":895,
+  "archive":true,
+  "preview":"/assets/zinas/foto/glikozes-sensors-480.jpg",
+  "previewWidth":480
+ },
+ "foto-talrunis":{
+  "src":"/assets/zinas/foto/talrunis.jpg",
+  "alt":"Viedtālrunī atvērta Vikipēdijas lapa.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/talrunis-480.jpg",
+  "previewWidth":480
+ },
+ "foto-nilzirgs":{
+  "src":"/assets/zinas/foto/nilzirgs.jpg",
+  "alt":"Nīlzirgs stāv seklā ūdenī pie krasta.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/nilzirgs-480.jpg",
+  "previewWidth":480
+ },
+ "foto-oberhofa":{
+  "src":"/assets/zinas/foto/oberhofa.jpg",
+  "alt":"Skatītāji ar karogiem pie biatlona trases Oberhofā 2018. gadā.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/oberhofa-480.jpg",
+  "previewWidth":480
+ },
+ "foto-sahs":{
+  "src":"/assets/zinas/foto/sahs.jpg",
+  "alt":"Gaišas un tumšas šaha figūras uz spēles galdiņa.",
+  "width":828,
+  "height":762,
+  "archive":true,
+  "preview":"/assets/zinas/foto/sahs-480.jpg",
+  "previewWidth":480
+ },
+ "foto-bmx":{
+  "src":"/assets/zinas/foto/bmx.jpg",
+  "alt":"BMX braucēju grupa sacensību trasē 2008. gadā.",
+  "width":850,
+  "height":567,
+  "archive":true,
+  "preview":"/assets/zinas/foto/bmx-480.jpg",
+  "previewWidth":480
+ },
+ "foto-saules-uzliesmojums":{
+  "src":"/assets/zinas/foto/saules-uzliesmojums.jpg",
+  "alt":"Magnētiskās aktivitātes piemērs uz mūsu zvaigznes. NASA 2012. gada Saules uzliesmojuma uzņēmums ultravioletajā gaismā.",
+  "width":1280,
+  "height":1282,
+  "archive":true,
+  "preview":"/assets/zinas/foto/saules-uzliesmojums-480.jpg",
+  "previewWidth":480
+ },
+ "foto-rigas-licis":{
+  "src":"/assets/zinas/foto/rigas-licis.jpg",
+  "alt":"Rīgas līča piekraste zem pelēkām debesīm.",
+  "width":1280,
+  "height":1280,
+  "archive":true,
+  "preview":"/assets/zinas/foto/rigas-licis-480.jpg",
+  "previewWidth":480
+ },
+ "foto-eiro-banknotes":{
+  "src":"/assets/zinas/foto/eiro-banknotes.jpg",
+  "alt":"Vēdeklī sakārtotas 50 eiro banknotes.",
+  "width":1280,
+  "height":985,
+  "archive":true,
+  "preview":"/assets/zinas/foto/eiro-banknotes-480.jpg",
+  "previewWidth":480
+ },
+ "foto-zakusala":{
+  "src":"/assets/zinas/foto/zakusala.jpg",
+  "alt":"Rīgas panorāma no lidmašīnas ar Daugavu un televīzijas torni Zaķusalā.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/zakusala-480.jpg",
+  "previewWidth":480
+ },
+ "foto-abolu-gredzeni":{
+  "src":"/assets/zinas/foto/abolu-gredzeni.jpg",
+  "alt":"Mīklā cepti ābolu gredzeni ar cukuru un baltu piedevu uz šķīvja.",
+  "width":1280,
+  "height":756,
+  "archive":true,
+  "preview":"/assets/zinas/foto/abolu-gredzeni-480.jpg",
+  "previewWidth":480
+ },
+ "foto-rings":{
+  "src":"/assets/zinas/foto/rings.jpg",
+  "alt":"Cīņas rings un skatītāju vietas ap to, skats no augšas.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/rings-480.jpg",
+  "previewWidth":480
+ },
+ "foto-jomas-iela":{
+  "src":"/assets/zinas/foto/jomas-iela.jpg",
+  "alt":"Jomas iela Majoros ar gājējiem un ēkām abās pusēs.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/jomas-iela-480.jpg",
+  "previewWidth":480
+ },
+ "foto-iecavas-parks":{
+  "src":"/assets/zinas/foto/iecavas-parks.jpg",
+  "alt":"Koki un upes krasts Iecavas muižas parkā 2018. gada septembrī.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/iecavas-parks-480.jpg",
+  "previewWidth":480
+ },
+ "foto-tastatura":{
+  "src":"/assets/zinas/foto/tastatura.jpg",
+  "alt":"Balti taustiņi uz bezvadu datora tastatūras.",
+  "width":1280,
+  "height":811,
+  "archive":true,
+  "preview":"/assets/zinas/foto/tastatura-480.jpg",
+  "previewWidth":480
+ },
+ "foto-nacionalais-teatris":{
+  "src":"/assets/zinas/foto/nacionalais-teatris.jpg",
+  "alt":"Latvijas Nacionālā teātra galvenā fasāde ar zaļu jumtu.",
+  "width":1280,
+  "height":959,
+  "archive":true,
+  "preview":"/assets/zinas/foto/nacionalais-teatris-480.jpg",
+  "previewWidth":480
+ },
+ "foto-filmesana":{
+  "src":"/assets/zinas/foto/filmesana.jpg",
+  "alt":"Filmēšanas grupa un kamera filmas “Sapņu komanda 1935” uzņemšanas laukumā.",
+  "width":1280,
+  "height":857,
+  "archive":true,
+  "preview":"/assets/zinas/foto/filmesana-480.jpg",
+  "previewWidth":480
+ },
+ "foto-lielais-dzintars":{
+  "src":"/assets/zinas/foto/lielais-dzintars.jpg",
+  "alt":"Liepājas koncertzāles “Lielais dzintars” fasāde pie ieejas.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/lielais-dzintars-480.jpg",
+  "previewWidth":480
+ },
+ "foto-vijole":{
+  "src":"/assets/zinas/foto/vijole.jpg",
+  "alt":"Vijole un lociņš atvērtā futrālī ar sarkanu oderi.",
+  "width":1280,
+  "height":837,
+  "archive":true,
+  "preview":"/assets/zinas/foto/vijole-480.jpg",
+  "previewWidth":480
+ },
+ "foto-dnipra":{
+  "src":"/assets/zinas/foto/dnipra.jpg",
+  "alt":"Dzīvojamās ēkas un gājēju promenāde Dņipras krastā Kijivā 2018. gadā.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/dnipra-480.jpg",
+  "previewWidth":480
+ },
+ "foto-eiropas-komisija":{
+  "src":"/assets/zinas/foto/eiropas-komisija.jpg",
+  "alt":"Eiropas Komisijas Berlaymont ēkas fasāde Briselē.",
+  "width":1280,
+  "height":715,
+  "archive":true,
+  "preview":"/assets/zinas/foto/eiropas-komisija-480.jpg",
+  "previewWidth":480
+ },
+ "foto-rigas-osta":{
+  "src":"/assets/zinas/foto/rigas-osta.jpg",
+  "alt":"Ostas krastmala, dzelzceļš un kuģi Rīgas brīvostā 2021. gadā.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/rigas-osta-480.jpg",
+  "previewWidth":480
+ },
+ "foto-rtu-zinatne":{
+  "src":"/assets/zinas/foto/rtu-zinatne.jpg",
+  "alt":"Rīgas Tehniskās universitātes Zinātniskās bibliotēkas krāsainā fasāde.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/rtu-zinatne-480.jpg",
+  "previewWidth":480
+ },
+ "foto-komitejas-zale":{
+  "src":"/assets/zinas/foto/komitejas-zale.jpg",
+  "alt":"Eiropas Parlamenta komitejas sēžu zāle ar vietām delegātiem.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/komitejas-zale-480.jpg",
+  "previewWidth":480
+ },
+ "foto-nato":{
+  "src":"/assets/zinas/foto/nato.jpg",
+  "alt":"NATO galvenā mītne Briselē no putna lidojuma.",
+  "width":1280,
+  "height":1305,
+  "archive":true,
+  "preview":"/assets/zinas/foto/nato-480.jpg",
+  "previewWidth":480
+ },
+ "foto-ngc-2264":{
+  "src":"/assets/zinas/foto/ngc-2264.jpg",
+  "alt":"Zvaigžņu kopa un sārti gāzes mākoņi NGC 2264 apgabalā Eiropas Dienvidu observatorijas uzņēmumā.",
+  "width":1258,
+  "height":1440,
+  "archive":true,
+  "preview":"/assets/zinas/foto/ngc-2264-480.jpg",
+  "previewWidth":480
+ },
+ "foto-curiosity":{
+  "src":"/assets/zinas/foto/curiosity.jpg",
+  "alt":"Marsa pašgājēja “Curiosity” pašportrets pie urbuma “Big Sky” uz Marsa.",
+  "width":1044,
+  "height":1440,
+  "archive":true,
+  "preview":"/assets/zinas/foto/curiosity-480.jpg",
+  "previewWidth":480
+ },
+ "foto-orions":{
+  "src":"/assets/zinas/foto/orions.jpg",
+  "alt":"Oriona miglāja gāzes, putekļi un zvaigznes Habla teleskopa 2006. gada attēlā.",
+  "width":1280,
+  "height":1280,
+  "archive":true,
+  "preview":"/assets/zinas/foto/orions-480.jpg",
+  "previewWidth":480
+ },
+ "foto-saeima":{
+  "src":"/assets/zinas/foto/saeima.jpg",
+  "alt":"Deputātu vietas un tribīne Saeimas sēžu zālē.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/saeima-480.jpg",
+  "previewWidth":480
+ },
+ "foto-purvciems":{
+  "src":"/assets/zinas/foto/purvciems.jpg",
+  "alt":"Daudzdzīvokļu nami un pagalma iela Purvciemā, Rīgā.",
+  "width":1280,
+  "height":885,
+  "archive":true,
+  "preview":"/assets/zinas/foto/purvciems-480.jpg",
+  "previewWidth":480
+ },
+ "foto-divi-eiro":{
+  "src":"/assets/zinas/foto/divi-eiro.jpg",
+  "alt":"Divu eiro monētas kopīgās puses tuvplāns ar Eiropas karti.",
+  "width":800,
+  "height":793,
+  "archive":true,
+  "preview":"/assets/zinas/foto/divi-eiro-480.jpg",
+  "previewWidth":480
+ },
+ "foto-eiropas-parlaments":{
+  "src":"/assets/zinas/foto/eiropas-parlaments.jpg",
+  "alt":"Eiropas Parlamenta ēkas Briselē no gājēju laukuma.",
+  "width":1280,
+  "height":644,
+  "archive":true,
+  "preview":"/assets/zinas/foto/eiropas-parlaments-480.jpg",
+  "previewWidth":480
+ },
+ "foto-uzbrauktuve":{
+  "src":"/assets/zinas/foto/uzbrauktuve.jpg",
+  "alt":"Gar ēkas fasādi izbūvēta uzbrauktuve ar margām pie ieejas pašvaldības ēkā Francijā.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/uzbrauktuve-480.jpg",
+  "previewWidth":480
+ },
+ "foto-ratinkresls":{
+  "src":"/assets/zinas/foto/ratinkresls.jpg",
+  "alt":"Cilvēks ratiņkrēslā pie mūra ēkas un tās atspulgs ūdenī.",
+  "width":1280,
+  "height":914,
+  "archive":true,
+  "preview":"/assets/zinas/foto/ratinkresls-480.jpg",
+  "previewWidth":480
+ },
+ "foto-pilsonu-iela":{
+  "src":"/assets/zinas/foto/pilsonu-iela.jpg",
+  "alt":"Slimnīcas ēka Pilsoņu ielā 13 Rīgā.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/pilsonu-iela-480.jpg",
+  "previewWidth":480
+ },
+ "foto-aptieka":{
+  "src":"/assets/zinas/foto/aptieka.jpg",
+  "alt":"Aptiekas izkārtne ar zaļu krustu pie ieejas Somijā.",
+  "width":1280,
+  "height":983,
+  "archive":true,
+  "preview":"/assets/zinas/foto/aptieka-480.jpg",
+  "previewWidth":480
+ },
+ "foto-eiro-monetas":{
+  "src":"/assets/zinas/foto/eiro-monetas.jpg",
+  "alt":"Dažādu nominālu eiro monētas uz zila fona ar Eiropas Savienības zvaigznēm.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/eiro-monetas-480.jpg",
+  "previewWidth":480
+ },
+ "foto-lidosta":{
+  "src":"/assets/zinas/foto/lidosta.jpg",
+  "alt":"Rīgas lidostas terminālis ar izgaismotu uzrakstu 2016. gadā.",
+  "width":1280,
+  "height":854,
+  "archive":true,
+  "preview":"/assets/zinas/foto/lidosta-480.jpg",
+  "previewWidth":480
+ },
+ "foto-perons":{
+  "src":"/assets/zinas/foto/perons.jpg",
+  "alt":"“airBaltic” lidmašīnas uz Rīgas lidostas perona 2018. gadā.",
+  "width":1280,
+  "height":699,
+  "archive":true,
+  "preview":"/assets/zinas/foto/perons-480.jpg",
+  "previewWidth":480
+ },
+ "foto-kravas-auto":{
+  "src":"/assets/zinas/foto/kravas-auto.jpg",
+  "alt":"Kravas automašīna uz A14 autoceļa pie Sventes.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/kravas-auto-480.jpg",
+  "previewWidth":480
+ },
+ "foto-cela-posms":{
+  "src":"/assets/zinas/foto/cela-posms.jpg",
+  "alt":"Autoceļa P116 posms ar betona plātnēm starp kokiem.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/cela-posms-480.jpg",
+  "previewWidth":480
+ },
+ "foto-opera":{
+  "src":"/assets/zinas/foto/opera.jpg",
+  "alt":"Latvijas Nacionālās operas ēka un apstādījumi Rīgā.",
+  "width":1280,
+  "height":692,
+  "archive":true,
+  "preview":"/assets/zinas/foto/opera-480.jpg",
+  "previewWidth":480
+ },
+ "foto-stadions":{
+  "src":"/assets/zinas/foto/stadions.jpg",
+  "alt":"Skrejceļš un tribīnes stadionā Rīgā.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/stadions-480.jpg",
+  "previewWidth":480
+ },
+ "foto-futbola-bumba":{
+  "src":"/assets/zinas/foto/futbola-bumba.jpg",
+  "alt":"Futbola bumba zālienā pie baltas laukuma līnijas.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/futbola-bumba-480.jpg",
+  "previewWidth":480
+ },
+ "foto-datu-centrs":{
+  "src":"/assets/zinas/foto/datu-centrs.jpg",
+  "alt":"Serveru skapju rinda datu centrā.",
+  "width":1280,
+  "height":854,
+  "archive":true,
+  "preview":"/assets/zinas/foto/datu-centrs-480.jpg",
+  "previewWidth":480
+ },
+ "foto-akademiskais-centrs":{
+  "src":"/assets/zinas/foto/akademiskais-centrs.jpg",
+  "alt":"Latvijas Universitātes Akadēmiskā centra ēkas Torņakalnā.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/akademiskais-centrs-480.jpg",
+  "previewWidth":480
+ },
+ "foto-depo":{
+  "src":"/assets/zinas/foto/depo.jpg",
+  "alt":"Vēsturiskā ugunsdzēsēju depo tornis Hanzas ielā Rīgā.",
+  "width":960,
+  "height":1440,
+  "archive":true,
+  "preview":"/assets/zinas/foto/depo-480.jpg",
+  "previewWidth":480
+ },
+ "foto-roboti":{
+  "src":"/assets/zinas/foto/roboti.jpg",
+  "alt":"Dzelteni industriālie robotu manipulatori pie ražošanas līnijas.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/roboti-480.jpg",
+  "previewWidth":480
+ },
+ "foto-hibrids":{
+  "src":"/assets/zinas/foto/hibrids.jpg",
+  "alt":"No elektrotīkla uzlādējams “Mitsubishi Outlander” hibrīdauto.",
+  "width":1280,
+  "height":674,
+  "archive":true,
+  "preview":"/assets/zinas/foto/hibrids-480.jpg",
+  "previewWidth":480
+ },
+ "foto-veikals":{
+  "src":"/assets/zinas/foto/veikals.jpg",
+  "alt":"Pārtikas preču plaukti un cenu zīmes lielveikalā Lielbritānijā.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/veikals-480.jpg",
+  "previewWidth":480
+ },
+ "foto-hersona":{
+  "src":"/assets/zinas/foto/hersona.jpg",
+  "alt":"Hersonas mākslas muzeja ēka un pilsētas ielas skatā no augšas.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/hersona-480.jpg",
+  "previewWidth":480
+ },
+ "foto-kahovka":{
+  "src":"/assets/zinas/foto/kahovka.jpg",
+  "alt":"Koki un gājēju celiņš Kahovkas dendroloģiskajā parkā Hersonas apgabalā.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/kahovka-480.jpg",
+  "previewWidth":480
+ },
+ "foto-asambleja":{
+  "src":"/assets/zinas/foto/asambleja.jpg",
+  "alt":"ANO Ģenerālās asamblejas zāle ar dalībvalstu delegāciju vietām.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/asambleja-480.jpg",
+  "previewWidth":480
+ },
+ "foto-sana":{
+  "src":"/assets/zinas/foto/sana.jpg",
+  "alt":"Jemenas galvaspilsētas Sanas apbūve un minarets.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/sana-480.jpg",
+  "previewWidth":480
+ },
+ "foto-darvura":{
+  "src":"/assets/zinas/foto/darvura.jpg",
+  "alt":"UNICEF palīdzības telts Abū Šūkas pārvietoto cilvēku nometnē Sudānā 2009. gadā.",
+  "width":1024,
+  "height":680,
+  "archive":true,
+  "preview":"/assets/zinas/foto/darvura-480.jpg",
+  "previewWidth":480
+ },
+ "foto-ano":{
+  "src":"/assets/zinas/foto/ano.jpg",
+  "alt":"ANO galvenās mītnes ēka Ņujorkā, skats no upes otra krasta.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/ano-480.jpg",
+  "previewWidth":480
+ },
+ "foto-gaza":{
+  "src":"/assets/zinas/foto/gaza.jpg",
+  "alt":"Laivas uz ūdens pie Gazas pilsētas apbūves 2007. gadā.",
+  "width":1280,
+  "height":851,
+  "archive":true,
+  "preview":"/assets/zinas/foto/gaza-480.jpg",
+  "previewWidth":480
+ },
+ "foto-vecriga":{
+  "src":"/assets/zinas/foto/vecriga.jpg",
+  "alt":"Vecrīgas jumti un baznīcu torņi, aiz tiem Daugava.",
+  "width":1280,
+  "height":768,
+  "archive":true,
+  "preview":"/assets/zinas/foto/vecriga-480.jpg",
+  "previewWidth":480
+ },
+ "foto-projektors":{
+  "src":"/assets/zinas/foto/projektors.jpg",
+  "alt":"35 milimetru kino projektors blakus projekcijas logam.",
+  "width":1280,
+  "height":862,
+  "archive":true,
+  "preview":"/assets/zinas/foto/projektors-480.jpg",
+  "previewWidth":480
+ },
+ "foto-skarnu-iela":{
+  "src":"/assets/zinas/foto/skarnu-iela.jpg",
+  "alt":"Dekoratīvās mākslas un dizaina muzeja ēka Skārņu ielā Vecrīgā.",
+  "width":1280,
+  "height":835,
+  "archive":true,
+  "preview":"/assets/zinas/foto/skarnu-iela-480.jpg",
+  "previewWidth":480
+ },
+ "foto-makslas-muzejs":{
+  "src":"/assets/zinas/foto/makslas-muzejs.jpg",
+  "alt":"Latvijas Nacionālā mākslas muzeja galvenā ieeja sniegotā dienā.",
+  "width":1280,
+  "height":1207,
+  "archive":true,
+  "preview":"/assets/zinas/foto/makslas-muzejs-480.jpg",
+  "previewWidth":480
+ },
+ "foto-hokeja-cempionats":{
+  "src":"/assets/zinas/foto/hokeja-cempionats.jpg",
+  "alt":"Latvijas un Zviedrijas hokejisti pēc 2023. gada pasaules čempionāta spēles Rīgā.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/hokeja-cempionats-480.jpg",
+  "previewWidth":480
+ },
+ "foto-biatlona-sautuve":{
+  "src":"/assets/zinas/foto/biatlona-sautuve.jpg",
+  "alt":"Biatlonisti šautuvē Pasaules kausa posmā Antholcā 2006. gadā.",
+  "width":800,
+  "height":533,
+  "archive":true,
+  "preview":"/assets/zinas/foto/biatlona-sautuve-480.jpg",
+  "previewWidth":480
+ },
+ "foto-tour-de-ski":{
+  "src":"/assets/zinas/foto/tour-de-ski.jpg",
+  "alt":"Distanču slēpošanas stadions Itālijā pirms “Tour de Ski” sacensībām 2013. gadā.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/tour-de-ski-480.jpg",
+  "previewWidth":480
+ },
+ "foto-prata-vetra":{
+  "src":"/assets/zinas/foto/prata-vetra.jpg",
+  "alt":"Grupas “Prāta vētra” mūziķi uz skatuves 2010. gadā.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/prata-vetra-480.jpg",
+  "previewWidth":480
+ },
+ "foto-latvijas-banka":{
+  "src":"/assets/zinas/foto/latvijas-banka.jpg",
+  "alt":"Latvijas Bankas ēka Krišjāņa Valdemāra ielā Rīgā.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/latvijas-banka-480.jpg",
+  "previewWidth":480
+ },
+ "foto-mezs-sesks":{
+  "src":"/assets/zinas/foto/mezs-sesks.jpg",
+  "alt":"Meža sesks uz apsūnojuša koka.",
+  "width":1280,
+  "height":849,
+  "archive":true,
+  "preview":"/assets/zinas/foto/mezs-sesks-480.jpg",
+  "previewWidth":480
+ },
+ "foto-rigas-zoo":{
+  "src":"/assets/zinas/foto/rigas-zoo.jpg",
+  "alt":"Dzīvnieku mītne ar koka galeriju Rīgas zoodārzā Mežaparkā.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/rigas-zoo-480.jpg",
+  "previewWidth":480
+ },
+ "foto-lietuva":{
+  "src":"/assets/zinas/foto/lietuva.jpg",
+  "alt":"Lietuvas autoceļš A1 ar satiksmes pārvadu un nobrauktuvēm.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/lietuva-480.jpg",
+  "previewWidth":480
+ },
+ "foto-kurzemes-soseja":{
+  "src":"/assets/zinas/foto/kurzemes-soseja.jpg",
+  "alt":"Automašīnas uz Latvijas autoceļa A10.",
+  "width":1024,
+  "height":768,
+  "archive":true,
+  "preview":"/assets/zinas/foto/kurzemes-soseja-480.jpg",
+  "previewWidth":480
+ },
+ "foto-apvedcels":{
+  "src":"/assets/zinas/foto/apvedcels.jpg",
+  "alt":"Rīgas apvedceļa A5 posms pie Ķekavas.",
+  "width":1280,
+  "height":981,
+  "archive":true,
+  "preview":"/assets/zinas/foto/apvedcels-480.jpg",
+  "previewWidth":480
+ },
+ "foto-lebrons":{
+  "src":"/assets/zinas/foto/lebrons.jpg",
+  "alt":"Lebrons Džeimss ar bumbu Losandželosas “Lakers” kreklā Klīvlendā 2022. gada martā.",
+  "width":1197,
+  "height":1387,
+  "archive":true,
+  "preview":"/assets/zinas/foto/lebrons-480.jpg",
+  "previewWidth":480
+ },
+ "foto-tenisa-bumba":{
+  "src":"/assets/zinas/foto/tenisa-bumba.jpg",
+  "alt":"Dzeltena tenisa bumbiņa uz laukuma seguma.",
+  "width":1280,
+  "height":851,
+  "archive":true,
+  "preview":"/assets/zinas/foto/tenisa-bumba-480.jpg",
+  "previewWidth":480
+ },
+ "foto-ray-ban-meta":{
+  "src":"/assets/zinas/foto/ray-ban-meta.jpg",
+  "alt":"Pirmās paaudzes “Ray-Ban Meta” brilles un to brūnais futrālis.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/ray-ban-meta-480.jpg",
+  "previewWidth":480
+ },
+ "foto-rigas-cirks":{
+  "src":"/assets/zinas/foto/rigas-cirks.jpg",
+  "alt":"Rīgas cirka ieeja un sarkanais kupols virs ēkas Merķeļa ielā.",
+  "width":1280,
+  "height":914,
+  "archive":true,
+  "preview":"/assets/zinas/foto/rigas-cirks-480.jpg",
+  "previewWidth":480
+ },
+ "foto-arena":{
+  "src":"/assets/zinas/foto/arena.jpg",
+  "alt":"Hokejisti uz ledus “Arēnā Rīga” 2006. gada pasaules čempionātā.",
+  "width":1280,
+  "height":917,
+  "archive":true,
+  "preview":"/assets/zinas/foto/arena-480.jpg",
+  "previewWidth":480
+ },
+ "foto-gubumakoni":{
+  "src":"/assets/zinas/foto/gubumakoni.jpg",
+  "alt":"Balti mākoņi rindās virs ūdens uz zilu debesu fona.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/gubumakoni-480.jpg",
+  "previewWidth":480
  }
 }

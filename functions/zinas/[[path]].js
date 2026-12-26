@@ -40,7 +40,8 @@ export async function onRequest(ctx){
  const crumbs=[['/','Sākums'],['/zinas/','Ziņas']];
  if(a)crumbs.push([topicUrl(a.section),topics[a.section]]);
  if(a||k)crumbs.push([path,title]);
- const items=(k==='dienas-kopsavilkums'?d.daily:d.all.filter(b=>isIn(b,k))).slice(0,30).map(b=>[articleUrl(b),b.title]);
- return send(ctx,base,{path,title,crumbs,description:a?.lead||focus[k]||title+' · Kalendārs365 ziņas un praktiski padomi Latvijā.',body:a?story(a,d):newsHub(d,k),...(a?{article:{...a,label:topics[a.section]},cover:cover(a)}:{items,...(k==='saglabatie'||!items.length?{robots:'noindex,follow',items:[]}:{})})},60);
+ const selected=(k==='dienas-kopsavilkums'?d.daily:d.all.filter(b=>isIn(b,k))).slice(0,30);
+ const items=selected.map(b=>[articleUrl(b),b.title]);
+ return send(ctx,base,{path,title,crumbs,description:a?.lead||focus[k]||title+' · Kalendārs365 ziņas un praktiski padomi Latvijā.',body:a?story(a,d):newsHub(d,k),cover:cover(a||selected[0]||{section:k}),...(a?{article:{...a,label:topics[a.section]}}:{items,...(k==='saglabatie'||!items.length?{robots:'noindex,follow',items:[]}:{})})},60);
  }catch(err){console.error('Ziņas',err.message);return temporary();}
 }

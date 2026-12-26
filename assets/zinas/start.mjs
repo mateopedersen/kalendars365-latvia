@@ -8,6 +8,8 @@ function read(){
 function draw(){
  try{
  const rows=read();
+ const badge=root.querySelector('[data-saved-count]');
+ if(badge){badge.hidden=!rows.length;badge.textContent=rows.length>99?'99+':String(rows.length)}
  for(const b of root.querySelectorAll('button[data-save][aria-pressed]')){
  const yes=rows.some(x=>x.url===b.dataset.save);
  b.setAttribute('aria-pressed',String(yes));b.querySelector('span').textContent=yes?'Saglabāts':'Lasīt vēlāk';
@@ -34,6 +36,54 @@ if(root){
  }catch{statusEl.textContent='Neizdevās saglabāt. Pārbaudi pārlūka krātuvi.'}
  });
  const fold=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+ const menu=root.querySelector('[data-topics]');
+ if(menu){
+  const search=menu.querySelector('[data-topic-search]'),handle=menu.querySelector('summary');
+  const sport=root.querySelector('[data-sport-list]');
+  const groups=[...menu.querySelectorAll('[data-topic-group]')];
+  const filterTopics=()=>{
+   const words=fold(search.value.trim()).split(/\s+/).filter(Boolean);
+   for(const group of groups){
+    const groupName=group.querySelector('strong').textContent;
+    for(const link of group.querySelectorAll('[data-topic]')){
+     const text=fold([groupName,link.dataset.topic,link.querySelector('span').textContent].join(' '));
+     link.hidden=!words.every(q=>text.includes(q));
+    }
+    group.hidden=!group.querySelector('[data-topic]:not([hidden])');
+   }
+   for(const section of menu.querySelectorAll('[data-topic-set]'))section.hidden=!section.querySelector('[data-topic-group]:not([hidden])');
+   menu.querySelector('[data-topic-empty]').hidden=!!menu.querySelector('[data-topic]:not([hidden])');
+  };
+  menu.querySelector('[data-topic-field]').hidden=false;
+  search.addEventListener('input',filterTopics);
+  search.addEventListener('keydown',ev=>{
+   if(ev.key==='Enter'&&menu.querySelectorAll('[data-topic]:not([hidden])').length===1){
+    ev.preventDefault();menu.querySelector('[data-topic]:not([hidden])').click();
+   }
+  });
+  menu.addEventListener('toggle',()=>{
+   if(!menu.open){search.value='';filterTopics()}
+   sport?.setAttribute('aria-expanded',String(menu.open));
+  });
+  menu.addEventListener('keydown',ev=>{
+   if(ev.key==='Escape'){
+    ev.preventDefault();
+    if(search.value){search.value='';filterTopics();return;}
+    menu.open=false;handle.focus();
+   }
+  });
+  function allSports(){
+   search.value='';filterTopics();menu.open=true;
+   const section=menu.querySelector('[data-topic-set="sport"]');
+   section.querySelector('a').focus({preventScroll:true});
+   section.scrollIntoView({block:'start',behavior:'instant'});
+  }
+  if(sport){
+   sport.setAttribute('aria-expanded','false');sport.setAttribute('aria-controls',menu.id);
+   sport.addEventListener('click',ev=>{if(ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;ev.preventDefault();allSports()});
+   if(location.hash==='#sporta-veidi')allSports();
+  }
+ }
  const field=root.querySelector('[data-zn-search]');
  if(field){
   const section=root.querySelector('[data-edition]'),results=root.querySelector('[data-results]'),rows=root.querySelector('[data-found]'),count=root.querySelector('[data-matches]');
