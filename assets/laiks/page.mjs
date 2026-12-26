@@ -7,11 +7,11 @@ import {climate,tripForm,sunlight,airSection,roads,nearby,visit} from './travel.
 
 export const modelFor=(meta,data,now=Date.now())=>({meta,data,now,days:forecastDays(data,now)});
 const context=meta=>meta.parents.slice(meta.parents.length===2&&meta.place.slug.endsWith('-'+meta.parents[0].slug)?-2:-1).reverse().map(p=>p.name);
-export const docTitle=meta=>meta.loc?'Laikapstākļi '+meta.loc+' šodien, rīt un 15 dienām':meta.place.name+(meta.parents.length?' ('+context(meta).join(', ')+')':'')+' – laika prognoze 15 dienām';
+export const docTitle=meta=>meta.loc?'Laikapstākļi '+meta.loc+' šodien un rīt · 15 dienu prognoze':meta.place.name+(meta.parents.length?' ('+context(meta).join(', ')+')':'')+' – laika prognoze 15 dienām';
 export function description({meta,days}) {
   const {place:p,parents}=meta,d=days[0],sun=daylight(d.key,p);
-  const today=d.available?`${shortDate(d.key)} no ${temp(d.low)} līdz ${temp(d.high)}${finite(d.amounts)?', nokrišņi '+mm(d.amounts):''}.`:'Laikapstākļi šodien un rīt.';
-  return `${[p.name,...context(meta)].join(', ')}. ${today} Saule riet plkst. ${shortTime(sun.set)}. Stundu un 15 dienu prognoze, gaisa kvalitāte un ceļu stāvoklis.`;
+  const today=d.available?`${shortDate(d.key)} · ${d.partial?'no plkst. '+shortTime(d.from)+' ':''}temperatūra no ${temp(d.low)} līdz ${temp(d.high)}${finite(d.amounts)?', nokrišņi '+mm(d.amounts):''}.`:'Laikapstākļi šodien un rīt.';
+  return `${[p.name,...context(meta)].join(', ')}. ${today} Saule riet plkst. ${shortTime(sun.set)}. Prognoze pa stundām un 15 dienām, gaisa kvalitāte un ceļu stāvoklis.`;
 }
 export function crumbs(meta) {
   return [['/','Sākums'],['/laikapstakli/','Laikapstākļi'],...[...meta.parents,meta.place].map(p=>[url(p),p.name])];

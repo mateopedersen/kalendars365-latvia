@@ -53,6 +53,7 @@
 .wx .wx-icon{display:block;flex:none;width:36px;height:36px;filter:drop-shadow(0 3px 3px #20374615)}
 .wx .wx-inst{display:block;flex:none;width:77px;height:57px}
 .wx .wx-radar{background:linear-gradient(120deg,#274256,#152d40);color:white;border-color:#173446;box-shadow:inset 0 1px 3px #ffffff44,0 3px 6px #24283d18;padding:6px 11px}
+.wx .wx-radar:is(:hover,:focus-visible){background:#102a3e;color:#fff;border-color:#102a3e;box-shadow:inset 0 0 0 2px #ffda91}
 .wx .wx-radar small,.wx .wx-banner span{display:block;color:var(--gold);font-size:13px}
 .wx .wx-radar b{display:grid;place-items:center;border-radius:50%;width:25px;height:25px;background:#ffffffdd;color:#162f41}
 .wx .wx-place-top{gap:12px 24px}
@@ -91,6 +92,7 @@
 .wx .wx-sun-times strong{font-size:clamp(24px,3vw,42px)}
 .wx .wx-sky-label{font-size:18px;font-weight:710}
 .wx .wx-sky-label>span{font-weight:500}
+@media(min-width:561px){.wx .wx-sky-label>span::before{content:"· "}}
 .wx .wx-now-data{display:grid;gap:16px;padding:clamp(15px,2vw,25px);border-radius:18px;border:1px solid #ffffff42;box-shadow:inset 0 1px 1px #ffffff21;background:linear-gradient(118deg,#18283cdc,#141f32ac);backdrop-filter:blur(9px)}
 .wx .wx-now-data>div:first-child{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .wx .wx-now-data .wx-value span,.wx .wx-now-data p{color:#eaedf2;font-size:14px}
@@ -101,6 +103,8 @@
 .wx .wx-periods button:nth-child(6){background:#eedbdd}
 .wx .wx-periods button:last-child{background:#f9e6bb;color:#734815}
 .wx .wx-periods button[aria-pressed=true]{color:#fff;background:var(--wine)}
+.wx .wx-periods button[aria-pressed=false]:hover{color:var(--merlot);background:#fff;border-color:var(--wine)}
+.wx .wx-periods button[aria-pressed=true]:hover,.wx button.wx-action[aria-pressed=true]:hover{background:var(--merlot);color:white;border-color:var(--merlot)}
 .wx .wx-jumps{gap:10px}
 .wx .wx-jumps a{font-size:15px}
 .wx .wx-cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:stretch}
@@ -108,6 +112,7 @@
 .wx .wx-cards[data-count="3"]{grid-template-columns:repeat(3,minmax(0,1fr))}
 .wx .wx-card{border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:white}
 .wx .wx-card-sky{min-height:142px;flex:none;display:flex;flex-direction:column;padding:13px;text-shadow:0 1px 4px #00132182}
+.wx .wx-card-sky .wx-scene:after{background:linear-gradient(180deg,#0d1c32da,#0d1c32a6 35%,#0d1c3233 54%,#08192bd6 77%,#08192be6)}
 .wx .wx-card-sky h3{font-size:clamp(17px,1.47vw,21px);color:#fff}
 .wx .wx-card-sky time{color:#ffdd9f;font-weight:650}
 .wx .wx-card-sky>div:last-child{display:flex;align-items:center;margin-top:auto;gap:5px;font-weight:740;line-height:1.22;color:#ffdf9f;font-size:15px}
@@ -141,6 +146,7 @@
 .wx .wx-track{flex:auto;align-items:stretch;overflow:auto;scroll-snap-type:x proximity;scrollbar-width:thin;scrollbar-color:#c8a7af transparent;padding:5px 3px 10px;overscroll-behavior-x:contain}
 .wx .wx-track button{flex:1 0 clamp(90px,9vw,120px);scroll-snap-align:start}
 .wx button.wx-slot{display:flex;align-items:center;justify-content:space-between;flex-direction:column;gap:4px;background:#fcfaf9;border-color:#ddcecf;padding:10px 6px;color:#47333e;font-size:15px;white-space:nowrap}
+.wx button.wx-slot small{display:block;color:inherit;font-size:12px}
 .wx .wx-slot[aria-pressed=true]{box-shadow:inset 0 -3px var(--wine)}
 .wx .wx-track .wx-icon{width:43px;height:43px}
 .wx .wx-track .wx-slot strong{font-size:20px}
@@ -182,6 +188,7 @@
 .wx .wx-banner{padding:23px;border-radius:16px;display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap;align-items:center;background-size:cover;background-position:50% 54%}
 .wx .wx-road-banner{background-image:linear-gradient(88deg,#0b2238fb,#132638a6 48%,#12304833),url(/assets/laiks/sky/road.webp)}
 .wx .wx-banner .wx-action{background:#102a3edb;border-color:#b5c1c8;box-shadow:none}
+.wx .wx-banner .wx-action:is(:hover,:focus-visible) span{color:inherit}
 .wx .wx-banner span{font-size:15px;font-weight:670;margin-bottom:4px}
 .wx .wx-road-list,.wx .wx-suggest,.wx .wx-visit>div{display:grid;gap:12px}
 .wx .wx-road{display:grid;grid-template-columns:minmax(210px,1.5fr) minmax(100px,.64fr) minmax(265px,1.6fr) minmax(115px,.67fr);align-items:center;gap:12px;border:1px solid var(--line);border-radius:12px;padding:11px}
@@ -408,9 +415,17 @@
 .wx .wx-map svg{width:100%;height:auto;display:block}
 .wx .wx-map a:hover rect,.wx .wx-map a:focus rect{fill:var(--wine);stroke:var(--wine)}
 .wx .wx-map a:hover text,.wx .wx-map a:focus text{fill:white}
+.wx .wx-map a[href="/laikapstakli/talsi/"] :is(rect,text){transform:translateX(17px)}
+.wx .wx-map a[href="/laikapstakli/liepaja/"] :is(rect,text){transform:translateX(-8px)}
 .wx [data-wx-hub] .wx-note,.wx[data-wx-hub]>.wx-note{margin-top:20px}
 @media(max-width:960px){.wx .wx-atlas{grid-template-columns:1fr}.wx .wx-atlas-side{grid-row:1}}
-@media(max-width:740px){.wx .wx-hub-head{grid-template-columns:1fr;justify-items:start}.wx .wx-map a rect,.wx .wx-map a text{transform:scale(1.45)}.wx .wx-map a:not(:nth-of-type(-n+5)){display:none}.wx .wx-map a:nth-of-type(2) rect,.wx .wx-map a:nth-of-type(2) text{transform:translateY(-102px) scale(1.45)}}
+@media(max-width:740px){
+ .wx .wx-hub-head{grid-template-columns:1fr;justify-items:start}
+ .wx .wx-map a[href] :is(rect,text){transform:scale(1.45)}
+ .wx .wx-map a:not(:nth-of-type(-n+5)){display:none}
+ /* The two south-eastern labels sit above their own markers. */
+ .wx .wx-map a:is([href="/laikapstakli/daugavpils/"],[href="/laikapstakli/rezekne/"]) :is(rect,text){transform:translateY(-74px) scale(1.45)}
+}
 
 
 .wx .wx-where{gap:0 1rem;margin:4px 0 8px}
@@ -433,6 +448,7 @@
 .wx .wx-key{gap:6px 14px;font-size:.91rem;color:#3f3440;font-weight:700}
 .wx .wx-key span:before{content:'';display:inline-block;margin:0 7px 1px 0;width:10px;height:10px;border-radius:50%;background:#276889}
 .wx .wx-key span+span:before{background:#ac6b12}
+.wx .wx-key span.wx-key-missing:before{background:#6d6371}
 .wx .wx-day-jump{grid-column:1/-1}
 .wx .wx-day-jump :is(a,button),.wx .wx-run a{font:inherit;font-weight:740;font-size:.91rem;padding:8px 12px;min-height:40px;border-radius:10px;border:1px solid #d5b9b9;color:#77142c;background:white;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
 .wx .wx-day-jump :is(button,a):hover,.wx .wx-run a:hover{background:#81172d;color:white}

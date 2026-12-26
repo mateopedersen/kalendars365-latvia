@@ -65,7 +65,13 @@
 @media print{.zn .zn-bar,.zn-find,.zn [data-save],.zn-rail,.zn button{display:none}}
 
 
-.zn-card img:is([src$="/foto/ostapenko.jpg"],[src$="/foto/zagars.jpg"],[src$="/foto/lebrons.jpg"]){object-position:50% 23%}.zn-story>img[src*="/zinas/foto/"]{max-height:500px;object-fit:contain;background:#f7f3f1}.zn-story>.zn-credit{margin:6px 0 24px;font-size:.88rem;color:#57464d}
+.zn-story>img[src*="/zinas/foto/"]{max-height:500px;object-fit:contain;background:#f7f3f1}.zn-story>.zn-credit{margin:6px 0 24px;font-size:.88rem;color:#57464d}
+/* Keep the subject in frame when portrait photographs fill wide news cards. */
+.zn :is(.zn-card,.zn-roundup) img:is([src$="/foto/ostapenko.jpg"],[src$="/foto/prata-vetra.jpg"],[src$="/foto/baldone-teleskopa-kupols.jpg"]){object-position:50% 23%}
+.zn :is(.zn-card,.zn-roundup) img:is([src$="/foto/dzenifera-lopesa.jpg"],[src$="/foto/tiesnesi.jpg"],[src$="/foto/kristers-tobers.jpg"],[src$="/foto/ceturta-maija-ziedi.jpg"],[src$="/foto/mobilo-sakaru-tornis.jpg"],[src$="/tornis-800.webp"]){object-position:50% 5%}
+.zn :is(.zn-card,.zn-roundup) img:is([src$="/foto/intars-busulis.jpg"],[src$="/foto/zagars.jpg"],[src$="/foto/florbols.jpg"],[src$="/foto/volejbols.jpg"],[src$="/foto/bmx.jpg"],[src$="/flowers-960.webp"]){object-position:50% 12%}
+.zn :is(.zn-card,.zn-roundup) img:is([src$="/foto/volejbola-piespele.jpg"],[src$="/clock-960.webp"]){object-position:50% 18%}
+.zn :is(.zn-card,.zn-roundup) img[src$="/doma-pulkstenis-1200.webp"]{object-position:50% 92%}
 .zn .zn-card img[src$="/foto/zemgus.jpg"]{object-position:center 5%}
 
 .zn-story .zn-inline{color:#831b33;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:.16em}.zn-story .zn-inline:hover{color:#510c20;text-decoration-thickness:2px}
@@ -126,6 +132,7 @@
 .zn-story .zn-references{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr);gap:0 26px;counter-reset:source}
 .zn-story .zn-references li{padding:0;min-width:0;display:flex;counter-increment:source;margin:0;border-bottom:1px solid #ece4df}
 .zn-story .zn-references li a{flex:1;display:grid;align-items:center;gap:9px;grid-template-columns:auto minmax(0,1fr);padding:10px 0;font-size:.963rem}
+.zn-story .zn-references li a.has-file-action-icon{grid-template-columns:auto 24px minmax(0,1fr)}
 .zn-references li a:before{content:counter(source,decimal-leading-zero);font-size:.8rem;font-variant-numeric:tabular-nums;color:#8d344a;font-weight:750}
 .zn-references li a>span>span{display:block;font-size:.91rem;color:#594d50;font-weight:500;margin-top:.1em}
 .zn-references b{font-weight:750}
@@ -149,9 +156,10 @@
 .zn .zn-mast{flex-wrap:wrap;justify-content:space-between;gap:2px 14px;margin:0 0 9px}
 .zn-mast a,.zn-quick a,.zn-sports a,.zn-all a{text-decoration:none}
 .zn .zn-breadcrumbs{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;line-height:1.35;font-size:.88rem;color:#5f5358}
-.zn-breadcrumbs span[aria-hidden]{color:#b6a29e;font-weight:450}
+.zn-breadcrumbs span[aria-hidden]{color:#79656a;font-weight:450}
 .zn .zn-mast a{min-height:42px;gap:6px;font-weight:685;color:#5d2636;line-height:1.2}
 .zn .zn-mast a:is(:hover,[aria-current]){text-decoration:underline;text-underline-offset:4px}
+.zn .zn-utilities a[aria-current]:hover{color:#801432;text-decoration-thickness:2px}
 .zn-utilities{gap:2px 20px;flex-wrap:wrap;font-size:.91rem}
 .zn-utilities img{width:27px;height:27px;object-fit:contain}
 .zn-utilities b{font-size:.78rem;padding:3px 6px;border-radius:12px;background:#861936;color:#fff}
@@ -163,6 +171,9 @@
 .zn .zn-quick a:first-child{color:#921c36}
 .zn .zn-quick a:hover,.zn .zn-columns a:hover,.zn .zn-sports a:hover{color:#7f1635;background:#f9f2ed}
 .zn .zn-quick :is(a[aria-current],.zn-parent),.zn .zn-columns a[aria-current],.zn .zn-sports a[aria-current]{color:#801432;background:#f8e9e8;box-shadow:inset 0 -3px #8b1b38}
+.zn :is(.zn-quick,.zn-columns,.zn-sports,.zn-lanes) :is(a[aria-current],.zn-parent,button[aria-pressed=true]):hover{background:#f1dcdd;color:#64112a}
+.zn :is(.zn-tag,details:not(.zn-all)>summary):is(:hover,:focus-visible),.zn .zn-menu-row button[aria-pressed=true]:hover{text-decoration:underline;text-underline-offset:.18em}
+.zn :is(.zn-tag,details:not(.zn-all)>summary):focus-visible{outline:2px solid #85294a;outline-offset:2px}
 .zn .zn-all{margin:0;padding:0;border:0}
 .zn .zn-all summary{list-style:none;position:absolute;top:0;right:0;width:var(--more);background:#801832;color:white;cursor:pointer;padding:3px 7px;border:0;border-radius:0}
 .zn-all summary::-webkit-details-marker{display:none}
@@ -478,6 +489,7 @@
 .zn .zn-briefs small{flex-wrap:wrap;gap:2px 10px}
 .zn .zn-briefs img,.zn [data-found] img{width:100%;height:auto;object-fit:cover;border-radius:6px;aspect-ratio:1.22}
 .zn .zn-briefs img.zn-portrait,.zn [data-found] img.zn-portrait{object-position:50% 16%}
+.zn :is(.zn-briefs,.zn-rail,[data-found]) img.zn-clock-face{object-position:50% 92%}
 .zn [data-found] a{grid-template-columns:clamp(140px,20%,246px) minmax(0,1fr);padding:18px 0;font-size:clamp(1.12rem,1.65vw,1.44rem)}
 .zn [data-found] img{aspect-ratio:1.46}
 .zn [data-found] small,.zn .zn-roundup section p,.zn .zn-day-grid .zn-card p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;line-height:1.45;text-decoration:none}
@@ -529,8 +541,15 @@
 .zn .zn-viewing h2,.zn .zn-showtimes h2{margin-top:0}
 .zn .zn-viewing ul{padding:0;margin:0;list-style:none}
 .zn .zn-viewing li{margin:0;padding:.66em 0;border-top:1px solid #e0d3cf}
-.zn .zn-viewing :is(span,b),.zn .zn-showtimes td span{display:block}
-.zn .zn-viewing span,.zn .zn-showtimes td span{color:#654b54;margin:.23em 0}
+.zn .zn-viewing li>:is(span,b),.zn .zn-showtimes td span{display:block}
+.zn .zn-viewing li>span,.zn .zn-showtimes td span{color:#654b54;margin:.23em 0}
+.zn .zn-event-time{white-space:nowrap}
+.zn .zn-viewing li>a{display:flex;width:fit-content;align-items:center;min-height:36px}
+.zn .zn-showtimes th time{display:block;text-wrap:balance}
+.zn .zn-showtimes [data-show-field]{display:block;margin-top:1em;font-weight:700}
+.zn :is(.zn-showtimes,.zn-viewing) a{text-decoration:underline;text-underline-offset:.19em}
+.zn :is(.zn-showtimes,.zn-viewing) a:is(:hover,:focus-visible){color:#510c20;text-decoration-thickness:2px}
+.zn :is(.zn-showtimes,.zn-viewing) :is(a,input):focus-visible{outline:2px solid #85294a;outline-offset:2px}
 .zn .zn-showtimes input{display:block;width:100%;margin:.5em 0;border-radius:6px;text-align:left;cursor:text;font-weight:500}
 .zn .zn-showtimes table{border-collapse:collapse;width:100%;font-size:.92em;line-height:1.38;margin:.6em 0 1.1em;font-variant-numeric:tabular-nums;text-align:left}
 .zn .zn-showtimes caption{font-weight:770;text-align:left;padding:.72em;background:#771832;color:white}
@@ -540,6 +559,7 @@
 .zn .zn-showtimes td:nth-child(3){min-width:6.4em}
 .zn .zn-showtimes td:last-child{width:8.7em}
 .zn .zn-showtimes td a{display:inline-flex;align-items:center;min-height:44px;color:#821732;text-underline-offset:3px}
+@media(min-width:681px){.zn .zn-showtimes .zn-event-time{display:block}}
 @media(max-width:680px){
  .zn .zn-showtimes :is(table,tbody,caption){display:block}
  .zn .zn-showtimes thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}

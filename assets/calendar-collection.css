@@ -18,7 +18,7 @@
 .collection-explorer>summary>span:nth-child(2){flex:1;min-width:0}
 .collection-explorer>summary>span:last-child{font-size:17px;line-height:1;transition:transform .15s}
 .collection-explorer[open]>summary>span:last-child{transform:rotate(180deg)}
-.collection-explorer>summary small{display:block;margin-bottom:3px;font-size:9px;letter-spacing:.12em;color:#966d7b;font-weight:750}
+.collection-explorer>summary small{display:block;margin-bottom:3px;font-size:9px;letter-spacing:.12em;color:#764755;font-weight:750}
 .collection-explorer>summary strong{display:block;font-size:15px;line-height:1.35;overflow-wrap:anywhere}
 .collection-explorer-header{padding:14px 14px 7px;background:transparent}
 .collection-explorer-header>.eyebrow{font-size:9px;letter-spacing:.12em;color:#936275}
@@ -55,7 +55,7 @@
 .collection-period-nav{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:stretch;margin:24px 0}
 .collection-period-nav>a,.collection-period-nav>span{display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:10px 13px;border:1px solid #dfcdc9;border-radius:10px;background:#fffdf9;color:#7a2d44;font-size:12px;font-weight:750;text-decoration:none;line-height:1.35;text-align:center}
 .collection-period-nav>a:nth-child(2){background:#f2e5e4}.collection-period-nav>a>.icon{width:23px;height:23px;flex:none}
-.collection-period-nav>[aria-disabled]{color:#aea2a7;background:#f2eeeb;border-color:#e8ded8}
+.collection-period-nav>[aria-disabled]{color:#73666c;background:#f2eeeb;border-color:#e8ded8}
 .calendar-period-content{min-width:0;scroll-margin-top:24px}
 .calendar-period-content>.metrics-grid{margin-top:0}
 .collection-print-year{display:none}

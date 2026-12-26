@@ -3,7 +3,7 @@
 import {addDays,dateKey,daylight,shortDate,dayName,shortTime,duration,finite,temp,mm,pct,et} from './core.mjs';
 import {icon} from './ui.mjs';
 
-const fullDate=key=>shortDate(key)+' '+key.slice(0,4);
+const fullDate=key=>key.slice(0,4)+'. gada '+shortDate(key);
 const valid=value=>finite(value?.min)&&finite(value?.max)&&value.min<=value.max;
 const monthLength=key=>new Date(Date.UTC(+key.slice(0,4),+key.slice(5,7),0)).getUTCDate();
 export function outlook({data,days,meta},count){
@@ -52,14 +52,15 @@ export function horizon(model,count){
   if(count<=15)return {header:'',cells:''};
   const groups=outlook(model,count),end=groups.at(-1).dates.at(-1).key;
   const city=model.meta.place.name;
-  const available=model.days.filter(d=>d.available).length+groups.reduce((n,g)=>n+(g.source==='model'?g.dates.length:0),0);
+  const missing=model.days.filter(d=>!d.available).length;
+  const available=model.days.length-missing+groups.reduce((n,g)=>n+(g.source==='model'?g.dates.length:0),0);
   const targets=[16,30,45,60,75,90].filter(v=>v<=count);
   const firstClimate=groups.find(g=>g.source==='climate')?.dates[0].number;
   if(firstClimate&&!targets.includes(firstClimate)&&targets.every(v=>Math.abs(v-firstClimate)>3))targets.push(firstClimate);
   const header=`<div class="wx-horizon">
     <div><h3>${count} dienu kalendārs · ${et(city)}</h3>
     <p>${fullDate(model.days[0].key)} – ${fullDate(end)}</p></div>
-    <div class="wx-key"><span>Prognoze un modeļa aplēses (${available})</span>${firstClimate?`<span>Klimata normas (${groups.filter(g=>g.source==='climate').reduce((s,g)=>s+g.dates.length,0)})</span>`:''}</div>
+    <div class="wx-key"><span>Prognoze un modeļa aplēses (${available})</span>${firstClimate?`<span>Klimata normas (${groups.filter(g=>g.source==='climate').reduce((s,g)=>s+g.dates.length,0)})</span>`:''}${missing?`<span class="wx-key-missing">Bez prognozes (${missing})</span>`:''}</div>
     <div class="wx-day-jump" role="group" aria-label="Pāriet uz dienu">${targets.sort((a,b)=>a-b).map(i=>`<button type="button" data-wx-jump="${i}">${i}. diena</button>`).join('')}<a href="#stundas">Pa stundām ↓</a></div>
   </div>`;
   const cells=groups.map((g,i)=>{
@@ -68,9 +69,9 @@ export function horizon(model,count){
     const caption=climate?
       `<p>Stacija “${et(model.meta.station.name)}” · ${shortDate(g.from)} – ${shortDate(g.until)} · 1991–2020</p>
        <p>Vidējā temperatūra <strong>${temp(g.avg)}</strong>. Nokrišņi visā šajā periodā <strong>${mm(g.rain)}</strong>.</p>`:
-      '<p>Diennakts temperatūra un nokrišņi ir aptuveni. Jo tālāka diena, jo lielāka nenoteiktība.</p>';
+      '<p>Temperatūras un nokrišņu aplēses aptver 24 stundas no pusnakts pēc UTC. Jo tālāka diena, jo lielāka nenoteiktība.</p>';
     const warning=climate&&i===groups.findIndex(b=>b.source==='climate')?
-      '<p class="wx-plan-notice">Turpmāk redzamas ilggadējās vidējās maksimālās un minimālās temperatūras attiecīgajā mēneša daļā. Tās nerāda konkrētās dienas laikapstākļus. Saullēkts un saulriets aprēķināti katram datumam.</p>':'';
+      '<p class="wx-plan-notice">Klimata normas rāda ilggadējo vidējo maksimālo un minimālo temperatūru attiecīgajā periodā. Tās nerāda konkrētās dienas laikapstākļus. Saullēkts un saulriets aprēķināti katram datumam.</p>':'';
     return `<div class="wx-run wx-run-${g.source}">
        <div><h3>${climate?'Klimata normas':'Ilgtermiņa aplēse'} · ${range}</h3>${warning}${caption}</div>
        <a href="#prognoze" data-plan-top>Uz sākumu ↑</a></div>

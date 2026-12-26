@@ -44,7 +44,7 @@
 .footer-redesign .footer-connect-intro:after{content:"";position:absolute;z-index:-1;inset:9px;border:1px solid #ffe8c92b;border-radius:13px;pointer-events:none}
 .footer-redesign .footer-connect-art{display:block;flex:0 0 80px;width:80px;height:80px;max-width:none;filter:drop-shadow(0 7px 6px #36162645)}
 .footer-redesign .footer-connect-copy{min-width:0}
-.footer-redesign .footer-connect-eyebrow{margin:0 0 9px;color:#f0d0c8;font-size:9px;line-height:1.5;letter-spacing:.1em;font-weight:700}
+.footer-redesign .footer-connect-eyebrow{margin:0 0 9px;color:#ffe6dd;font-size:9px;line-height:1.5;letter-spacing:.1em;font-weight:700}
 .footer-redesign .footer-connect-copy h2{margin:0;color:#fffaf0;font-size:21px;line-height:1.4;letter-spacing:-.35px;font-weight:650}
 .footer-redesign .footer-connect-copy strong{color:#ffe3ae;font-weight:800}
 .footer-redesign .footer-about-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;min-width:0;padding:12px;align-content:center;font-size:14px;line-height:1.45;font-weight:700}

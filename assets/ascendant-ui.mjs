@@ -4,6 +4,7 @@ const calculationRevision = new URL(import.meta.url).search;
 const loadCore = () => calculation ||= import(`./ascendant-core.mjs${calculationRevision}`);
 const norm = value => value.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('lv').trim();
 const placeCache = new Map();
+const singular = n => n % 10 === 1 && n % 100 !== 11;
 const errors = {
   input: 'Ievadi derīgu dzimšanas datumu no 1900. līdz 2100. gadam un precīzu pulksteņa laiku.',
   coordinates: 'Pārbaudi koordinātas: platums ir starp −89,999° un 89,999°, garums no −180° līdz 180°.',
@@ -73,7 +74,7 @@ for (const root of roots) {
     show(list, matches.length > 0); cityInput.setAttribute('aria-expanded', String(matches.length > 0));
     cityInput.removeAttribute('aria-activedescendant');
     if (!matches.length && query) setText(placeStatus, 'Pilsēta nav atrasta. Mēģini tās vietējo nosaukumu vai ievadi koordinātas un laika joslu pats.');
-    else if (!selectedPlace) setText(placeStatus, query ? `Atrasti ${found.length} varianti. Izvēlies pilsētu sarakstā.` : 'Sāc rakstīt dzimšanas pilsētas nosaukumu.');
+    else if (!selectedPlace) setText(placeStatus, query ? `${singular(found.length) ? 'Atrasts' : 'Atrasti'} ${found.length} ${singular(found.length) ? 'variants' : 'varianti'}. Izvēlies pilsētu sarakstā.` : 'Sāc rakstīt dzimšanas pilsētas nosaukumu.');
   }
   async function loadCountry(code) {
     const request = ++cityLoad;
@@ -147,7 +148,7 @@ for (const root of roots) {
     event.preventDefault(); if (busy) return;
     closeList(); show(errorNode, false);
     if (!field('birthDate').value || !field('birthDate').validity.valid) return fail(errors.input, field('birthDate'));
-    if (!field('birthTime').value || !field('birthTime').validity.valid) return fail('Ievadi dzimšanas pulksteņa laiku. Ja tas nav zināms, drošu rezultātu iegūt nevar.', field('birthTime'));
+    if (!field('birthTime').value || !field('birthTime').validity.valid) return fail('Ievadi dzimšanas laiku. Bez tā ascendentu nevar droši noteikt.', field('birthTime'));
     let place;
     if (field('manual').checked) {
       const latitude = field('latitude').value.trim().replace(',', '.'), longitude = field('longitude').value.trim().replace(',', '.');
@@ -197,7 +198,10 @@ for (const root of roots) {
       const stability = $('[data-ascendant-stability]');
       let note = `Aprēķins ievadītajam dzimšanas brīdim. Ekliptiskais garums ${value.longitude.toLocaleString('lv-LV', {useGrouping:false,minimumFractionDigits: 2, maximumFractionDigits: 2})}°.`;
       const closeToCusp = value.cuspDistance < 1 / 60;
-      if (uncertainty) note = analysis.signs.length === 1 ? `± ${uncertainty} minūšu intervālā zīme nemainās: ${value.sign.name}.` : `± ${uncertainty} minūšu intervālā iespējamas zīmes: ${analysis.signs.map(sign => sign.name).join(', ')}. Precizē dzimšanas laiku.`;
+      if (uncertainty) {
+        const interval = `Norādītajā laika intervālā (± ${uncertainty} min)`;
+        note = analysis.signs.length === 1 ? `${interval} zīme nemainās (${value.sign.name}).` : `${interval} iespējamas vairākas zīmes (${analysis.signs.map(sign => sign.name).join(', ')}). Precizē dzimšanas laiku.`;
+      }
       if (closeToCusp) note += ' Ascendents atrodas mazāk nekā vienas loka minūtes attālumā no zīmes robežas. Zīmi nevar uzskatīt par droši noteiktu.';
       if (analysis.sensitive) note += ' Šajā vietā un laikā rezultāts ir īpaši jutīgs pret laika izmaiņām.';
       stability.textContent = note; stability.dataset.caution = String(closeToCusp || analysis.signs.length > 1 || analysis.sensitive);
@@ -215,7 +219,7 @@ for (const root of roots) {
       setText($('[data-ascendant-tz-version]'), core.timeZoneVersion);
       root.dataset.hasResult = 'true';
       show($('[data-ascendant-intro]'), false); show(result);
-      setText(feedback, `Ascendents: ${value.sign.name}, ${value.degrees} grādi un ${value.minutes} loka minūtes.${analysis.signs.length > 1 ? ' Laika kļūdas intervālā zīme var mainīties.' : ''}`);
+      setText(feedback, `Ascendents: ${value.sign.name}, ${value.degrees} ${singular(value.degrees) ? 'grāds' : 'grādi'} un ${value.minutes} loka ${singular(value.minutes) ? 'minūte' : 'minūtes'}.${analysis.signs.length > 1 ? ' Laika kļūdas intervālā zīme var mainīties.' : ''}`);
       result.focus({preventScroll: true});
       if (matchMedia('(max-width:680px)').matches) result.scrollIntoView({block: 'center', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth'});
     } catch (error) {

@@ -12,6 +12,14 @@ const instant=s=>typeof s==='string'?new Date(s+'T12:00:00Z'):s;
 export const dayName=s=>cap(week.format(instant(s)));
 export const shortDate=s=>dates.format(instant(s));
 export const shortTime=t=>hours.format(t);
+// Latvia repeats one local hour in autumn. Keep the offset on readings
+// for either occurrence, even if the first one has already passed.
+export function readingTime(t) {
+  const clock=shortTime(t);
+  if(shortTime(t-H)!==clock&&shortTime(t+H)!==clock)return clock;
+  const offset=(24+Number(clock.slice(0,2))-new Date(t).getUTCHours())%24;
+  return `${clock} (UTC+${offset})`;
+}
 export const stamp=t=>finite(t)?brief.format(t)+' '+shortTime(t):'—';
 export const duration=min=>Math.floor(min/60)+' st. '+min%60+' min.';
 export const cap=s=>s.charAt(0).toLocaleUpperCase('lv')+s.slice(1);
@@ -54,7 +62,9 @@ export function forecastDays(data,now=Date.now()) {
     if(!byDay.has(k))byDay.set(k,[]);
     byDay.get(k).push(v);
   }
-  for(const d of data?.daily?.values||[])daily.set(dateKey(new Date(d.t)),d);
+  for(const d of data?.daily?.values||[]){
+    if(finite(d.t)&&finite(d.min)&&finite(d.max)&&d.min<=d.max)daily.set(dateKey(new Date(d.t)),d);
+  }
   return Array.from({length:15},(_,i)=>{
     const key=addDays(today,i),list=byDay.get(key)||[],d=daily.get(key);
     const hourly=list.filter(v=>v.step===1), allHours=hourly.length===list.length;
@@ -62,20 +72,27 @@ export function forecastDays(data,now=Date.now()) {
     const complete=allHours&&hourly.length>0&&hourly.every((v,j)=>v.t===from+j*H&&finite(v.rain))&&hourly.at(-1).t+H===+end;
     const official=d&&!complete;
     const amounts=complete?hourly.reduce((s,v)=>s+v.rain,0):official?d.rain:undefined;
-    const high=official?d.max:extreme(list.flatMap(v=>[v.temp,v.max]),'max');
-    const low=official?d.min:extreme(list.flatMap(v=>[v.temp,v.min]),'min');
+    // A six-hour interval can extend into tomorrow. Only its instantaneous
+    // temperature belongs to this date when the full interval does not fit.
+    const bounds=list.filter(v=>v.t+v.step*H<=+end);
+    const temperatures=list.map(v=>v.temp);
+    const high=official?d.max:extreme(temperatures.concat(bounds.map(v=>v.max)),'max');
+    const low=official?d.min:extreme(temperatures.concat(bounds.map(v=>v.min)),'min');
     const chance=official?d.chance:undefined;
     const gust=extreme(list.map(v=>v.gust),'max'),speed=extreme(list.map(v=>v.wind),'max');
     const summary=list.length?representative(list):!official?conditions(''):
       {kind:d.rain>0?'precipitation-drop':'unknown',sky:d.rain>0?'rain':'partly-cloudy',
        label:!finite(d.rain)?'Diennakts aplēse':d.rain>0?'Iespējami nokrišņi':'Bez būtiskiem nokrišņiem'};
     return {i,key,day:i===0?'Šodien':i===1?'Rīt':dayName(key),list,hourly,summary,high,low,
-      chance,amounts,gust,speed,daily:official?d:null,partial:i===0&&from!==+start,
-      available:finite(high)&&finite(low),complete,from,until:+end};
+      chance,amounts,gust,speed,daily:official?d:null,partial:!official&&i===0&&list.length>0&&list[0].t!==+start,
+      available:finite(high)&&finite(low),complete,from:official?d.t:list[0]?.t??from,until:official?d.t+24*H:+end};
   });
 }
 export function rainAnswer(day) {
-  if(!day?.complete)return 'Šai dienai vēl nav pilnas stundas prognozes. Nokrišņu daudzumu var pārbaudīt radara kartē.';
+  if(!day?.complete){
+    if(day?.daily&&finite(day.amounts))return `Diennakts aplēse no plkst. ${shortTime(day.from)} līdz nākamās dienas plkst. ${shortTime(day.until)} ir ${mm(day.amounts)} nokrišņu. Precīzs nokrišņu laiks nav zināms.`;
+    return 'Prognoze pa stundām nav pieejama visam periodam. Nokrišņus var pārbaudīt radara kartē.';
+  }
   const wet=day.hourly.filter(s=>s.rain>0),rain=wet.filter(s=>/rain|sleet/.test(s.symbol));
   const span=day.partial?'Līdz pusnaktij':'Dienas gaitā';
   const peak=extreme(day.hourly.map(v=>v.chance),'max');
@@ -83,7 +100,7 @@ export function rainAnswer(day) {
   if(!wet.length)return span+' modelis neuzrāda nokrišņus.'+likelihood;
   const first=rain[0]||wet[0],label=first.symbol?conditions(first.symbol).label.toLocaleLowerCase('lv'):'nokrišņi';
   const max=wet.reduce((a,b)=>a.rain>=b.rain?a:b);
-  return `Ap plkst. ${shortTime(first.t)} prognozēts šāds laiks – ${label}. ${span} prognozēti ${mm(day.amounts)} nokrišņu. Visvairāk nokrišņu no plkst. ${shortTime(max.t)} līdz ${shortTime(max.t+H)} (${mm(max.rain)}).`+likelihood;
+  return `Ap plkst. ${readingTime(first.t)} prognozēts šāds laiks – ${label}. ${span} prognozēti ${mm(day.amounts)} nokrišņu. Visvairāk nokrišņu no plkst. ${readingTime(max.t)} līdz ${readingTime(max.t+H)} (${mm(max.rain)}).`+likelihood;
 }
 export function daylight(key,p) {
   const {sun,daylightMinutes}=citySky(key,p);

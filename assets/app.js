@@ -228,7 +228,13 @@ function printDateFor(options,selectedDate){
 }
 function retireAppearancePreference(record){if(!record||typeof record!=='object'||!Object.prototype.hasOwnProperty.call(record,'theme'))return {record,changed:false};const cleaned={...record};delete cleaned.theme;return {record:cleaned,changed:true}}
 function publicEventsForDate(records,date){if(!parse(date)||!Array.isArray(records))return [];return records.filter(e=>e&&parse(e.date)&&parse(e.end||e.date)&&e.date<=date&&(e.end||e.date)>=date&&(/^[\/]pasakumi\/[a-z0-9-]+\/$/.test(e.url||'')||e.url==='/svetki-un-tradicijas/staro-riga/')).map(e=>({...e,category:'event',readonly:true,publicEvent:true,dayOff:false,instance:date,continuation:date>e.date,time:'',title:e.title}));}
-function publicEventMarkup(e){const range=e.date<'2027-01-01'&&e.end>='2027-01-01'&&e.continuation?'Līdz '+fmtDate(e.end):e.end&&e.end!==e.date?fmtDate(e.date)+'–'+fmtDate(e.end):fmtDate(e.date),status=e.continuation?'Turpinās':'Sākums';return `<div class="plan-event plan-event--public"><span class="public-event-status">${esc(e.end&&e.end!==e.date?status:'Pasākums')}</span><div class="public-event-info"><a class="public-event-title" href="${esc(e.url)}">${esc(e.title)}</a><small>${esc(range)}</small><p>${esc(e.place||'')}<br>${esc(e.schedule||'')}</p><a class="public-event-guide" href="${esc(e.url)}">Atvērt ceļvedi</a></div></div>`;}
+function eventEndLabel(value){
+ const date=parse(value);
+ if(!date)return '';
+ const months=['janvārim','februārim','martam','aprīlim','maijam','jūnijam','jūlijam','augustam','septembrim','oktobrim','novembrim','decembrim'];
+ return `${date.getUTCFullYear()}. gada ${date.getUTCDate()}. ${months[date.getUTCMonth()]}`;
+}
+function publicEventMarkup(e){const range=e.date<'2027-01-01'&&e.end>='2027-01-01'&&e.continuation?'Līdz '+eventEndLabel(e.end):e.end&&e.end!==e.date?fmtDate(e.date)+'–'+fmtDate(e.end):fmtDate(e.date),status=e.continuation?'Turpinās':'Sākums';return `<div class="plan-event plan-event--public"><span class="public-event-status">${esc(e.end&&e.end!==e.date?status:'Pasākums')}</span><div class="public-event-info"><a class="public-event-title" href="${esc(e.url)}">${esc(e.title)}</a><small>${esc(range)}</small><p>${esc(e.place||'')}<br>${esc(e.schedule||'')}</p><a class="public-event-guide" href="${esc(e.url)}">Atvērt ceļvedi</a></div></div>`;}
 function publicHolidaysForDate(records,date){return records.filter(record=>record.date===date&&record.dayOff===true)}
 // Use the same public holiday labels in narrow cells, server snapshots and the interactive month.
 function monthLabelList(dates,eventsOnDate){

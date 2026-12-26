@@ -1,4 +1,4 @@
-import {H,et,finite,num,units,temp,mm,pct,wind,shortDate,shortTime,stamp,duration,longDirection,daylight,months,addDays,trip,dateKey,conditions,dayName} from './core.mjs';
+import {H,et,finite,num,units,temp,mm,pct,wind,shortDate,shortTime,readingTime,stamp,duration,longDirection,daylight,months,addDays,trip,dateKey,conditions,dayName} from './core.mjs';
 import {url,icon,outside,field,link,options,table,search,loading,kindName,roadsMap,chevron,instrument} from './ui.mjs';
 import {climateFigure} from './visual.mjs';
 import {next12} from './forecast.mjs';
@@ -38,7 +38,7 @@ export function journey(model,dest,key,hour,dur,other) {
   const info=(data,place,t)=>{
     const s=data?.hourly?.values?.find(s=>s.step===1&&s.t===t);
     if(!s)return '';
-    return `<p><b>${et(place.name)}</b> · ${shortTime(t)}–${shortTime(t+H)} · ${et(conditions(s.symbol).label.toLowerCase())}, ${temp(s.temp)}, nokrišņi ${mm(s.rain)}, vējš ${wind(s.wind)}.</p>`;
+    return `<p><b>${et(place.name)}</b> · ${readingTime(t)}–${readingTime(t+H)} · ${et(conditions(s.symbol).label.toLowerCase())}, ${temp(s.temp)}, nokrišņi ${mm(s.rain)}, vējš ${wind(s.wind)}.</p>`;
   };
   const margin=j.ok?`Pēc atgriešanās līdz agrākajam saulrietam paliks ${duration(j.margin)}.`:j.start<j.rise?'Izbraukšanas brīdī vismaz vienā vietā saule vēl nebūs uzlēkusi.':'Atgriešanās laiks ir pēc agrākā saulrieta.';
   const extra=j.latest>=j.rise?`Vēlākais sākums bez laika rezerves ir plkst. ${shortTime(j.latest)}.`:'Izbrauciens ir ilgāks par kopīgo gaišo laiku.';
@@ -51,7 +51,7 @@ export function journey(model,dest,key,hour,dur,other) {
       <div class="wx-scale"><span>0</span><span>6</span><span>12</span><span>18</span><span>24</span></div>
       <p class="wx-note">Dzeltenā josla rāda dienas gaismu, rāmītis — izbraucienu līdz pusnaktij.</p>
     </div>
-    <div><h3>${shortDate(key)} · ${shortTime(j.start)}–${shortTime(j.finish)}${dateKey(new Date(j.finish))!==key?' (+1 diena)':''}</h3>
+    <div><h3>${shortDate(key)} · ${readingTime(j.start)}–${readingTime(j.finish)}${dateKey(new Date(j.finish))!==key?' (+1 diena)':''}</h3>
       <p><strong>${margin}</strong> ${extra}</p>
       ${info(model.data,origin,j.start)}${info(other,dest,j.start+Math.floor(dur/2)*H)}
       <a href="${url(dest)}">Prognoze galamērķī · ${et(dest.name)}</a>
@@ -142,7 +142,7 @@ export function roads(model) {
     <p class="wx-note">Seguma stāvokli norāda attiecīgajam ceļa posmam. Temperatūra un redzamība mērīta atsevišķā punktā. Attālums līdz stacijai norādīts taisnā līnijā.</p>
     <h3>Laika prognoze braucienam</h3>
     <p>Prognoze attiecas uz izvēlēto vietu. Ceļa seguma stāvokli braukšanas laikā pārbaudi LVC kartē.</p>
-    ${rows.length?table('Tuvākās stundas',['Laiks','Gaiss','Nokrišņi','Vēja brāzmas','Mitrums'],rows.map(v=>[shortTime(v.t),temp(v.temp),mm(v.rain),wind(v.gust),pct(v.humidity)])):'<p>Stundu dati vēl nav pieejami.</p>'}
+    ${rows.length?table('Tuvākās stundas',['Laiks','Gaiss','Nokrišņi','Vēja brāzmas','Mitrums'],rows.map(v=>[readingTime(v.t),temp(v.temp),mm(v.rain),wind(v.gust),pct(v.humidity)])):'<p>Stundu dati vēl nav pieejami.</p>'}
     </section>`;
 }
 export function nearby(meta) {

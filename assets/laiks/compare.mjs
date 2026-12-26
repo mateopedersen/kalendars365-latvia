@@ -15,7 +15,7 @@ export function comparison(model) {
     <p>Izvēlies divas vietas un ceļojuma datumus. Salīdzini temperatūru, nokrišņus, vēju un laiku līdz saulrietam.</p>
     <div class="wx-route">
       ${choice([p.name,...meta.parents.slice().reverse().map(t=>t.name)].join(', '),'Pirmā vieta','from',p.slug)}
-      <button class="wx-action wx-swap" type="button" aria-label="Mainīt vietas secību" data-swap>⇄</button>
+      <button class="wx-action wx-swap" type="button" aria-label="Samainīt vietas" data-swap>⇄</button>
       ${choice(selected[1],'Otrā vieta','to',selected[0])}
     </div>
     <div class="wx-range">
@@ -43,12 +43,16 @@ export function pairsFor(first,second,start,end) {
 export function comparisonResults(a,b,pairs) {
   const good=pairs.filter(([x,y])=>[x.amounts,y.amounts].every(finite)&&!!x.daily===!!y.daily);
   const full=good.filter(([x,y])=>!x.partial&&!y.partial);
+  const count=full.length||good.length;
+  const periods=count===1?'Salīdzināta viena diena':`Salīdzinātas ${count} dienas`;
+  const partial=pairs.some(([x,y])=>x.partial||y.partial);
+  const daily=pairs.some(([x,y])=>x.daily||y.daily);
   const top=(full.length?full:good).slice().sort(([x,y],[u,v])=>x.amounts+y.amounts-u.amounts-v.amounts||x.key.localeCompare(u.key))[0];
   const summary=top?`<div class="wx-box"><h3>Mazākā prognozētā nokrišņu summa abās vietās</h3>
     <p><strong>${shortDate(top[0].key)}${top[0].partial?' (atlikusī diena)':''}</strong> · ${et(a.name)} ${mm(top[0].amounts)} un ${et(b.name)} ${mm(top[1].amounts)}.</p>
-    <p class="wx-note">Salīdzinātas ${full.length||good.length} dienas ar vienādiem intervāliem${full.length?' bez nepilnās šodienas':''}. Vienādas summas gadījumā rādīts agrākais datums.</p></div>`:'';
+    <p class="wx-note">${periods} ar vienādiem datu intervāliem abās vietās.${full.length&&partial?' Šodienas nepilno prognozi neiekļāvām.':''}${count>1?' Vienādas summas gadījumā rādīts agrākais datums.':''}</p></div>`:'';
   return `${summary}<div class="wx-compare-bar"><h3>Laika prognoze · ${shortDate(pairs[0][0].key)} – ${shortDate(pairs.at(-1)[0].key)}</h3><button type="button" class="wx-action" data-copy-route>Kopēt saiti</button><span role="status" data-copy-info></span></div>
-  <p class="wx-note">Vispirms norādīta augstākā, tad zemākā temperatūra. Šodienai redzama atlikušās dienas daļa. Tālākām dienām prognoze ir aptuvena.</p>
+  <p class="wx-note">Vispirms norādīta augstākā, tad zemākā temperatūra.${partial?' Šodienas stundu prognoze aptver atlikušo dienas daļu.':''}${daily?' Diennakts aplēses aptver 24 stundas no pusnakts pēc UTC.':''}</p>
   <div class="wx-matrix">
     <div class="wx-matrix-labels"><span>Datums</span>${[a,b].map(p=>`<a href="${url(p)}">${et(p.name)}<small>${et(p.label?.slice(p.name.length+2)||'')}</small></a>`).join('')}</div>
     ${pairs.map(([x,y])=>`<article class="wx-matrix-day"><h4>${dayName(x.key)} <time datetime="${x.key}">${shortDate(x.key)}</time></h4>${reading(x,a)}${reading(y,b)}</article>`).join('')}

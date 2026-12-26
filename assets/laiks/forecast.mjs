@@ -1,18 +1,20 @@
-import {H,et,finite,num,units,temp,mm,pct,wind,shortDate,shortTime,stamp,duration,direction,conditions,rainAnswer,daylight,driest,weekend,periods,dateKey,dayName,rigaInstant,addDays} from './core.mjs';
+import {H,et,finite,num,units,temp,mm,pct,wind,shortDate,shortTime,readingTime,stamp,duration,direction,conditions,rainAnswer,daylight,driest,weekend,periods,dateKey,dayName,rigaInstant,addDays} from './core.mjs';
 import {outside,chevron,icon,instrument,field,link,options,table,scene,weatherScene,identify,radarButton,warnings} from './ui.mjs';
 
 import {horizon} from './calendar.mjs';
 
+const slotLabel=t=>readingTime(t).replace(/ \((UTC\+\d+)\)/,'<small>$1</small>');
 const near=(data,now)=>data?.hourly?.values?.filter(v=>v.t>=Math.floor(now/H)*H&&v.step===1)??[];
-export const next12=(data,now)=>near(data,now).slice(0,12);
+// A gap must not move the end of the 12-hour chart into a later period.
+export const next12=(data,now)=>near(data,now).filter(v=>v.t<(Math.floor(now/H)+12)*H).slice(0,12);
 export const total=slots=>slots.length===12&&slots.every((v,i)=>v.t===slots[0].t+i*H&&finite(v.rain))?slots.reduce((s,v)=>s+v.rain,0):undefined;
 export function current(model) {
   const {meta,days,data,now}=model,{place,loc}=meta,today=days[0],s=near(data,now)[0],sun=daylight(today.key,place);
   const active=s?.t===Math.floor(now/H)*H?s:null;
   const how=conditions(active?.symbol);
   const heading=loc?'Laikapstākļi '+loc:'Laikapstākļi · '+place.name;
-  const clock=active?`Prognoze plkst. ${shortTime(active.t)}`:'Dienas gaisma';
-  const main=active?`<div class="wx-temp">${icon(how.kind)}<strong>${temp(active.temp)}</strong></div><div class="wx-sky-label">${et(how.label)}${finite(active.feels)?` <span>· Sajūtu temperatūra ${temp(active.feels)}</span>`:''}</div>`:
+  const clock=active?`Prognoze plkst. ${readingTime(active.t)}`:'Dienas gaisma';
+  const main=active?`<div class="wx-temp">${icon(how.kind)}<strong>${temp(active.temp)}</strong></div><div class="wx-sky-label">${et(how.label)}${finite(active.feels)?` <span>Sajūtu temperatūra ${temp(active.feels)}</span>`:''}</div>`:
     `<div class="wx-temp wx-sun-times">${icon('sun')}<strong>${shortTime(sun.rise)}–${shortTime(sun.set)}</strong></div><div class="wx-sky-label">Saullēkts un saulriets pēc Latvijas laika</div>`;
   const line=active?[['Vējš',wind(active.wind)],['Brāzmas',wind(active.gust)],['Mitrums',pct(active.humidity)],['Nokrišņi stundā',mm(active.rain)]]:
     [['Gaismas ilgums',duration(sun.minutes)],['Datums',shortDate(today.key)]];
@@ -24,7 +26,7 @@ export function current(model) {
     </div>
     <div class="wx-now-data">
       <div>${line.map(([k,v])=>field(k,v)).join('')}</div>
-      <p>${active?`Atjaunināts ${stamp(data.hourly.updated)}${data.hourly.delayed?' · Dati kavējas':''}`:'Pašreizējā stundas prognoze nav pieejama.'}</p>
+      <p>${active?`Atjaunināts ${stamp(data.hourly.updated)}${data.hourly.delayed?' · Dati kavējas':''}`:'Prognoze šai stundai nav pieejama.'}</p>
       <div class="wx-inline">${outside(warnings,'Latvijas brīdinājumi') }</div>
     </div>
   </section>`;
@@ -35,15 +37,16 @@ function qaAnswer(meta,days) {
   const suffix=meta.loc?' '+meta.loc:'';
   const temps=tomorrow.available?` Rīt temperatūra būs robežās no ${temp(tomorrow.low)} līdz ${temp(tomorrow.high)}.${finite(tomorrow.amounts)?` Prognozētais nokrišņu daudzums ir ${mm(tomorrow.amounts)}.`:''}`:'';
   const available=days.filter(d=>d.available);
-  const range=available.length>1?`<p>Laikā no ${shortDate(available[0].key)} līdz ${shortDate(available.at(-1).key)} prognozētā zemākā temperatūra ir ${temp(Math.min(...available.map(d=>d.low)))}, augstākā — ${temp(Math.max(...available.map(d=>d.high)))}. <a href="#15-dienam" data-period="15">Skatīt 15 dienu prognozi</a></p>`:'';
+  const range=available.length>1?`<p><strong>${shortDate(available[0].key)} – ${shortDate(available.at(-1).key)}</strong> · Zemākā prognozētā temperatūra ir ${temp(Math.min(...available.map(d=>d.low)))}, augstākā — ${temp(Math.max(...available.map(d=>d.high)))}. <a href="#15-dienam" data-period="15">Skatīt 15 dienu prognozi</a></p>`:'';
   return `<div class="wx-answers">
-    <div><h2>Vai šodien${et(suffix)} līs?</h2><p>${et(rainAnswer(today))}</p></div>
+    <div><h2>Vai šodien${et(suffix)} būs nokrišņi?</h2><p>${et(rainAnswer(today))}</p></div>
     <div><h2>Kāds laiks gaidāms rīt?</h2><p>${temps||'Vēl gaidām rītdienas prognozi.'} Saule lēks plkst. ${shortTime(daylight(tomorrow.key,meta.place).rise)}.</p></div>
     ${range}</div>`;
 }
 function card(d,wide=false) {
   const info=d.summary,sky=d.list.find(s=>conditions(s.symbol).kind===info.kind)||d.list[0];
   const hr=d.list.length>0;
+  const interval=!d.hourly.length?'Pa 6 stundām':d.hourly.length===d.list.length?'Pa stundām':'1 un 6 st.';
   const last=finite(d.gust)?['Brāzmas',wind(d.gust)]:finite(d.chance)?['Varbūtība',pct(d.chance)]:['Vējš',wind(d.speed)];
   return `<article data-day-key="${d.key}" data-kind="${d.available?'forecast':'missing'}" class="wx-card${wide?' wx-card-wide':''}">
     <div class="wx-card-sky">${d.available?scene(info,sky?.wind,sky?.rain,sky?.bearing):'<div class="wx-scene wx-bg-night"></div>'}
@@ -53,8 +56,8 @@ function card(d,wide=false) {
     <div class="wx-card-data">
     ${d.available?`<div class="wx-pair">${field('Augstākā',temp(d.high),'wx-hi')}${field('Zemākā',temp(d.low),'wx-lo')}</div>
     <div class="wx-pair">${field('Nokrišņi',mm(d.amounts))}${field(...last)}</div>
-    ${hr?`<a class="wx-action" data-date="${d.key}" href="#stundas">${d.hourly.length?'Pa stundām':'Pa 6 stundām'} ${chevron}</a>`:
-    `<details><summary>Diennakts dati</summary><p>Prognoze no plkst. ${shortTime(d.daily.t)} līdz nākamās dienas plkst. ${shortTime(d.daily.t+24*H)}.${finite(d.daily.frost)?` Sala varbūtība ${pct(d.daily.frost)}.`:''}</p></details>`}`:'<p>Dienas dati vēl nav pieejami.</p>'}
+    ${hr?`<a class="wx-action" data-date="${d.key}" href="#stundas">${interval} ${chevron}</a>`:
+    `<details><summary>Diennakts dati</summary><p>Prognoze no plkst. ${readingTime(d.daily.t)} līdz nākamās dienas plkst. ${readingTime(d.daily.t+24*H)}.${finite(d.daily.frost)?` Sala varbūtība ${pct(d.daily.frost)}.`:''}</p></details>`}`:'<p>Dienas dati vēl nav pieejami.</p>'}
     </div>
   </article>`;
 }
@@ -63,8 +66,9 @@ export function dayCards(model,n=5) {
   const {days,meta}=model,available=days.slice(0,n).filter(d=>d.available);
   const {header,cells}=horizon(model,n);
   const first=days[0];
-  let note=first.partial&&first.available?`Šodienas aprēķins ietver tikai atlikušo dienas daļu, sākot no plkst. ${shortTime(first.from)}. `:'';
-  if(days.slice(0,n).some(d=>d.daily))note+=`Diennakts prognoze aptver 24 stundas no plkst. 00.00 pēc UTC. Jo tālāks datums, jo lielāka nenoteiktība. Atjaunināts ${stamp(model.data.daily.updated)}. `;
+  let note=first.partial&&first.available?`Šodienas aprēķinā izmantoti dati no plkst. ${readingTime(first.from)}. `:'';
+  const firstDaily=days.slice(0,n).find(d=>d.daily);
+  if(firstDaily)note+=`Diennakts aplēses aptver 24 stundas no pusnakts pēc UTC. Pirmais šāds periods pēc Latvijas laika sākas plkst. ${readingTime(firstDaily.from)} (${shortDate(firstDaily.key)}). Atjaunināts ${stamp(model.data.daily.updated)}. `;
   return `${header}<div class="wx-cards" data-count="${n}">${days.slice(0,n).map(d=>card(d,n===1)).join('')}${cells}</div>
   ${available.length?`<p class="wx-note">${note}<a href="#avoti">Dati un aprēķini</a></p>`:`<p class="wx-box">Laika prognozes dati kavējas. <button type="button" class="wx-action" data-wx-refresh>Mēģināt vēlreiz</button></p>`}
   `;
@@ -82,15 +86,15 @@ export function forecastSection(model,n=5) {
 }
 export function hourlyDetail(v) {
   const info=conditions(v.symbol);
-  return `<div class="wx-condition">${icon(info.kind)}<strong>${shortTime(v.t)} · ${et(info.label)}</strong></div>${field('Temperatūra',temp(v.temp))}${field('Sajūtu',temp(v.feels))}${field('Nokrišņi '+v.step+' st.',mm(v.rain))}${field('Vējš',wind(v.wind))}${field('Mitrums',pct(v.humidity))}`;
+  return `<div class="wx-condition">${icon(info.kind)}<strong>${readingTime(v.t)} · ${et(info.label)}</strong></div>${field('Temperatūra',temp(v.temp))}${field('Sajūtu temperatūra',temp(v.feels))}${field('Nokrišņi '+v.step+' st.',mm(v.rain))}${field('Vējš',wind(v.wind))}${field('Mitrums',pct(v.humidity))}`;
 }
 export function hoursList(day,index=0) {
   if(!day?.list.length)return '<p>Stundu dati pagaidām nav pieejami.</p>';
   return `<div class="wx-hour-detail" aria-live="polite">${hourlyDetail(day.list[index])}</div>
   <div class="wx-slider">
     <button type="button" data-slide="-1" aria-label="Iepriekšējais laiks"${index?'':' disabled'}>${chevron}</button>
-    <div class="wx-track">${day.list.map((v,i)=>`<button type="button" class="wx-slot" data-hour="${i}" aria-pressed="${i===index}" aria-label="${shortTime(v.t)}, ${et(conditions(v.symbol).label)}, ${temp(v.temp)}"><span>${shortTime(v.t)}</span>${icon(conditions(v.symbol).kind)}<strong>${num(v.temp)}°</strong></button>`).join('')}</div>
-    <button type="button" data-slide="1" aria-label="Nākamais laiks"${day.list.length<2?' disabled':''}>${chevron}</button>
+    <div class="wx-track">${day.list.map((v,i)=>`<button type="button" class="wx-slot" data-hour="${i}" aria-pressed="${i===index}" aria-label="${readingTime(v.t)}, ${et(conditions(v.symbol).label)}, ${temp(v.temp)}"><span>${slotLabel(v.t)}</span>${icon(conditions(v.symbol).kind)}<strong>${num(v.temp)}°</strong></button>`).join('')}</div>
+    <button type="button" data-slide="1" aria-label="Nākamais laiks"${index===day.list.length-1?' disabled':''}>${chevron}</button>
   </div>${day.list.some(v=>v.step===6)?'<p class="wx-note">Tālākās prognozes dotas ar sešu stundu soli. Temperatūra attiecas uz norādīto laiku, nokrišņi — uz visu norādīto intervālu.</p>':''}`;
 }
 function hourSection({days}) {
@@ -111,7 +115,7 @@ export function weekendSection(model) {
 
 
 export function rainDetail(v) {
-  return `<strong>${shortTime(v.t)}–${shortTime(v.t+H)}</strong> · Nokrišņi ${mm(v.rain)}${finite(v.chance)?' · Nokrišņu varbūtība '+pct(v.chance):''}${finite(v.thunder)?' · Negaisa varbūtība '+pct(v.thunder):''}`;
+  return `<strong>${shortDate(dateKey(new Date(v.t)))} · ${readingTime(v.t)}–${readingTime(v.t+H)}</strong> · Nokrišņi ${mm(v.rain)}${finite(v.chance)?' · Nokrišņu varbūtība '+pct(v.chance):''}${finite(v.thunder)?' · Negaisa varbūtība '+pct(v.thunder):''}`;
 }
 export function rainfall(model) {
   const {meta,data,now}=model,slots=next12(data,now),amount=total(slots),best=driest(data?.hourly?.values||[],meta.place,now);
@@ -120,13 +124,13 @@ export function rainfall(model) {
   const body=slots.length?`<div class="wx-rain-chart">${slots.map((v,i)=>{
     const kind=/snow/.test(v.symbol)?'precipitation-flake':'precipitation-drop';
     const h=finite(v.rain)&&v.rain>0?Math.max(6,Math.round(v.rain/maxRain*40)):0;
-    return `<button type="button" class="wx-slot" data-rain-step="${i}" aria-pressed="${i===0}"><strong>${shortTime(v.t)}</strong>
+    return `<button type="button" class="wx-slot" data-rain-step="${i}" aria-pressed="${i===0}"><strong>${slotLabel(v.t)}</strong>
     <svg viewBox="0 0 52 50" aria-hidden="true"><rect x="4" y="${46-h}" width="44" height="${h||2}" rx="3" fill="${h?'#4684a2':'#a0b3ba'}"/>${h?`<use href="#k365-wx-${kind}" width="25" height="25" x="14" y="1"/>`:''}</svg><span>${mm(v.rain)}</span></button>`;
   }).join('')}</div><p aria-live="polite" data-rain-detail>${rainDetail(slots[0])}</p>`:
   '<p>Stundas prognoze vēl nav pieejama. Apskati nokrišņu radaru.</p>';
   return `<section id="nokrisni" class="wx-block">
     <div class="wx-line"><h2>Nokrišņi nākamajās 12 stundās</h2>${radarButton}</div>
-    ${finite(amount)?`<p class="wx-large">Kopā prognozēti ${mm(amount)} nokrišņu.</p>`:''}
+    ${finite(amount)?`<p class="wx-large">Kopā prognozēti ${mm(amount)} nokrišņu.</p>`:slots.length?'<p class="wx-note">Dažām stundām trūkst datu, tāpēc 12 stundu summu nerādām.</p>':''}
     ${body}
     ${best?`<div class="wx-window"><div><h3>Kad dienas gaismā būs vismazāk nokrišņu?</h3>
     <strong>${shortDate(best.key)} · ${shortTime(best.t)}–${shortTime(best.end)}</strong><p>Šajās divās stundās gaidāmi ${mm(best.rain)} nokrišņu. Salīdzināti gaišie divu stundu posmi tuvāko 36 stundu laikā.</p>

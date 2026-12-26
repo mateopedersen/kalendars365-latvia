@@ -38,7 +38,7 @@
 .hub-month-table td a{position:relative;display:grid;gap:3px;min-height:69px;padding:12px 25px 10px 12px;color:#342d34}
 .hub-month-table td a:hover{background:#fcf0f0;color:#7d2038}
 .hub-month-table td strong{font-size:13px;line-height:1.3}
-.hub-month-table td a>span:not(.hub-cell-arrow){color:#7c747b;font-size:10px;line-height:1.4}
+.hub-month-table td a>span:not(.hub-cell-arrow){color:#655e65;font-size:10px;line-height:1.4}
 .hub-cell-arrow{position:absolute;right:10px;top:12px;color:#9b5969}
 .hub-month-table [hidden]{display:none!important}
 .hub-related{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 10px}
