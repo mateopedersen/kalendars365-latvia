@@ -88,7 +88,7 @@ export function matchReport(story,sheet,link){
  const body=[
   ['Pirmie vārti un rezultāts līdz pārtraukumam',
    'Pirmais vārtu guvums fiksēts spēles laikā '+first.time+'. Vārtus guva '+first.player+' (“'+side[first.side].name+'”), un uz tablo parādījās '+first.score+'. Pirmajā pārtraukumā rezultāts bija '+by(1)+'.',
-   'Spēles norises vieta — '+place+'. Latvijas Florbola savienības protokolā vispirms norādīta mājiniece “'+h.name+'”, pēc tam viesu komanda “'+a.name+'”. Šādā secībā zemāk lasāmi arī abu komandu rādītāji.'],
+   'Spēles norises vieta bija '+place+'. Latvijas Florbola savienības protokolā vispirms norādīta mājiniece “'+h.name+'”, pēc tam viesu komanda “'+a.name+'”. Šādā secībā zemāk lasāmi arī abu komandu rādītāji.'],
   ['Spēles gaita pa trešdaļām',
    'Pirmajā periodā metienu attiecība bija '+h.shots[0]+':'+a.shots[0]+', bet vārtu attiecība '+part(0)+'. Otrā perioda rezultāts atsevišķi bija '+part(1)+'. Pēc četrdesmit minūtēm abu periodu kopējais rezultāts bija '+by(2)+'.',
    'Pēdējās divdesmit minūtēs “'+h.name+'” izdarīja '+h.shots[2]+' metienus, “'+a.name+'” atbildēja ar '+a.shots[2]+' metieniem. Periods noslēdzās ar '+part(2)+'. '+(finalDiff===0?'Komandu savstarpējā vārtu starpība šajā nogrieznī palika nemainīga.':'Šis nogrieznis veiksmīgāks bija komandai “'+side[finalDiff>0?0:1].name+'”.')],
@@ -169,8 +169,29 @@ export function matchReport(story,sheet,link){
   `Abu komandu vārtu guvēju kopskaits ir ${sorted.length}. Ar vienu vārtu guvumu spēli pabeidza ${countPlayers(solo)}. ${others.length?'Divus vai vairāk vārtus guva '+countPlayers(others.length)+'. Tā kopā izdevās gūt '+(events.length-solo)+' no '+events.length+' rezultatīvajiem metieniem.':'Atkārtoti izcelties šajā spēlē neizdevās nevienam.'} Mājiniekiem vārtus guva ${countPlayers(bySide[0].length)}, viesiem ${countPlayers(bySide[1].length)}.`,
   side.map((t,i)=>t.g?'Komandas “'+t.name+'” '+(bySide[i].length>4?'četri rezultatīvākie spēlētāji vārtu guvēju sarakstā ir ':'vārtu guvēju sarakstu veido ')+namesIn(i)+'.':'Komanda “'+t.name+'” šoreiz palika bez vārtu guvumiem.').join(' ')+
   ' Iekavās blakus uzvārdam ir gūto vārtu skaits. Vienāda rezultāta gadījumā spēlētāji sakārtoti pēc tā, kurš šajā mačā izcēlās agrāk.',
-  `${most.length===1?'Vārtu guvēju saraksta līdera':'Visu pirmo vietu dalījušo spēlētāju'} daļa no mača rezultāta ir ${pct(core.length,events.length)}. Vārtu sadalījums pa periodiem, sākot ar pirmo, ir šāds – ${[0,1,2].map(i=>core.filter(e=>Math.floor(e.second/1200)===i).length).join(", ")}. Šāds sadalījums parāda, kurā mača posmā vārtu guvēju saraksta augšgalā esošie spēlētāji tieši mainīja rezultātu.`]);
+  `${most.length===1?'Vārtu guvēju saraksta līdera':'Visu pirmo vietu dalījušo spēlētāju'} daļa no mača rezultāta ir ${pct(core.length,events.length)}. Katrā no trim periodiem šie spēlētāji guva attiecīgi ${[0,1,2].map(i=>core.filter(e=>Math.floor(e.second/1200)===i).length).join(", ")} vārtus. Šāds sadalījums parāda, kurā mača posmā vārtu guvēju saraksta augšgalā esošie spēlētāji tieši mainīja rezultātu.`]);
 
+ const turns=events.slice(1).map((after,i)=>({after,before:events[i],seconds:after.second-events[i].second}));
+ const replies=turns.filter(pair=>pair.after.side!==pair.before.side);
+ const quickest=pairs=>pairs.slice().sort((p,q)=>p.seconds-q.seconds)[0];
+ const closest=quickest(turns);
+ const reply=quickest(replies);
+ const describe=({before,after,seconds})=>`Kad spēles pulkstenis rādīja ${before.time}, vārtus guva ${before.player}, panākot rezultātu ${before.score}. Nākamais ieraksts vārtu guvumu sarakstā ir pie atzīmes ${after.time}. Toreiz bumbiņu vārtos raidīja ${after.player}, un rezultāts kļuva ${after.score}. Starp abiem metieniem pagāja ${clock(seconds)} pēc spēles pulksteņa.`;
+ const consecutive=turns.length-replies.length;
+ const intervals=turns.map(t=>t.seconds).sort((x,y)=>x-y);
+ const middle=Math.floor((intervals.length-1)/2);
+ const samePeriod=turns.filter(p=>Math.floor(p.before.second/1200)===Math.floor(p.after.second/1200));
+ const backToBack=turns.filter(p=>p.seconds<=60);
+ body.splice(3,0,['Īsākais laiks starp diviem vārtu guvumiem',
+  describe(closest)+' '+(closest.after.side===closest.before.side?
+    'Abus vārtus šajā īsajā posmā guva komanda “'+side[closest.after.side].name+'”.':
+    'Šī bija arī ātrākā atbilde uz pretinieku vārtu guvumu visā mačā.'),
+  `Pēc ielaistiem vārtiem tieši nākamajā rezultatīvajā uzbrukumā “${h.name}” guva vārtus ${times(replies.filter(p=>p.after.side===0).length)}, bet “${a.name}” to paveica ${times(replies.filter(p=>p.after.side===1).length)}. ${consecutive?'Vienai un tai pašai komandai piederēja divi secīgi vārtu guvumi '+times(consecutive)+'. Ja komanda guva trīs vārtus pēc kārtas, šajā sērijā saskaitīti divi šādi pāri.':'Visā mačā komandas vārtus guva pārmaiņus.'}`,
+  reply&&reply!==closest?`Visātrāk pēc zaudētiem vārtiem rezultātu savā labā mainīja “${side[reply.after.side].name}”. ${describe(reply)}`:
+    `Skatoties tikai uz brīžiem, kad pēc precīza metiena rezultāts atkal mainījās ne vēlāk kā pēc minūtes, protokolā atrodam šādu gadījumu skaitu: ${backToBack.length}. Šajā laikā skaitām gan tās pašas komandas vārtus, gan pretinieku atbildi.`,
+  `Ātri atspēlēt vienus vārtus un panākt neizšķirtu ir divas dažādas lietas. ${replies.length?'Šajā mačā uzreiz pēc pretinieku vārtu guvuma rezultātu izdevās izlīdzināt '+times(replies.filter(p=>p.after.score.split(':')[0]===p.after.score.split(':')[1]).length)+'. Pavisam pretinieku vārtu guvumam ar precīzu metienu atbildēja '+times(replies.length)+'.':'Šajā mačā visas rezultatīvās epizodes piederēja vienai komandai.'}`,
+  `Atsevišķi var aplūkot epizodes, kad nākamie vārti pēc precīza metiena tika gūti tajā pašā periodā. ${samePeriod.length?'Šādā spēles posmā vismazāk laika starp vārtiem bija '+clock(quickest(samePeriod).seconds)+'. Toreiz pēc rezultāta '+quickest(samePeriod).before.score+' sekoja '+quickest(samePeriod).after.score+'.':'Šādu epizožu nebija.'} Līdzjutējam, kurš spēli vēro klātienē, divi precīzi metieni dažādās trešdaļās pat pie tādas pašas laika starpības protokolā būtu jāgaida ilgāk.`,
+  `Pavisam spēlē salīdzinājām ${turns.length} laika intervālus starp vārtu guvumiem. Viena perioda robežās ietilpa ${samePeriod.length} no tiem. Sakārtojot starpbrīžus no īsākā līdz garākajam, rindas vidū ${intervals.length%2?'ir '+clock(intervals[middle]):'atrodas '+clock(intervals[middle])+' un '+clock(intervals[middle+1])}. Laiku līdz pirmajiem vārtiem un no pēdējiem vārtiem līdz beigu signālam te neskaita. Spēles minūtes un sekundes neietver atpūtu starp periodiem.`]);
  return {title:heading,section:'sports',beat:'florbols',kicker:league+' · '+round,auto:true,announced:story.at,photo:'foto-florbols',
   slug:slugOf('florbols '+h.name+' '+a.name+' '+iso),links,
   lead:date+' aizvadītajā florbola spēlē “'+win.name+'” ar '+score+' uzvarēja komandu “'+loss.name+'”. '+(win.s<loss.s?'Uzvarētāji pa vārtiem meta retāk, toties precīzāk.':even?'Metienu skaits abām komandām bija vienāds.':'Uzvarētājiem bija pārsvars arī metienu skaita ziņā.')+' Abas komandas kopā izdarīja '+(h.s+a.s)+' metienus un guva '+events.length+' vārtus.',

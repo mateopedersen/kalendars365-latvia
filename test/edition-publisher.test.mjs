@@ -91,7 +91,8 @@ test('Rīga midnight, freshness, statistics and one persistent edition per day',
  assert(html.includes('class="zn-inline" href="/zinas/'));
  assert(html.includes('class="zn-inline" href="https://'));
  assert(html.includes('<strong>'));
- assert(item.links.length>=3);assert(item.body.length>=3);assert(withinEditionRange(item),wordCount(item));
+ assert(item.links.length>=3);assert(item.body.length>=3);assert.match(JSON.stringify(item.body),/redakcijas atgriezās/);
+ assert(withinEditionRange(item,1000),wordCount(item));
  assert.equal(pressReport(coverageRows.slice(0,6),now),undefined);
  assert.equal(pressReport(coverageRows,now+H*4),undefined);
  const midnight=Date.parse('2026-12-26T22:00:00Z');
@@ -115,7 +116,7 @@ test('Full match proof, result and the day played remain distinct from the relea
  const doc=await officialMatch(matchRow,async url=>url.includes('/proto/')?match:article);
  assert.equal(doc.slug,'florbols-riga-liepaja-2026-12-20');
  assert.match(doc.title,/3:1/);assert.match(doc.lead,/20\. decembrī/);
- assert(doc.body.length>=6);assert(withinEditionRange(doc),wordCount(doc));
+ assert(doc.body.length>=6);assert(withinEditionRange(doc,1000),wordCount(doc));
  assert.equal(doc.links.length,2);
  for(const invalid of [match.replace('2 - 1','2 - 2'),match.replace('51:04','61:04'),match.replace('3 (21)','3 (22)'),match.replace('2. līga','U-12'),match.replace('beigusies','sākusies')]){
   assert(!scorecard(invalid,matchRow.intro,matchRow.at));
@@ -141,7 +142,7 @@ test('City cards use hourly temperature, all local photographs and valid forecas
  assert.equal(doc.met.rows[0].start,3);
  assert.equal((html.match(/class="zn-city"/g)||[]).length,places.length);
  assert.equal((html.match(/<img /g)||[]).length,places.length);
- assert(!html.includes('undefined'));assert(doc.detail);assert(doc.body.length>=4);assert(withinEditionRange(doc),wordCount(doc));
+ assert(!html.includes('undefined'));assert(doc.detail);assert(doc.body.length>=4);assert(withinEditionRange(doc,1000),wordCount(doc));
  assert(!cityForecast({...doc.met,rows:rows.map(({start,...r})=>r)}).includes('zn-city-temp'));
 });
 
@@ -160,7 +161,8 @@ test('One-time archive expansion keeps old time series and dates, including data
  db.run('INSERT INTO stories VALUES(?,?,?,?,?,?,?)',old.slug,'met:2026-12-26',old.section,now,now,JSON.stringify({...old,published:now}),JSON.stringify(old));
  db.backfill(now+24*H);
  const updated=db.get(old.slug);
- assert(withinEditionRange(updated),wordCount(updated));
+ assert.match(JSON.stringify(updated.body),/Saullēkts un laiks pastaigai/);
+ assert(withinEditionRange(updated,1000),wordCount(updated));
  assert.deepEqual(updated.met,old.met);
  assert.equal(updated.published,now);assert.equal(updated.updated,now+24*H);
  assert(!JSON.stringify(updated).includes('undefined'));

@@ -1,4 +1,5 @@
 
+import {daylight} from '../../assets/laiks/core.mjs';
 import {hours} from '../../lib/lv-weather/met.mjs';
 import {dayKey,dayShort,hour} from '../../lib/edition/topics.mjs';
 import {H} from './inputs.mjs';
@@ -21,6 +22,42 @@ export function regionalRow(place,model,from){
  return {scene:{symbol,wind,rain:amount,bearing},name:place.name,slug:place.slug,where:place.where,min,max,minAt:series.find(t=>t.temp===min).t,maxAt:series.find(t=>t.temp===max).t,start:series[0].temp,finish:series.at(-1).temp,gust:gusts.length===12?Math.max(...gusts):null,
    rain,peak:peak.t,peakMM:peak.rain,first:wet[0]?.t??null,updated:model.updated};
 }
+// Use the archived forecast window, even if this article is re-rendered next year.
+const minutesForStory=n=>Math.floor(n/60)+' st. '+(n%60)+' min.';
+function lightReport(rows,from,end){
+ const points=rows.flatMap(row=>{
+  const point=cities.find(p=>p.slug===row.slug);
+  if(!point)return [];
+  const sun=daylight(dayKey(from),point);
+  return [{...row,...sun}];
+ });
+ const riga=points.find(r=>r.slug==='riga');
+ if(!riga||points.length<2)return;
+ const earliest=points.slice().sort((a,b)=>a.rise-b.rise)[0];
+ const latest=points.slice().sort((a,b)=>b.set-a.set)[0];
+ const sharedStart=Math.max(...points.map(p=>p.rise)),sharedEnd=Math.min(...points.map(p=>p.set));
+ const common=Math.max(0,Math.round((sharedEnd-sharedStart)/60000));
+ const minutes=minutesForStory;
+ const when=x=>hour(Math.round(x/60000)*60000);
+ const timeBetween=(st,fin)=>Math.max(0,Math.round((Math.min(fin,sharedEnd)-Math.max(st,sharedStart))/60000));
+ const inside=timeBetween(from,end);
+ const lengthOrder=points.slice().sort((p,q)=>p.minutes-q.minutes);
+ const brief=lengthOrder[0],long=lengthOrder.at(-1);
+ const peaking=points.filter(r=>r.maxAt&&r.min!==r.max);
+ const sunPeak=peaking.filter(r=>r.maxAt>=r.rise&&r.maxAt<r.set);
+ const list=rs=>join(rs.map(s=>s.where));
+ return ['Saullēkts un laiks pastaigai gaišajā dienas daļā',
+  `Pēc Latvijas laika ${dayShort(from)} Rīgā saule lec ap plkst. ${when(riga.rise)} un riet ap plkst. ${when(riga.set)}. Starp abiem brīžiem ir ${minutes(riga.minutes)} No visām šajā apskatā iekļautajām pilsētām visagrāk saullēkts ir ${earliest.where} (plkst. ${when(earliest.rise)}), savukārt visvēlākais saulriets ir ${latest.where} (plkst. ${when(latest.set)}). Atšķirību labi pamana, vienā un tajā pašā laikā dodoties ārā Latvijas austrumos un pie Baltijas jūras.`,
+  `Ja paredzēts ceļš starp vairākām pilsētām, var salīdzināt, kad saule jau ir uzlēkusi pēdējā no tām un cikos tā pirmajā norietēs. Šoreiz visām salīdzinātajām vietām kopīgais gaišais laiks ilgst no plkst. ${when(sharedStart)} līdz ${when(sharedEnd)}. Kopā tās ir ${minutes(common)} `+
+   (inside?`Šā aprēķina un tabulā norādītā prognozes perioda kopīgā daļa ir ${minutes(inside)}`:'Šis laiks neietilpst tabulas prognozes periodā. Lai redzētu, vai pastaigas laikā būs nokrišņi, atver konkrētās pilsētas prognozi attiecīgajai dienai.'),
+  peaking.length? `Vēl viens pieturas punkts pastaigas plānošanai ir siltākā stunda. ${sunPeak.length?'Pirmoreiz augstāko prognozēto temperatūru laikā starp saullēktu un saulrietu varētu sasniegt '+list(sunPeak)+'.':'Nevienā no vietām, kur temperatūra mainās, pirmā stunda ar augstāko rādījumu neiekrīt starp saullēktu un saulrietu.'} Salīdzinājumā izmantojām stundas sākumu. Vienāda temperatūra var atkārtoties arī vēlāk, un laiks ar vismazāk nokrišņiem var būt pavisam cits.`:
+   `Lai izvēlētos pastaigai piemērotāko dienas daļu, konkrētās pilsētas lapā var apskatīt divas secīgas stundas ar vismazāko gaidāmo nokrišņu daudzumu. Piemēram, pirms plāno doties no mājām uz parku, atvēli laiku arī ceļam atpakaļ. Ja pastaiga beidzas pie saulrieta, daļa atpakaļceļa var paiet krēslā.`,
+  (brief.minutes===long.minutes?'Pēc noapaļošanas līdz minūtei dienas garums visās šajās vietās ir vienāds. ':
+    `Starp salīdzinātajiem punktiem garākā diena ir ${long.where} (${minutes(long.minutes)}), bet īsākā ir ${brief.where} (${minutes(brief.minutes)}). Tās savstarpēji šķir ${long.minutes-brief.minutes} min. `)+
+    'Pilsētā ar vēlāko saulrietu ne vienmēr ir arī garākā diena. Ja no rīta tur saule uzlec vēlāk, pastaigai pieejamais laiks var būt īsāks nekā otrā Latvijas malā.',
+  'Saules laikus aprēķinām pilsētu centru koordinātām pie atklāta apvāršņa. Meža malā vai ielā starp augstiem namiem saule no redzesloka var pazust agrāk. Arī zem mākoņu segas var būt ievērojami tumšāks, lai gan pēc pulksteņa līdz saulrietam vēl atlicis laiks.'];
+}
+
 export function weatherStory(rows,from,now){
  const day=dayKey(now);
  if(rows.length<6||!rows.some(x=>x.slug==='riga'))return null;
@@ -29,8 +66,8 @@ export function weatherStory(rows,from,now){
  const wet=rank('rain',-1).filter(r=>r.rain>0),wettest=wet[0];
  const cold=rank('min')[0],warm=rank('max',-1)[0],riga=rows.find(x=>x.slug==='riga');
  const diff=+(warm.max-cold.min).toFixed(1);
- const at=dayFormat.format(now),part=fmt(from)+' līdz '+fmt(end);
- const title=at+' Latvijas pilsētās. '+(wet.length?
+ const at=dayFormat.format(now).replace(/is$/,'ī').replace(/s$/,'ā'),part=fmt(from)+' līdz '+fmt(end);
+ const title='Laika prognoze Latvijas pilsētās '+at+'. '+(wet.length?
   'Lielākā nokrišņu summa 12 stundās gaidāma '+wettest.where:
   'Nākamajās 12 stundās prognozē sausu laiku');
  const lead=wet.length?`No ${rows.length} pilsētām nokrišņi prognozēti ${wet.length===rows.length?'visās':wet.length+' vietās'}. Visvairāk to gaidāms ${wettest.where}, kur 12 stundās varētu uzkrāties ${f(wettest.rain)} mm.`:
@@ -143,6 +180,15 @@ export function weatherStory(rows,from,now){
     others.length?`Ar galvaspilsētas prognozi vismaz daļēji pārklājas gaidāmās temperatūras diapazons ${names(others)}.`:''].filter(Boolean).join(' '),
    `Ja plāno pavadīt laiku ārā, atšķirību starp šīm vietām var radīt arī vējš. ${Number.isFinite(riga.gust)&&Number.isFinite(tight.gust)?'Rīgā stiprākās gaidāmās brāzmas sasniedz '+f(riga.gust)+' m/s, bet '+tight.where+' līdz '+f(tight.gust)+' m/s.':'Ne visām vietām ir pilna brāzmu prognoze, tāpēc tukšu aili nevajadzētu lasīt kā bezvēja prognozi.'} Pilsētai norādītā gaisa temperatūra raksturo gaisu, bet to, kā tas varētu šķist cilvēkam, palīdz novērtēt stundas prognozē atsevišķi dotā sajūtu temperatūra.`]);
 
+ const daylightBlock=lightReport(rows,from,end);
+ if(daylightBlock)body.push(daylightBlock);
+ if(daylightBlock&&riga.maxAt&&riga.minAt&&riga.max!==riga.min){
+  const sun=daylight(day,cities.find(p=>p.slug==='riga'));
+  const distance=Math.round(Math.abs(riga.maxAt-sun.set)/60000);
+  daylightBlock.push(`Rīgā temperatūras maksimums pirmoreiz prognozēts plkst. ${hour(riga.maxAt)}. `+
+   (distance?'Šo brīdi no saulrieta šķir '+minutesForStory(distance)+' Siltākā stunda sākas '+(riga.maxAt<sun.rise?'pirms saullēkta':riga.maxAt<sun.set?'gaišajā dienas daļā':'pēc saulrieta')+'.':'Tas ir gandrīz vienlaikus ar saulrietu.')+
+   ' Pilsētas kartītē redzamais laikapstākļu attēls savukārt raksturo pirmo prognozes stundu, kad mākoņu daudzums un vējš var būt citāds.');
+ }
  const highlighted=[...new Set([warm,cold,wettest,winds[0]].filter(Boolean))];
  for(const site of highlighted)if(site.slug!=='riga')anchors.push([site.where,'/laikapstakli/'+site.slug+'/']);
  const detail=['Datu avots un vietējās prognozes',

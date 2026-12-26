@@ -42,19 +42,19 @@ export class Edition {
    }
  }
  backfill(now){
-   if(this.env.EDITION_MODE!=='live'||this.one("SELECT n FROM limits WHERE k='features_v2'"))return;
+   if(this.env.EDITION_MODE!=='live'||this.one("SELECT n FROM limits WHERE k='features_v3'"))return;
    // Only expand the actual snapshots kept with the original reports.
    // A newer forecast must never be substituted for a past day.
    for(const entry of this.all("SELECT url,item FROM stories WHERE url LIKE 'met:%'")){
     const old=parse(entry.item),v=old.met;
     if(!v?.rows||!v.from)continue;
     const next=weatherStory(v.rows,v.from,old.published);
-    if(next&&withinEditionRange(next))this.save(next,entry.url,now);
+    if(next&&withinEditionRange(next,1000))this.save(next,entry.url,now);
     else this.record('laikapstakli','jāpārskata arhīvs');
    }
    this.run("DELETE FROM limits WHERE k IN ('pressSlot','pressCheck','metPeriod','metDue')");
    this.run("UPDATE entries SET mark='fixture' WHERE id='floor' AND mark IN ('lead','queue','done') AND at>?",now-30*H);
-   this.run("INSERT INTO limits VALUES('features_v2',1)");
+   this.run("INSERT INTO limits VALUES('features_v3',1)");
  }
  all(query,...args){return [...this.sql.exec(query,...args)];}
  one(query,...args){return this.all(query,...args)[0];}

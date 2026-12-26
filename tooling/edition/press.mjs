@@ -102,6 +102,22 @@ export function pressReport(rows,now){
   `Vienkārši saskaitot trīs pirmās pozīcijas, iegūstam ${a.count+b.count+c.count} pieminējumus. Ja katru virsrakstu atstājam tikai vienu reizi, ${join(labels)} kopā aptver ${main.length} dažādus virsrakstus jeb ${share(main.length,data.count)} no šīs dienas izlases. Pārstāvēto redakciju skaits visiem trim tematiem kopā ir ${breadthOf(main)}.`,
   `${pair.length?"Vismaz divi no šiem trim tematiem vienlaikus bija minēti "+loc(pair.length)+".":"Katrs no trim tematiem parādījās atsevišķi."} ${common?'Abus visbiežāk minētos tematus vienkopus atradām '+loc(common)+'.':pair.length?'Abi pirmie temati šoreiz nebija sastopami kopā nevienā virsrakstā.':''} ${main.length===a.count+b.count+c.count?'Līdz ar to šo trīs grupu īpatsvarus šoreiz var saskaitīt, rēķinoties ar noapaļošanu.':'Tieši šī pārklāšanās izskaidro atšķirību starp pieminējumu un atsevišķo ziņu virsrakstu skaitu.'}`,
   `Ārpus pirmo trīs tematu loka palika ${heads(data.count-main.length)}. No tiem vismaz vienu citu atpazīstamu tematu varēja noteikt ${all.length-main.length} gadījumos. Pārējiem ${none} mūsu sarakstā nebija atbilstošas pazīmes. Šajā daļā var palikt, piemēram, virsraksts ar cilvēka vārdu, ja izdevums attiecīgo sporta veidu nosauc tikai ievadā.`]);
+ // Count distinct publication hours separately from the number of articles.
+ const active=t=>[...buckets].filter(([,rs])=>howMany(rs,t)>0).map(([at])=>at).sort((x,y)=>x-y);
+ const hot=t=>[...buckets].map(([at,rs])=>[at,howMany(rs,t)]).sort((x,y)=>y[1]-x[1]||x[0]-y[0])[0];
+ const times=[a,b,c].map(t=>({...t,hours:active(t),peak:hot(t)}));
+ const freq=t=>form(t.hours.length,'stundā','stundās');
+ const timesA=times[0],timesB=times[1],timesC=times[2];
+ const cross=timesA.hours.filter(t=>timesB.hours.includes(t)&&timesC.hours.includes(t));
+ const top=timesA.peak,rest=a.count-top[1];
+ const latest=t=>t.hours.at(-1);
+ const outside=samples.filter(x=>x.at<top[0]||x.at>=top[0]+H);
+ const otherCount=howMany(outside,b);
+ body.push(['Temati, pie kuriem redakcijas atgriezās dienas gaitā',
+  `Ja ziņas pārskata tikai dažas reizes dienā, iespaidu par svarīgākajiem notikumiem var ietekmēt pat tas, cikos atvērts portāls. Tāpēc saskaitījām, cik dažādās pulksteņa stundās pienāca vismaz viena ziņa par katru no trim biežākajiem tematiem. Pavisam izlasē ziņas publicētas ${form(buckets.size,'stundā','stundās')}. Vairākas publikācijas ar dažu minūšu starpību vienas stundas robežās šajā aprēķinā dod vienu atzīmi.`,
+  `Tematu “${a.label}” pamanījām ${freq(timesA)}, “${b.label}” parādījās ${freq(timesB)}, bet “${c.label}” bija lasāms ${freq(timesC)}. ${cross.length?'Visi trīs bija pārstāvēti '+form(cross.length,'stundā','stundās')+'. Pēdējā šāda stunda sākās plkst. '+clock(cross.at(-1))+'.':'Nebija nevienas stundas, kad izlasē varētu atrast visus trīs tematus reizē.'} Te pietiek arī ar atsevišķām publikācijām par pilnīgi dažādiem notikumiem.`,
+  `Īpaši var izdalīt stundu, kas sākās plkst. ${clock(top[0])}. Tolaik tematu “${a.label}” pieminēja ${loc(top[1])}. Tā ir lielākā šā temata publikāciju kopa vienas stundas robežās jeb ${share(top[1],a.count)} no tā kopskaita. Ja vienādu rezultātu sasniedz vairākkārt, salīdzinājumam izvēlamies pirmo šādu stundu.`,
+  `Atstājot šo stundu ārpus aprēķina, var pārbaudīt, vai abu pirmo vietu secību izšķīris viens īss ziņu pieplūdums. Pārējā laikā tematam “${a.label}” atbilst ${heads(rest)}, tematam “${b.label}” atbilst ${heads(otherCount)}. ${rest===otherCount?'Abu tematu pieminējumu skaits izlīdzinās.':rest>otherCount?'Arī tad pirmais temats paliek priekšā otrajam.':'Šādā salīdzinājumā otrais temats apsteidz pirmo.'} ${latest(timesA)===latest(timesB)?'Pēdējās abu tematu ziņas izlasē publicētas vienā stundā.':'No šiem diviem tematiem vēlāk ziņu virsrakstos parādījās “'+(latest(timesA)>latest(timesB)?a:b).label+'”.'}`]);
  const repeat=group=>{
   const n=new Map();
   for(const r of group)n.set(r.family,(n.get(r.family)||0)+1);
