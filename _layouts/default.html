@@ -93,7 +93,7 @@
 {% endif %}
 {% if ad_position %}<style>{{ "advertising.css" | inline_styles }}</style>{% endif %}
 {% if page.family == "weather_hub" %}<style>{{ "laiks/theme.css" | inline_styles }}</style><script type="module" src="/assets/laiks/start.mjs?v={{ site.data.build.asset_version }}"></script>{% endif %}
-{% if page.family == "news_hub" %}<style>{{ "zinas/theme.css" | inline_styles }}</style><script type="module" src="/assets/zinas/start.mjs?v={{ site.data.build.asset_version }}"></script><link rel="alternate" type="application/rss+xml" title="Kalendārs365 ziņas" href="/zinas/rss.xml">{% endif %}
+{% if page.family == "news_hub" %}<style>{{ "zinas/theme.css" | inline_styles }}</style><link data-news-front rel="preload" href="/assets/fonts/Literata-Press.woff2" as="font" type="font/woff2" crossorigin><link data-news-front rel="stylesheet" href="/assets/zinas/avize.css?v={{ site.data.build.asset_version }}"><script type="module" src="/assets/zinas/start.mjs?v={{ site.data.build.asset_version }}"></script><link rel="alternate" type="application/rss+xml" title="Kalendārs365 ziņas" href="/zinas/rss.xml">{% endif %}
 </head>
 <body id="page-top" class="{% if page.url == '/' %}home-page{% else %}site-page{% endif %}" data-family="{{ page.family }}" data-category="{{ page.category }}" data-year="{{ page.year }}" data-month="{{ page.month }}" data-week="{{ page.week }}" data-name="{{ page.calendar_name | escape }}" data-view="{{ page.view }}">
 {% include header.html %}

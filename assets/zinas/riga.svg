@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 102" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+ <pattern id="hatch" width="3" height="4" patternUnits="userSpaceOnUse"><path stroke="#863a43" stroke-width=".55" d="m0 4 3-4"/></pattern>
+ <pattern id="sun" width="1" height="3" patternUnits="userSpaceOnUse"><path stroke="#eda44e" stroke-width="2.25" d="M0 1h1"/></pattern>
+ <linearGradient id="fade"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".12" stop-color="#fff"/><stop offset=".85" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <mask id="v"><path fill="url(#fade)" d="M0 0h520v102H0z"/></mask>
+ <g id="roof"><path d="M0 20V6L6 0l6 6v14Z" fill="#fff8ea"/><path d="M1 6h10M3 10v2m3-2v2m3-2v2m-6 3v2m3-2v2m3-2v2M6 4v-1"/></g>
+ <g id="quay"><path fill="#fff9ee" d="M0 13V3h19v10M-1 3l4-3h14l3 3Z"/><path stroke-width="1.4" d="M3 6v1m4-1v1m5-1v1m4-1v1m-13 3v1m4-1v1m5-1v1m4-1v1"/></g>
+ <g id="tower"><path d="M0 0h7v18H0Z" fill="#fff8e9"/><path d="M-1 0l1-2h7l1 2ZM1-2v-7l2.5-5L6-9v7Z" fill="#b46652"/><path d="M3.5-14v-4m0 0h3l-3-1M1 8h5M2 3v2m3-2v2M2 11v3m3-3v3"/></g>
+</defs>
+<g mask="url(#v)" stroke="#904053" stroke-width="1.05">
+ <circle cx="300" cy="54" r="36" fill="#fee9b9" stroke="none"/><circle cx="300" cy="54" r="36" fill="url(#sun)" stroke="none"/>
+ <g stroke="#d6a086" stroke-width=".85">
+  <path d="M174 44h35m-28-4h24m17-7h28m64 10h43m-48 3h16m-2-7h19m9 19h102m-35-4h76M19 70h36m-46 4h32m99-17h58"/>
+  <path d="M100 38h31m-15-3h37m-21 6h12m211-9h63m-50-4h34m-7 8h42m-208-8h31"/>
+ </g>
+ <g stroke-width="1.45"><path d="M202 20q4-1 7 3 2-5 7-5m-18 11q3-1 5 1 2-3 5-3m111-13q3 0 5 3 3-5 8-5m3 9q4-1 6 2 2-4 6-4"/></g>
+ <!-- Vanšu tilts -->
+ <path stroke="#b3635a" stroke-width=".78" d="M10 80 104 30l73 49M25 80l79-46 66 45M38 80l66-42 58 41M50 80l54-38 49 37M61 80l43-34 41 33M71 80l33-30 34 29M80 80l24-26 26 25M87 80l17-22 20 21"/>
+ <path d="M99 84l5-60 4 60h-3l-1-31-2 31Z" fill="#863647"/>
+ <path stroke-width="2" d="M2 80q66-3 162-1m-60 1v6m-72-4v5"/>
+ <!-- Old town and church spires -->
+ <path fill="#dfb6aa" stroke="none" d="M128 85V74h20v-6h13V54l6-5 6 5v12h20V55h17v7h12v-5h30v6h10v-9h24v7h36V50h9l4 9h10v-4h8v6h28V49l4-3 5 4v11h13l5-5h10v10h34v6h36v13Z"/>
+ <path fill="#fff5e7" d="M129 84V66h12v-7h20l5 7h10v18Z"/><path fill="url(#hatch)" d="m140 66 2-7h19l5 7Z"/>
+ <use href="#tower" x="132" y="65"/><use href="#tower" x="167" y="65"/>
+ <path d="M143 70h1m4 0h1m4 0h1m4 0h1m4 0h1m-21 5h1m4 0h1m4 0h1m4 0h1m4 0h1" stroke-width="2"/>
+ <path d="M186 76V49h9v26M184 50l6-32 7 32Z" fill="#fff4de"/><path d="m190 18 1 32h5Z" fill="#934258"/><path d="M190 14v4m-3 36h6m-4 3v5m3-5v5"/>
+ <path fill="#fff9eb" d="M214 78V49h17v28M211 49h23l-4-4v-7h-15v7Z"/><path fill="#853a4c" d="M213 38q0-4 5-8t4-12q0 8 5 12t5 8Z"/>
+ <path stroke-width="1.2" d="M222 18v-7m0 1 4 2h-4m-5 28h11m-13 13h15m-13 11h12m-10-6v3m6-3v3"/>
+ <circle cx="222.5" cy="52" r="2.3"/><path fill="url(#hatch)" d="m230 64 14-17h16l10 17Z"/>
+ <path d="M252 72V54h7v17m-9-17 5-25 6 25Z" fill="#f7e4cc"/><path d="m255 29 1 24h4Z" fill="#883549"/>
+ <path d="M282 78V51h14v27" fill="#fff1db"/><path d="m279 52 18 1-4-6v-5l2-2-4-4v-6l2-2-3-4-1-19-2 19-3 4 2 2v6l-4 4 2 2v5Z" fill="#81334a"/>
+ <path stroke="#ffe4ad" d="M287 32h3m-3 2h3m-4 9h5m-5 2h5m-8 4h12"/><path d="M289 5V2l4 1h-4m-7 56h14m-11 3v6m4-6v6m4-6v6"/>
+ <path fill="#fff6e7" d="M309 79V58h14v20M306 58l10-21 10 21Z"/><path fill="url(#hatch)" d="M316 37v21h10Z"/><path d="M316 37v-7m-3 3h6m-6 30v4m6-4v4"/>
+ <path d="M336 81V66h20V50h3v-4l4-11 4 11v4h3v16h13v16Z" fill="#fcf0df"/><path d="M364 36v-7m-3 21h7m-9 5h8m-7 4v3m3-3v3m3-3v3"/>
+ <path d="m426 82 23-69 10 69m-15-41h9m-21 27h24m-7-55V6" stroke-width="1.4"/>
+ <g><use href="#quay" x="109" y="71"/><use href="#roof" x="152" y="64"/><use href="#quay" x="169" y="71"/><use href="#roof" x="189" y="64"/><use href="#roof" x="202" y="64"/><use href="#quay" x="215" y="71"/><use href="#roof" x="236" y="64"/><use href="#roof" x="248" y="64"/><use href="#quay" x="261" y="71"/><use href="#roof" x="282" y="64"/><use href="#quay" x="295" y="71"/><use href="#roof" x="315" y="64"/><use href="#quay" x="328" y="71"/><use href="#roof" x="348" y="64"/><use href="#quay" x="361" y="71"/><use href="#quay" x="381" y="71"/><use href="#quay" x="401" y="71"/><use href="#quay" x="422" y="71"/></g>
+ <path stroke-width="2.2" d="M100 85h369"/>
+ <path d="M10 87h149m7 1h34m26-1h244m-99 4h123m-180 0h40m-130 0h57m-143 1h66m47 3h69m-32 4h12m61-4h27m-235 2h31m-134-5h57" stroke="#bb756b"/>
+</g></svg>

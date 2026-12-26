@@ -6,10 +6,10 @@
     "/404.html",
     "/500.html"
   ],
-  "publicImageFiles": 11266,
-  "sitemapImages": 4975,
-  "imageReferences": 10234,
-  "imageSitemapBytes": 1428164,
+  "publicImageFiles": 11549,
+  "sitemapImages": 5012,
+  "imageReferences": 10271,
+  "imageSitemapBytes": 1432621,
   "pages": [
     {
       "url": "/",
@@ -3929,7 +3929,7 @@
     },
     {
       "url": "/zinas/",
-      "images": 97
+      "images": 134
     },
     {
       "url": "/zodiaka-zimes/",

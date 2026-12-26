@@ -6,6 +6,8 @@ const { createHash } = require('node:crypto');
 const sharp = require('sharp');
 const root = path.resolve(__dirname, '..');
 const output = 'assets/zinas/kartites';
+const smallOnly = process.argv.includes('--small-only');
+const current = smallOnly ? require('../lib/edition/card-images.json') : {};
 const hash = bytes => createHash('sha256').update(bytes).digest('hex').slice(0,20);
 
 async function build() {
@@ -18,14 +20,19 @@ async function build() {
     if (!src.startsWith('/assets/') || src.includes('..')) throw Error(src);
     const data = await fs.readFile(path.join(root,src));
     const sizes = [];
-    for (const width of [480,880]) {
+    for (const width of (smallOnly ? [192] : [192,480,880])) {
       const {data:bytes,info} = await sharp(data).rotate().resize({width,withoutEnlargement:true})
-        .webp({quality:width===480?73:79,effort:5}).toBuffer({resolveWithObject:true});
+        .webp({quality:width===192?71:width===480?73:79,effort:5}).toBuffer({resolveWithObject:true});
       if (sizes.some(row=>row[0]===info.width) || bytes.length>=data.length) continue;
       const key = hash(bytes);
       await fs.writeFile(path.join(dir,key+'.webp'),bytes);
       sizes.push([info.width,key]);
       total += bytes.length;
+    }
+    if(smallOnly) {
+      const old = current[src]?.filter(([w])=>w>192);
+      if(!old?.length) throw Error('Run a full preview build for '+src);
+      sizes.push(...old);
     }
     if(sizes.length) index[src] = sizes;
   }
