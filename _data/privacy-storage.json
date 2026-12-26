@@ -71,15 +71,19 @@
       "keys": [
         "k365-reading-list",
         "k365-favorite-tools-v1",
-        "k365-school-breaks-saved-v1"
+        "k365-school-breaks-",
+        "k365-favourite-lv",
+        "kalendars365:lasit:v1"
       ],
       "technology": "Lokālā krātuve",
-      "purpose": "Paša saglabātie raksti, iecienītie rīki un atzīmētie mācību periodi.",
+      "purpose": "Lasīšanai saglabātie raksti un ziņas, iecienītie rīki, izvēlētā laika prognozes vieta un atzīmētie mācību periodi. Skolas brīvdienu atslēgas beigās ir izvēlētais mācību gads.",
       "duration": "Līdz atzīmes noņemšanai vai datu dzēšanai.",
       "sources": [
         "assets/useful-pages.mjs",
         "assets/tools-directory.mjs",
-        "assets/school-experience.js"
+        "assets/school-experience.js",
+        "assets/laiks/favourite.mjs",
+        "assets/zinas/start.mjs"
       ]
     },
     {

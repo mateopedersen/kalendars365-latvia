@@ -324,3 +324,15 @@
  .zn .zn-city-values>span>span{font-size:.73rem}
  .zn .zn-city-values b{font-size:.87rem}
 }
+
+.zn-story .zn-compare{width:100%;max-width:100%;margin:1.35em auto 1.7em;overflow-x:auto;background:#fff;border:1px solid #e8d6d9;border-radius:12px;color:#302830}
+.zn-story .zn-compare:focus-visible{outline:3px solid #921b39;outline-offset:3px}
+.zn-story .zn-compare table{border-collapse:collapse;table-layout:auto;margin:0;line-height:1.45;font-size:.92em;text-align:start;font-variant-numeric:tabular-nums}
+.zn-story .zn-compare caption{text-align:start;padding:.82em .9em;font-weight:790;color:#fff;background:#731732;line-height:1.35}
+.zn-story .zn-compare :is(th,td){background:none;color:inherit;padding:.75em .9em;text-align:start;vertical-align:middle;border:0;border-bottom:1px solid #ecdfe0}
+.zn-story .zn-compare thead th{background:#f8edec;font-weight:750;color:#5e2632}
+.zn-story .zn-compare tbody tr:nth-child(even){background:#fdf9f7}
+.zn-story .zn-compare tbody tr:last-child>*{border-bottom:0}
+.zn-story .zn-numeric tr>:not(:first-child){text-align:end}
+.zn-story .zn-numeric td{white-space:nowrap}
+@media(max-width:580px){.zn-story .zn-compare table{font-size:.88rem}.zn-story .zn-compare :is(th,td,caption){padding:.65em .52em}.zn-story .zn-compare th[scope=row]{min-width:6.5em}}

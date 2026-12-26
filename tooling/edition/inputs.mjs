@@ -58,7 +58,7 @@ const wire=(rows,primary)=>rows.map(([id,name,host,path,parser='rss',section,bea
 export const sources=[...wire(media,false),...wire(publicSources,true)];
 export const byId=new Map(sources.map(s=>[s.id,s]));
 export const H=3600000;
-const entities={quot:'"',lt:'<',gt:'>',amp:'&',apos:"'",nbsp:' ',laquo:'«',raquo:'»',rsquo:'’',lsquo:'‘',ndash:'–',mdash:'—',bdquo:'„',ldquo:'“',rdquo:'”',hellip:'…'};
+const entities={scaron:'š',Scaron:'Š',zcaron:'ž',Zcaron:'Ž',ccaron:'č',Ccaron:'Č',quot:'"',lt:'<',gt:'>',amp:'&',apos:"'",nbsp:' ',laquo:'«',raquo:'»',rsquo:'’',lsquo:'‘',ndash:'–',mdash:'—',bdquo:'„',ldquo:'“',rdquo:'”',hellip:'…'};
 export function clean(s,n=220){
  return (s||'').replace(/<!\[CDATA\[|\]\]>/g,'').replace(/<[^>]{0,1000}>/g,' ')
   .replace(/&(#(?:x[\da-f]{1,6}|\d{1,7})|[a-z]+);/gi,(_,key)=>{
@@ -90,10 +90,12 @@ export function parseSource(s,markup,now){
   const url=addr(link,s);if(!url||rows.has(url))return;
   let at=Date.parse(date||'');
   if(!Number.isFinite(at))at=null;
-  if((at==null&&['gov','rss','map'].includes(s.parser))||(at&&(at>now+300000||now-at>(s.primary?45:14)*24*H)))return;
-  const intro=s.primary?clean(description,850):'';
+  if((at==null&&['gov','rss','map'].includes(s.parser))||(at&&(at>now||now-at>(s.primary?45:14)*24*H)))return;
+  // Keep the publisher's short RSS abstract private. Never use a
+  // media item's text in the public index or as sole evidence for an event.
+  const intro=clean(description,s.primary?850:500).replace(/(?:^|\s)\S*@\S+|\+371\s*\d[\d -]{6,13}/g,' ').trim();
   const topic=classify(title,s.section);
-  rows.set(url,{source:s.id,url,title,at:at&&Math.min(at,now),...topic,...(s.beat?{beat:s.beat}:{}),...(intro?{intro}:{})});
+  rows.set(url,{source:s.id,url,title,at,...topic,...(s.beat?{beat:s.beat}:{}),...(intro?{intro}:{})});
  }
  if(s.parser==='map'){
   for(const [,u]of markup.matchAll(/<url>([\s\S]*?)<\/url>/gi)){
@@ -104,7 +106,7 @@ export function parseSource(s,markup,now){
    const name=item.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1];
    const link=item.match(/<link[^>]*>([\s\S]*?)<\/link>/i)?.[1]?.replace(/<!\[CDATA\[|\]\]>/g,'');
    const at=item.match(/<pubDate>([^<]+)</i)?.[1];
-   const desc=s.primary?item.match(/<description[^>]*>([\s\S]*?)<\/description>/i)?.[1]:null;
+   const desc=item.match(/<description[^>]*>([\s\S]*?)<\/description>/i)?.[1];
    insert(link,name,at,desc);if(rows.size>=35)break;
   }
  }else if(s.parser==='gov'){

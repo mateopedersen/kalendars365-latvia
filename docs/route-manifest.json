@@ -8476,12 +8476,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kā Kalendārs365 izvēlas avotus, nošķir oficiālus datumus no aprēķiniem un labo pamanītas kļūdas Latvijas kalendāra datos.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-26",
     "canonicalPath": "/redakcijas-politika/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-26"
   },
   {
     "url": "/saules-aptumsums/",
@@ -10072,12 +10072,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Skaidrojums par vietnes Kalendārs365 pārlūkā saglabātajām izvēlēm un personīgajiem plāniem. Pārvaldi izvēles un uzzini, kā izveidot datu dublējumu.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-26",
     "canonicalPath": "/sikdatnu-politika/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-26"
   },
   {
     "url": "/skolas-brivlaiki/",
@@ -13767,7 +13767,7 @@
     "indexable": true,
     "status": "ready",
     "lastmod": "2026-12-26",
-    "contentSha256": "14c583beb65d6fa651d255ed6c8ec946e453b5c61a7770573cc4bbc584c19495",
+    "contentSha256": "0979ce3fd8c74cac9546ce9f7f5c91f6da26528cda849a3e17fe5357f9857b43",
     "canonicalPath": "/zinas/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",

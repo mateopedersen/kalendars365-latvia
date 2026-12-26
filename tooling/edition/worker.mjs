@@ -7,7 +7,7 @@ export class Newsroom extends DurableObject {
  constructor(ctx,env){super(ctx,env);this.db=new Edition(ctx.storage.sql,{EDITION_MODE:env.EDITION_MODE,AI:env.AI,blocked:new Set(used)});}
  async collect(at){
    const s=await this.db.tick(at,{regions});
-   if(s)console.log(JSON.stringify({active:s.active,records:s.records,checks:s.latest.slice(0,2),
+   if(s)console.log(JSON.stringify({active:s.active,records:s.records,queue:s.queue,checks:s.latest.slice(0,5),
     unavailable:s.sources.filter(x=>x.fail).map(r=>[r.id,r.code])}));
    return !!s;
  }

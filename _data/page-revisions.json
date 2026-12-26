@@ -4235,8 +4235,8 @@
     "practicalSha256": "62c47ad825c770045e327a9b40a26d20395d7e6b89743400947dd2c86f226662"
   },
   "/redakcijas-politika/": {
-    "sha256": "6ade6a194c91d09ce7d3c32e1369b5333597cb721c88f9dab0628d3d5501e011",
-    "lastmod": "2026-12-12",
+    "sha256": "5c5f6e0be1e0ca033c010b7e8c8e7d76bde7945cdc7654c94729894638372490",
+    "lastmod": "2026-12-26",
     "navigationSha256": "378e18b5fdccd69b12f3b129eefc0bb7fd2de41c900adabfec7eded04b81eb25",
     "proseLinksSha256": "b4ba524972bd6413f4a6df5fd314f5569a5b1a4084225be3d2ab814b645a2c74",
     "practicalSha256": "e872d450bf24089b900258cf65f30d5e1966d49e81b14adabc432ecd1a6b17b3"
@@ -5033,8 +5033,8 @@
     "practicalSha256": "f64da9697b745fa3228f4cb0910f5d6184481e5d64930e5a3baa2b82ec4ab6fd"
   },
   "/sikdatnu-politika/": {
-    "sha256": "91b55540c6519340c109cdab5f118f20dae928d4e12616cfed4e81dfcf5fd902",
-    "lastmod": "2026-12-19",
+    "sha256": "83015ffa042ece313728459b0e3097e465434a43aab8d777421b5f2f763db4c8",
+    "lastmod": "2026-12-26",
     "navigationSha256": "379237033190b7dd035af57cf783d8f7da4d8e2ebc63f51affe3f744ac24c496",
     "proseLinksSha256": "508497be8eccc051342f04d06ac5ff2874e4c9e0d028b9fe15e2213da95b4055",
     "practicalSha256": "5cb225a4be88afc57e049f949324bd9357fb1d06a7fff3fb1f296d721253a1c8"
@@ -6894,11 +6894,11 @@
     "contentSha256": "b60747f4467cd426ef934af7a9de85e98d095c031ab9001b800461608aebcf33"
   },
   "/zinas/": {
-    "sha256": "0977e1b1e57259e908c0e0c30bd11bbc20404f2ce52273f6e2674b56c2985c7d",
+    "sha256": "0b75bf606e1b5261e5b783c7bdc0a05092daa4494be947f25a5911f479749770",
     "lastmod": "2026-12-26",
     "navigationSha256": "276f5e9ecbf370d6b41d0665fe35c30661da75acf29e0f784b852855ffc841aa",
     "proseLinksSha256": "39b2cc94594a898a9b32617f0363b7cfc83622cd1d19f4c0b8ed91978cd90eaf",
     "practicalSha256": "da11f4c15ff4379b6bdaa654c0c38dc53df779b9027186c9b9dcbe7e679587f4",
-    "contentSha256": "14c583beb65d6fa651d255ed6c8ec946e453b5c61a7770573cc4bbc584c19495"
+    "contentSha256": "0979ce3fd8c74cac9546ce9f7f5c91f6da26528cda849a3e17fe5357f9857b43"
   }
 }

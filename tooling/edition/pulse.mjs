@@ -23,7 +23,7 @@ const beats=[
  ['Mākslīgais intelekts','tehnologijas',/mākslīg\p{L}* intelekt|искусственн\p{L}* интеллект/iu],
  ['Kosmoss','zinatne',/kosmos|astronaut|космос|\bnasa\b/iu]
 ];
-export function pulse(rows,now){
+export function pulse(rows,now,inspect){
  const pool=new Set(), outlets=new Set(), bins=new Map();
  let last=0;
  for(const r of rows){
@@ -33,11 +33,14 @@ export function pulse(rows,now){
   const fingerprint=title.replace(/[^\p{L}\p{N}]/gu,'');
   if(fingerprint.length<12||pool.has(fingerprint))continue;
   pool.add(fingerprint);outlets.add(family);last=Math.max(last,r.at);
+  const found=[];
   for(const [label,key,re] of beats)if(re.test(title)){
+   found.push(label);
    if(!bins.has(label))bins.set(label,{label,key,press:new Map(),count:0});
    const bin=bins.get(label);bin.count++;
    if(!bin.press.has(family))bin.press.set(family,[r.url,publisher.name,r.at]);
   }
+  if(inspect)inspect({family,at:r.at,topics:found});
  }
  const topics=[...bins.values()].filter(b=>b.press.size>=2&&b.count>=3)
    .sort((a,b)=>b.count-a.count||b.press.size-a.press.size).slice(0,6)

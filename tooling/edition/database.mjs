@@ -1,8 +1,11 @@
+import {weatherStory} from './weather.mjs';
+import {withinEditionRange} from '../../lib/edition/reading.mjs';
 import {pulse} from './pulse.mjs';
 import {H,sources,byId,loadFeed} from './inputs.mjs';
-import {groupLinks,overlap,comparable} from './signals.mjs';
-import {eligible,evidence,writeBrief} from './editor.mjs';
-import {dayKey,articleUrl} from '../../lib/edition/topics.mjs';
+import {groupLinks,overlap} from './signals.mjs';
+import {eligible,evidence,corroborate,publicPage,writeBrief} from './editor.mjs';
+import {officialMatch} from './floorball.mjs';
+import {coverage} from './press.mjs';
 
 const init=[
  'CREATE TABLE IF NOT EXISTS feeds (id TEXT PRIMARY KEY, last INTEGER, ok INTEGER, due INTEGER, n INTEGER, fail INTEGER, code TEXT, validators TEXT)',
@@ -31,6 +34,27 @@ export class Edition {
      this.run("UPDATE feeds SET due=0,validators=NULL,fail=0 WHERE id in ('inbox','basket','tv3','csp','lhf')");
      this.run("INSERT INTO limits VALUES('sources_v2',1)");
    }
+   if(!this.one("SELECT n FROM limits WHERE k='evidence_v3'")){
+     // Re-read dated feeds lazily on their normal slot so that previously
+     // title-only items can be assessed. Preserve existing releases and backoff.
+     this.run("UPDATE feeds SET validators=NULL WHERE fail=0");
+     this.run("INSERT INTO limits VALUES('evidence_v3',1)");
+   }
+ }
+ backfill(now){
+   if(this.env.EDITION_MODE!=='live'||this.one("SELECT n FROM limits WHERE k='features_v2'"))return;
+   // Only expand the actual snapshots kept with the original reports.
+   // A newer forecast must never be substituted for a past day.
+   for(const entry of this.all("SELECT url,item FROM stories WHERE url LIKE 'met:%'")){
+    const old=parse(entry.item),v=old.met;
+    if(!v?.rows||!v.from)continue;
+    const next=weatherStory(v.rows,v.from,old.published);
+    if(next&&withinEditionRange(next))this.save(next,entry.url,now);
+    else this.record('laikapstakli','jāpārskata arhīvs');
+   }
+   this.run("DELETE FROM limits WHERE k IN ('pressSlot','pressCheck','metPeriod','metDue')");
+   this.run("UPDATE entries SET mark='fixture' WHERE id='floor' AND mark IN ('lead','queue','done') AND at>?",now-30*H);
+   this.run("INSERT INTO limits VALUES('features_v2',1)");
  }
  all(query,...args){return [...this.sql.exec(query,...args)];}
  one(query,...args){return this.all(query,...args)[0];}
@@ -38,7 +62,8 @@ export class Edition {
  status(){
   const rows=this.all('SELECT id,last,ok,n,fail,code FROM feeds ORDER BY id');
   const checks=this.all('SELECT t,id,code FROM checks ORDER BY t DESC LIMIT 10');
-  return {sources:rows,latest:checks,active:rows.filter(s=>s.ok>0&&!s.fail).length,records:this.one('SELECT count(*) n FROM stories').n,
+  const queue=this.all("SELECT mark,count(*) n FROM entries WHERE at>? GROUP BY mark",Date.now()-30*H);
+  return {sources:rows,latest:checks,queue:Object.fromEntries(queue.map(r=>[r.mark,r.n])),active:rows.filter(s=>s.ok>0&&!s.fail).length,records:this.one('SELECT count(*) n FROM stories').n,
     latestRelease:this.one('SELECT max(updated) t FROM stories').t,mode:this.env.EDITION_MODE||'off'};
  }
  record(id,code,now=Date.now()){this.run('INSERT OR REPLACE INTO checks VALUES(?,?,?)',now,id,code);}
@@ -50,17 +75,21 @@ export class Edition {
    const r=await loadFeed(s,old?.validators?parse(old.validators):{},http);
    let count=old?.n||0;
    if(!r.same){
-    const viewed=this.all('SELECT url,title FROM entries WHERE id=? ORDER BY first DESC LIMIT 95',s.id);
-    const known=new Map(viewed.map(x=>[x.url,x.title]));
+    const viewed=this.all('SELECT url,title,item,mark FROM entries WHERE id=? ORDER BY first DESC LIMIT 95',s.id);
+    const known=new Map(viewed.map(x=>[x.url,x]));
     count=r.items.length;
     for(const row of r.items){
-     if(known.get(row.url)===row.title)continue;
-     // An undated link never appears to be new on first discovery.
-     const at=row.at||null;
-     const mark=!this.env.blocked?.has(row.url)&&eligible(row,now)?'queue':'mention';
-     const serial=mark==='queue'?row:{...row,intro:undefined};
-     this.run(`INSERT INTO entries VALUES(?,?,?,?,?,?,?) ON CONFLICT(url) DO UPDATE SET title=excluded.title,item=excluded.item,mark=excluded.mark WHERE entries.title<>excluded.title`,
-       row.url,s.id,now,at??0,row.title,j(serial),mark);
+     const prev=known.get(row.url);
+     const ok=!this.env.blocked?.has(row.url)&&eligible(row,now);
+     // Never turn an unknown first-seen time into a publication date.
+     const mark=!ok?'mention':s.id==='floor'?'fixture':s.primary?'queue':'lead';
+     const serial=j(ok?row:{...row,intro:undefined});
+     if(prev?.item===serial)continue;
+     if(prev?.mark==='done'&&!ok)continue;
+     this.run(`INSERT INTO entries VALUES(?,?,?,?,?,?,?) ON CONFLICT(url) DO UPDATE
+       SET title=excluded.title,at=excluded.at,item=excluded.item,mark=excluded.mark
+       WHERE entries.id=excluded.id AND entries.item<>excluded.item`,
+       row.url,s.id,now,row.at||0,row.title,serial,mark);
     }
    }
    this.run('INSERT OR REPLACE INTO feeds VALUES(?,?,?,?,?,0,?,?)',s.id,now,now,due,count,r.same?'nemainīgs':'pieejams',
@@ -73,6 +102,7 @@ export class Edition {
   }
  }
  save(story,source,now){
+  if(story.auto&&!withinEditionRange(story))throw Error('apjoms');
   if(!story.slug||!/^[a-z0-9-]{4,124}$/.test(story.slug))throw Error('slug');
   const old=this.one('SELECT slug,published,section,item FROM stories WHERE url=?',source);
   const slug=old?.slug||story.slug;
@@ -84,9 +114,9 @@ export class Edition {
  }
  reserve(now){
    // Limit consumption before a request, including failures. A maximum
-   // of 2 calls × 4,800 input bytes + 1,140 output tokens per attempt.
+   // of 40,000 input bytes + 6,430 output tokens across both calls per attempt.
    // Never retry inference against a second provider or on public GET.
-   const day=new Date(now).toISOString().slice(0,10),budget=this.env.EDITION_MODE==='live'?76:5;
+   const day=new Date(now).toISOString().slice(0,10),budget=this.env.EDITION_MODE==='live'?10:5;
    this.run('INSERT OR IGNORE INTO limits VALUES(?,0)',day);
    if(this.one('SELECT n FROM limits WHERE k=?',day).n>=budget)return false;
    const last=this.one("SELECT n FROM limits WHERE k='last'")?.n;
@@ -95,42 +125,80 @@ export class Edition {
    this.run("INSERT OR REPLACE INTO limits VALUES('last',?)",now);
    return true;
  }
+ marked(url,mark){this.run('UPDATE entries SET mark=? WHERE url=?',mark,url);}
+ publish(doc,item,now){
+  if(this.env.EDITION_MODE!=='live'){
+   this.run("INSERT OR REPLACE INTO limits VALUES('lastPreview',?)",j(doc));
+   return 'pārbaudīts';
+  }
+  return this.save(doc,item.url,now)?'publicēts':'nemainīgs';
+ }
+ async match(now,http){
+  if(!active.has(this.env.EDITION_MODE))return;
+  const r=this.one("SELECT item FROM entries WHERE mark='fixture' AND at>? ORDER BY at DESC LIMIT 1",now-30*H);
+  if(!r)return;
+  const item=parse(r.item);
+  if(!eligible(item,now)||this.env.blocked?.has(item.url))return this.marked(item.url,'related');
+  let status='nav protokola';
+  try{
+   const article=await officialMatch(item,u=>publicPage(u,http));
+   if(article){
+    const other=this.one('SELECT url FROM stories WHERE slug=?',article.slug);
+    if((other&&other.url!==item.url)||article.links.some(([u])=>this.env.blocked?.has(u)))status='atkārtojums';
+    else status=this.publish(article,item,Date.now());
+   }
+  }catch{
+   // Only retry transient transport failures, never bypass a failed score check.
+   const key='game:'+item.url;
+   const retry=this.one('SELECT n FROM limits WHERE k=?',key)?.n;
+   if(!retry){
+    this.run('INSERT OR REPLACE INTO limits VALUES(?,?)',key,now);
+    this.record(item.source,'atkārtot');return;
+   }
+   status='avots';
+  }
+  this.record(item.source,status);
+  this.marked(item.url,['publicēts','nemainīgs'].includes(status)?'done':'held');
+ }
  async process(now,http){
   if(!this.env.AI||!active.has(this.env.EDITION_MODE))return;
-  const pending=this.all("SELECT item FROM entries WHERE mark='queue' AND at>? ORDER BY at DESC LIMIT 25",now-30*H).map(r=>parse(r.item));
-  if(!pending.length)return;
-  const last=this.all('SELECT url,brief FROM stories ORDER BY updated DESC LIMIT 90').map(x=>({url:x.url,...parse(x.brief)}));
-  for(const item of pending.slice(0,5)){
-   if(!eligible(item,now)){
-    this.run("UPDATE entries SET mark='mention' WHERE url=?",item.url);
-    continue;
+  const last=this.one("SELECT n FROM limits WHERE k='last'")?.n;
+  if(last&&now-last<(this.env.EDITION_MODE==='live'?12:3)*60000)return;
+  const rows=this.all("SELECT item FROM entries WHERE mark IN ('queue','lead') AND at>? ORDER BY at DESC LIMIT 240",now-30*H)
+    .map(r=>parse(r.item)).filter(r=>!this.env.blocked?.has(r.url)&&eligible(r,now));
+  if(!rows.length)return;
+  const recent=this.all('SELECT url,brief FROM stories ORDER BY updated DESC LIMIT 110').map(x=>({url:x.url,...parse(x.brief)}));
+  const candidates=rows.filter(r=>byId.get(r.source).primary);
+  // Assess each secondary item when a different outlet has also covered
+  // this event. Titles, syndicated copies and preview/result pairs do not qualify.
+  for(const r of rows){
+   if(candidates.length>=5)break;
+   if(byId.get(r.source).primary)continue;
+   const peers=corroborate(r,rows,now);
+   if(peers.length&&peers.reduce((n,t)=>n+t.intro.length,r.intro.length)>=960)candidates.push(r);
+  }
+  for(const item of candidates.slice(0,5)){
+   const related=recent.filter(s=>s.url!==item.url);
+   if(related.some(s=>s.links.some(([u])=>u===item.url)||overlap(s.title,item.title)>.58)){
+    this.marked(item.url,'related');continue;
    }
-   const match=last.find(s=>s.url!==item.url&&overlap(s.title,item.title)>.58);
-   if(match||this.env.blocked?.has(item.url)){
-    this.run("UPDATE entries SET mark='related' WHERE url=?",item.url);
-    continue;
-   }
-   if(!this.reserve(now))return;
-   let status='pārbaude',stage='evidence';
+   let status='pārbaude',stage='evidence',bundle;
    try{
-    const raw=await evidence(item,http);
+    bundle=await evidence(item,http,rows,now);
+    if(!this.reserve(now))return;
     stage='article';
-    const doc=await writeBrief(this.env.AI,item,raw);
+    const doc=await writeBrief(this.env.AI,item,bundle);
     stage='storage';
-    if(last.some(s=>s.url!==item.url&&overlap(s.title,doc.title)>=.62))throw Error('atkārtojums');
-    if(this.env.EDITION_MODE==='live'){
-     this.save(doc,item.url,Date.now());
-     status='publicēts';
-    }else{
-     status='pārbaudīts';
-     this.run("INSERT OR REPLACE INTO limits VALUES('lastPreview',?)",j(doc));
-    }
+    if(related.some(s=>overlap(s.title,doc.title)>=.62||doc.slug===s.slug))throw Error('atkārtojums');
+    status=this.publish(doc,item,Date.now());
    }catch(e){
-    status=/^(?:authority|URL|avots|avota atlase|apjoms|nav teksta|nepilnīgs teksts|atkārtojums|pārbaude|valoda|skaitļi|slug|adrešu sakritība)$/.test(e.message)?e.message:stage+':'+(String(e.message).match(/(?:\b\d{3,5}\b|timeout|neuron|quota|model|unauthorized)/i)?.[0]||'kļūda');
+    status=/^(?:authority|URL|avots|avota atlase|apjoms|nav teksta|nepilnīgs teksts|atkārtojums|pārbaude|valoda|skaitļi|saites|slug|adrešu sakritība)$/.test(e.message)?e.message:stage+':'+(String(e.message).match(/(?:\b\d{3,5}\b|timeout|neuron|quota|model|unauthorized)/i)?.[0]||'kļūda');
    }
+   const done=['publicēts','nemainīgs'].includes(status);
    this.record(item.source,status);
-   this.run("UPDATE entries SET mark=? WHERE url=?",status==='publicēts'?'done':'held',item.url);
-   return;
+   this.marked(item.url,done?'done':'held');
+   if(done)for(const peer of bundle.entries.slice(1))this.marked(peer.url,'related');
+   if(stage!=='evidence')return;
   }
  }
  async tick(now,options={}){
@@ -143,9 +211,13 @@ export class Edition {
   if(idx%15===0){
    this.run('DELETE FROM entries WHERE first<?',now-6*24*H);
    this.run('DELETE FROM checks WHERE t<?',now-24*7*H);
+   this.run("DELETE FROM limits WHERE k LIKE 'game:%' AND n<?",now-7*24*H);
    this.run("DELETE FROM limits WHERE k LIKE '20__-__-__' AND k<?",new Date(now-10*24*H).toISOString().slice(0,10));
   }
+  this.backfill(now);
   if(options.regions)try{await options.regions(this,now);}catch{this.record('laikapstakli','nav datu');}
+  try{coverage(this,now);}catch{this.record('mediji','nav datu');}
+  await this.match(now,options.http);
   await this.process(now,options.http);
   return this.status();
  }
