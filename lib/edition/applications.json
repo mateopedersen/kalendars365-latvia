@@ -38,6 +38,53 @@
     ],
     "title": "Kā pieteikt valsts atbalstu auto iegādei?"
   },
+  "atbalsts-ukrainas-civiliedzivotajiem-latvija-2027-gada-sakuma": {
+    "deadline": null,
+    "links": [
+      [
+        "https://www.riga.lv/lv/pakalpojumi-ukrainas-iedzivotajiem-poslugi-gromadyanam-ukraini",
+        "Atrast Rīgas atbalsta nodaļu un pieteikumu pieņemšanas vietas"
+      ],
+      [
+        "https://ld.riga.lv/pasvaldibas-iestades/rigas-socialais-dienests/ukrainas-civiliedzivotaju-registracija-rigas-socialaja-dienesta-%D1%80%D0%B5%D1%94%D1%81%D1%82%D1%80%D0%B0%D1%86%D1%96%D1%8F-%D0%B3%D1%80%D0%BE%D0%BC%D0%B0%D0%B4%D1%8F%D0%BD-%D1%83%D0%BA%D1%80%D0%B0/",
+        "Pārbaudīt pierakstu Rīgas Sociālajā dienestā"
+      ],
+      [
+        "https://www.riga.lv/lv/media/27182/download",
+        "Lejupielādēt Rīgas izmitinātāja iesniegumu atlīdzības saņemšanai"
+      ],
+      [
+        "https://www.riga.lv/lv/atlidziba-personam-kuras-bez-maksas-izmitina-sev-piederoso-majoklos-ukrainas-civiliedzivotajus",
+        "Pārbaudīt pašvaldības norādes izmitinātājiem"
+      ]
+    ],
+    "source": "https://likumi.lv/ta/id/330546",
+    "steps": [
+      "Par izmitināšanu un pieteikumu bērna uzņemšanai skolā sazinieties ar pašvaldības Ukrainas iedzīvotāju atbalsta nodaļu. Pierakstam Rīgas Sociālajā dienestā zvaniet pa tālruni 67105048.",
+      "Ja sev piederošā mājoklī bez maksas izmitināt Ukrainas civiliedzīvotājus, pirmo pieteikumu atlīdzībai iesniedziet mājokļa atrašanās vietas pašvaldībai 14 dienu laikā kopš izmitināšanas.",
+      "Rīgā aizpildīto veidlapu iesniedziet Apkaimju iedzīvotāju centra klientu apkalpošanas punktā vai nosūtiet ar drošu elektronisko parakstu uz aic@riga.lv."
+    ],
+    "title": "Kā Rīgā lūgt palīdzību vai pieteikt atlīdzību par izmitināšanu?"
+  },
+  "atvieglojums-par-apgadajamo-2027-gada-algas-nodokla-gramatina-un-deklaretas-dzivesvietas-prasibas": {
+    "deadline": null,
+    "links": [
+      [
+        "https://eds.vid.gov.lv/login/",
+        "Pieslēgties VID EDS"
+      ],
+      [
+        "https://www.vid.gov.lv/lv/algas-nodokla-gramatina",
+        "Pārbaudīt grāmatiņas aizpildīšanas kārtību"
+      ]
+    ],
+    "source": "https://www.vid.gov.lv/lv/algas-nodokla-gramatina",
+    "steps": [
+      "Pieslēdzieties VID EDS, atveriet algas nodokļa grāmatiņu un izvēlieties sadaļu «Apgādības». Atrodiet personu pēc vārda, uzvārda un personas koda.",
+      "Norādiet apgādības sākuma datumu un vajadzības gadījumā pievienojiet pamatojuma dokumentus. Iesniedziet izmaiņas un pārbaudiet, pie kura darba devēja piemēros atvieglojumu."
+    ],
+    "title": "Kā reģistrēt apgādājamo algas nodokļa grāmatiņā?"
+  },
   "diksaimniecibam-mainis-zaudejumu-aprekinu-par-putnu-un-udru-postijumiem": {
     "deadline": null,
     "links": [
@@ -128,6 +175,52 @@
       "Inčukalnā, Krimuldā un Mālpilī uz 10. un 24. janvāra nodarbībām senioriem iepriekš nav jāpiesakās."
     ],
     "title": "Kā pieteikties senioru vingrošanai baseinā?"
+  },
+  "intars-busulis-deg-mans-ugunskurs-koncerti-2027-cesis-rezekne-liepaja-riga": {
+    "deadline": null,
+    "links": [
+      [
+        "https://www.latgalesgors.lv/lv/deg-mans-ugunskurs-intars-busulis",
+        "GORS pieteikšanās pa tālruni 9. aprīlim"
+      ]
+    ],
+    "source": "https://www.latgalesgors.lv/lv/deg-mans-ugunskurs-intars-busulis",
+    "steps": [
+      "Uz Intara Busuļa 9. aprīļa koncertu pieteikumi bezmaksas bērnu istabai jāveic iepriekš pa tālruni 64633303.",
+      "Istaba paredzēta bērniem no trīs līdz septiņu gadu vecumam. To atvērs plkst. 18.30."
+    ],
+    "title": "Kā pieteikt bērnu istabu 9. aprīlī Rēzeknē?"
+  },
+  "ivans-dorns-dorndom-dailes-teatri-aprili-ka-albuma-dziesmas-parversas-par-izradi": {
+    "deadline": null,
+    "links": [
+      [
+        "https://www.bilesuserviss.lv/biletes/7KYCJVVDZG/ivan-dorn-dorndom",
+        "“Dorndom” vietas pieteikšana pa e-pastu"
+      ]
+    ],
+    "source": "https://www.bilesuserviss.lv/biletes/7KYCJVVDZG/ivan-dorn-dorndom",
+    "steps": [
+      "Atver “Dorndom” biļešu lapu un sadaļā “Noderīga informācija” atrodi rindu par vietu apmeklētājam ratiņkrēslā.",
+      "Pieteikumu sūti uz šajā rindā norādīto e-pastu. Rīkotājs paredzējis arī atlaidi, kuras nosacījumus var precizēt saziņā."
+    ],
+    "title": "Kā pieteikt vietu apmeklētājam ratiņkrēslā?"
+  },
+  "jelgava-aspazijas-vidusskola-maksligais-intelekts-izgudrojums-iwis-2026-varsava": {
+    "deadline": null,
+    "links": [
+      [
+        "https://startit.lv/projekti/tehnologiju-biblioteka",
+        "Pārbaudīt “Start(IT)” pieteikšanās statusu un atbalsta nosacījumus"
+      ]
+    ],
+    "source": "https://startit.lv/projekti/tehnologiju-biblioteka",
+    "steps": [
+      "Šā mācību gada pieteikšanās noslēgusies. IT Izglītības fonds nākamo uzsaukumu plāno izsludināt 2027. gada augusta beigās.",
+      "Pamatskolas, vidusskolas un ģimnāzijas projekta lapā var iepazīties ar komplektiem. Pēc jaunās atlases izsludināšanas pārbaudiet sadaļu “Pieteikšanās” un rīkojieties pēc tajā publicētajiem norādījumiem.",
+      "Par dalības nosacījumiem var jautāt, rakstot uz fonds@startit.lv. Šobrīd e-pasts paredzēts jautājumiem."
+    ],
+    "title": "Kad skola varēs pieteikties tehnoloģiju bibliotēkai?"
   },
   "jelgava-vel-var-pieteikt-kaiminu-izrotato-maju-pilsetas-gaismu-konkursam": {
     "deadline": "2026-12-27",
@@ -262,6 +355,25 @@
     ],
     "title": "Kā pirmoreiz pieprasīt apgādnieka zaudējuma pensiju?"
   },
+  "koncerti-2027-gada-latvija-riga-jurmala-liepaja-datumi-un-bilesu-cenas": {
+    "deadline": null,
+    "links": [
+      [
+        "https://www.cesukoncertzale.lv/pasakumi/lnso-simfoniskais-hits-ar-goran-gora-pretosanas-atmoda-perkons",
+        "Skolu pieteikumi Cēsīs pa e-pastu"
+      ],
+      [
+        "https://www.latgalesgors.lv/lv/igo-65-labakas-dziesmas",
+        "GORS bērnu istabas pieteikšana pa tālruni"
+      ]
+    ],
+    "source": "https://www.cesukoncertzale.lv/pasakumi/lnso-simfoniskais-hits-ar-goran-gora-pretosanas-atmoda-perkons",
+    "steps": [
+      "Lai 21. janvārī apmeklētu “Pretošanās. Atmoda. Pērkons” programmā “Latvijas skolas soma”, skolas pārstāvim jāsazinās ar projektu vadītāju Alisi Žagari. E-pasts norādīts koncerta aprakstā.",
+      "Igo koncertam 30. oktobrī Rēzeknē bērnu istaba no trīs līdz septiņu gadu vecumam jāpiesaka pa tālruni 64633303. Istaba ir bez maksas un darbosies no plkst. 18.30."
+    ],
+    "title": "Kā pieteikt klasi Cēsīs vai bērnu istabu Rēzeknē?"
+  },
   "kur-sigulda-un-incukalna-pec-svetkiem-bez-maksas-nodot-egliti": {
     "deadline": "2027-01-22",
     "links": [
@@ -316,6 +428,22 @@
       "Ar federāciju saskaņo dokumentu iesniegšanu un norēķinus. Samaksa jāapliecina līdz kursa sākumam. Vietu grupā apstiprina pēc dokumentu pārbaudes un uzņemšanas komisijas lēmuma."
     ],
     "title": "Kā pieteikties UEFA “Futsal” C licences kursam?"
+  },
+  "latvijas-izgudrotajas-eiropas-patentu-dati-maija-dambrova-jana-andzane": {
+    "deadline": null,
+    "links": [
+      [
+        "https://www.lrpv.gov.lv/lv/pakalpojumi/patentu-informacijas-meklejums",
+        "Pārbaudīt Patentu valdes meklējuma nosacījumus un iesniegšanas veidus"
+      ]
+    ],
+    "source": "https://www.lrpv.gov.lv/lv/pakalpojumi/patentu-informacijas-meklejums",
+    "steps": [
+      "Vispirms precizējiet meklējuma apjomu un maksu, zvanot Patentu valdei pa tālruni 67099600. Cenrādī par stundu norādīti 50,48 eiro.",
+      "Iesniegumā aprakstiet, kuru izgudrotāju, uzņēmumu vai tehnisku risinājumu meklējat. Pievienojiet zināmos nosaukumus un nozares atslēgvārdus.",
+      "Iesniedziet pieprasījumu klātienē vai e-adresē. Ar drošu elektronisko parakstu parakstītu iesniegumu bez īpašu kategoriju personas datiem var sūtīt arī uz pasts@lrpv.gov.lv. Meklējumu sāks pēc samaksas saņemšanas."
+    ],
+    "title": "Kā pasūtīt patentu informācijas meklējumu?"
   },
   "liaa-lidz-janvara-vidum-gaida-pieteikumus-divam-eiropas-tehnologiju-iniciativam": {
     "deadline": "2027-01-15",
@@ -379,6 +507,42 @@
     ],
     "title": "Kā pieteikt bērnu stāstu un komiksu darbnīcai?"
   },
+  "maksligais-intelekts-latviesu-valodai-2027-digilate-tezaurs-runas-atpazisana": {
+    "deadline": null,
+    "links": [
+      [
+        "https://tezaurs.lv/",
+        "Atvērt Tēzauru un iesniegt ieteikumu"
+      ]
+    ],
+    "source": "https://tezaurs.lv/",
+    "steps": [
+      "Tēzaura sākumlapā izvēlieties “Ieteikt vārdu, teicienu vai jaunu nozīmi”. Ierakstiet pašu vārdu vai teicienu, arī tad, ja tam jau ir šķirklis.",
+      "Aprakstiet nozīmi un pievienojiet lietojuma piemēru. Ja zināms, norādiet tā avotu, nozari vai stilu.",
+      "Ja vēlaties, atstājiet e-pasta adresi precizējumiem. Izvēlieties “Ieteikt”."
+    ],
+    "title": "Kā ieteikt vārdu vai jaunu nozīmi Tēzauram?"
+  },
+  "maksligais-intelekts-latvijas-arhivos-2027-archxai-rokrakstu-atpazisana": {
+    "deadline": "2027-01-04",
+    "links": [
+      [
+        "https://www.eis.gov.lv/EKEIS/Supplier/Procurement/188052",
+        "Atvērt iepirkuma dokumentus un iesniegt piedāvājumu EIS"
+      ],
+      [
+        "https://www.arhivi.gov.lv/lv/iepirkums/archxai-projekta-risinajumu-izmantosanas-arhitekturas-projektesana-pielagosana-integracija-un-pilotesanas-atbalsts",
+        "Pārbaudīt Latvijas Nacionālā arhīva paziņojumu"
+      ]
+    ],
+    "source": "https://eformsb.pvs.iub.gov.lv/show/e145ec0f-e76f-451b-8341-150cd8f7dc3c",
+    "steps": [
+      "Atveriet Elektronisko iepirkumu sistēmā Latvijas Nacionālā arhīva iepirkumu LNA 2026/18 un pārbaudiet aktuālos dokumentus, prasības un termiņu.",
+      "Sagatavojiet piedāvājumu latviešu valodā par visu pakalpojuma apjomu. Iepirkums nav dalīts daļās.",
+      "Iesniedziet piedāvājumu elektroniski EIS līdz 2027. gada 4. janvāra plkst. 8.00. Plkst. 12.00 paredzēta jau piedāvājumu atvēršana."
+    ],
+    "title": "Kā iesniegt piedāvājumu “ArchXAI” iepirkumā?"
+  },
   "maksligais-intelekts-latvijas-skolas-2027-mi-mirkli-skolotajiem": {
     "deadline": null,
     "end": "2027-05-06",
@@ -399,6 +563,25 @@
       "Ja vēlaties apliecību, piedalieties visās sešās pamata nodarbībās vai noskatieties ierakstus un pēc katras nodarbības aizpildiet izvērtējumu. Uzaicinājumā atrodams arī 3. decembra ieraksts."
     ],
     "title": "Kā pieteikties “Mākslīgā intelekta mirkļiem”?"
+  },
+  "minimala-alga-2027-uz-rokas-nodokli-algas-pieaugums-pa-gadiem": {
+    "links": [
+      [
+        "https://eds.vid.gov.lv/",
+        "Atvērt VID EDS"
+      ],
+      [
+        "https://www.vid.gov.lv/lv/biezak-uzdotie-jautajumi-katalogs/elektroniska-algas-nodoklu-gramatina",
+        "VID norādes par grāmatiņu"
+      ]
+    ],
+    "source": "https://www.vid.gov.lv/lv/biezak-uzdotie-jautajumi-katalogs/elektroniska-algas-nodoklu-gramatina",
+    "steps": [
+      "Atver VID elektroniskās deklarēšanas sistēmu un savā profilā izvēlies sadaļu “Algas nodokļa grāmatiņa”.",
+      "Pārbaudi, kurš darba devējs norādīts kā galvenā ienākuma gūšanas vieta. Ja ieraksts jāmaina, izvēlies darbavietu, norādi datumu un apstiprini izmaiņas.",
+      "Grāmatiņā var arī pārbaudīt, par kuriem apgādājamajiem un kopš kura datuma ir spēkā atvieglojums."
+    ],
+    "title": "Kā norādīt darbavietu algas nodokļa grāmatiņā?"
   },
   "no-1-janvara-valsts-valodas-prasmes-parbaudes-rikos-latviesu-valodas-agentura": {
     "deadline": null,
@@ -694,6 +877,21 @@
     ],
     "title": "Kā iesniegt priekšlikumu Rīgas vēsturiskā centra plānojumam?"
   },
+  "sapnis-vecgada-nakti-2-ogre-rezekne-sigulda-tukums-cenas-sovs": {
+    "deadline": null,
+    "links": [
+      [
+        "https://www.latgalesgors.lv/lv/sapnis-vecgada-nakti-2-gadumijas-sovs",
+        "GORS bērnu istabas pieteikšana pa tālruni"
+      ]
+    ],
+    "source": "https://www.latgalesgors.lv/lv/sapnis-vecgada-nakti-2-gadumijas-sovs",
+    "steps": [
+      "Rēzeknē uz izrādes “Sapnis Vecgada naktī 2” laiku bērnam no trīs līdz septiņu gadu vecumam var pieteikt bezmaksas vietu GORS bērnu istabā.",
+      "Iepriekš piezvani uz 64633303. Bērnu istaba būs atvērta pusstundu pirms izrādes, no plkst. 18.30."
+    ],
+    "title": "Kā pieteikt bērnu istabu 28. decembrī?"
+  },
   "siguldas-novada-mainas-atkritumu-izvesanas-marsruti-kad-izlikt-konteineru": {
     "deadline": null,
     "links": [
@@ -729,6 +927,21 @@
       "Aizpildi ziņas par organizāciju, pasākumu, dalībnieku skaitu un kontaktpersonu. Iepazīsties ar noteikumiem un pēdējā solī apstiprini pieteikumu."
     ],
     "title": "Kā biedrībai rezervēt NVO nama zāli Imantā?"
+  },
+  "spkc-56-ieteikumi-dzemdibu-pieredzei-atbalsta-persona-piekritisana-un-valsts-apmaksa": {
+    "deadline": null,
+    "links": [
+      [
+        "https://www.spkc.gov.lv/lv/jaunums/spkc-sadarbiba-ar-specialistiem-sagatavojis-pasaules-veselibas-organizacijas-rekomendaciju-kopsavilkumu-pozitivas-dzemdibu-pieredzes-veicinasanai",
+        "Atvērt SPKC paziņojumu ar pieteikšanās adresi un elektronisko versiju"
+      ]
+    ],
+    "source": "https://www.spkc.gov.lv/lv/jaunums/spkc-sadarbiba-ar-specialistiem-sagatavojis-pasaules-veselibas-organizacijas-rekomendaciju-kopsavilkumu-pozitivas-dzemdibu-pieredzes-veicinasanai",
+    "steps": [
+      "Dzemdību aprūpes iestāžu pārstāvji un citi veselības aprūpes speciālisti drukātajai versijai var pieteikties, rakstot uz aptauja@spkc.gov.lv.",
+      "Topošajiem vecākiem elektroniskā versija pieejama SPKC paziņojuma beigās. Tās lasīšanai nav jāpiesakās."
+    ],
+    "title": "Kā pieteikt drukāto dzemdību aprūpes ieteikumu izdevumu?"
   },
   "sudraba-karjeras-dalibniekiem-macis-stradat-ar-digitalajiem-rikiem-un-sagatavoties-darba": {
     "deadline": "2027-01-25",
@@ -836,5 +1049,24 @@
       "Janvāra nodarbību pieteikšanās termiņi ir 5., 12., 19. un 26. janvāris. Uz pirmo datornodarbību 7. janvārī jāpiesakās līdz 5. janvāra vakaram."
     ],
     "title": "Kā pieteikties Ziemeļvidzemes Senioru skolas nodarbībai?"
+  },
+  "vilcienu-saraksts-gadumija-2026-2027-vivi-liepaja-valmiera-madona-gulbene": {
+    "deadline": null,
+    "links": [
+      [
+        "https://www.vivi.lv/uploads/Formas/2-pielikums%20PIETEIKUMS%20elektroniski%20ieg%C4%81d%C4%81t%C4%81s%20bi%C4%BCetes%20atgrie%C5%A1anai.docx",
+        "Lejupielādēt «Vivi» atmaksas veidlapu F-KAC 11 (DOCX)"
+      ],
+      [
+        "https://www.vivi.lv/lv/biletes/e-bilete/elektronisko-bilesu-iegades-izmantosanas-un-atgriesanas-noteikumi/",
+        "Atrast saņēmēja e-pastu noteikumu 35. punktā"
+      ]
+    ],
+    "source": "https://www.vivi.lv/lv/biletes/e-bilete/elektronisko-bilesu-iegades-izmantosanas-un-atgriesanas-noteikumi/",
+    "steps": [
+      "Ja pats atsakāties no viena brauciena, 75 procentu atmaksai pieteikums jāsaņem vismaz divas stundas pirms biļetes derīguma sākuma. Iesniedziet to «Vivi» kasē vai klientu apkalpošanas centrā.",
+      "Ja nevarat ierasties, aizpildiet veidlapu F-KAC 11 un nosūtiet uz noteikumu 35. punktā norādīto e-pastu. Termiņu nosaka vēstules saņemšanas laiks. Biļeti anulēs."
+    ],
+    "title": "Kā pieteikt neizmantotas «Vivi» e-biļetes atgriešanu?"
   }
 }

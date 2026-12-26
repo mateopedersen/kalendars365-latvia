@@ -113,6 +113,22 @@ if(root){
    if(!ev.metaKey&&!ev.ctrlKey&&location.hash==='#federacijas')jump();
   });
  }
+ const gig=root.querySelector('[data-show-search]');
+ if(gig){
+  const box=gig.closest('.zn-showtimes'),events=[...box.querySelectorAll(':scope > table tbody tr')];
+  gig.closest('label').hidden=false;
+  const update=()=>{
+   const words=fold(gig.value.trim()).split(/\s+/);
+   let shown=0;
+   for(const row of events){
+    const hay=fold(row.textContent);
+    row.hidden=!words.every(w=>hay.includes(w));
+    if(!row.hidden)shown++;
+   }
+   box.querySelector('[data-show-count]').textContent=gig.value.trim()?'Atrasti pasākumi: '+shown:'';
+  };
+  gig.addEventListener('input',update);update();
+ }
  const field=root.querySelector('[data-zn-search]');
  if(field){
   const section=root.querySelector('[data-edition]'),results=root.querySelector('[data-results]'),rows=root.querySelector('[data-found]'),count=root.querySelector('[data-matches]');

@@ -21,6 +21,7 @@ function context(path,options={}){
  const request=new Request(root+path,options);
  const env={ASSETS:{fetch(r){
   const path=new URL(r.url).pathname;
+  if(path.endsWith('.png')){const b=readFileSync('_site'+path);return new Response(b,{headers:{'Content-Type':'image/png','Content-Length':b.length}});}
   if(path.endsWith('.bin'))return new Response(readFileSync('_site'+path));
   return new Response(readFileSync('_site'+path+'index.html'),{headers:{'content-type':'text/html'}});
  }}};
@@ -87,6 +88,11 @@ test('article schema keeps its actual photograph and the public share UI gets th
   for(const attr of ['og:image:secure_url','twitter:image'])assert.ok(html.includes(`"${attr}" content="${src}"`),attr);
   assert.ok(html.includes('property="og:image:type" content="image/png"'));
   assert.ok(html.includes('data-image="'+src.slice(root.length)+'"'));
+  if(path==='/laikapstakli/'){
+   const graph=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+   const poster=graph['@graph'].find(item=>item['@type']==='ImageObject');
+   assert.equal(poster.url,src);assert.equal(poster.contentUrl,src);
+  }
   if(manual.has(path)){
    const graph=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
    const story=graph['@graph'].find(s=>s['@type']==='NewsArticle'||s['@type']==='Article');
