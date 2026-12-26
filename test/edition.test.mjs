@@ -33,3 +33,38 @@ test('Only public URLs and recent reporting enter the news maps',async()=>{
  else for(const [path,a] of manual)if(a.kind==='guide'||Date.now()-a.published>172800000)assert(!xml.includes(path));
  }
 });
+
+import {pulse} from '../tooling/edition/pulse.mjs';
+import {paragraphs} from '../lib/edition/links.mjs';
+import {articleUrl,dayKey} from '../lib/edition/topics.mjs';
+import {toolsFor} from '../lib/edition/content.mjs';
+test('Daily summary handles midnight, no overnight data and the return of the first new report',()=>{
+ const first=[...manual.values()][0],midnight=Date.parse('2026-12-25T22:00:00Z');
+ const a={...first,slug:'tests-jauns-raksts',published:midnight-1,updated:midnight-1};
+ const before=combine({items:[a]},midnight+100);
+ assert.equal(dayKey(before.summaryDay),'2026-12-25');
+ assert(newsHub(before,'dienas-kopsavilkums').includes('Pēdējais apkopojums'));
+ const b={...a,slug:'tests-nakamais',published:midnight+20,updated:midnight+20};
+ const after=combine({items:[a,b]},midnight+100);
+ assert.equal(dayKey(after.summaryDay),'2026-12-26');
+ assert.equal(after.daily.length,1);
+ assert(newsHub(after,'dienas-kopsavilkums').includes(articleUrl(b)));
+});
+test('Media topics count only distinct, dated publications, not mirrors, future or expired headlines',()=>{
+ const now=Date.now();
+ const rows=Array.from({length:21},(_,i)=>({url:'https://www.lsm.lv/'+i,source:['delfi','lsm','tvnet'][i%3],title:(i<11?'Hokeja jaunumi numur ':'Futbola sacensības numur ')+i,at:now-i*1000}));
+ const result=pulse([...rows,rows[0],{...rows[1],at:now+1,title:'Vēl nav publicēts'},{...rows[1],at:now-86400000,title:'Iepriekšējais datums'}],now);
+ assert.equal(result.count,21);assert.equal(result.topics[0].count,11);
+ assert.equal(pulse(rows.map((r,i)=>({...r,source:i%2?'delfi':'delfiru'})),now),null);
+ const markup=newsHub(combine({pulse:result},now),'dienas-kopsavilkums');
+ assert(markup.includes('<meter'));assert(markup.includes('id="temats-hokejs"'));
+});
+test('No lunar suggestions on a monthly payment or accidental source markup',()=>{
+ const a={title:'Darba samaksa',lead:'1500 eiro mēnesī uz rokas',body:[['Mēnesim atvēlētā summa','2025. gada janvārī']],section:'ekonomika',links:[['https://www.nasa.gov/','NASA']]};
+ assert(!toolsFor(a).some(x=>/meness-fazes|2027/.test(x[0])));
+ const inline=paragraphs(a);
+ assert.equal(inline('2025. gada janvārī'),'2025. gada janvārī');
+ assert(inline('2027. gada 2. janvārī').includes('href="/kalendars/2027/janvaris/"'));
+ assert(!inline('Ziemassvētki <img>').includes('<img>'));
+ assert(inline('NASA & dati').includes('NASA</a> &amp; dati'));
+});

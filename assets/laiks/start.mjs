@@ -1,3 +1,4 @@
+import {chooseFavourite} from './favourite.mjs';
 import {enableSearch,getPlaces,matches} from './directory.mjs';
 import {animate} from './sky.mjs';
 import {dateKey,H,periods,mm,finite,daylight,shortTime,temp,conditions} from './core.mjs';
@@ -20,6 +21,7 @@ async function stationPage(root) {
   const [{modelFor,forecastMarkup},fc,travel,{setupComparison}]=await Promise.all([import('./page.mjs'),import('./forecast.mjs'),import('./travel.mjs'),import('./compare.mjs')]);
   const {meta,data,now}=JSON.parse(document.getElementById('weather-data').textContent);
   const q=s=>root.querySelector(s),qa=s=>root.querySelectorAll(s),live=q('[data-live]');
+  chooseFavourite(root,meta.place);
   let model=modelFor(meta,data,now),selected=5,version=0;
   const active=()=>model.days.find(d=>d.key===q('[data-wx-day]')?.value);
   function scrollTo(key){q(key)?.scrollIntoView({block:'start',behavior:'instant'});}

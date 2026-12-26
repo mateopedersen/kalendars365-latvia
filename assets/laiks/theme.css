@@ -415,3 +415,10 @@
 @media(max-width:960px){.wx .wx-atlas{grid-template-columns:1fr}.wx .wx-atlas-side{grid-row:1}}
 @media(max-width:740px){.wx .wx-hub-head{grid-template-columns:1fr;justify-items:start}.wx .wx-map a rect,.wx .wx-map a text{transform:scale(1.45)}.wx .wx-map a:not(:nth-of-type(-n+5)){display:none}.wx .wx-map a:nth-of-type(2) rect,.wx .wx-map a:nth-of-type(2) text{transform:translateY(-102px) scale(1.45)}.wx .wx-visual .wx-motion{min-height:46px}}
 
+
+.wx .wx-where{gap:0 1rem;margin:4px 0 8px}
+.wx .wx-choose{font-size:.91rem;min-height:44px}
+.wx .wx-choose[hidden],.wx .wx-choice-state:empty{display:none}
+.wx .wx-choose[aria-pressed=true] path{fill:currentColor}
+.wx .wx-choice-state{margin:0 0 .85rem;color:var(--note)}
+@media(max-width:680px){.wx .wx-where .wx-breadcrumb{padding:8px 0}.wx .wx-where{margin-bottom:12px}}

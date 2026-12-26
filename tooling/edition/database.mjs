@@ -1,3 +1,4 @@
+import {pulse} from './pulse.mjs';
 import {H,sources,byId,loadFeed} from './inputs.mjs';
 import {groupLinks,overlap,comparable} from './signals.mjs';
 import {eligible,evidence,writeBrief} from './editor.mjs';
@@ -155,7 +156,7 @@ export class Edition {
   const recent=this.all('SELECT item FROM entries WHERE at=0 AND first>? ORDER BY first DESC LIMIT 150',now-48*H).map(r=>parse(r.item));
   const links=groupLinks(recent.map(r=>({...r,at:now})),now).map(g=>({key:g.key,label:g.label,section:g.section,beat:g.beat,links:g.links.map(v=>v.slice(0,2))}));
   const polled=this.one('SELECT max(ok) t FROM feeds').t||null;
-  return {items,groups,links,polled};
+  return {items,groups,links,polled,pulse:pulse(last,now)};
  }
  get(slug){const row=this.one('SELECT item FROM stories WHERE slug=?',slug);return row?parse(row.item):null;}
  sitemap(before=Number.MAX_SAFE_INTEGER){

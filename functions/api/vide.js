@@ -10,8 +10,8 @@ export async function onRequestGet(ctx) {
   try {
     const data=await services[part](ctx,place);
     if(part==='prognoze'&&!data.hourly&&!data.daily)throw Error('Models unavailable');
-    return apiResponse({code:place.code,part,data},part==='celi'?180:120);
+    return apiResponse({code:place.code,name:place.name,part,data},part==='celi'?180:120);
   } catch {
-    return apiResponse({code:place.code,part,data:null,unavailable:true},45);
+    return apiResponse({code:place.code,name:place.name,part,data:null,unavailable:true},45);
   }
 }

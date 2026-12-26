@@ -1,0 +1,9 @@
+<section id="zinu-fotografijas">
+  <h2>Ziņu arhīva fotogrāfijas</h2>
+  <p>Attēli atlasīti no Wikimedia Commons. Lapas izkārtojumam pielāgots izmērs, saspiešana un kartītēs redzamais kadrējums. Katram attēlam saglabāti zemāk norādītie licences nosacījumi.</p>
+  {% for row in site.data.news-photos %}{% assign item = row[1] %}
+  <article id="zinas-{{ row[0] }}" class="license-card">
+    <h3>{{ item.alt }}</h3><p>{{ item.author }} · <a href="{{ item.sourceUrl }}">Wikimedia Commons</a> · <a href="{{ item.licenseUrl }}">{{ item.license }}</a></p>
+  </article>
+  {% endfor %}
+</section>

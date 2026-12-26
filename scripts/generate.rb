@@ -830,7 +830,7 @@ photo_page_frontmatter = YAML.safe_load(File.read('pilsetas-un-fotografijas.html
 photo_page_indexable = !photo_page_frontmatter.fetch('noindex',false)
 CalendarIndexingPolicy.validate!('/pilsetas-un-fotografijas/',!photo_page_indexable)
 license_sources=['pilsetas-un-fotografijas.html']+Dir.glob('_includes/*credits.html').sort
-license_data=%w[cities occasions university-calendars astronomy-photos staro-riga event-guide-photos pension-guide fishing-guide calendar-photos blog-photos].map { |key| JSON.parse(File.read("_data/#{key}.json")) }
+license_data=%w[cities occasions university-calendars astronomy-photos staro-riga event-guide-photos pension-guide fishing-guide calendar-photos blog-photos news-photos].map { |key| JSON.parse(File.read("_data/#{key}.json")) }
 license_hash=Digest::SHA256.hexdigest(JSON.generate([license_sources.map { |path| File.read(path) },license_data]))
 license_prior=previous_revisions.fetch('/pilsetas-un-fotografijas/',{})
 license_modified=CalendarSeoContract.revision_date(license_prior,license_hash,license_prior['lastmod'] || revision_date,revision_date)

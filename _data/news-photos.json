@@ -1,0 +1,32 @@
+{
+  "foto-ostapenko": {
+    "src": "/assets/zinas/foto/ostapenko.jpg",
+    "alt": "Jeļena Ostapenko gatavojas servei zāles laukumā Vimbldonā 2024. gada 7. jūlijā.",
+    "author": "Bonoahx",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jelena_Ostapenko_serving_a_ball.jpg",
+    "sha256": "3b3a5451a9a812ba885444ea95667bdd0fb89481f671253c5490726a37108c08",
+    "originalSha256": "8b5da3fbba57238988255a1dccf1c6c27f5e3479efabb7454274865546a883ed"
+  },
+  "foto-zemgus": {
+    "src": "/assets/zinas/foto/zemgus.jpg",
+    "alt": "Zemgus Girgensons Bufalo “Sabres” baltajā spēles kreklā ar 28. numuru 2016. gada aprīlī.",
+    "author": "Lisa Gansky",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zemgus_Girgensons_-_Buffalo_Sabres.jpg",
+    "sha256": "f0776d8c7ddf426081fd993e44863404979ce16c914174001a11f74386b6f9c6",
+    "originalSha256": "2a2fcf80c1ba4d3b1e18a6f3a14061aa19b6e7983129726c392c97a8b56d2be9"
+  },
+  "foto-zagars": {
+    "src": "/assets/zinas/foto/zagars.jpg",
+    "alt": "Artūrs Žagars Latvijas basketbola izlases kreklā 2023. gada augustā.",
+    "author": "Wang Yu Ching / Office of the President",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Art%C5%ABrs_%C5%BDagars_with_Latvia_men%27s_national_basketball_team_in_2023.jpg",
+    "sha256": "0287478ef52aa1f100db66d71af3166d0e8e347e1c2a23af0cf6c44ca8abcd9f",
+    "originalSha256": "0287478ef52aa1f100db66d71af3166d0e8e347e1c2a23af0cf6c44ca8abcd9f"
+  }
+}

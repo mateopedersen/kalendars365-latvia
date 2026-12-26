@@ -34,12 +34,28 @@ if(root){
  }catch{statusEl.textContent='Neizdevās saglabāt. Pārbaudi pārlūka krātuvi.'}
  });
  const fold=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
- root.querySelector('[data-zn-search]')?.addEventListener('input',ev=>{
- let n=0;for(const card of root.querySelectorAll('.zn-card')){
- card.hidden=!fold(card.querySelector('a').textContent+' '+card.querySelector('p').textContent).includes(fold(ev.target.value.trim()));
- if(!card.hidden)n++;
- }root.querySelector('[data-matches]').textContent='Atrasti raksti: '+n;
- });
+ const field=root.querySelector('[data-zn-search]');
+ if(field){
+  const section=root.querySelector('[data-edition]'),results=root.querySelector('[data-results]'),rows=root.querySelector('[data-found]'),count=root.querySelector('[data-matches]');
+  const all=[...root.querySelector('template[data-index]').content.querySelectorAll('a')].map(a=>({a,hay:fold(a.textContent+' '+a.dataset.days),filters:a.dataset.tags.split(' ')}));
+  let lane='';
+  function filter(){
+   const words=fold(field.value.trim()).split(/\s+/).filter(Boolean);
+   const on=!!(words.length||lane);
+   section.hidden=on;
+   results.hidden=!on;
+   for(const button of root.querySelectorAll('[data-lane]'))button.setAttribute('aria-pressed',String(button.dataset.lane===lane));
+   if(!on){rows.replaceChildren();return;}
+   const matches=all.filter(r=>(!lane||r.filters.includes(lane))&&words.every(q=>r.hay.includes(q)));
+   count.textContent=matches.length?'Atrasti raksti: '+matches.length:'Nekas nav atrasts. Pamēģini citu vārdu.';
+   rows.replaceChildren(...matches.map(r=>r.a.cloneNode(true)));
+  }
+  for(const button of root.querySelectorAll('[data-lane]'))button.addEventListener('click',()=>{lane=button.dataset.lane;filter();});
+  root.querySelector('[data-cancel]').addEventListener('click',()=>{lane='';field.value='';filter();field.focus();});
+  field.addEventListener('input',filter);
+  window.addEventListener('pageshow',filter);
+  filter();
+ }
  if(['/zinas/','/zinas/jaunakas/'].includes(location.pathname))setInterval(async()=>{
  if(document.hidden)return;
  try{const [item]=await (await fetch('/api/zinas')).json();

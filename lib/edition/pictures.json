@@ -922,5 +922,26 @@
   "alt":"Zilupes katoļu baznīca aiz žoga un kokiem",
   "width":960,
   "height":720
+ },
+ "foto-ostapenko":{
+  "src":"/assets/zinas/foto/ostapenko.jpg",
+  "alt":"Jeļena Ostapenko gatavojas servei zāles laukumā Vimbldonā 2024. gada 7. jūlijā.",
+  "width":1400,
+  "height":1050,
+  "archive":true
+ },
+ "foto-zemgus":{
+  "src":"/assets/zinas/foto/zemgus.jpg",
+  "alt":"Zemgus Girgensons Bufalo “Sabres” baltajā spēles kreklā ar 28. numuru 2016. gada aprīlī.",
+  "width":1274,
+  "height":1400,
+  "archive":true
+ },
+ "foto-zagars":{
+  "src":"/assets/zinas/foto/zagars.jpg",
+  "alt":"Artūrs Žagars Latvijas basketbola izlases kreklā 2023. gada augustā.",
+  "width":278,
+  "height":412,
+  "archive":true
  }
 }

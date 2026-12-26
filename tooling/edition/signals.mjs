@@ -27,10 +27,10 @@ const subjects=[
  ['Cenas',/dārgāk|lētāk|цен[ыуае]|inflāc|cen[au]|dārdzīb/],['Nodokļi',/nodok|налог/],['Ienākumi',/pabalst|pensij|alg[uaā]|ienākum|зарплат|пенси/],
  ['Valsts budžets',/valsts budžet|госбюджет/],['Darba tirgus',/darbviet|darba tirgu|безработ/],['Drošība internetā',/krāpn|pikšķer|kiber|кибер|мошен/],
  ['Viedierīces',/viedtāl|telefon|смартфон|телефон/],['Mākslīgais intelekts',/mākslīg.{1,4} intelekt|искусственн.{1,4} интеллект/],
- ['Kosmoss',/orbit|kosmos|plane[tš]|mēnes[sī]|astronom|galaxy|apod|moon|лун[ауые]|космос/],
+ ['Kosmoss',/orbit|kosmos|planēt|mēness|astronom|galaxy|apod|moon|лун[ауые]|космос/],
  ['Skolas',/skolēn|skolu|skolā|skolot|экзамен|школ/],['Studijas',/studij|universitāt|student|университет|студент/],
  ['Kino',/kino|film|фильм/],['Mūzika',/mūzik|koncert|dziedāt|dziesm|песн|концерт/],['Izstādes un muzeji',/izstād|muzej|музе|выставк/],
- ['Daba',/dzīvniek|zoodārz|mežs|животн|зоопарк/],['Aizsardzība',/raķe[tš]|dron[iau]|aizsardzīb|armij|армии|ракет|дрон/],
+ ['Daba',/dzīvniek|zoodārz|mežs|животн|зоопарк/],['Aizsardzība',/raķe[tš]|dron[iau]|valsts aizsardzīb|armij|армии|ракет|дрон/],
  ['Starptautiskās sarunas',/sarun|diplomāt|miera plān|переговор|дипломат/],['Atbalsts',/palīdzīb|atbalst|ziedoj|помощ|поддерж/],
  ['Sacensību rezultāti',/uzvar|zaudē|pārspēj|piekāp|sudrab|rezultatīv|побед|проигр/],['Sacensību kalendārs',/spēlē[sī]|sacentīs|turnīr|состоится|стартует/],
  ['Ceļojumi',/ceļoj|tūris|путеш|турис/],['Pārtika',/ēdien|recep[tš]|pārtik|recept|рецепт|приготов/]];
