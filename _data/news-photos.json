@@ -1516,5 +1516,41 @@
     "sha256": "d47a6199b5ab9481836e25e5658a145435dd5dcaf30c56b5b7f8c4256bfbfa78",
     "previewSha256": "b99cf956e5817fda28826ff53646629508ec1db7b2875bbbef22e7fafbecd39e",
     "originalSha256": "b13d18fc565e077c2fc8227b740357c5e676f773b158730965d5ddc1bf825b75"
+  },
+  "foto-marijas-iela-riga": {
+    "src": "/assets/zinas/foto/marijas-iela-riga.jpg",
+    "preview": "/assets/zinas/foto/marijas-iela-riga-480.jpg",
+    "alt": "Uzraksts un ieeja bijušajā Maskavas namā Marijas ielā 7 Rīgā, arhīva foto.",
+    "author": "karel291",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Centrs,_Centra_rajons,_R%C4%ABga,_Latvia_-_panoramio_(65).jpg",
+    "sha256": "592f0f35e0756b68d62467ffb1ab98262e0173f6c50ec1b1f1322cd78831d7d0",
+    "previewSha256": "16f81ff9babbfab532c5babf356adca50121e59820c22df3beb6302cbc30987d",
+    "originalSha256": "ed00a362604bf547662faac9f46d340230610df8e1154f5a44074e8ec0d27870"
+  },
+  "foto-latvijas-bruna": {
+    "src": "/assets/zinas/foto/latvijas-bruna.jpg",
+    "preview": "/assets/zinas/foto/latvijas-bruna-480.jpg",
+    "alt": "Latvijas brūnās šķirnes govs ganībās.",
+    "author": "Ingrīda Briede",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latvijas_bruna.JPG",
+    "sha256": "4d093103f95915c0b1de111cac310d21f105bb547abd29a2ba99924965b88531",
+    "previewSha256": "4a8cb34552c3c1b344a0b3507131c64f6e2916bb0b7e570dd475799f20aa03c8",
+    "originalSha256": "a392eab69daed1c6c0ef403e0c9031585d10dbee8d23fe29594ce2734e0baf99"
+  },
+  "foto-dzintaru-zale": {
+    "src": "/assets/zinas/foto/dzintaru-zale.jpg",
+    "preview": "/assets/zinas/foto/dzintaru-zale-480.jpg",
+    "alt": "Skatītāji un skatuve Dzintaru koncertzālē Jūrmalā, arhīva foto.",
+    "author": "Gustamons",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dzintaru_koncertz%C4%81le_2022.jpg",
+    "sha256": "b4497d895209de537b98ef653a3b6baeb109d5efbeb476ae4592d24c60f34e6e",
+    "previewSha256": "3568f6fb0f68e848dd734ba2ef300f152c5cd38f82c1a2db50b8db0dfbc3d536",
+    "originalSha256": "d33d6ad7a67e4cb8d4ed5d9c0afcece60fe55ddc45d35ba550303b6001d16a8c"
   }
 }

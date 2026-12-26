@@ -2059,5 +2059,32 @@
   "archive":true,
   "preview":"/assets/zinas/foto/dziedatajs-dons-480.jpg",
   "previewWidth":480
+ },
+ "foto-marijas-iela-riga":{
+  "src":"/assets/zinas/foto/marijas-iela-riga.jpg",
+  "alt":"Uzraksts un ieeja bijušajā Maskavas namā Marijas ielā 7 Rīgā, arhīva foto.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/marijas-iela-riga-480.jpg",
+  "previewWidth":480
+ },
+ "foto-latvijas-bruna":{
+  "src":"/assets/zinas/foto/latvijas-bruna.jpg",
+  "alt":"Latvijas brūnās šķirnes govs ganībās.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/latvijas-bruna-480.jpg",
+  "previewWidth":480
+ },
+ "foto-dzintaru-zale":{
+  "src":"/assets/zinas/foto/dzintaru-zale.jpg",
+  "alt":"Skatītāji un skatuve Dzintaru koncertzālē Jūrmalā, arhīva foto.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/dzintaru-zale-480.jpg",
+  "previewWidth":480
  }
 }
