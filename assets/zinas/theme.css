@@ -349,3 +349,48 @@
 .zn-story .zn-numeric tr>:not(:first-child){text-align:end}
 .zn-story .zn-numeric td{white-space:nowrap}
 @media(max-width:580px){.zn-story .zn-compare table{font-size:.88rem}.zn-story .zn-compare :is(th,td,caption){padding:.65em .52em}.zn-story .zn-compare th[scope=row]{min-width:6.5em}}
+
+/* Fixture dates, Latvian clock times and confirmed scores use separate fields. */
+.zn .zn-scores{margin:1.2rem 0 1.5rem;font-variant-numeric:tabular-nums;border-block:1px solid #d8cacc;background:#fffcfa}
+.zn .zn-scores header{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;padding:14px 0 12px}
+.zn .zn-scores h2,.zn .zn-scores h3,.zn .zn-scores p,.zn .zn-scores ul,.zn .zn-scores li{margin:0}
+.zn .zn-scores h2{font-size:clamp(1.28rem,2.1vw,1.65rem);font-weight:800}
+.zn .zn-scores header span,.zn .zn-scores p{font-size:.84rem;color:#62545a}
+.zn .zn-scores p{padding:.7rem 0}
+.zn-scores>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,410px),1fr));align-items:start;gap:12px 24px}
+.zn-scores-side{min-width:0;container-type:inline-size}
+.zn .zn-scores h3{display:flex;align-items:center;gap:8px;color:#fff;font-size:1rem;font-weight:750;line-height:1.25;background:#352835;padding:11px 14px;border-radius:9px 9px 0 0}
+.zn .zn-scores-side:first-child h3{background:#711c36}
+.zn .zn-scores ul{list-style:none;padding:0}
+.zn .zn-scores li{padding:0;border-bottom:1px solid #e4dadd}
+.zn .zn-scores li a{background:#fff;display:grid;grid-template-columns:minmax(0,1fr) 15px;align-items:center;gap:5px 9px;text-decoration:none;color:#31242e;padding:9px 12px 12px;line-height:1.23;font-size:.97rem;font-weight:600}
+.zn .zn-scores li a>svg{grid-column:2;grid-row:1/3;color:#8b2942}
+.zn .zn-scores li a:hover,.zn .zn-scores summary:hover{background:#faeff0}
+.zn-league{display:flex;align-items:center;gap:6px;font-size:.8rem;color:#654854}
+.zn-league img,.zn-league time{flex:none}.zn-league img{width:21px;height:21px}
+.zn-league time{font-weight:800;color:#801932}.zn-league span{border-left:1px solid #d7c7ca;padding-left:7px}
+.zn-contest{display:grid;gap:10px;grid-template-columns:minmax(0,1fr) minmax(5.1rem,auto) minmax(0,1fr);align-items:center}
+.zn-contest>span:first-child{text-align:right}
+.zn .zn-scores [data-result="home"] .zn-contest>span:first-child,.zn .zn-scores [data-result="away"] .zn-contest>span:last-child{font-weight:850;color:#6d142b}
+.zn-points{display:flex;align-items:center;justify-content:center;background:#f4eced;padding:5px 7px;border-radius:6px;font-size:1.04rem;line-height:1.17;gap:3px;color:#56122a}
+.zn .zn-scores time.zn-points{background:#f0eff4;color:#362d43;font-size:.97rem;font-weight:750}
+.zn .zn-scores summary{padding:10px 12px;min-height:44px;font-size:.89rem}
+@container (max-width:380px){
+ .zn-contest{grid-template-columns:minmax(0,1fr) auto;gap:5px 12px}
+ .zn-contest>span:first-child{text-align:left}
+ .zn-contest>span:last-child{grid-column:1;grid-row:2}
+ .zn .zn-contest .zn-points{grid-column:2;grid-row:1/3;align-self:stretch;display:grid;grid-template-rows:repeat(2,1fr);text-align:right;min-width:3.1rem;gap:4px;padding:1px 6px}
+ .zn .zn-contest .zn-points>span{display:none}
+ .zn .zn-contest time.zn-points{display:flex;align-self:center;padding:6px 7px}
+ .zn .zn-scores li a{font-size:.935rem}
+}
+.zn .zn-scores .zn-game-info{background:#fff;display:flex;justify-content:space-between;align-items:flex-start;padding:0 10px 5px;gap:3px 8px;flex-wrap:wrap}
+.zn .zn-game-info details{min-width:0}
+.zn .zn-game-info details[open]{flex-basis:100%}
+.zn .zn-game-info summary,.zn .zn-game-info a.zn-game-read{padding:6px 3px;min-height:37px;font-size:.82rem;line-height:1.4;font-weight:720;color:#79213b}
+.zn .zn-game-info a.zn-game-read{display:flex;align-items:center;gap:6px;white-space:nowrap}
+.zn .zn-game-info details a{grid-template-columns:4rem 1fr;background:#faf6f3;padding:7px 5px;font-size:.84rem;font-weight:510;align-items:start;line-height:1.45}
+.zn-game-info b{color:#68132d;white-space:nowrap}
+.zn .zn-game-info details a+a{border-top:1px solid #e4dadd}
+.zn .zn-game-info details time{font-weight:680;color:#66414d}
+.zn .zn-game-info a:hover{color:#68132d;text-decoration:underline}

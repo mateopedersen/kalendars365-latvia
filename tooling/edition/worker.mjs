@@ -1,10 +1,12 @@
 import {DurableObject} from 'cloudflare:workers';
+import covered from './covered.json' with {type:'json'};
 import used from './used.json' with {type:'json'};
 import {regions} from './weather.mjs';
+import {followGames} from './sports.mjs';
 import {Edition} from './database.mjs';
 
 export class Newsroom extends DurableObject {
- constructor(ctx,env){super(ctx,env);this.db=new Edition(ctx.storage.sql,{EDITION_MODE:env.EDITION_MODE,AI:env.AI,blocked:new Set(used)});}
+ constructor(ctx,env){super(ctx,env);this.db=new Edition(ctx.storage.sql,{EDITION_MODE:env.EDITION_MODE,AI:env.AI,blocked:new Set(used),covered:new Set(covered)});}
  async collect(at){
    const s=await this.db.tick(at,{regions});
    if(s)console.log(JSON.stringify({active:s.active,records:s.records,queue:s.queue,checks:s.latest.slice(0,5),
@@ -13,6 +15,7 @@ export class Newsroom extends DurableObject {
  }
  async read(path){
   if(path==='/snapshot')return this.db.snapshot(Date.now());
+  if(path.startsWith('/matches/'))return followGames(this.db,path.slice(9).split(','),Date.now());
   if(path==='/status')return this.db.status();
   if(path==='/paths')return this.db.sitemap();
   const id=path.match(/^\/article\/([a-z0-9-]{4,124})$/)?.[1];

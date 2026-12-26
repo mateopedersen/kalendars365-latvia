@@ -1,3 +1,5 @@
+import {previewEdition} from './rounds.mjs';
+import {enrichSports} from './official.mjs';
 import {weatherStory} from './weather.mjs';
 import {withinEditionRange} from '../../lib/edition/reading.mjs';
 import {pulse} from './pulse.mjs';
@@ -7,7 +9,9 @@ import {eligible,evidence,corroborate,publicPage,writeBrief} from './editor.mjs'
 import {officialMatch} from './floorball.mjs';
 import {coverage} from './press.mjs';
 
-const init=[
+import {sportTable,resultTable,calendarHealth,updateCalendars,gameCards} from './sports.mjs';
+
+const init=[sportTable,resultTable,
  'CREATE TABLE IF NOT EXISTS feeds (id TEXT PRIMARY KEY, last INTEGER, ok INTEGER, due INTEGER, n INTEGER, fail INTEGER, code TEXT, validators TEXT)',
  'CREATE TABLE IF NOT EXISTS entries (url TEXT PRIMARY KEY, id TEXT, first INTEGER, at INTEGER, title TEXT, item TEXT, mark TEXT)',
  'CREATE INDEX IF NOT EXISTS outlets ON entries(id, first DESC)',
@@ -23,7 +27,7 @@ const j=JSON.stringify,parse=JSON.parse;
 const unit=s=>s.primary?18:4;
 function toPublic(a){
  const {title,slug,section,beat,lead,links,updated,published,announced,auto,location,tags,photo,kind}=a;
- return {kicker:a.kicker,title,slug,section,beat,lead,links,updated,published,announced,auto,location,tags,photo,kind};
+ return {kicker:a.kicker,games:a.games,title,slug,section,beat,lead,links,updated,published,announced,auto,location,tags,photo,kind};
 }
 const active=new Set(['stage','test','live']);
 export class Edition {
@@ -49,7 +53,7 @@ export class Edition {
     const old=parse(entry.item),v=old.met;
     if(!v?.rows||!v.from)continue;
     const next=weatherStory(v.rows,v.from,old.published);
-    if(next&&withinEditionRange(next,1000))this.save(next,entry.url,now);
+    if(next&&withinEditionRange(next))this.save(next,entry.url,now);
     else this.record('laikapstakli','jāpārskata arhīvs');
    }
    this.run("DELETE FROM limits WHERE k IN ('pressSlot','pressCheck','metPeriod','metDue')");
@@ -63,7 +67,7 @@ export class Edition {
   const rows=this.all('SELECT id,last,ok,n,fail,code FROM feeds ORDER BY id').filter(f=>byId.has(f.id));
   const checks=this.all('SELECT t,id,code FROM checks ORDER BY t DESC LIMIT 10');
   const queue=this.all("SELECT mark,count(*) n FROM entries WHERE at>? GROUP BY mark",Date.now()-30*H);
-  return {sources:rows,latest:checks,queue:Object.fromEntries(queue.map(r=>[r.mark,r.n])),active:rows.filter(s=>s.ok>0&&!s.fail).length,records:this.one('SELECT count(*) n FROM stories').n,
+  return {sources:rows,calendars:calendarHealth(this),latest:checks,queue:Object.fromEntries(queue.map(r=>[r.mark,r.n])),active:rows.filter(s=>s.ok>0&&!s.fail).length,records:this.one('SELECT count(*) n FROM stories').n,
     latestRelease:this.one('SELECT max(updated) t FROM stories').t,mode:this.env.EDITION_MODE||'off'};
  }
  record(id,code,now=Date.now()){this.run('INSERT OR REPLACE INTO checks VALUES(?,?,?)',now,id,code);}
@@ -78,7 +82,8 @@ export class Edition {
     const viewed=this.all('SELECT url,title,item,mark FROM entries WHERE id=? ORDER BY first DESC LIMIT 95',s.id);
     const known=new Map(viewed.map(x=>[x.url,x]));
     count=r.items.length;
-    for(const row of r.items){
+    const reports=await enrichSports(s,r.items,known,this.env.blocked,now,url=>publicPage(url,http));
+    for(const row of reports){
      const prev=known.get(row.url);
      const ok=!this.env.blocked?.has(row.url)&&eligible(row,now);
      // Never turn an unknown first-seen time into a publication date.
@@ -211,13 +216,15 @@ export class Edition {
   if(idx%15===0){
    this.run('DELETE FROM entries WHERE first<?',now-6*24*H);
    this.run('DELETE FROM checks WHERE t<?',now-24*7*H);
-   this.run("DELETE FROM limits WHERE k LIKE 'game:%' AND n<?",now-7*24*H);
+   this.run("DELETE FROM limits WHERE (k LIKE 'game:%' OR k LIKE 'preview:%') AND n<?",now-7*24*H);
    this.run("DELETE FROM limits WHERE k LIKE '20__-__-__' AND k<?",new Date(now-10*24*H).toISOString().slice(0,10));
   }
   this.backfill(now);
   if(options.regions)try{await options.regions(this,now);}catch{this.record('laikapstakli','nav datu');}
   try{coverage(this,now);}catch{this.record('mediji','nav datu');}
+  if(active.has(this.env.EDITION_MODE))await updateCalendars(this,now,options.http);
   await this.match(now,options.http);
+  if(idx%5===0)try{await previewEdition(this,now);}catch{this.record('spēles','nav apskata');}
   await this.process(now,options.http);
   return this.status();
  }
@@ -228,7 +235,7 @@ export class Edition {
   const recent=this.all('SELECT item FROM entries WHERE at=0 AND first>? ORDER BY first DESC LIMIT 150',now-48*H).map(r=>parse(r.item));
   const links=groupLinks(recent.map(r=>({...r,at:now})),now).map(g=>({key:g.key,label:g.label,section:g.section,beat:g.beat,links:g.links.map(v=>v.slice(0,2))}));
   const polled=this.one('SELECT max(ok) t FROM feeds').t||null;
-  return {items,groups,links,polled,pulse:pulse(last,now)};
+  return {items,groups,links,polled,pulse:pulse(last,now),games:gameCards(this,now)};
  }
  get(slug){const row=this.one('SELECT item FROM stories WHERE slug=?',slug);return row?parse(row.item):null;}
  sitemap(before=Number.MAX_SAFE_INTEGER){

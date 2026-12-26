@@ -45,6 +45,11 @@ export const publicSources=[
  ['floor','Latvijas Florbola savienība','www.floorball.lv','/rss/lv','rss','sports','florbols'],
  ['basket','Latvijas Basketbola savienība','www.basket.lv','/','basket','sports','basketbols'],
  ['kauss','Latvijas basketbola kauss','lbk.basket.lv','/feed/','rss','sports','basketbols'],
+ ['lbl','Latvijas Basketbola līga','lbl.basket.lv','/feed/','rss','sports','basketbols'],
+ ['lsbl','Latvijas Sieviešu basketbola līga','lsbl.basket.lv','/feed/','rss','sports','basketbols'],
+ ['nbl','Nacionālā basketbola līga','nbl.basket.lv','/feed/','rss','sports','basketbols'],
+ ['rbl','Reģionālā basketbola līga','rbl.basket.lv','/feed/','rss','sports','basketbols'],
+ ['moto','Latvijas Motosporta federācija','www.lamsf.lv','/feed/','rss','sports','motoru-sports'],
  ['swim','Latvijas Peldēšanas federācija','swimming.lv','/feed/','rss','sports','peldesana'],
  ['lhf','Latvijas Hokeja federācija','www.lhf.lv','/lv/raksti','lhf','sports','hokejs'],
  ['lff','Latvijas Futbola federācija','lff.lv','/zinas/','lff','sports','futbols'],
@@ -96,6 +101,15 @@ export function parseSource(s,markup,now){
   // media item's text in the public index or as sole evidence for an event.
   const intro=clean(description,s.primary?850:500).replace(/(?:^|\s)\S*@\S+|\+371\s*\d[\d -]{6,13}/g,' ').trim();
   const topic=classify(title,s.section);
+  if(s.id==='sc'){
+   const [,sport,discipline]=new URL(url).pathname.split('/');
+   const exact={basketbols:'basketbols',futbols:'futbols',hokejs:'hokejs',florbols:'florbols',volejbols:'volejbols',handbols:'handbols',
+    teniss:'teniss',vieglatletika:'vieglatletika',ritenbrauksana:'ritenbrauksana',motoru_sports:'motoru-sports',cinas_sports:'cinas-sports',
+    peldesana:'peldesana',biatlons:'biatlons',sahs:'sahs'};
+   if(sport==='basketbols'&&discipline==='nba')topic.beat='nba';
+   else if(sport==='ziemas_sports')topic.beat=discipline==='biatlons'?'biatlons':/^(kamaninas|skeletons|bobslejs)$/.test(discipline)?'renes-sports':'ziemas-sports';
+   else if(Object.hasOwn(exact,sport)&&topic.beat==='citi-sporta-veidi')topic.beat=exact[sport];
+  }
   rows.set(url,{source:s.id,url,title,at,...topic,...(s.beat?{beat:s.beat}:{}),...(intro?{intro}:{})});
  }
  if(s.parser==='map'){
@@ -147,7 +161,11 @@ export async function loadFeed(s,validators={},http=fetch){
   html+=text.decode();
  }finally{if(size>=cap)reader.cancel().catch(()=>{});}
  const items=parseSource(s,html,Date.now());
- if(!items.length)throw Error('Nav aktuālu ierakstu');
+ // A dormant league can publish a valid feed throughout the off-season.
+ // Do not poll it faster on account of an empty 45-day window.
+ const lastSeason=Date.parse(html.match(/<pubDate>([^<]+)<\/pubDate>/i)?.[1]||'');
+ if(!items.length&&!(s.primary&&s.section==='sports'&&s.parser==='rss'&&
+    lastSeason<Date.now()-45*24*H&&parseSource(s,html,lastSeason).length))throw Error('Nav aktuālu ierakstu');
  return {items,etag:res.headers.get('etag'),modified:res.headers.get('last-modified')};
 }
 

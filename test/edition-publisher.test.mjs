@@ -146,13 +146,13 @@ test('City cards use hourly temperature, all local photographs and valid forecas
  assert(!cityForecast({...doc.met,rows:rows.map(({start,...r})=>r)}).includes('zn-city-temp'));
 });
 
-test('750–1500 words of editorial copy, never counting headings or duplicated metadata',()=>{
+test('900–1500 words of editorial copy, never counting headings or duplicated metadata',()=>{
  const db=store({EDITION_MODE:'live'});
  const make=n=>({title:'virsraksts '.repeat(88),slug:'apjoma-parbaude',section:'latvija',auto:true,lead:'Ziņas',body:[['Ilgs virsraksts','vārdi '.repeat(n-1)]]});
- for(const n of [1,749,1501])assert.throws(()=>db.save(make(n),'article',now),/apjoms/);
- for(const n of [750,1500])assert.equal(db.save(make(n),'article',now+n),true);
- assert.equal(db.get('apjoma-parbaude').published,now+750);
- assert(!withinEditionRange({...make(749),detail:['Papildu informācija','– – –']}));
+ for(const n of [1,749,750,899,1501])assert.throws(()=>db.save(make(n),'article',now),/apjoms/);
+ for(const n of [900,1500])assert.equal(db.save(make(n),'article',now+n),true);
+ assert.equal(db.get('apjoma-parbaude').published,now+900);
+ assert(!withinEditionRange({...make(899),detail:['Papildu informācija','– – –']}));
 });
 test('One-time archive expansion keeps old time series and dates, including data without an initial temperature',()=>{
  const db=store({EDITION_MODE:'live'});

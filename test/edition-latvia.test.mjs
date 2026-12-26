@@ -5,7 +5,7 @@ import {story,newsHub} from '../lib/edition/render.mjs';
 import {onRequest} from '../functions/zinas/[[path]].js';
 
 test('Local articles cite Latvian newsrooms, associations or institutions',()=>{
- const approved=new Set(['sportacentrs.com','biathlonmadona.com','rimirigamarathon.com']);
+ const approved=new Set(['sportacentrs.com','biathlonmadona.com','rimirigamarathon.com','www.riga-airport.com','liepaja.travel','www.dienvidkurzeme.travel','visittalsi.com']);
  for(const [path,a]of manual){
   assert(!retired.has(path),path);
   assert(a.links.length);

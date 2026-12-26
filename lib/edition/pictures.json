@@ -2122,5 +2122,95 @@
   "archive":true,
   "preview":"/assets/zinas/foto/uzturlidzekli-eiro-480.jpg",
   "previewWidth":480
+ },
+ "foto-vasingtonas-arena":{
+  "src":"/assets/zinas/foto/vasingtonas-arena.jpg",
+  "alt":"Basketbola spēle Vašingtonas arēnā ar tribīnēm visapkārt laukumam, 2018. gada A10 konferences fināls.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/vasingtonas-arena-480.jpg",
+  "previewWidth":480
+ },
+ "foto-telpu-futbola-laukums":{
+  "src":"/assets/zinas/foto/telpu-futbola-laukums.jpg",
+  "alt":"Divi telpu futbolisti cīnās par bumbu pie sānu līnijas 2018. gada Jaunatnes olimpisko spēļu bronzas mačā.",
+  "width":1280,
+  "height":736,
+  "archive":true,
+  "preview":"/assets/zinas/foto/telpu-futbola-laukums-480.jpg",
+  "previewWidth":480
+ },
+ "foto-volvo-halle":{
+  "src":"/assets/zinas/foto/volvo-halle.jpg",
+  "alt":"“Volvo” ledus halle Rīgā, skats pāri apsnigušam laukumam.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/volvo-halle-480.jpg",
+  "previewWidth":480
+ },
+ "foto-vainodes-brivibas-iela":{
+  "src":"/assets/zinas/foto/vainodes-brivibas-iela.jpg",
+  "alt":"Brīvības ielas nami Vaiņodē, Dienvidkurzemes novadā.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/vainodes-brivibas-iela-480.jpg",
+  "previewWidth":480
+ },
+ "foto-valmieras-olimpiskais-centrs":{
+  "src":"/assets/zinas/foto/valmieras-olimpiskais-centrs.jpg",
+  "alt":"Valmieras Olimpiskā centra ēka ar lokveida jumtu.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/valmieras-olimpiskais-centrs-480.jpg",
+  "previewWidth":480
+ },
+ "foto-saldus-centrs":{
+  "src":"/assets/zinas/foto/saldus-centrs.jpg",
+  "alt":"Saldus centra ēkas un laukums vasarā.",
+  "width":1280,
+  "height":634,
+  "archive":true,
+  "preview":"/assets/zinas/foto/saldus-centrs-480.jpg",
+  "previewWidth":480
+ },
+ "foto-mairis-briedis-trenina":{
+  "src":"/assets/zinas/foto/mairis-briedis-trenina.jpg",
+  "alt":"Mairis Briedis boksa cimdos treniņā 2018. gadā.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/mairis-briedis-trenina-480.jpg",
+  "previewWidth":480
+ },
+ "foto-makslas-akademija":{
+  "src":"/assets/zinas/foto/makslas-akademija.jpg",
+  "alt":"Latvijas Mākslas akadēmijas galvenā ieeja un sarkano ķieģeļu fasāde Rīgā.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/makslas-akademija-480.jpg",
+  "previewWidth":480
+ },
+ "foto-volejbola-piespele":{
+  "src":"/assets/zinas/foto/volejbola-piespele.jpg",
+  "alt":"Volejboliste sarkanā kreklā lēcienā pie tīkla piespēlē bumbu komandas biedrenei. Ilustratīvs arhīva foto.",
+  "width":853,
+  "height":1280,
+  "archive":true,
+  "preview":"/assets/zinas/foto/volejbola-piespele-480.jpg",
+  "previewWidth":320
+ },
+ "foto-vergales-pamatskola":{
+  "src":"/assets/zinas/foto/vergales-pamatskola.jpg",
+  "alt":"Vērgales pamatskola muižas pilī ar četrām kolonnām. Skats no pagalma 2000. gada jūlijā.",
+  "width":1024,
+  "height":768,
+  "archive":true,
+  "preview":"/assets/zinas/foto/vergales-pamatskola-480.jpg",
+  "previewWidth":480
  }
 }

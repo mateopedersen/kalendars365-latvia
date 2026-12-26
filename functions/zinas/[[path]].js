@@ -42,7 +42,13 @@ export async function onRequest(ctx){
  }
  if(!png&&raw!==path)return redirect(ctx,path);
  const title=a?.title||topics[k]||newsName;
- const [base,d]=await Promise.all([png?null:shell(ctx,'/zinas/'),png&&a?null:editionData(ctx)]);
+ const [base,d,scores]=await Promise.all([png?null:shell(ctx,'/zinas/'),png&&a?null:editionData(ctx),
+  !png&&a?.games?.length?service(ctx,'/matches/'+a.games.join(','),50).catch(()=>null):null]);
+ if(a&&Array.isArray(scores)){
+  const confirmed=scores.filter(m=>a.games.includes(m.id)&&Number.isSafeInteger(m.changed)&&m.changed<=Date.now());
+  a={...a,updated:Math.max(a.updated||a.published,...confirmed.map(m=>m.changed))};
+  d.tracked=scores;
+ }
  const selected=a?[]:(k==='dienas-kopsavilkums'?d.daily:d.all.filter(b=>isIn(b,k))).slice(0,30);
  const photo=cover(a||selected[0]||{section:k});
  const card=newsCard(title,a,photo,isBeat(k)?'Sports':k?'Kalendārs365.lv':'Latvija');
