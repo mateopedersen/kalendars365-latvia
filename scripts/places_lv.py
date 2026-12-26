@@ -80,11 +80,21 @@ for code,r in registry.items():
 assert len(cities)==counts['p'] and len(result)==len(registry)
 save('vietas.json',sorted(result,key=lambda a:a[1]))
 normal={}
+decades={}
 for row in records('kl1.csv'):
     field=row['ABBREVIATION']
     month=int(row['MONTH'])
-    if (field not in ['TDRY','PRAB','ATMN','ATMX'] or row['DECADE']!='0' or month not in range(1,13)
+    if (field not in ['TDRY','PRAB','ATMN','ATMX'] or month not in range(1,13)
         or not row['START_PERIOD'].startswith('1991.') or not row['END_PERIOD'].startswith('2020.')):continue
+    # LVĢMC also publishes normals for the 1st–10th, 11th–20th and
+    # 21st–last day. Keep the original ten-day aggregates, not daily guesses.
+    if row['DECADE'] in ('1','2','3'):
+        n=(month-1)*3+int(row['DECADE'])-1
+        series=decades.setdefault(row['STATION_ID'],{}).setdefault(field,[None]*36)
+        assert series[n] is None
+        series[n]=float(row['NORMAL'])
+        continue
+    if row['DECADE']!='0':continue
     series=normal.setdefault(row['STATION_ID'],{}).setdefault(field,[None]*12)
     assert series[month-1] is None
     series[month-1]=float(row['NORMAL'])
@@ -94,7 +104,9 @@ climate=[]
 for row in records('hyd4.csv'):
     data=normal.get(row['STATION_ID'],{})
     if not all(k in data and None not in data[k] for k in ['TDRY','PRAB']):continue
-    climate.append({**entry(row),**data})
+    periods=decades[row['STATION_ID']]
+    assert all(len(periods[k])==36 and None not in periods[k] for k in ('TDRY','ATMN','ATMX','PRAB'))
+    climate.append({**entry(row),**data,'decades':periods})
 water=[entry(r) for r in records('hyd5.csv') if r['END_DATE'].startswith('3999.')]
 assert len(climate)>=20 and len(water)>40
 save('stacijas.json',dict(normal=climate,hydro=water))
@@ -129,6 +141,6 @@ def pos(x,y):
     return [round(30+(x-west)*scale,1),round(25+(north-y)*scale,1)]
 points={}
 for code,path,name,k,lat,lon,parent in result:
-    if k=='p':points[path]=pos(*project.transform(lon,lat,direction=TransformDirection.INVERSE))
+    points[path]=pos(*project.transform(lon,lat,direction=TransformDirection.INVERSE))
 save('karte.json',dict(height=round((north-south)*scale+50),land='M'+'L'.join(','.join(map(str,pos(*xy))) for xy in land.exterior.coords)+'Z',points=points))
 

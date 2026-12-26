@@ -33,26 +33,39 @@ export function sources(model) {
     <details><summary>Dati, laika josla un atjaunošana</summary>
     <p>Visi laiki norādīti pēc Latvijas laika. Tuvākajām stundām izmantojam MET Norway “Locationforecast”. Dienas kartītē redzama temperatūras amplitūda un nokrišņu summa pieejamajā posmā. Ja ir nokrišņi, attēls atbilst intensīvākajam intervālam. Citādi tas raksturo apstākļus tuvāk dienas vidum.</p>
     <p>Tālākām dienām izmantojam MET Norway “Subseasonal”. Diennakts nokrišņus un temperatūras robežas modelis aprēķina 24 stundām no pusnakts pēc UTC. Stundu un diennakts modeļi var atšķirties. Svītra nozīmē, ka rādītājs nav pieejams. Jaunākā prognoze tiek pārbaudīta, ievērojot datu sniedzēja norādīto atjaunošanas laiku.</p>
-    <p>Pēc 15. dienas 30, 45 un 90 dienu skatā rādām tuvākās stacijas mēnešu normas un katrai dienai aprēķināto gaismas ilgumu. Gaisa kvalitātes dati un ziedputekšņu aplēses attiecas uz modeļa režģa punktu.</p>
+    <p>30, 45 un 90 dienu kalendārā ilgtermiņa aplēse sniedzas līdz pēdējam datumam, par kuru saņemti modeļa dati. Pārējām dienām parādām tuvākās stacijas klimata normas (1991–2020) mēneša pirmajām desmit dienām, nākamajām desmit vai laikam no 21. datuma līdz mēneša beigām. Nokrišņu summa attiecas uz visu norādīto posmu. Saules laiki aprēķināti katram datumam un vietai atsevišķi. Gaisa kvalitātes dati un ziedputekšņu aplēses attiecas uz modeļa režģa punktu.</p>
     </details>
     <p class="wx-note">Prognozes pamatā ir ${outside('https://api.met.no/weatherapi/locationforecast/2.0/documentation','MET Norway')} un ${outside('https://api.met.no/weatherapi/subseasonal/1.0/documentation','Subseasonal')} dati (${outside('https://creativecommons.org/licenses/by/4.0/','CC BY 4.0')}). Kalendārs365 apvieno prognozes un aprēķina dienu kopsavilkumus.</p>
     <p class="wx-note">Gaisa rādītāji aprēķināti, izmantojot Copernicus Atmosphere Monitoring Service informāciju (${year}). Par apstrādes rezultātiem neatbild Eiropas Komisija vai ECMWF.</p>
-    <div class="wx-inline">${outside('https://data.gov.lv/dati/dataset/varis-atvertie-dati','Valsts adrešu reģistrs')}${outside('https://data.gov.lv/dati/dataset/hidrometeorologiskie-noverojumi','LVĢMC')}<a href="/pilsetas-un-fotografijas/">Attēli un licences</a><a href="/kontakti/">Ziņot par neprecizitāti</a></div>
+    <div class="wx-inline">${outside('https://data.gov.lv/dati/dataset/varis-atvertie-dati','Valsts adrešu reģistrs')}${outside('https://data.gov.lv/dati/dataset/hidrometeorologiskie-noverojumi','LVĢMC')}${outside('https://data.gov.lv/dati/dataset/klimatiskie-dati','LVĢMC klimata normas')}<a href="/pilsetas-un-fotografijas/">Attēli un licences</a><a href="/kontakti/">Ziņot par neprecizitāti</a></div>
   </section>`;
 }
 export function forecastMarkup(model,period=5) {
   return current(model)+forecastSection(model,period)+rainfall(model)+comparison(model)+climate(model)+tripForm(model)+sunlight(model)+weekendSection(model)+indicators(model)+airSection()+roads(model);
 }
-export function directory(list) {
+function directoryLink(p,media) {
+  let art='';
+  if(media){
+    const photo=media.counties[p.slug]||media.portraits[p.slug],xy=media.geo.points[p.slug];
+    if(photo){
+      art=`<img src="/assets/laiks/vietu-foto/${p.slug}.webp" width="216" height="162" alt="${et(photo.alt)}" loading="lazy" decoding="async">`;
+    }else if(xy){
+      art=`<svg class="wx-locator" viewBox="0 0 740 ${media.geo.height}" aria-hidden="true"><use href="#wx-country"/><circle cx="${xy[0]}" cy="${xy[1]}" r="47" fill="#8c1b37" stroke="white" stroke-width="19"/></svg>`;
+    }
+  }
+  return `<li><a href="${url(p)}" aria-label="${et(p.name)}">${art}<span>${et(p.name)}</span></a></li>`;
+}
+export function directory(list,media) {
   if(!list?.length)return '';
   const group=['n','a','p','c','m'].map(type=>{
     const places=list.filter(p=>p.kind===type).sort((a,b)=>a.name.localeCompare(b.name,'lv'));
     const label={n:'Novadi',a:'Pagasti',p:'Pilsētas',c:'Ciemi',m:'Mazciemi'}[type];
-    return !places.length?'':`<h3>${label} · ${places.length}</h3><ul class="wx-index">${places.map(p=>`<li><a href="${url(p)}">${et(p.name)}</a></li>`).join('')}</ul>`;
+    return !places.length?'':`<h3>${label} · ${places.length}</h3><ul class="wx-index${media?('pn'.includes(type)?' wx-photos':' wx-points'):''}">${places.map(p=>directoryLink(p,media)).join('')}</ul>`;
   }).join('');
-  return `<section class="wx-block"><h2>Vietas šajā teritorijā</h2>${group}</section>`;
+  const outline=media&&list.some(p=>!'pn'.includes(p.kind))?`<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><path id="wx-country" fill="#b1cbc8" stroke="#719998" stroke-width="7" d="${media.geo.land}"/></defs></svg>`:'';
+  return `<section class="wx-block wx-directory">${outline}<h2>Vietas šajā teritorijā</h2>${group}</section>`;
 }
-export function detailPage(model,children=[],news='') {
+export function detailPage(model,children=[],news='',media) {
   const {meta,data,now}=model;
   return `<div class="wx" data-weather>${weatherSprite}
     <div class="wx-line wx-where">${breadcrumbs(crumbs(meta))}
@@ -61,7 +74,7 @@ export function detailPage(model,children=[],news='') {
     <div class="wx-place-top">${search('vieta')}<a href="/laikapstakli/">Visas vietas Latvijā →</a></div>
     <div data-live>${forecastMarkup(model)}</div>
     <!--edition-slot-->
-    ${directory(children)}${nearby(meta)}${visit(meta)}${news}${sources(model)}
+    ${directory(children,media)}${nearby(meta)}${visit(meta)}${news}${sources(model)}
     <script type="application/json" id="weather-data">${serialise({meta,data,now})}</script>
   </div>`;
 }

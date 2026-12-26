@@ -95,3 +95,66 @@ test('Selected words link to a cited page or another local story and never to un
  assert.equal(p('Lorem & Ipsum Other Foo No'),'<strong><a class="zn-inline" href="https://example.org/news">Lorem</a></strong> &amp; <strong><a class="zn-inline" href="/zinas/sports/">Ipsum</a></strong> Other Foo No');
  assert.equal(p('Lorem Ipsum'),'Lorem Ipsum');
 });
+
+import {weatherHub} from '../lib/lv-weather/hub.mjs';
+import {cities, counties, placeData} from '../lib/lv-weather/places.mjs';
+import {visualPath,visualTitle} from '../assets/laiks/visual.mjs';
+import {onRequest as weatherRequest} from '../functions/laikapstakli/[[path]].js';
+import {dayCards} from '../assets/laiks/forecast.mjs';
+import {modelFor} from '../assets/laiks/page.mjs';
+import {addDays} from '../assets/laiks/core.mjs';
+
+test('One eager front page photograph, small cards, unchanged large originals and credits',()=>{
+ const front=newsHub(),photos=JSON.parse(fs.readFileSync('lib/edition/card-images.json'));
+ assert.equal((front.match(/loading="eager"/g)||[]).length,1);
+ assert(front.includes('srcset="/assets/zinas/kartites/'));
+ for(const [src,variants] of Object.entries(photos)){
+  const original=fs.statSync('.'+src);
+  const widths=new Set();
+  for(const [width,key] of variants){
+   assert(width>0&&width<=880&&!widths.has(width),src);
+   widths.add(width);
+   const copy=fs.readFileSync('assets/zinas/kartites/'+key+'.webp');
+   assert.equal(createHash('sha256').update(copy).digest('hex').slice(0,20),key);
+   assert.equal(copy.subarray(8,12).toString(),'WEBP');
+   assert(copy.length<original.size);
+  }
+ }
+});
+test('Place directory uses the right local photographs and unique weather illustration URLs',async()=>{
+ const html=weatherHub();
+ const credits=JSON.parse(fs.readFileSync('_data/weather-photos.json'));
+ for(const p of [...cities,...counties]){
+  const path='/assets/laiks/vietu-foto/'+p.slug+'.webp';
+  assert(html.includes('src="'+path+'"'),p.slug);
+  const bytes=fs.readFileSync('.'+path);
+  assert.equal(bytes.subarray(8,12).toString(),'WEBP');
+  if(counties.includes(p)){
+    assert.equal(createHash('sha256').update(bytes).digest('hex'),credits[p.slug].sha256);
+    assert(credits[p.slug].sourceUrl.startsWith('https://')&&credits[p.slug].license);
+  }
+ }
+ assert.equal(new Set([...places.values()].map(visualPath)).size,places.size);
+ for(const slug of ['riga','liepaja','dienvidkurzemes-novads','abableva']){
+  const p=places.get(slug);
+  const res=await weatherRequest({request:new Request('https://kalendars365.lv'+visualPath(p))});
+  assert.equal(res.status,200);assert.match(res.headers.get('content-type'),/^image\/svg\+xml/);
+  assert(!res.headers.has('X-Robots-Tag'));
+  const svg=await res.text();
+  assert(svg.includes(visualTitle(placeData(p))),slug);
+  assert.doesNotMatch(svg,/undefined|NaN|<script|<foreignObject/);
+ }
+});
+test('Forecast tabs cover consecutive local dates, including New Year, leap day and clock changes',()=>{
+ const place=placeData(places.get('riga'));
+ for(const stamp of ['2026-12-25','2027-03-23','2027-10-24','2028-02-24']){
+  const model=modelFor(place,null,Date.parse(stamp+'T12:00:00Z'));
+  for(const days of [1,3,5,7,10,15,30,45,90]){
+   const html=dayCards(model,days);
+   const keys=[...html.matchAll(/data-day-key="([^"]+)"/g)].map(m=>m[1]);
+   assert.deepEqual(keys,Array.from({length:days},(_,i)=>addDays(stamp,i)));
+   assert.equal((html.match(/data-kind="climate"/g)||[]).length,Math.max(0,days-15));
+   assert.doesNotMatch(html,/undefined|NaN|Infinity/);
+  }
+ }
+});

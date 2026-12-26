@@ -6,10 +6,10 @@
     "/404.html",
     "/500.html"
   ],
-  "publicImageFiles": 10538,
-  "sitemapImages": 4807,
-  "imageReferences": 10069,
-  "imageSitemapBytes": 1409038,
+  "publicImageFiles": 11212,
+  "sitemapImages": 4972,
+  "imageReferences": 10234,
+  "imageSitemapBytes": 1428168,
   "pages": [
     {
       "url": "/",
@@ -969,7 +969,7 @@
     },
     {
       "url": "/laikapstakli/",
-      "images": 1
+      "images": 118
     },
     {
       "url": "/lietošanas-noteikumi/",
@@ -3929,7 +3929,7 @@
     },
     {
       "url": "/zinas/",
-      "images": 49
+      "images": 97
     },
     {
       "url": "/zodiaka-zimes/",

@@ -1933,5 +1933,86 @@
   "archive":true,
   "preview":"/assets/zinas/foto/gubumakoni-480.jpg",
   "previewWidth":480
+ },
+ "foto-dnipras-tilts":{
+  "src":"/assets/zinas/foto/dnipras-tilts.jpg",
+  "alt":"Vanšu tilts pār Dņepru Kijivā 2006. gada oktobrī.",
+  "width":1280,
+  "height":570,
+  "archive":true,
+  "preview":"/assets/zinas/foto/dnipras-tilts-480.jpg",
+  "previewWidth":480
+ },
+ "foto-tartu-sporta-halle":{
+  "src":"/assets/zinas/foto/tartu-sporta-halle.jpg",
+  "alt":"Tartu Universitātes sporta halles ieeja un stāvlaukums 2024. gadā.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/tartu-sporta-halle-480.jpg",
+  "previewWidth":480
+ },
+ "foto-porzingis-nujorka":{
+  "src":"/assets/zinas/foto/porzingis-nujorka.jpg",
+  "alt":"Kristaps Porziņģis Ņujorkas “Knicks” kreklā cīņā ar Krisu Hamfrīsu 2015. gada 31. oktobrī.",
+  "width":1280,
+  "height":947,
+  "archive":true,
+  "preview":"/assets/zinas/foto/porzingis-nujorka-480.jpg",
+  "previewWidth":480
+ },
+ "foto-puansetija":{
+  "src":"/assets/zinas/foto/puansetija.jpg",
+  "alt":"Puansetijas sarkanās pieziedlapas ar ūdens pilieniem virs zaļajām lapām.",
+  "width":1280,
+  "height":954,
+  "archive":true,
+  "preview":"/assets/zinas/foto/puansetija-480.jpg",
+  "previewWidth":480
+ },
+ "foto-davanu-kastites":{
+  "src":"/assets/zinas/foto/davanu-kastites.jpg",
+  "alt":"Divas dāvanu kārbiņas sudrabotā un sarkanā papīrā ar lentītēm.",
+  "width":1280,
+  "height":834,
+  "archive":true,
+  "preview":"/assets/zinas/foto/davanu-kastites-480.jpg",
+  "previewWidth":480
+ },
+ "foto-sapnu-komanda-filmesana":{
+  "src":"/assets/zinas/foto/sapnu-komanda-filmesana.jpg",
+  "alt":"Filmas “Sapņu komanda 1935” uzņemšana pie Ministru kabineta Rīgā 2011. gada jūlijā.",
+  "width":1280,
+  "height":857,
+  "archive":true,
+  "preview":"/assets/zinas/foto/sapnu-komanda-filmesana-480.jpg",
+  "previewWidth":480
+ },
+ "foto-lu-akademiskais-centrs":{
+  "src":"/assets/zinas/foto/lu-akademiskais-centrs.jpg",
+  "alt":"Latvijas Universitātes Akadēmiskā centra ēkas Torņakalnā.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/lu-akademiskais-centrs-480.jpg",
+  "previewWidth":480
+ },
+ "foto-maxima-lietuva":{
+  "src":"/assets/zinas/foto/maxima-lietuva.jpg",
+  "alt":"“Maxima” veikala fasāde un stāvlaukums Lietuvā.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/maxima-lietuva-480.jpg",
+  "previewWidth":480
+ },
+ "foto-rigas-zoodarza-varti":{
+  "src":"/assets/zinas/foto/rigas-zoodarza-varti.jpg",
+  "alt":"Rīgas Nacionālā zooloģiskā dārza ieejas vārti Mežaparkā.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/rigas-zoodarza-varti-480.jpg",
+  "previewWidth":480
  }
 }

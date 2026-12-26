@@ -6,7 +6,7 @@ export const choice=(value,label,mode,slug='',exclude='')=>search(mode,'Ievadi v
   .replace('Atrodi pilsētu, novadu, pagastu vai ciemu',label)
   .replace('type="search"',`type="search" value="${et(value.split(", ")[0])}" data-slug="${slug}"`)
   .replace('<p role="status"', '<span class="wx-choice-parent">'+et(value.split(', ').slice(1).join(', '))+'</span><p role="status"')
-  .replace('>Meklēt<','>Izvēlēties<');
+  .replace('>Meklēt<',' aria-label="Izvēlēties"><span>Izvēlēties</span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><');
 export function comparison(model) {
   const {meta,days}=model,p=meta.place,selected=p.slug==='riga'?['liepaja','Liepāja']:['riga','Rīga'];
   const from=days[0].key,to=days.at(-1).key;
@@ -84,7 +84,7 @@ export function setupComparison(scope,getModel,loadForecast,fragment) {
     if(!dates.length){status.textContent='Šiem datumiem vēl nav prognozes.';return;}
     result.innerHTML=comparisonResults(a,b,dates);
     const updates=sets.map((s,i)=>[a,b][i].name+' · '+stamp(s.hourly?.updated||s.daily?.updated));
-    status.textContent='MET Norway · '+updates.join(' / ');
+    status.textContent='Atjaunināts · '+updates.join(' / ');
     share='#salidzinat?'+new URLSearchParams({a:a.slug,b:b.slug,no:start.value,lidz:end.value});
     if(remember)history.replaceState(null,'',share);
   }

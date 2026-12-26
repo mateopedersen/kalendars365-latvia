@@ -2,9 +2,8 @@
 const reduce=matchMedia('(prefers-reduced-motion: reduce)');
 const save=!!navigator.connection?.saveData;
 const scenes=new Map(),visible=new Set();
-let preference=null,raf=0,last=0,elapsed=0,clouds=null;
-try{preference=sessionStorage.getItem('k365-motion');}catch{}
-const enabled=()=>!reduce.matches&&!save&&preference!=='off';
+let raf=0,last=0,elapsed=0,clouds=null;
+const enabled=()=>!reduce.matches&&!save;
 const mod=(x,y)=>(x%y+y)%y;
 function seeded(seed) {
   return ()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};
@@ -135,13 +134,8 @@ const io=new IntersectionObserver(entries=>{
   run();
 });
 const ro=new ResizeObserver(entries=>{for(const {target} of entries){const info=scenes.get(target);if(info&&visible.has(info))resize(info);}});
-function updateButtons() {
-  const play=enabled();document.documentElement.toggleAttribute('data-still',!play);
-  for(const button of document.querySelectorAll('[data-motion]')){
-    button.hidden=save||reduce.matches;button.setAttribute('aria-pressed',String(play));
-    button.querySelector('span').textContent=play?'Apturēt animāciju':'Rādīt animāciju';
-    button.querySelector('path').setAttribute('d',play?'M4 3h4v14H4zm8 0h4v14h-4z':'M5 2v16l12-8Z');
-  }
+function reflectMotion() {
+  document.documentElement.toggleAttribute('data-still',!enabled());
   run();
 }
 export function animate(scope=document) {
@@ -155,15 +149,9 @@ export function animate(scope=document) {
     const info={c,el,kind:el.dataset.scene,density:Math.min(+el.dataset.rain||0,5),breeze:Math.min(16,speed)*dx||.35,w:0,h:0,fall:[]};
     scenes.set(el,info);io.observe(el);ro.observe(el);
   }
-  updateButtons();
+  reflectMotion();
 }
-document.addEventListener('click',event=>{
-  if(!event.target.closest('[data-motion]'))return;
-  preference=enabled()?'off':'on';
-  try{sessionStorage.setItem('k365-motion',preference);}catch{}
-  updateButtons();
-});
 document.addEventListener('visibilitychange',run);
-reduce.addEventListener('change',updateButtons);
+reduce.addEventListener('change',reflectMotion);
 window.addEventListener('pageshow',run);
 

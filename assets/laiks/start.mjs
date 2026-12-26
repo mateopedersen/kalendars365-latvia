@@ -2,7 +2,7 @@ import {chooseFavourite} from './favourite.mjs';
 import {enableSearch,getPlaces,matches} from './directory.mjs';
 import {animate} from './sky.mjs';
 import {dateKey,H,periods,mm,finite,daylight,shortTime,temp,conditions} from './core.mjs';
-import {icon,url,weatherScene,motion} from './ui.mjs';
+import {icon,url,weatherScene} from './ui.mjs';
 const reads=new Map();
 export async function loadPart(p,part='prognoze',force=false) {
   const key=p.slug+'-'+part;
@@ -98,6 +98,11 @@ async function stationPage(root) {
     if('period'in d){
       e.preventDefault();const n=+d.period;daySelector(n);
       history.replaceState(null,'','#'+n+'-dienam');
+    }else if('wxJump'in d||'planTop'in d){
+      e.preventDefault();
+      const node='wxJump'in d?q('#wx-day-'+Number(d.wxJump)):q('.wx-periods [aria-pressed=true]');
+      node?.focus({preventScroll:true});
+      node?.scrollIntoView({block:'center',behavior:'instant'});
     }else if('date'in d){
       e.preventDefault();chooseDay(d.date,true);history.replaceState(null,'','#stundas');
     }else if('slide'in d){hour(+q('[data-hour][aria-pressed=true]').dataset.hour+Number(d.slide));}
@@ -170,7 +175,7 @@ async function atlas(root) {
     <div class="wx-temp">${icon(how.kind)}<strong>${temp(slot.temp)}</strong></div>
     <p>${how.label} · ${mm(slot.rain)}</p>
     <p>Saullēkts ${shortTime(sun.rise)} · Saulriets ${shortTime(sun.set)}</p>
-    <div class="wx-inline"><a href="${url(p)}" class="wx-action">Pilna prognoze →</a>${motion}</div></div>`;
+    <div class="wx-inline"><a href="${url(p)}" class="wx-action">Pilna prognoze →</a></div></div>`;
     animate(panel);
   }
   select.addEventListener('change',selectCity);selectCity();

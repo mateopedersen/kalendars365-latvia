@@ -14,7 +14,6 @@ export const search=(id,placeholder='Rīga, Ādaži, Kaltene…')=>`<form class=
 <div><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input minlength="1" maxlength="96" id="wx-search-${id}" name="vieta" type="search" required autocomplete="off" placeholder="${et(placeholder)}" aria-controls="wx-results-${id}"><button type="submit" class="wx-action">Meklēt</button></div>
 <p role="status" class="wx-search-status"></p><ul id="wx-results-${id}" hidden></ul></form>`;
 export const scene=(summary,wind=1,rain=0,bearing=255)=>`<div class="wx-scene wx-bg-${summary.sky}" data-scene="${summary.kind}" data-speed="${finite(wind)?wind:1}" data-rain="${finite(rain)?rain:0}" data-from="${finite(bearing)?bearing:255}" aria-hidden="true"><i></i><canvas></canvas></div>`;
-export const motion=`<button type="button" class="wx-motion" data-motion aria-pressed="true"><svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><path fill="currentColor" d="M4 3h4v14H4zm8 0h4v14h-4z"/></svg><span>Apturēt animāciju</span></button>`;
 export const weatherScene=v=>scene(conditions(v?.symbol),v?.wind,v?.rain,v?.bearing);
 export const serialise=obj=>JSON.stringify(obj).replaceAll('<','\\u003c').replaceAll('>','\\u003e').replaceAll('&','\\u0026');
 export const rootPath='/laikapstakli/';

@@ -1,0 +1,18 @@
+<section id="novadu-fotografijas" class="content-card university-photo-credits">
+  <h2>Latvijas novadu fotogrāfijas</h2>
+  <p><a href="/laikapstakli/#vietas">Laikapstākļu vietu sarakstā</a> katru novadu pārstāv kāda tam raksturīga ainava vai ēka. Šie arhīva kadri no Wikimedia Commons uzņemti dažādos gadalaikos. Mazajiem attēliem mainīts kadrējums, izmērs un faila formāts. Katras kopijas licence norādīta pie tās autora. Skatīt arī <a href="#pilsetas-fotografijas">82 pilsētu attēlu autorus</a>.</p>
+  <div class="photo-catalog">
+    {% for row in site.data.weather-photos %}{% assign image = row[1] %}
+    <article id="foto-{{ row[0] | escape }}">
+      <img src="{{ image.src | escape }}" alt="{{ image.alt | escape }}" loading="lazy" decoding="async" width="216" height="162">
+      <div>
+        <h3><a href="/laikapstakli/{{ row[0] | escape }}/">{{ image.name | escape }}</a></h3>
+        <p>{{ image.alt | escape }}</p>
+        <p>{{ image.author | escape }} · <a href="{{ image.sourceUrl | escape }}">{{ image.title | escape }}</a> · {% if image.licenseUrl != empty %}<a href="{{ image.licenseUrl | escape }}">{{ image.license | escape }}</a>{% else %}Publiskais īpašums{% endif %}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  <h3 id="vietu-klimata-grafiki">Vietu klimata diagrammas</h3>
+  <p>Kalendārs365 grafikos izmantotas <a href="https://data.gov.lv/dati/dataset/klimatiskie-dati">LVĢMC klimata normas</a> un <a href="https://data.gov.lv/dati/dataset/varis-atvertie-dati">Valsts adrešu reģistra dati</a>. Saules laiki aprēķināti vietas atskaites punktam. Kartes atzīme rāda šā punkta atrašanās vietu Latvijā.</p>
+</section>

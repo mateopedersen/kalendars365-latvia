@@ -1348,5 +1348,113 @@
     "sha256": "7a049efb3aa54f267a4920cbab26b895b3ddbf78507efb66b274e9028ae223cd",
     "previewSha256": "c25218fc95921c5435e82dd75e86c1c76172d0880bb7884d036b7cd7f83b71ea",
     "originalSha256": "246f5b0072f1052083103b79985eb3c75985c074bcda88162208f0def6ecb0d0"
+  },
+  "foto-dnipras-tilts": {
+    "src": "/assets/zinas/foto/dnipras-tilts.jpg",
+    "preview": "/assets/zinas/foto/dnipras-tilts-480.jpg",
+    "alt": "Vanšu tilts pār Dņepru Kijivā 2006. gada oktobrī.",
+    "author": "Gutsul",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moskovskyj_mist_(Kyiv).jpg",
+    "sha256": "95f1fc642f7ed989ad3dae3d91af1cf235ac8fc303a09ee64985629e8e1debbb",
+    "previewSha256": "cb39f7d7de3c0d591835594632951c64c334e86e5eb8d6517b291449c4e00c22",
+    "originalSha256": "effe711b5cf50481ac93f21e9bcd00f8d2fc77a5b5b81e00addeb7a46545db48"
+  },
+  "foto-tartu-sporta-halle": {
+    "src": "/assets/zinas/foto/tartu-sporta-halle.jpg",
+    "preview": "/assets/zinas/foto/tartu-sporta-halle-480.jpg",
+    "alt": "Tartu Universitātes sporta halles ieeja un stāvlaukums 2024. gadā.",
+    "author": "Taurus404",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tartu_%C3%9Clikooli_Spordihoone.jpg",
+    "sha256": "f36902e14ad2c914414003bba5f6ecf277c85ab57fdd8266b5deb826190a89ff",
+    "previewSha256": "f2310f98a8e8012dc8637f815b4a1aa23ae5c2317c25a8889c81900b6ac80a20",
+    "originalSha256": "e2667df97afc04108dec4d1d92f7271f1232b384797694a2a7b9a403a0501129"
+  },
+  "foto-porzingis-nujorka": {
+    "src": "/assets/zinas/foto/porzingis-nujorka.jpg",
+    "preview": "/assets/zinas/foto/porzingis-nujorka-480.jpg",
+    "alt": "Kristaps Porziņģis Ņujorkas “Knicks” kreklā cīņā ar Krisu Hamfrīsu 2015. gada 31. oktobrī.",
+    "author": "Keith Allison from Hanover, MD, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kristaps_Porzingis_and_Kris_Humphries.jpg",
+    "sha256": "81e96130085b10526c192ae4bfbec819951a033abf210e5f42c5dd622b35625d",
+    "previewSha256": "fd330c8c5253b84b18abb6898b1badaa85bc132e3546dea655cd28cbf089f9d7",
+    "originalSha256": "b78bf25862f3ab3922ecd5dd64bd37c6c1ca8945b64d2165300a9897c24c64c1"
+  },
+  "foto-puansetija": {
+    "src": "/assets/zinas/foto/puansetija.jpg",
+    "preview": "/assets/zinas/foto/puansetija-480.jpg",
+    "alt": "Puansetijas sarkanās pieziedlapas ar ūdens pilieniem virs zaļajām lapām.",
+    "author": "Salil Kumar Mukherjee",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Poinsettia_01.jpg",
+    "sha256": "744d4c0bd47b587e1ff2dee73e731834df6621719bfc5a6f49a483b8ce78e9ee",
+    "previewSha256": "35c8b3be6eaaafce34650c747200f4a05181a2d5007028b816d6496516963319",
+    "originalSha256": "abeb330cb62459fab64c93781b07c4575b19c3a4f41406a30628c2fb6e9341f0"
+  },
+  "foto-davanu-kastites": {
+    "src": "/assets/zinas/foto/davanu-kastites.jpg",
+    "preview": "/assets/zinas/foto/davanu-kastites-480.jpg",
+    "alt": "Divas dāvanu kārbiņas sudrabotā un sarkanā papīrā ar lentītēm.",
+    "author": "Tomasz Sienicki (tsca)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prezenty_EXP_096_(ubt).JPG",
+    "sha256": "614949c621f1cc87b858873fcebe402d4a9f8719e25c601afdb729ad9646e661",
+    "previewSha256": "a9065564fb0eaa20b328f64c283169b9c1693c8fe44211c4213e1628d63b7a68",
+    "originalSha256": "0ba620fb4acdf2c3066b37bf3d7e3735d01ac31065cdf4a699ee8676fdcd36e8"
+  },
+  "foto-sapnu-komanda-filmesana": {
+    "src": "/assets/zinas/foto/sapnu-komanda-filmesana.jpg",
+    "preview": "/assets/zinas/foto/sapnu-komanda-filmesana-480.jpg",
+    "alt": "Filmas “Sapņu komanda 1935” uzņemšana pie Ministru kabineta Rīgā 2011. gada jūlijā.",
+    "author": "Valsts kanceleja/ State Chancellery from Rīga, Latvija",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Filmas_%22Sap%C5%86u_komanda_1935%22_epizodes_film%C4%93%C5%A1ana_pie_Ministru_kabineta_%C4%93kas_(5925021441).jpg",
+    "sha256": "5714e159f18a266b00bdec1e5639a09c4bdcda3f54a35200830f5e8ad9eb0848",
+    "previewSha256": "97a97a10c72fd5b9100348515b9bf2cba1e10fa2fdd418db20d91217703168fc",
+    "originalSha256": "7977aeee0d807c519ce29fcbdb5e0278e98beaa51aa2ef4267c05303f05b7170"
+  },
+  "foto-lu-akademiskais-centrs": {
+    "src": "/assets/zinas/foto/lu-akademiskais-centrs.jpg",
+    "preview": "/assets/zinas/foto/lu-akademiskais-centrs-480.jpg",
+    "alt": "Latvijas Universitātes Akadēmiskā centra ēkas Torņakalnā.",
+    "author": "Latvijas Universitāte",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latvijas_Universit%C4%81tes_Akad%C4%93miskais_centrs.jpg",
+    "sha256": "0bf01a8702758c175c2cc8aced94268af0a9fa8942dea63351e9f83b90638d82",
+    "previewSha256": "394f58a7a893cb2bfb2031c0ac996d8b6fda9393b92291aba0c2f7efe38ccd31",
+    "originalSha256": "7cc448a716d7a6bdb611a590628609dbc2174ac99c65a68dc9b72ef80c3b8377"
+  },
+  "foto-maxima-lietuva": {
+    "src": "/assets/zinas/foto/maxima-lietuva.jpg",
+    "preview": "/assets/zinas/foto/maxima-lietuva-480.jpg",
+    "alt": "“Maxima” veikala fasāde un stāvlaukums Lietuvā.",
+    "author": "Bearas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAXIMA_in_Lithuania.jpg",
+    "sha256": "5779a95eb1c759c12805fa44f0a287627f910d10e217b04d5cf73e15e51dfb29",
+    "previewSha256": "2038d1c7ca4e7a38a797ec6a22685b28c82830b77fe8aae357439d1cdede7943",
+    "originalSha256": "83cf92e64f0fc62d29bf6ece47d97acaa31d7778212920dd255ef2702b41aa0a"
+  },
+  "foto-rigas-zoodarza-varti": {
+    "src": "/assets/zinas/foto/rigas-zoodarza-varti.jpg",
+    "preview": "/assets/zinas/foto/rigas-zoodarza-varti-480.jpg",
+    "alt": "Rīgas Nacionālā zooloģiskā dārza ieejas vārti Mežaparkā.",
+    "author": "ScAvenger",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zoodaarza_ieeja.jpg",
+    "sha256": "4c932b391d11bc98cbdcb46f7287bcd9b0d72bc8fb221a45dd056ffc8bf7963c",
+    "previewSha256": "a99bb6f7fc320427c1020af6564df58b3cbbbd9c12dc5d4ca36ce781714f2e04",
+    "originalSha256": "814f9dea3dc99048329b7bba115ab1bc97ca93956aef2d07c88f23eafdc1ff6c"
   }
 }

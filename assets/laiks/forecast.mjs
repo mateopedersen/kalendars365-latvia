@@ -1,5 +1,7 @@
-import {H,et,finite,num,units,temp,mm,pct,wind,shortDate,shortTime,stamp,duration,direction,conditions,rainAnswer,daylight,driest,weekend,climateBlocks,periods,dateKey,dayName,rigaInstant,addDays} from './core.mjs';
-import {outside,chevron,icon,instrument,field,link,options,table,scene,weatherScene,motion,identify,radarButton,warnings} from './ui.mjs';
+import {H,et,finite,num,units,temp,mm,pct,wind,shortDate,shortTime,stamp,duration,direction,conditions,rainAnswer,daylight,driest,weekend,periods,dateKey,dayName,rigaInstant,addDays} from './core.mjs';
+import {outside,chevron,icon,instrument,field,link,options,table,scene,weatherScene,identify,radarButton,warnings} from './ui.mjs';
+
+import {horizon} from './calendar.mjs';
 
 const near=(data,now)=>data?.hourly?.values?.filter(v=>v.t>=Math.floor(now/H)*H&&v.step===1)??[];
 export const next12=(data,now)=>near(data,now).slice(0,12);
@@ -22,8 +24,8 @@ export function current(model) {
     </div>
     <div class="wx-now-data">
       <div>${line.map(([k,v])=>field(k,v)).join('')}</div>
-      <p>${active?`MET Norway · Atjaunināts ${stamp(data.hourly.updated)}${data.hourly.delayed?' · Dati kavējas':''}`:'Pašreizējā stundas prognoze nav pieejama.'}</p>
-      <div class="wx-inline">${outside(warnings,'Latvijas brīdinājumi') }${active?motion:''}</div>
+      <p>${active?`Atjaunināts ${stamp(data.hourly.updated)}${data.hourly.delayed?' · Dati kavējas':''}`:'Pašreizējā stundas prognoze nav pieejama.'}</p>
+      <div class="wx-inline">${outside(warnings,'Latvijas brīdinājumi') }</div>
     </div>
   </section>`;
 }
@@ -43,7 +45,7 @@ function card(d,wide=false) {
   const info=d.summary,sky=d.list.find(s=>conditions(s.symbol).kind===info.kind)||d.list[0];
   const hr=d.list.length>0;
   const last=finite(d.gust)?['Brāzmas',wind(d.gust)]:finite(d.chance)?['Varbūtība',pct(d.chance)]:['Vējš',wind(d.speed)];
-  return `<article class="wx-card${wide?' wx-card-wide':''}">
+  return `<article data-day-key="${d.key}" data-kind="${d.available?'forecast':'missing'}" class="wx-card${wide?' wx-card-wide':''}">
     <div class="wx-card-sky">${d.available?scene(info,sky?.wind,sky?.rain,sky?.bearing):'<div class="wx-scene wx-bg-night"></div>'}
       <h3>${et(wide?dayName(d.key):d.day)}</h3><time datetime="${d.key}">${shortDate(d.key)}</time>
       <div>${icon(info.kind)}${et(d.available?info.label:'Nav prognozes')}</div>
@@ -59,24 +61,13 @@ function card(d,wide=false) {
 
 export function dayCards(model,n=5) {
   const {days,meta}=model,available=days.slice(0,n).filter(d=>d.available);
-  let extra='';
-  if(n>15) {
-    const groups=climateBlocks(days[0].key,n,meta.station);
-    extra=`<div class="wx-long"><h3>${n} dienu pārskats · no 16. dienas</h3>
-    <p>Par laiku no ${shortDate(groups[0].from)} līdz ${shortDate(groups.at(-1).to)} norādītas stacijas “${et(meta.station.name)}” attiecīgo mēnešu klimata normas (1991–2020). Tās raksturo gadalaiku. Konkrētai dienai lietu vai sniegu pēc tām paredzēt nevar.</p>
-    <div class="wx-grid">${groups.map(b=>`<div class="wx-box"><h4>${shortDate(b.from)} – ${shortDate(b.to)}</h4><div class="wx-pair">${field('Mēneša vidējā',temp(b.mean))}${field('Visa mēneša nokrišņi',mm(b.rain))}</div>
-    <p>${shortDate(b.to)} · Gaišs no ${shortTime(daylight(b.to,meta.place).rise)} līdz ${shortTime(daylight(b.to,meta.place).set)}</p></div>`).join('')}</div>
-    <details><summary>Saullēkts un saulriets katrai dienai</summary>${table('Dienas gaisma · '+meta.place.name,['Datums','Saullēkts','Saulriets','Ilgums'],Array.from({length:n-15},(_,i)=>{
-      const key=addDays(days[0].key,i+15),sun=daylight(key,meta.place);
-      return [shortDate(key),shortTime(sun.rise),shortTime(sun.set),duration(sun.minutes)];
-    }))}</details></div>`;
-  }
+  const {header,cells}=horizon(model,n);
   const first=days[0];
   let note=first.partial&&first.available?`Šodienas aprēķins ietver tikai atlikušo dienas daļu, sākot no plkst. ${shortTime(first.from)}. `:'';
   if(days.slice(0,n).some(d=>d.daily))note+=`Diennakts prognoze aptver 24 stundas no plkst. 00.00 pēc UTC. Jo tālāks datums, jo lielāka nenoteiktība. Atjaunināts ${stamp(model.data.daily.updated)}. `;
-  return `<div class="wx-cards" data-count="${n}">${available.length?days.slice(0,n).map(d=>card(d,n===1)).join(''):''}</div>
-  ${available.length?`<p class="wx-note">${note}MET Norway · <a href="#avoti">Dati un aprēķini</a></p>`:`<p class="wx-box">Laika prognozes dati kavējas. <button type="button" class="wx-action" data-wx-refresh>Mēģināt vēlreiz</button></p>`}
-  ${extra}`;
+  return `${header}<div class="wx-cards" data-count="${n}">${days.slice(0,n).map(d=>card(d,n===1)).join('')}${cells}</div>
+  ${available.length?`<p class="wx-note">${note}<a href="#avoti">Dati un aprēķini</a></p>`:`<p class="wx-box">Laika prognozes dati kavējas. <button type="button" class="wx-action" data-wx-refresh>Mēģināt vēlreiz</button></p>`}
+  `;
 }
 export function forecastSection(model,n=5) {
   const amount=total(next12(model.data,model.now));

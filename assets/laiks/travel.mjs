@@ -1,5 +1,6 @@
 import {H,et,finite,num,units,temp,mm,pct,wind,shortDate,shortTime,stamp,duration,longDirection,daylight,months,addDays,trip,dateKey,conditions,dayName} from './core.mjs';
 import {url,icon,outside,field,link,options,table,search,loading,kindName,roadsMap,chevron,instrument} from './ui.mjs';
+import {climateFigure} from './visual.mjs';
 import {next12} from './forecast.mjs';
 
 export function volume(n,area) {
@@ -12,6 +13,7 @@ export function climate({meta,days}) {
     <p>LVĢMC stacija <strong>${et(s.name)}</strong> atrodas ${units(s.km,'km')} taisnā līnijā no prognozes punkta.</p>
     <div class="wx-summary">${field(months[m]+' · vidējā temperatūra',temp(s.TDRY[m]))}${field(months[m]+' · nokrišņi mēnesī',mm(snow))}</div>
     <p>Šīs ir daudzu gadu vidējās vērtības. <a href="#prognoze">Dienas prognozē</a> redzams, cik silts un lietains varētu būt tuvākajās dienās.</p>
+    ${climateFigure(meta)}
     <div class="wx-box wx-calc"><h3>Cik litru ūdens dod nokrišņi?</h3>
       <div class="wx-calc-controls"><label>Periods <select data-volume-month>${options(months.map((month,i)=>[i,month]),m)}</select></label>
       <label>Platība (m²) <input type="number" min="0.1" max="10000000" step="0.1" value="10" inputmode="decimal" data-area></label>
@@ -136,7 +138,7 @@ export function roads(model) {
     <p class="wx-note">Seguma stāvokli norāda attiecīgajam ceļa posmam. Temperatūra un redzamība mērīta atsevišķā punktā. Attālums līdz stacijai norādīts taisnā līnijā.</p>
     <h3>Laika prognoze braucienam</h3>
     <p>Prognoze attiecas uz izvēlēto vietu. Ceļa seguma stāvokli braukšanas laikā pārbaudi LVC kartē.</p>
-    ${rows.length?table('Tuvākās stundas · MET Norway',['Laiks','Gaiss','Nokrišņi','Vēja brāzmas','Mitrums'],rows.map(v=>[shortTime(v.t),temp(v.temp),mm(v.rain),wind(v.gust),pct(v.humidity)])):'<p>Stundu dati vēl nav pieejami.</p>'}
+    ${rows.length?table('Tuvākās stundas',['Laiks','Gaiss','Nokrišņi','Vēja brāzmas','Mitrums'],rows.map(v=>[shortTime(v.t),temp(v.temp),mm(v.rain),wind(v.gust),pct(v.humidity)])):'<p>Stundu dati vēl nav pieejami.</p>'}
     </section>`;
 }
 export function nearby(meta) {
@@ -162,7 +164,7 @@ export function visit(meta) {
     <div class="wx-split">
     <div class="wx-suggest">
       <h3>Kad dosies ceļā?</h3>
-      ${[['sun','#stundas','Šodien','Prognoze pa stundām'],['rain','#15-dienam','Laika prognoze 15 dienām','Temperatūra, vējš un nokrišņi',15],['part','#90-dienam','Klimata pārskats 90 dienām','No 16. dienas – klimata normas',90]].map(([id,href,label,sub,n])=>`<a href="${href}"${n?' data-period="'+n+'"':''}>${icon(id)}<span><strong>${label}</strong><small>${sub}</small></span>${chevron}</a>`).join('')}
+      ${[['sun','#stundas','Šodien','Prognoze pa stundām'],['rain','#15-dienam','Laika prognoze 15 dienām','Temperatūra, vējš un nokrišņi',15],['part','#90-dienam','Laikapstākļi 90 dienām','Prognoze, klimats un saules laiki',90]].map(([id,href,label,sub,n])=>`<a href="${href}"${n?' data-period="'+n+'"':''}>${icon(id)}<span><strong>${label}</strong><small>${sub}</small></span>${chevron}</a>`).join('')}
       <div class="wx-inline"><a href="/saullekts-saulriets/${city.slug}/">Saullēkts un saulriets · ${et(city.name)}</a><a href="/zinas/">Jaunākās ziņas</a></div>
     </div>
     <article class="wx-visit">

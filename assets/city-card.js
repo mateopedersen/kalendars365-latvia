@@ -21,7 +21,14 @@ function createCityPhotoLoader({image,figure,status,makeImage=()=>new Image(),on
     catch{if(cache.get(key)===entry)cache.delete(key);resolve(false);}
    };
    pending.onerror=()=>{if(cache.get(key)===entry)cache.delete(key);resolve(false);};
-   pending.decoding='async';pending.fetchPriority=priority;pending.src=photo.src;
+   pending.decoding='async';pending.fetchPriority=priority;
+   // Apply sizes before src. Off-screen phones otherwise start a 960 px
+   // download before the loader has attached the photo to its figure.
+   if(photo.srcset){
+    pending.sizes=image.sizes||'(max-width: 650px) calc(100vw - 48px), 320px';
+    pending.srcset=photo.srcset;
+   }
+   pending.src=photo.src;
   });
   while(cache.size>limit)cache.delete(cache.keys().next().value);
   return entry;
