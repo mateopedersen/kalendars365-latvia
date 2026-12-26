@@ -39,14 +39,14 @@ import {paragraphs} from '../lib/edition/links.mjs';
 import {articleUrl,dayKey} from '../lib/edition/topics.mjs';
 import {toolsFor} from '../lib/edition/content.mjs';
 test('Daily summary handles midnight, no overnight data and the return of the first new report',()=>{
- const first=[...manual.values()][0],midnight=Date.parse('2026-12-25T22:00:00Z');
+ const first=[...manual.values()][0],midnight=Date.parse('2026-12-26T22:00:00Z');
  const a={...first,slug:'tests-jauns-raksts',published:midnight-1,updated:midnight-1};
  const before=combine({items:[a]},midnight+100);
- assert.equal(dayKey(before.summaryDay),'2026-12-25');
+ assert.equal(dayKey(before.summaryDay),'2026-12-26');
  assert(newsHub(before,'dienas-kopsavilkums').includes('Pēdējais apkopojums'));
  const b={...a,slug:'tests-nakamais',published:midnight+20,updated:midnight+20};
  const after=combine({items:[a,b]},midnight+100);
- assert.equal(dayKey(after.summaryDay),'2026-12-26');
+ assert.equal(dayKey(after.summaryDay),'2026-12-27');
  assert.equal(after.daily.length,1);
  assert(newsHub(after,'dienas-kopsavilkums').includes(articleUrl(b)));
 });
