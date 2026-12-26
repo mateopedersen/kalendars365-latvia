@@ -2086,5 +2086,41 @@
   "archive":true,
   "preview":"/assets/zinas/foto/dzintaru-zale-480.jpg",
   "previewWidth":480
+ },
+ "foto-aidaprima-nakti":{
+  "src":"/assets/zinas/foto/aidaprima-nakti.jpg",
+  "alt":"Kruīza kuģis “AIDAprima” pie izgaismotas krantmalas, arhīva foto ārpus Latvijas.",
+  "width":1280,
+  "height":720,
+  "archive":true,
+  "preview":"/assets/zinas/foto/aidaprima-nakti-480.jpg",
+  "previewWidth":480
+ },
+ "foto-ceturta-maija-ziedi":{
+  "src":"/assets/zinas/foto/ceturta-maija-ziedi.jpg",
+  "alt":"Ziedu nolikšana pie Brīvības pieminekļa Rīgā 4. maija svētkos, 2002. gada arhīva foto.",
+  "width":1280,
+  "height":854,
+  "archive":true,
+  "preview":"/assets/zinas/foto/ceturta-maija-ziedi-480.jpg",
+  "previewWidth":480
+ },
+ "foto-riga-tec-divi":{
+  "src":"/assets/zinas/foto/riga-tec-divi.jpg",
+  "alt":"Rīgas otrās termoelektrocentrāles skurstenis un elektrolīniju balsti, 2007. gada arhīva foto.",
+  "width":1000,
+  "height":750,
+  "archive":true,
+  "preview":"/assets/zinas/foto/riga-tec-divi-480.jpg",
+  "previewWidth":480
+ },
+ "foto-uzturlidzekli-eiro":{
+  "src":"/assets/zinas/foto/uzturlidzekli-eiro.jpg",
+  "alt":"Eiro banknotes un dažādu nominālu monētas, ilustratīvs foto.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/uzturlidzekli-eiro-480.jpg",
+  "previewWidth":480
  }
 }

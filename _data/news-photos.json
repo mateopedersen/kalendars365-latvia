@@ -1552,5 +1552,53 @@
     "sha256": "b4497d895209de537b98ef653a3b6baeb109d5efbeb476ae4592d24c60f34e6e",
     "previewSha256": "3568f6fb0f68e848dd734ba2ef300f152c5cd38f82c1a2db50b8db0dfbc3d536",
     "originalSha256": "d33d6ad7a67e4cb8d4ed5d9c0afcece60fe55ddc45d35ba550303b6001d16a8c"
+  },
+  "foto-aidaprima-nakti": {
+    "src": "/assets/zinas/foto/aidaprima-nakti.jpg",
+    "preview": "/assets/zinas/foto/aidaprima-nakti-480.jpg",
+    "alt": "Kruīza kuģis “AIDAprima” pie izgaismotas krantmalas, arhīva foto ārpus Latvijas.",
+    "author": "Frans Berkelaar",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:AIDAprima_(ship,_2016)_006.jpg",
+    "sha256": "c86829e63f9c604e7bb280b7b9abde93a20e1182aa404c1877faf61ee8f51763",
+    "previewSha256": "036446ba810403f6077866b5e2ec7d3c5250a45ab32a0a60a1a5bb4963243357",
+    "originalSha256": "a4d79a61432f24d02033854d17c7368c5cb97503becc1539510fe3134df40306"
+  },
+  "foto-ceturta-maija-ziedi": {
+    "src": "/assets/zinas/foto/ceturta-maija-ziedi.jpg",
+    "preview": "/assets/zinas/foto/ceturta-maija-ziedi-480.jpg",
+    "alt": "Ziedu nolikšana pie Brīvības pieminekļa Rīgā 4. maija svētkos, 2002. gada arhīva foto.",
+    "author": "Saeima",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ziedu_nolik%C5%A1ana_pie_Br%C4%ABv%C4%ABbas_pieminek%C4%BCa,_2002-05-04.jpg",
+    "sha256": "8535b80650d02cfbc13f0b9dded7b2c89c12745632827586bb8a5cb8301a5e75",
+    "previewSha256": "06205d2c5346c9374dcb377d1cf5424f92b20fad771184ae681f1f6190d8b039",
+    "originalSha256": "48afcf8a63a74ae662d5c4a91cbaaf825dae8d32cef02d8592e1535b277cfa39"
+  },
+  "foto-riga-tec-divi": {
+    "src": "/assets/zinas/foto/riga-tec-divi.jpg",
+    "preview": "/assets/zinas/foto/riga-tec-divi-480.jpg",
+    "alt": "Rīgas otrās termoelektrocentrāles skurstenis un elektrolīniju balsti, 2007. gada arhīva foto.",
+    "author": "User:Gunars",
+    "license": "Publiskais domēns",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:TEC-2_2007.jpg#Licensing",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:TEC-2_2007.jpg",
+    "sha256": "689e0a7d7d70b774a0612542d4f978da83600a18151dfd1ce3bb12c6e20e8ef5",
+    "previewSha256": "a405604ec067ba82cae69af22c3a0d479acf78a3f4522db4abd2acc2eb333db6",
+    "originalSha256": "c7b6b4e6d9539d4105919087fd6cd4bcbae6336fd86bc5271250b1c1af321cad"
+  },
+  "foto-uzturlidzekli-eiro": {
+    "src": "/assets/zinas/foto/uzturlidzekli-eiro.jpg",
+    "preview": "/assets/zinas/foto/uzturlidzekli-eiro-480.jpg",
+    "alt": "Eiro banknotes un dažādu nominālu monētas, ilustratīvs foto.",
+    "author": "Avij (talk · contribs)",
+    "license": "Publiskais domēns",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes.jpg#Licensing",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes.jpg",
+    "sha256": "288ac1d8b0793bcc2a91ad1c6ad5b272dd9b9025941f02db17b66248bba276c2",
+    "previewSha256": "0289834db861bce42795c0aa50cd0577f502061ede620aefd90245705db8afd3",
+    "originalSha256": "5ee0b8ab1feaf885f019642bcd7e6e8430b55e1ea0c900f0e74253c4dc61f265"
   }
 }
