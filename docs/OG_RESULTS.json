@@ -7,9 +7,9 @@
   ],
   "distinctPixelImages": 984,
   "distinctSubjectPanels": 984,
-  "totalBytes": 108669180,
+  "totalBytes": 108661888,
   "checks": [
-    "new route cards rendered with separate weather and news illustrations",
+    "new route cards rendered with unchanged source-bound renderer",
     "retained image and all source-input checksums verified",
     "all titles match current route registry",
     "unique image and subject panel per route"
@@ -91948,24 +91948,24 @@
     },
     {
       "url": "/zinas/",
-      "title": "Jaunākās ziņas Latvijā un pasaulē",
+      "title": "Jaunākās ziņas Latvijā",
       "family": "news_hub",
-      "src": "/assets/social-cards/v2/f1139771e1684955-7086dcff7048.jpg",
+      "src": "/assets/social-cards/v2/f1139771e1684955-a7c4cc301362.jpg",
       "width": 1200,
       "height": 630,
       "type": "image/jpeg",
-      "alt": "Jaunākās ziņas Latvijā un pasaulē | Kalendārs365 Latvijai",
+      "alt": "Jaunākās ziņas Latvijā | Kalendārs365 Latvijai",
       "design": "studio",
       "kicker": "LATVIJAS AKTUALITĀTES",
       "subtitle": "Sports, kultūra, satiksme un reģioni",
       "year": 2027,
       "month": null,
       "titleLayout": {
-        "text": "Jaunākās ziņas Latvijā un pasaulē",
+        "text": "Jaunākās ziņas Latvijā",
         "size": 55,
         "lines": [
           "Jaunākās ziņas",
-          "Latvijā un pasaulē"
+          "Latvijā"
         ],
         "bounds": [
           [
@@ -91977,7 +91977,7 @@
           [
             60.0,
             248.0,
-            546.0,
+            240.5,
             300.5
           ]
         ],
@@ -92020,9 +92020,9 @@
         "/assets/tools-art/bulletin.svg": "e66c1f04331625b81ca630b6d0b151047428b375a09d6a2e681736ad86aeb965"
       },
       "panelSha256": "63ea2f1255d0dce687cdfaf9275121400bed6597acfff5e6939345fe88cecf16",
-      "pixelSha256": "7086dcff70486457647f084b129b494ffc5970b226c4ce7f1fd6e18a21fd7adc",
-      "sha256": "f6a9a7e0c39cb917cf2e3e4db6199b2e4824f148d8004d827bbff7da5d7270d2",
-      "bytes": 105229,
+      "pixelSha256": "a7c4cc3013628bcce773562c3fd41aac312126eeaaaa21b209da585dee75afa7",
+      "sha256": "5f0c9d0197bc9e7b9bd0d703d3385caa4969d934560f81eab95af06d6f3afe34",
+      "bytes": 97937,
       "semanticFacts": {}
     }
   ]

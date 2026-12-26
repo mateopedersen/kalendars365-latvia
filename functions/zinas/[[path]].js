@@ -1,4 +1,4 @@
-import {topics,newsName,manual,directories,combine,service,editionData,isIn,cover} from '../../lib/edition/content.mjs';
+import {topics,newsName,manual,retired,directories,combine,service,editionData,isIn,cover} from '../../lib/edition/content.mjs';
 import {newsHub,story} from '../../lib/edition/render.mjs';
 import {articleUrl,topicUrl,focus} from '../../lib/edition/topics.mjs';
 import {absolute,shell,send,unsupported,redirect,temporary} from '../../lib/edition/shell.mjs';
@@ -14,7 +14,7 @@ async function xml(ctx,path,d){
  else{
  const paths=await service(ctx,'/paths',120);
  for(const [url,k] of directories)if(k!=='saglabatie'&&(k==='dienas-kopsavilkums'?d.daily.length:d.all.some(a=>isIn(a,k))))x+='<url><loc>'+absolute(url)+'</loc></url>';
- for(const [url,a] of new Map([...(paths||[]),...d.all].map(a=>[articleUrl(a),a])))x+='<url><loc>'+absolute(url)+'</loc><lastmod>'+iso(a.updated||a.published)+'</lastmod></url>';
+ for(const [url,a] of new Map([...(paths||[]),...d.all].map(a=>[articleUrl(a),a])))if(!retired.has(url))x+='<url><loc>'+absolute(url)+'</loc><lastmod>'+iso(a.updated||a.published)+'</lastmod></url>';
  }
  x+='</urlset>';
  }
@@ -25,6 +25,10 @@ export async function onRequest(ctx){
  const raw=new URL(ctx.request.url).pathname,path=raw.endsWith('/')?raw:raw+'/';
  try{
  if(/^\/zinas\/(karte|jaunumi|rss)\.xml$/.test(raw))return await xml(ctx,raw,await editionData(ctx));
+ if(retired.has(path)){
+  const message='<!doctype html><html lang="lv"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Raksts vairs nav pieejams | Kalendārs365</title><main><h1>Raksts vairs nav pieejams</h1><p><a href="/zinas/">Lasīt jaunākās ziņas Latvijā</a></p><p><a href="/">Kalendārs365 sākumlapa</a></p></main></html>';
+  return new Response(ctx.request.method==='HEAD'?null:message,{status:410,headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'public, max-age=600','X-Robots-Tag':'noindex'}});
+ }
  const k=path==='/zinas/'?'':directories.get(path);
  let a=manual.get(path);
  if(k===undefined&&!a){

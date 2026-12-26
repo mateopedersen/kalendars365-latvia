@@ -15,7 +15,7 @@ const titlePart=ms=>new Intl.DateTimeFormat('lv-LV',{timeZone:'Europe/Riga',mont
 const fmt=(data,key)=>data.topics.find(t=>t.label===key);
 export function pressReport(rows,now){
  const day=dayKey(now);
- const list=rows.filter(t=>!byId.get(t.source)?.primary&&desk(t.source)&&t.at>0&&t.at<=now&&dayKey(t.at)===day);
+ const list=rows.filter(t=>byId.get(t.source)?.primary===false&&desk(t.source)&&t.at>0&&t.at<=now&&dayKey(t.at)===day);
  const samples=[];
  const data=pulse(list,now,r=>samples.push(r));
  if(!data||data.last<now-3*H||data.count<60||data.outlets<4||data.topics.length<3)return;

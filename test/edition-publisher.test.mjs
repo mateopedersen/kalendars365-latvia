@@ -166,3 +166,27 @@ test('One-time archive expansion keeps old time series and dates, including data
  assert(!JSON.stringify(updated).includes('undefined'));
  db.backfill(now+36*H);assert.deepEqual(db.get(old.slug),updated);
 });
+
+import {sources} from '../tooling/edition/inputs.mjs';
+import {groupLinks} from '../tooling/edition/signals.mjs';
+import {localSubject} from '../tooling/edition/latvia.mjs';
+
+test('Only Latvian sources participate, including Lasi and the public Santa headlines',()=>{
+ for(const s of sources)assert(s.host.endsWith('.lv')||s.host==='sportacentrs.com',s.host);
+ for(const name of ['delfi','tvnet','jauns','lsm','lv1188','la','tv3','lasi','apollo','santa'])assert(byId.has(name));
+ const html=['/raksts/ieva/ziemas-koncerti-jelgava-88207/','/plus/raksts/ieva/ziemas-koncerti-jelgava-88208/','/raksts/reklamraksti/ziemas-koncerti-jelgava-88209/','https://example.org/raksts/ieva/svesas-zinas-jelgava-88210/']
+  .map(path=>'<a href="'+path+'">Ziemas koncerti Jelgavā</a>').join('');
+ const santa=parseSource(byId.get('santa'),html,now);
+ assert.equal(santa.length,1);
+ assert.equal(santa[0].at,null);assert(!eligible(santa[0],now));
+ assert.equal(santa[0].url,'https://www.santa.lv/raksts/ieva/ziemas-koncerti-jelgava-88207/');
+});
+test('Having a domestic publisher or a Latvian start time alone does not qualify a foreign story',()=>{
+ const a={...row(),title:'NBA spēle Ziemassvētkos Bostonā',intro:'Bostonas un Maiami basketbolisti tiksies pulksten trijos pēc Latvijas laika. Latvijas Televīzija ziņo par trenera izvēli pirms spēles un komandas sastāvu.'};
+ assert(!localSubject(a.intro));
+ assert(!eligible(a,now));
+ assert(!groupLinks([a],now).length);
+ assert(eligible({...a,title:'Latvijas basketboliste spēlēs Japānā'},now));
+ assert(!eligible({...a,source:'nasa',url:'https://www.nasa.gov/test'},now));
+ assert(!localSubject('Karaliskā ģimene svin Ziemassvētkus priecīgi. Svarīga uzruna.'));
+});

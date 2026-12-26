@@ -17,8 +17,8 @@ module Izdevums
       links:[{url:'/saullekts-saulriets/liepaja/',label:'Saullēkts un saulriets Liepājā'}]}
     },
     'news_hub'=>{
-      url:'/zinas/',title:'Jaunākās ziņas Latvijā un pasaulē',icon:'culture',
-      description:'Latvijas un pasaules ziņas, sporta notikumi, kultūra un satiksme. Pārbaudi, kad gaidāmas pārmaiņas, kur tās skars iedzīvotājus un kā plānot savu dienu.',
+      url:'/zinas/',title:'Jaunākās ziņas Latvijā',icon:'culture',
+      description:'Latvijas pilsētu un novadu ziņas, sports, kultūra un satiksme. Pārbaudi, kad gaidāmas pārmaiņas, kur tās skars iedzīvotājus un kā plānot savu dienu.',
       heading:'Kurš datums ziņā ir svarīgākais?',
       paragraphs:[
         'Ziņas publicēšanas brīdis un paziņotā notikuma datums var atšķirties. Piemēram, transporta uzņēmums par jaunu kustības grafiku mēdz informēt vairākas dienas iepriekš. Ceļam pieraksti pirmo dienu, kad mainās tieši tavs reiss, un pirms brauciena pārbaudi sarakstu.',

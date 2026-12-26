@@ -17,7 +17,9 @@ export const media=[
  ['tvnetru','TVNET RU','rus.tvnet.lv','/rss'],
  ['lv1188','1188','www.1188.lv','/rss'],
  ['jaunsru','Jauns RU','rus.jauns.lv','/','jauns'],
- ['sc','Sportacentrs','sportacentrs.com','/static/non-publish/rss/sc/rss.xml','rss','sports']
+ ['sc','Sportacentrs','sportacentrs.com','/static/non-publish/rss/sc/rss.xml','rss','sports'],
+ ['lasi','Lasi.lv','lasi.lv','/rss','rss'],
+ ['santa','Santa.lv','www.santa.lv','/','santa']
 ];
 const gov=[
  ['mk','Ministru kabinets','latvija'],['fm','Finanšu ministrija','ekonomika'],
@@ -30,6 +32,8 @@ const gov=[
  ['csp','Centrālā statistikas pārvalde','ekonomika'],['cfla','Centrālā finanšu un līgumu aģentūra','ekonomika'],
  ['vm','Veselības ministrija','veseliba'],['vsaa','Valsts sociālās apdrošināšanas aģentūra','sabiedriba'],
  ['vugd','Valsts ugunsdzēsības un glābšanas dienests','drosiba'],
+ ['ptac','Patērētāju tiesību aizsardzības centrs','sabiedriba'],['nkc','Nacionālais kino centrs','kultura'],
+ ['vp','Valsts policija','drosiba'],
  ['spkc','Slimību profilakses un kontroles centrs','veseliba'],['vid','Valsts ieņēmumu dienests','ekonomika']
 ].map(([id,label,s])=>[id,label,'www.'+id+'.gov.lv','/lv/jaunumi','gov',s]);
 const towns=[['jurmala','Jūrmala'],['bauskasnovads','Bauskas novads'],['ogresnovads','Ogres novads'],['jekabpils','Jēkabpils novads'],['talsunovads','Talsu novads'],['tukums','Tukuma novads']].map(([id,label])=>[id,label,'www.'+id+'.lv','/lv/jaunumi','gov','novadi']);
@@ -38,9 +42,6 @@ export const publicSources=[
  ['em','Ekonomikas ministrija','www.em.gov.lv','/lv/rss/articles','rss','ekonomika'],
  ['mfa','Ārlietu ministrija','www.mfa.gov.lv','/lv/rss/articles','rss','pasaule'],
  ['lvc','Latvijas Valsts ceļi','lvceli.lv','/feed/','rss','satiksme'],
- ['nasa','NASA','www.nasa.gov','/feed/','rss','zinatne'],
- ['esa','Eiropas Kosmosa aģentūra','www.esa.int','/rss/science.rss','rss','zinatne'],
- ['un','ANO','news.un.org','/feed/subscribe/en/news/all/rss.xml','rss','pasaule'],
  ['floor','Latvijas Florbola savienība','www.floorball.lv','/rss/lv','rss','sports','florbols'],
  ['basket','Latvijas Basketbola savienība','www.basket.lv','/','basket','sports','basketbols'],
  ['kauss','Latvijas basketbola kauss','lbk.basket.lv','/feed/','rss','sports','basketbols'],
@@ -73,14 +74,14 @@ function addr(raw,s){
    const u=new URL(raw.replaceAll('&amp;','&').trim(),s.url);
    const host=u.hostname.replace(/^www\./,'');
    if(!['http:','https:'].includes(u.protocol)||u.username||u.password||u.port||u.pathname.length<4||u.href===s.url)return;
-   if(!(s.id==='basket'&&/^[a-z0-9-]+\.basket\.lv$/.test(host))&&host!==s.host.replace(/^www\./,'')&&!(s.id==='nasa'&&host==='science.nasa.gov')&&!(s.id==='tv3'&&host==='zinas.tv3.lv'))return;
+   if(!(s.id==='basket'&&/^[a-z0-9-]+\.basket\.lv$/.test(host))&&host!==s.host.replace(/^www\./,'')&&!(s.id==='tv3'&&host==='zinas.tv3.lv'))return;
    u.protocol='https:';u.hash='';
    for(const k of [...u.searchParams.keys()])if(/^(utm_|gclid|fbclid)/.test(k))u.searchParams.delete(k);
    if(/\.(?:jpg|jpeg|zip|mp4|css|js|docx?|pdf|webp)(?:$|\?)/i.test(u.pathname))return;
    return u.href;
  }catch{return;}
 }
-const paths={tv3:/\/(?:latvija|latvija[a]?|arvalstis|sports|ekonomika|izklaide|dzivesstils|zinas|tehnologijas|laikazinas|kultura)\/[a-z0-9-]{10,}/,basket:/\.basket\.lv\/[a-z0-9-]{18,}/,delfi:/\/1\d{8}\/[a-z0-9-]+/,jauns:/\/(?:raksts|article)\/[^/]+\/\d{3,}-/,inbox:/\/[a-z0-9]{6,10}-[a-z0-9-]{8}/,
+const paths={santa:/^\/raksts\/(?!reklamraksti\/)[a-z0-9-]+\/[a-z0-9._-]{8,}-\d+\/$/,tv3:/\/(?:latvija|latvija[a]?|arvalstis|sports|ekonomika|izklaide|dzivesstils|zinas|tehnologijas|laikazinas|kultura)\/[a-z0-9-]{10,}/,basket:/\.basket\.lv\/[a-z0-9-]{18,}/,delfi:/\/1\d{8}\/[a-z0-9-]+/,jauns:/\/(?:raksts|article)\/[^/]+\/\d{3,}-/,inbox:/\/[a-z0-9]{6,10}-[a-z0-9-]{8}/,
  lhf:/\/lv\/jaunumi\/./,lff:/\/zinas\/\d+\//,hand:/\/news\/./,volley:/\/jaunumi\/./,luge:/\/lv\/articles\/./,bob:/\/raksts\/./,athletics:/\/article\/\d+/};
 export function parseSource(s,markup,now){
  const rows=new Map();

@@ -46,12 +46,13 @@ export function labels(item){
 }
 // Different languages, syndication partners and mirrors of one newsroom
 // do not constitute independent corroboration.
-const family={lsmru:'lsm',delfiru:'delfi',tvnetru:'tvnet',apollo:'tvnet',jaunsru:'jauns',inbox:null,lz:null};
+const family={lasi:'la',lsmru:'lsm',delfiru:'delfi',tvnetru:'tvnet',apollo:'tvnet',jaunsru:'jauns',inbox:null,lz:null};
 export const desk=id=>Object.hasOwn(family,id)?family[id]:id;
+import {domesticLead} from './latvia.mjs';
 export function groupLinks(rows,now){
  const groups=new Map();
  for(const row of rows){
-  if(!row.at||row.at>now||now-row.at>24*H||!byId.has(row.source))continue;
+  if(!row.at||row.at>now||now-row.at>24*H||!domesticLead(row,byId.get(row.source)))continue;
   const info=labels(row);
   if(!info)continue;
   const s=byId.get(row.source),id=info.key;

@@ -60,7 +60,7 @@ export class Edition {
  one(query,...args){return this.all(query,...args)[0];}
  run(query,...args){this.sql.exec(query,...args);}
  status(){
-  const rows=this.all('SELECT id,last,ok,n,fail,code FROM feeds ORDER BY id');
+  const rows=this.all('SELECT id,last,ok,n,fail,code FROM feeds ORDER BY id').filter(f=>byId.has(f.id));
   const checks=this.all('SELECT t,id,code FROM checks ORDER BY t DESC LIMIT 10');
   const queue=this.all("SELECT mark,count(*) n FROM entries WHERE at>? GROUP BY mark",Date.now()-30*H);
   return {sources:rows,latest:checks,queue:Object.fromEntries(queue.map(r=>[r.mark,r.n])),active:rows.filter(s=>s.ok>0&&!s.fail).length,records:this.one('SELECT count(*) n FROM stories').n,

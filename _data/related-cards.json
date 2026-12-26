@@ -14717,18 +14717,18 @@
       }
     },
     "/zinas/": {
-      "title": "Jaunākās ziņas Latvijā un pasaulē",
-      "description": "Latvijas un pasaules ziņas, sporta notikumi, kultūra un satiksme. Pārbaudi, kad gaidāmas pārmaiņas, kur tās skars iedzīvotājus un kā plānot savu dienu.",
+      "title": "Jaunākās ziņas Latvijā",
+      "description": "Latvijas pilsētu un novadu ziņas, sports, kultūra un satiksme. Pārbaudi, kad gaidāmas pārmaiņas, kur tās skars iedzīvotājus un kā plānot savu dienu.",
       "type": "tool",
       "kicker": "Ikdienas rīks",
       "cta": "Atvērt rīku",
       "scope": null,
       "minutes": null,
       "image": {
-        "src": "/assets/related-previews/f5b3db19e123c06bc381681b-240.webp",
+        "src": "/assets/related-previews/11b541d0a8949d0bb1d945b4-240.webp",
         "width": 240,
         "height": 126,
-        "srcset": "/assets/related-previews/f5b3db19e123c06bc381681b-240.webp 240w, /assets/related-previews/f7f0401344eba838d779fc61-480.webp 480w"
+        "srcset": "/assets/related-previews/11b541d0a8949d0bb1d945b4-240.webp 240w, /assets/related-previews/27f3413d29fbb242848a20fd-480.webp 480w"
       }
     },
     "/404.html": {
