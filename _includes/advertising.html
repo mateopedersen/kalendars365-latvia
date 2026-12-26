@@ -1,4 +1,4 @@
-<aside class="ad-placement no-print" data-advertising-slot="{{ include.position }}" aria-label="Reklāmas" hidden>
+<aside class="ad-placement no-print" data-advertising-slot="{{ include.position }}"{% unless include.position == 'continuation' %} data-stable-banner{% endunless %} aria-label="Reklāmas" hidden>
   <span class="ad-placement-label" aria-hidden="true">Reklāmas</span>
-  <template><ins class="adsbygoogle" style="display:block" data-ad-client="{{ site.data.advertising.client }}" data-ad-slot="{{ site.data.advertising.slots[include.position] }}" data-ad-format="auto" data-full-width-responsive="true"></ins></template>
-</aside>
+  <template><ins class="adsbygoogle" style="display:block" data-ad-client="{{ site.data.advertising.client }}" data-ad-slot="{{ site.data.advertising.slots[include.position] }}"{% if include.position == 'continuation' %} data-ad-format="auto" data-full-width-responsive="true"{% endif %}></ins></template>
+</aside>{% unless include.position == 'continuation' %}<div class="week-glance no-print" data-week-glance role="group" aria-label="Šī nedēļa Latvijā"></div>{% endunless %}

@@ -29,7 +29,9 @@ export function mountAds(win) {
   // that introduction once, before creating the ins or requesting the ad.
   // Never move a rendered creative or insert one in a control or heading.
   function placeLead(slot) {
-    if (slot !== units[0] || slot.dataset.positioned) return;
+    // Modern templates reserve the lead in its final position at first paint.
+    // Keep the old positioning only for cached, auto-sized templates.
+    if (slot !== units[0] || slot.dataset.positioned || slot.hasAttribute?.('data-stable-banner')) return;
     slot.dataset.positioned = 'true';
     const previous = slot.previousElementSibling;
     const intro = previous?.matches('.share-content-row') ? previous.previousElementSibling : previous;

@@ -1,7 +1,6 @@
 import {favourite} from '../laiks/favourite.mjs';
 import {conditions} from '../laiks/core.mjs';
 const news=document.querySelector('[data-front-news]'), weather=document.querySelector('[data-front-weather]');
-const clock=new Intl.DateTimeFormat('lv-LV',{timeZone:'Europe/Riga',hour:'2-digit',minute:'2-digit'});
 const calendarDay=new Intl.DateTimeFormat('lv-LV',{timeZone:'Europe/Riga',month:'short',day:'numeric'});
 if(news&&weather){
  const mark=document.querySelector('[data-front-time]'),source=document.querySelector('[data-front-source]');
@@ -22,7 +21,7 @@ if(news&&weather){
    news.replaceChildren(span(first.title));
    if(mark&&Number.isFinite(first.day)){
     mark.dateTime=new Date(first.day).toISOString();
-    mark.textContent=calendarDay.format(first.day)===calendarDay.format(Date.now())?clock.format(first.day):calendarDay.format(first.day);
+    mark.textContent=calendarDay.format(first.day);
     mark.hidden=false;
    }
    lastNews=Date.now();

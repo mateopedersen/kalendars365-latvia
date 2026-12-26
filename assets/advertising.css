@@ -34,3 +34,79 @@ main .ad-placement .adsbygoogle { background: transparent; text-decoration: none
 @media print {
   main .ad-placement, .adsbygoogle, [data-k365-ad-tools] { display: none !important; }
 }
+
+/* Responsive lead with a known creative height, per AdSense's expandable-
+   width example. Keep both outcomes the same size without clipping the ad. */
+main .ad-placement[data-stable-banner],
+main .week-glance[data-week-glance] {
+  --lead-height: 90px;
+  --lead-size: calc(var(--lead-height) + 24px);
+  box-sizing: border-box;
+  grid-column: 1 / -1;
+  clear: both;
+  inline-size: 100%;
+  max-inline-size: 970px;
+  min-inline-size: 0;
+  min-block-size: var(--lead-size);
+  margin: 15px auto 21px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+main .ad-placement[data-stable-banner] .ad-placement-label {
+  line-height: 18px;
+  margin-block-end: 6px;
+}
+main .ad-placement[data-stable-banner] .adsbygoogle {
+  width: 100%;
+  height: var(--lead-height);
+}
+main .ad-placement[data-stable-banner]:not([hidden]) + .week-glance { display: none; }
+main .week-glance[data-week-glance] { display: grid; align-items: center; }
+main .week-line {
+  display: grid;
+  grid-template-columns: minmax(8rem,auto) minmax(0,1fr);
+  align-items: center;
+  gap: clamp(10px,2vw,26px);
+  border: 1px solid #e3d3d1;
+  border-radius: 15px;
+  padding: 10px clamp(10px,2vw,25px);
+  color: #332836;
+  background: linear-gradient(104deg,#fcf4eb,#fff 53%);
+  line-height: 1.25;
+}
+main .week-mark,main .week-line time {
+  display:grid;
+  gap: 4px;
+  align-content:center;
+}
+main .week-mark b { font-size: 18px; color: #7b1832; }
+main .week-mark span { font-size:14px; color:#5a4b55; }
+main .week-days { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:4px; }
+main .week-line time {
+  font-variant-numeric: tabular-nums;
+  min-height:58px;
+  text-align:center;
+  font-size:13px;
+  font-weight:600;
+  color:#554650;
+}
+main .week-line time b { font-size:19px; color:#30252e; }
+main .week-line time:nth-last-child(-n+2) b { color:#93213f; }
+main .week-days time[aria-current] { border-radius:11px; background:#821c38; color:#fff; }
+main .week-days time[aria-current] b { color:inherit; }
+@media (max-width:650px){
+  main .ad-placement[data-stable-banner], main .week-glance[data-week-glance] {
+    --lead-height:100px;
+    margin-block:12px 18px;
+  }
+  .home-page main > .week-glance[data-week-glance] { inline-size:calc(100% - 2 * var(--gutter, 16px)); }
+  main .week-line { grid-template-columns:minmax(0,1fr); gap:7px; padding:9px 7px; }
+  main .week-mark { display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding-inline:4px; }
+  main .week-mark b { font-size:15px; }
+  main .week-mark span { font-size:13px; }
+  main .week-days { gap:2px; }
+  main .week-days time b { font-size:17px; }
+}
+@media (scripting:none), print { main .week-glance[data-week-glance] { display:none; } }

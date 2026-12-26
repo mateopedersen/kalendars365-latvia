@@ -776,7 +776,7 @@
   "foto-purvciems": {
     "src": "/assets/zinas/foto/purvciems.jpg",
     "preview": "/assets/zinas/foto/purvciems-480.jpg",
-    "alt": "Daudzdzīvokļu nami un pagalma iela Purvciemā, Rīgā.",
+    "alt": "Purvciema dzīvojamās mājas un stāvvietas Rīgā.",
     "author": "Laurijs Svirskis",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
@@ -1456,5 +1456,65 @@
     "sha256": "4c932b391d11bc98cbdcb46f7287bcd9b0d72bc8fb221a45dd056ffc8bf7963c",
     "previewSha256": "a99bb6f7fc320427c1020af6564df58b3cbbbd9c12dc5d4ca36ce781714f2e04",
     "originalSha256": "814f9dea3dc99048329b7bba115ab1bc97ca93956aef2d07c88f23eafdc1ff6c"
+  },
+  "foto-policijas-auto-riga": {
+    "src": "/assets/zinas/foto/policijas-auto-riga.jpg",
+    "preview": "/assets/zinas/foto/policijas-auto-riga-480.jpg",
+    "alt": "Policijas automašīna ar zilu un dzeltenu marķējumu pie ietves Rīgā.",
+    "author": "ПринцШотландии",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Police_car_in_Riga.jpg",
+    "sha256": "9441ef2f081a66116f74af318b8bef09ffee24413c4e6a6d4fa29caa03d35163",
+    "previewSha256": "5f6789b0e1f24d3109544517dc0549d0b6a5e91f6f8c467762b46134471ecc1b",
+    "originalSha256": "4e0bd6fdf6eaf4a01466742fb8bb7df4c7bf7a1b7e9b871211489118c83959d4"
+  },
+  "foto-mihals-probezs": {
+    "src": "/assets/zinas/foto/mihals-probezs.jpg",
+    "preview": "/assets/zinas/foto/mihals-probezs-480.jpg",
+    "alt": "Futbola treneris Mihals Probežs spēles laukumam līdzās.",
+    "author": "Roger Goraczniak",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Micha%C5%82_Probierz(2).jpg",
+    "sha256": "db5689e55176ebeda0997f55df5f5517810ba34c8a4bdf652cf29685bab46169",
+    "previewSha256": "b51fb4a6cf6bb87aea0677ebe769f4314045b1a36af0f7362cdbb2d2f323d09d",
+    "originalSha256": "f72cc6d17f655e26ebf1a90e0e70056c3ae07180e88cb974e7bec71c40944b7c"
+  },
+  "foto-pavilostas-osta": {
+    "src": "/assets/zinas/foto/pavilostas-osta.jpg",
+    "preview": "/assets/zinas/foto/pavilostas-osta-480.jpg",
+    "alt": "Sakas krasti un pietauvotas buru laivas Pāvilostas ostā.",
+    "author": "Kārlis Volkovskis",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:P%C4%81vilosta,_Dienvidkurzeme_(125).jpg",
+    "sha256": "e0ef1a4d078e189e016a8e95073489df45e24fdef531042362c60db2e37fd7b3",
+    "previewSha256": "19f32683adfb707aca386db36fc884dd701fee7f3f937ce5a62d304b7e956423",
+    "originalSha256": "e5b411456a384df217fb759592e3cb3cac1891d6623f3046da155318bbdd3d6c"
+  },
+  "foto-tukuma-centrs": {
+    "src": "/assets/zinas/foto/tukuma-centrs.jpg",
+    "preview": "/assets/zinas/foto/tukuma-centrs-480.jpg",
+    "alt": "Strūklaka un apstādījumi Tukuma centrā.",
+    "author": "Dezidor",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tukums_(37).jpg",
+    "sha256": "202bd0a48ecc96a51354250ce9a5175ad00194104395f26bcab0103f4dcf33c0",
+    "previewSha256": "8b7a2351e62b834feeff853d679d7b35fae81edf2ffd6dcbb4fc18f9eb4452b8",
+    "originalSha256": "3a6d1a6b2bfefd56db5b72cba8c6fc5cf8e0693c8a930a627afd6c2256a4bd8f"
+  },
+  "foto-dziedatajs-dons": {
+    "src": "/assets/zinas/foto/dziedatajs-dons.jpg",
+    "preview": "/assets/zinas/foto/dziedatajs-dons-480.jpg",
+    "alt": "Dziedātājs Dons zilā skatuves tērpā preses pasākumā.",
+    "author": "Pedro J Pacheco",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dons_01.jpg",
+    "sha256": "d47a6199b5ab9481836e25e5658a145435dd5dcaf30c56b5b7f8c4256bfbfa78",
+    "previewSha256": "b99cf956e5817fda28826ff53646629508ec1db7b2875bbbef22e7fafbecd39e",
+    "originalSha256": "b13d18fc565e077c2fc8227b740357c5e676f773b158730965d5ddc1bf825b75"
   }
 }

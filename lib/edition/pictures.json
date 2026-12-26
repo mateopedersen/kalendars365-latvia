@@ -1504,7 +1504,7 @@
  },
  "foto-purvciems":{
   "src":"/assets/zinas/foto/purvciems.jpg",
-  "alt":"Daudzdzīvokļu nami un pagalma iela Purvciemā, Rīgā.",
+  "alt":"Purvciema dzīvojamās mājas un stāvvietas Rīgā.",
   "width":1280,
   "height":885,
   "archive":true,
@@ -2013,6 +2013,51 @@
   "height":960,
   "archive":true,
   "preview":"/assets/zinas/foto/rigas-zoodarza-varti-480.jpg",
+  "previewWidth":480
+ },
+ "foto-policijas-auto-riga":{
+  "src":"/assets/zinas/foto/policijas-auto-riga.jpg",
+  "alt":"Policijas automašīna ar zilu un dzeltenu marķējumu pie ietves Rīgā.",
+  "width":1280,
+  "height":720,
+  "archive":true,
+  "preview":"/assets/zinas/foto/policijas-auto-riga-480.jpg",
+  "previewWidth":480
+ },
+ "foto-mihals-probezs":{
+  "src":"/assets/zinas/foto/mihals-probezs.jpg",
+  "alt":"Futbola treneris Mihals Probežs spēles laukumam līdzās.",
+  "width":1280,
+  "height":875,
+  "archive":true,
+  "preview":"/assets/zinas/foto/mihals-probezs-480.jpg",
+  "previewWidth":480
+ },
+ "foto-pavilostas-osta":{
+  "src":"/assets/zinas/foto/pavilostas-osta.jpg",
+  "alt":"Sakas krasti un pietauvotas buru laivas Pāvilostas ostā.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "preview":"/assets/zinas/foto/pavilostas-osta-480.jpg",
+  "previewWidth":480
+ },
+ "foto-tukuma-centrs":{
+  "src":"/assets/zinas/foto/tukuma-centrs.jpg",
+  "alt":"Strūklaka un apstādījumi Tukuma centrā.",
+  "width":1280,
+  "height":960,
+  "archive":true,
+  "preview":"/assets/zinas/foto/tukuma-centrs-480.jpg",
+  "previewWidth":480
+ },
+ "foto-dziedatajs-dons":{
+  "src":"/assets/zinas/foto/dziedatajs-dons.jpg",
+  "alt":"Dziedātājs Dons zilā skatuves tērpā preses pasākumā.",
+  "width":960,
+  "height":1440,
+  "archive":true,
+  "preview":"/assets/zinas/foto/dziedatajs-dons-480.jpg",
   "previewWidth":480
  }
 }

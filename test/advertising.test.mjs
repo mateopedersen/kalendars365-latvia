@@ -35,7 +35,14 @@ test('the ten manual responsive units use the approved publisher and ads.txt',()
   for(const [i,[,name,ins]] of tags.entries()){
    assert.equal(name==='continuation',i===1,url);
    assert(config.slots[name]);seen.add(name);
-   for(const attr of ['data-ad-client="'+client+'"','data-ad-slot="'+config.slots[name]+'"','data-ad-format="auto"','data-full-width-responsive="true"','style="display:block"'])assert(ins.includes(attr),url+' '+attr);
+   if(name==='continuation'){
+    assert(ins.includes('data-ad-format="auto"')&&ins.includes('data-full-width-responsive="true"'),url);
+   }else{
+    assert.match(tags[i][0],/data-stable-banner/,url);
+    assert.doesNotMatch(ins,/data-ad-format|data-full-width-responsive/,url);
+    assert.equal((html.match(/data-week-glance/g)||[]).length,1,url);
+   }
+   for(const attr of ['data-ad-client="'+client+'"','data-ad-slot="'+config.slots[name]+'"','style="display:block"'])assert(ins.includes(attr),url+' '+attr);
   }
  }
  assert.deepEqual([...seen].sort(),Object.keys(config.slots).sort());

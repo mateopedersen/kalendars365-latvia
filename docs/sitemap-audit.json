@@ -6,7 +6,7 @@
   "indexablePages": 981,
   "htmlDocuments": 984,
   "imagePages": 981,
-  "uniqueImages": 4972,
+  "uniqueImages": 4974,
   "imageReferences": 10234,
   "excluded": [
     "/404.html",
@@ -19,8 +19,8 @@
       "sha256": "c065e2231ee9ff1f593d13b61943eba1e98f3f40f44a5e087557e76c79a1365f"
     },
     "image-sitemap.xml": {
-      "bytes": 1428168,
-      "sha256": "ee658a1d52f899d9172bada85265c94a5474ca3f0fcb5e6ae5961ead94e78139"
+      "bytes": 1428171,
+      "sha256": "be3eb68efb24fe010d1be90966664a86896081df6c27587e4198ed9c145cfc48"
     }
   },
   "families": {

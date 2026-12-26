@@ -214,3 +214,70 @@
 @media print{.zn :is(.zn-departments,.zn-sports,.zn-utilities){display:none}}
 .zn .zn-card img[src$="/foto/lebrons.jpg"]{object-position:center top}
 .zn .zn-all:not([open]) .zn-menu{display:none}
+
+/* Article masthead. Fit to the article column, including side-by-side windows. */
+.zn .zn-story {container-type:inline-size;container-name:article}
+.zn .zn-byline,.zn .zn-person,.zn .zn-published>span {
+ display:flex;align-items:center;gap:12px;
+}
+.zn .zn-byline{justify-content:space-between;gap:16px;line-height:1.35;margin:1rem 0;flex-wrap:wrap}
+.zn .zn-person{text-decoration:none;color:#29212b;min-height:46px}
+.zn .zn-person b{font-size:1.025rem;display:block;letter-spacing:-.01em;font-weight:800}
+.zn .zn-person:hover b{text-decoration:underline;text-underline-offset:3px}
+.zn .zn-initial{display:grid;place-items:center;aspect-ratio:1;flex:0 0 46px;width:46px;border-radius:50%;background:linear-gradient(140deg,#a53951,#661128);box-shadow:inset 0 1px 0 #ffffff61,0 2px 4px #70213c20;color:#fff;font-size:1rem;letter-spacing:.025em;font-weight:800}
+.zn .zn-person>span>span,.zn .zn-published{color:#625661;font-size:.875rem;font-weight:500}
+.zn .zn-published{text-align:right;display:grid;gap:.2rem;font-variant-numeric:tabular-nums}
+.zn .zn-published>div:first-child{color:#392f38;font-weight:650}
+.zn .zn-story .zn-lead{font-weight:500;line-height:1.58;margin-block:1rem 1.15rem}
+.zn .zn-story>img{display:block}
+.zn .zn-published>span{justify-content:flex-end;gap:.35rem}
+.zn .zn-actions{
+ display:flex;align-items:stretch;gap:8px;padding-block:.85rem;
+ border-block:1px solid #ebdfe1;margin-block:1rem;
+}
+.zn .zn-story .zn-actions :is(a,button){
+ display:inline-flex;align-items:center;justify-content:center;flex:1 1 0;gap:8px;
+ min-width:0;min-height:48px;max-width:none;margin:0;padding:7px 6px;
+ background:#fff;border:1px solid #d9cdd2;border-radius:12px;color:#322830;
+ box-shadow:0 2px 3px #3913260a;font:700 .94rem/1.24 var(--font-ui,system-ui,sans-serif);
+ letter-spacing:0;text-decoration:none;text-align:center;overflow-wrap:normal;word-break:normal;
+}
+.zn .zn-actions :is(img,svg){display:block;flex:none;object-fit:contain}
+.zn .zn-actions img{width:23px;height:23px}
+.zn .zn-actions [data-save] svg{color:#841c38}
+.zn .zn-story .zn-actions :is(a,button):hover{border-color:#b68896;background:#fffaf9;box-shadow:0 2px 6px #79233b17}
+.zn .zn-story .zn-actions :is(.share-inline-button,[aria-pressed=true]){
+ color:#fff;background:#821b35;border-color:#75172f;box-shadow:inset 0 1px #fff2,0 2px 4px #5e142a22;
+}
+.zn .zn-story .zn-actions :is(.share-inline-button,[aria-pressed=true]):hover{background:#67132a;color:white}
+.zn .zn-actions [aria-pressed=true] svg{color:white}
+.zn .zn-actions :focus-visible,.zn .zn-person:focus-visible,.zn .zn-contents :focus-visible{
+ outline:3px solid #075b95;outline-offset:3px;
+}
+.zn .zn-contents{margin:1.25rem auto;border:1px solid #e6d5d5;border-radius:14px;padding:0 1.1rem;background:#fdf9f6}
+.zn .zn-contents summary{padding:.7rem 0;line-height:1.5}
+.zn .zn-contents ol{margin:0 0 .9rem;padding-left:1.45rem}
+.zn .zn-contents li{padding:.33rem 0;line-height:1.48}
+.zn .zn-contents a{text-decoration:underline;text-underline-offset:3px}
+.zn .zn-story h2[id]{scroll-margin-top:1rem}
+@container article (max-width:710px){
+ .zn .zn-actions{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+ .zn .zn-story .zn-actions :is(a,button){grid-column:span 2}
+ .zn .zn-story .zn-actions :is(.share-inline-button,[data-save]){grid-row:1;grid-column:span 3}
+}
+@container article (max-width:490px){
+ .zn .zn-byline{gap:.7rem;align-items:stretch;flex-direction:column}
+ .zn .zn-published{display:flex;gap:6px 12px;justify-content:space-between;align-items:center;text-align:left;flex-wrap:wrap;font-size:.84rem}
+ .zn .zn-published>span{white-space:nowrap}
+ .zn .zn-actions{gap:7px}
+ .zn .zn-story .zn-actions a.zn-channel{flex-direction:column;gap:4px;font-size:.825rem;padding:8px 1px}
+ .zn .zn-story .zn-actions button{font-size:.9rem;gap:6px}
+}
+@container article (max-width:290px){
+ .zn .zn-story .zn-actions a.zn-channel{font-size:.76rem}
+ .zn .zn-story .zn-actions button{font-size:.825rem}
+}
+@container article (max-width:234px){
+ .zn .zn-story .zn-actions :is(a.zn-channel,button){grid-column:1 / -1;grid-row:auto;flex-direction:row;flex-wrap:wrap}
+}
+@media print{.zn .zn-actions,.zn .zn-contents{display:none}}

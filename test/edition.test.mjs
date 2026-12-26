@@ -158,3 +158,37 @@ test('Forecast tabs cover consecutive local dates, including New Year, leap day 
   }
  }
 });
+
+test('Kopīgošanas oriģināli, lasīšanas laiks un jautājumu navigācija',async()=>{
+ const {createHash}=await import('node:crypto');
+ const {wordCount}=await import('../lib/edition/reading.mjs');
+ const d=combine(),a=d.all.find(a=>a.slug.startsWith('pavilosta-lidz-janvara-'));
+ const html=story(a,d);
+ assert(wordCount(a)>=450);
+ assert(html.includes(Math.ceil(wordCount(a)/200)+' min lasīšanai'));
+ const byline=html.split('class="zn-byline"')[1].split('class="zn-actions"')[0];
+ assert.doesNotMatch(byline.replace(/<[^>]+>/g,''),/plkst|\d{1,2}:\d{2}/);
+ assert.equal(byline.match(/<time /g)?.length,1);
+ const home=fs.readFileSync('assets/zinas/home.mjs','utf8');
+ assert.match(home,/mark.textContent=calendarDay.format\(first.day\);/);
+ assert.doesNotMatch(home,/hour:|minute:/);
+ assert(html.includes('data-share-kind="topic"'));
+ for(const [id,sha] of Object.entries({
+  whatsapp:'f7b1311db718533e671645f57cd94b92f0e006e61d7e6581a80675fc5a478fc4',
+  telegram:'85059d5e5bf7bda91ebab30664993c49867a26be6b947834aca16c846581766a',
+  facebook:'e5708fcd902210b4f6551c57bb8647994592e291dc5b6165412a801e2ee00993',
+ })){
+  const src='/assets/zinas/brands/'+id+'.svg';
+  assert.equal(createHash('sha256').update(fs.readFileSync('.'+src)).digest('hex'),sha);
+  assert(html.includes('src="'+src+'"'));
+ }
+ for(const [i] of a.body.entries()){
+  assert(html.includes('href="#temats-'+(i+1)+'"'));
+  assert(html.includes('<h2 id="temats-'+(i+1)+'">'));
+ }
+ assert(html.includes('<h3>'));
+ assert(html.match(/<strong>/g).length>=5);
+ assert(html.match(/class="zn-inline" href="https:/g).length>=5);
+ assert(html.match(/class="zn-inline" href="\//g).length>=3);
+ assert(d.all.every((a,i)=>i===0||a.published<=d.all[i-1].published));
+});
