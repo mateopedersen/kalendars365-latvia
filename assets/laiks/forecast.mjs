@@ -72,7 +72,7 @@ export function dayCards(model,n=5) {
 export function forecastSection(model,n=5) {
   const amount=total(next12(model.data,model.now));
   return `<section class="wx-block" id="prognoze"><div class="wx-line"><h2>Laika prognoze${et(model.meta.loc?' '+model.meta.loc:' · '+model.meta.place.name)}</h2>${radarButton}</div>
-    <div class="wx-periods" role="group" aria-label="Prognozes ilgums">${periods.map(v=>`<button type="button" data-period="${v}" aria-label="${v===1?'1 diena':v+' dienas'}${v>15?' ar klimata pārskatu':''}" aria-pressed="${v===n}">${v} d.</button>`).join('')}</div>
+    <form method="get" action="#prognoze" class="wx-periods" role="group" aria-label="Prognozes ilgums">${periods.map(v=>`<button type="submit" name="dienas" value="${v}" data-period="${v}" aria-label="${v===1?'1 diena':v+' dienas'}${v>15?' ar klimata pārskatu':''}" aria-pressed="${v===n}">${v} d.</button>`).join('')}</form>
     <nav class="wx-jumps" aria-label="Pāriet pie prognozes sadaļas">
     ${link('#nokrisni','Nokrišņi 12 st.'+(finite(amount)?' · '+mm(amount):''))}${link('#salidzinat','Salīdzināt vietas')}${link('#nedelas-nogale','Nedēļas nogale') }${link('#stundas','Pa stundām') }${link('#brauciens','Izbrauciens gaismā') }${link('#gaiss','Gaiss un putekšņi') }${link('#celi','Ceļu stāvoklis') }
     </nav>

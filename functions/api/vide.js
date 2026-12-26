@@ -10,7 +10,8 @@ export async function onRequestGet(ctx) {
   try {
     const data=await services[part](ctx,place);
     if(part==='prognoze'&&!data.hourly&&!data.daily)throw Error('Models unavailable');
-    return apiResponse({code:place.code,name:place.name,part,data},part==='celi'?180:120);
+    const ttl=part==='gaiss'?Math.min(120,data.cacheSeconds,3600-Math.floor(Date.now()/1000)%3600):part==='celi'?180:120;
+    return apiResponse({code:place.code,name:place.name,part,data},ttl);
   } catch {
     return apiResponse({code:place.code,name:place.name,part,data:null,unavailable:true},45);
   }

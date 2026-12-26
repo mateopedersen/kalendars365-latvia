@@ -41,7 +41,7 @@ export function sources(model) {
   </section>`;
 }
 export function forecastMarkup(model,period=5) {
-  return current(model)+forecastSection(model,period)+rainfall(model)+comparison(model)+climate(model)+tripForm(model)+sunlight(model)+weekendSection(model)+indicators(model)+airSection()+roads(model);
+  return current(model)+forecastSection(model,period)+rainfall(model)+comparison(model)+climate(model)+tripForm(model)+sunlight(model)+weekendSection(model)+indicators(model)+airSection(model.conditions)+roads(model);
 }
 function directoryLink(p,media) {
   let art='';
@@ -65,14 +65,14 @@ export function directory(list,media) {
   const outline=media&&list.some(p=>!'pn'.includes(p.kind))?`<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><path id="wx-country" fill="#b1cbc8" stroke="#719998" stroke-width="7" d="${media.geo.land}"/></defs></svg>`:'';
   return `<section class="wx-block wx-directory">${outline}<h2>Vietas šajā teritorijā</h2>${group}</section>`;
 }
-export function detailPage(model,children=[],news='',media) {
+export function detailPage(model,children=[],news='',media,period=5) {
   const {meta,data,now}=model;
   return `<div class="wx" data-weather>${weatherSprite}
     <div class="wx-line wx-where">${breadcrumbs(crumbs(meta))}
     <button class="wx-action wx-choose" hidden data-choose-place type="button" aria-pressed="false"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 15 9l7 .5-5.3 4.8 1.6 7-6.3-3.7-6.3 3.7 1.6-7L2 9.5 9 9Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.8" fill="none"/></svg><span>Rādīt sākumlapā</span></button></div>
     <p class="wx-choice-state" data-choose-result role="status"></p>
     <div class="wx-place-top">${search('vieta')}<a href="/laikapstakli/">Visas vietas Latvijā →</a></div>
-    <div data-live>${forecastMarkup(model)}</div>
+    <div data-live>${forecastMarkup(model,period)}</div>
     <!--edition-slot-->
     ${directory(children,media)}${nearby(meta)}${visit(meta)}${news}${sources(model)}
     <script type="application/json" id="weather-data">${serialise({meta,data,now})}</script>

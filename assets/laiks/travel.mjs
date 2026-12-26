@@ -71,7 +71,11 @@ export function tripForm(model) {
     <p class="wx-note">Iekļauj gan ceļā pavadīto laiku, gan apstāšanās un atpakaļceļu. Aprēķins salīdzina gaismu abos galapunktos. Tas neaprēķina braukšanas ilgumu.</p>
   </section>`;
 }
-export function sunlight({meta,days}) {
+function observation(saved,part,caption,render){
+  if(!saved||!Object.hasOwn(saved,part))return loading(part,caption);
+  return `<div data-observe="${part}" data-ready="1">${render(saved[part])}</div>`;
+}
+export function sunlight({meta,days,conditions:observed}) {
   const y=days[0].key.slice(0,4),p=meta.place;
   const seasons=['03-20','06-21','09-22','12-21'].map(d=>{const k=y+'-'+d;return {key:k,...daylight(k,p)};});
   return `<section class="wx-block" id="dienasgaisma"><h2>Dienas garums · ${et(p.name)}</h2>
@@ -79,7 +83,7 @@ export function sunlight({meta,days}) {
     ${table(y+'. gada saullēkts un saulriets · Latvijas laiks',['Datums','Saullēkts','Saulriets','Dienas garums'],seasons.map(s=>[shortDate(s.key),shortTime(s.rise),shortTime(s.set),duration(s.minutes)]))}
     <p>Laiki aprēķināti atklātam horizontam pēc vietas koordinātām. Reljefs, ēkas un mākoņi ietekmē to, kad sauli varēs ieraudzīt. <a href="/saullekts-saulriets/${meta.city.slug}/">Saules kalendārs · ${et(meta.city.name)}</a></p>
     <div class="wx-box wx-water"><h3>Ūdens līmenis un temperatūra tuvumā</h3>
-      ${loading('udens','Tuvākā hidroloģiskā stacija – '+et(meta.water.name)+' ('+units(meta.water.km,'km')+').')}
+      ${observation(observed,'udens','Tuvākā hidroloģiskā stacija – '+et(meta.water.name)+' ('+units(meta.water.km,'km')+').',water)}
       <p>Ūdens līmeni mēra centimetros pret stacijas atskaites punktu. Pēc tā nevar noteikt dziļumu pie krasta.</p>
       ${outside('https://data.gov.lv/dati/dataset/hidrometeorologiskie-noverojumi','Latvijas hidroloģiskie novērojumi')}
     </div>
@@ -116,9 +120,9 @@ export function airCards(data) {
   };
   return `<div class="wx-split">${row(true,air,pollutants)}${row(false,pollen,plants)}</div>`;
 }
-export function airSection() {
+export function airSection(observed) {
   return `<section class="wx-block" id="gaiss"><h2>Gaisa kvalitāte un ziedputekšņi</h2>
-    ${loading('gaiss','Aprēķinam izmanto vietai atbilstošo Eiropas gaisa kvalitātes modeļa punktu.')}
+    ${observation(observed,'gaiss','Aprēķinam izmanto vietai atbilstošo Eiropas gaisa kvalitātes modeļa punktu.',airCards)}
     <p class="wx-note">Aptuveno gaisa kvalitāti nosaka sliktākais no pieciem pieejamajiem rādītājiem pēc Eiropas gaisa kvalitātes indeksa robežām. Vienā modeļa rūtiņā (0,1°) vairākām vietām prognoze var sakrist. Tie nav vietējie stacijas mērījumi.</p>
     <div class="wx-inline">${outside('https://atmosphere.copernicus.eu/','Copernicus CAMS')}${outside('https://airindex.eea.europa.eu/','Eiropas gaisa kvalitātes indekss')}</div></section>`;
 }
@@ -134,7 +138,7 @@ export function roads(model) {
   return `<section class="wx-block" id="celi"><div class="wx-banner wx-road-banner">
     <div><span>Latvijas Valsts ceļi</span><h2>Apstākļi uz ceļiem · ${et(model.meta.place.name)}</h2></div>
     ${outside(roadsMap,'Ceļu stāvokļa karte','wx-action')}</div>
-    ${loading('celi','Tuvāko meteostaciju mērījumi un ceļu posmu stāvoklis.')}
+    ${observation(model.conditions,'celi','Tuvāko meteostaciju mērījumi un ceļu posmu stāvoklis.',roadCards)}
     <p class="wx-note">Seguma stāvokli norāda attiecīgajam ceļa posmam. Temperatūra un redzamība mērīta atsevišķā punktā. Attālums līdz stacijai norādīts taisnā līnijā.</p>
     <h3>Laika prognoze braucienam</h3>
     <p>Prognoze attiecas uz izvēlēto vietu. Ceļa seguma stāvokli braukšanas laikā pārbaudi LVC kartē.</p>

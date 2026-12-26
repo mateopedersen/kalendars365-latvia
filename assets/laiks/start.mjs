@@ -3,26 +3,22 @@ import {enableSearch,getPlaces,matches} from './directory.mjs';
 import {animate} from './sky.mjs';
 import {dateKey,H,periods,mm,finite,daylight,shortTime,temp,conditions} from './core.mjs';
 import {icon,url,weatherScene} from './ui.mjs';
-const reads=new Map();
-export async function loadPart(p,part='prognoze',force=false) {
-  const key=p.slug+'-'+part;
-  const old=reads.get(key);
-  if(!force&&old?.until>Date.now())return old.task;
-  const task=fetch('/api/vide?'+new URLSearchParams({vieta:p.slug,dati:part}),{signal:AbortSignal.timeout(part==='celi'?38000:18000)})
-    .then(r=>{if(!r.ok)throw Error('Avots nav pieejams');return r.json();})
-    .then(json=>{
-      if(json.part!==part||json.code!==p.code||!json.data||part==='prognoze'&&json.data.code!==p.code)throw Error('Nav datu šai vietai');
-      return json.data;
-    }).catch(e=>{reads.delete(key);throw e;});
-  reads.set(key,{task,until:Date.now()+(part==='celi'?180:600)*1000});
-  return task;
-}
+import {loadPart,initial,stopQueue} from './observations.mjs';
+export {loadPart};
 async function stationPage(root) {
-  const [{modelFor,forecastMarkup},fc,travel,{setupComparison}]=await Promise.all([import('./page.mjs'),import('./forecast.mjs'),import('./travel.mjs'),import('./compare.mjs')]);
   const {meta,data,now}=JSON.parse(document.getElementById('weather-data').textContent);
+  let modules;
+  try{
+    modules=await Promise.all([import('./page.mjs'),import('./forecast.mjs'),import('./travel.mjs'),import('./compare.mjs')]);
+  }catch{
+    const n=location.hash.match(/^#(1|3|5|7|10|15|30|45|90)-dienam$/)?.[1];
+    if(n)location.replace(location.pathname+'?dienas='+n+'#prognoze');
+    return;
+  }finally{stopQueue();}
+  const [{modelFor,forecastMarkup},fc,travel,{setupComparison}]=modules;
   const q=s=>root.querySelector(s),qa=s=>root.querySelectorAll(s),live=q('[data-live]');
   chooseFavourite(root,meta.place);
-  let model=modelFor(meta,data,now),selected=5,version=0;
+  let model=modelFor(meta,data,now),selected=Number(q('.wx-periods [aria-pressed=true]')?.dataset.period)||5,version=0;
   const active=()=>model.days.find(d=>d.key===q('[data-wx-day]')?.value);
   function scrollTo(key){q(key)?.scrollIntoView({block:'start',behavior:'instant'});}
   function daySelector(n,scroll=true){
@@ -68,14 +64,18 @@ async function stationPage(root) {
     const render={udens:travel.water,gaiss:travel.airCards,celi:travel.roadCards}[part];
     if(!render||!el.isConnected)return;
     el.setAttribute('aria-busy','true');
-    try{const out=await loadPart(meta.place,part);el.innerHTML=render(out);}
+    const early=initial.get(part);initial.delete(part);
+    try{
+      const out=await (early||loadPart(meta.place,part));
+      if(!out)throw Error('Nav datu');
+      el.innerHTML=render(out);el.dataset.ready='1';
+    }
     catch{el.innerHTML=render(null)+'<button type="button" class="wx-action" data-fetch-again>Atjaunot datus</button>';}
     el.removeAttribute('aria-busy');
   }
-  const watch=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting){watch.unobserve(entry.target);resolve(entry.target);}}, {rootMargin:'450px'});
   function init(){
     animate(root);enableSearch(root);setupComparison(root,()=>model,p=>loadPart(p),location.hash);
-    watch.disconnect();qa('[data-observe]').forEach(el=>watch.observe(el));
+    qa('[data-observe]:not([data-ready])').forEach(resolve);
   }
   async function refresh(automatic=false){
     if(live.getAttribute('aria-busy')==='true')return;
@@ -97,7 +97,7 @@ async function stationPage(root) {
     const d=b.dataset;
     if('period'in d){
       e.preventDefault();const n=+d.period;daySelector(n);
-      history.replaceState(null,'','#'+n+'-dienam');
+      history.replaceState(null,'',location.pathname+'#'+n+'-dienam');
     }else if('wxJump'in d||'planTop'in d){
       e.preventDefault();
       const node='wxJump'in d?q('#wx-day-'+Number(d.wxJump)):q('.wx-periods [aria-pressed=true]');
@@ -133,7 +133,7 @@ async function stationPage(root) {
     const period=location.hash.match(/^#(1|3|5|7|10|15|30|45|90)-dienam$/);
     if(period)daySelector(+period[1]);
   }
-  init();jump();
+  init();jump();root.dataset.forecastReady='1';
   window.addEventListener('hashchange',jump);
   const check=()=>{
     const age=Date.now()-model.now;
