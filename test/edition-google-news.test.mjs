@@ -129,3 +129,21 @@ test('The public feed does not lose a report after the 270th recent article',()=
   assert.equal(db.snapshot(now+49*H).items.length,270);
  }finally{sqlite.close();}
 });
+
+test('Only published canonical pages may drop a bare noindex inherited from the internal HTML shell',async()=>{
+ const path=manual.keys().next().value;
+ const source='<html><head><title>Kalendārs</title></head><body><main id="main">Ziņas</main></body></html>';
+ const run=(url,method='GET',tag='noindex')=>onRequest({now,edge:false,request:new Request(url,{method}),env:{
+  ASSETS:{fetch:async()=>new Response(source,{headers:{'Content-Type':'text/html','X-Robots-Tag':tag,'X-Content-Type-Options':'nosniff'}})}
+ }});
+ for(const method of ['GET','HEAD']){
+  const current=await run(absolute(path),method);
+  assert.equal(current.status,200);
+  assert.equal(current.headers.get('X-Content-Type-Options'),'nosniff');
+  assert.equal(current.headers.get('X-Robots-Tag'),null);
+  assert.equal((await run('https://preview.example.pages.dev'+path,method)).headers.get('X-Robots-Tag'),'noindex');
+  assert.equal((await run(absolute('/zinas/saglabatie/'),method)).headers.get('X-Robots-Tag'),'noindex,follow');
+  assert.equal((await run(absolute(path+'?preview=1'),method)).headers.get('X-Robots-Tag'),'noindex');
+  assert.equal((await run(absolute(path),method,'noarchive')).headers.get('X-Robots-Tag'),'noarchive');
+ }
+});

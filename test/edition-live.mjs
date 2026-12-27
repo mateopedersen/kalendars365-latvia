@@ -9,6 +9,11 @@ async function get(path){
  const payload=await response.text();
  console.log(path,response.status,payload.length);
  assert.equal(response.status,200,path+' '+payload.slice(0,82));
+ if(base===origin&&response.headers.get('content-type')?.startsWith('text/html')){
+  const directive=response.headers.get('x-robots-tag')||'';
+  if(path==='/zinas/saglabatie/')assert.match(directive,/\bnoindex\b/i,path);
+  else assert.doesNotMatch(directive,/\b(?:noindex|none)\b/i,path+' blocks indexing via its HTTP header');
+ }
  return payload;
 }
 async function doc(p,publication){
