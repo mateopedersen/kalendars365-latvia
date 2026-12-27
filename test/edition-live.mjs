@@ -18,7 +18,7 @@ async function get(path){
  }
  return payload;
 }
-async function doc(p,publication){
+async function doc(p,{publication,isStory=Boolean(publication)}={}){
  const s=await get(p);
  assert.equal(s.match(/<h1[ >]/g)?.length,1,p);
  assert(s.includes('rel="canonical" href="'+origin+p+'"'),p);
@@ -28,7 +28,16 @@ async function doc(p,publication){
   assert.equal(shortcuts.replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim(),'Ziņas Laikapstākļi');
   assert.doesNotMatch(s,/data-front-|\/zinas\/home\.mjs/);
  }
- if(/^\/zinas\/.+\/.+\/$/.test(p))assert(s.includes('data-share-open')&&s.includes('data-save'));
+ // A sports subsection and a story both have two path segments under /zinas/.
+ if(isStory){
+  assert(s.includes('<article class="zn-story"'),p);
+  assert(s.includes('data-share-open')&&s.includes('data-save'),p);
+ }
+ if(p==='/zinas/sports/cinas-sports/'){
+  assert.match(s,/href="\/zinas\/sports\/latvijas-sportam-pieskir/);
+  assert(s.includes('data-save'),p);
+ }
+ if(p==='/zinas/saglabatie/')assert.match(s,/<div data-saved data-nosnippet><\/div>/);
  if(/^\/laikapstakli\/.+\/$/.test(p))assert(s.includes('MET Norway'));
  // Production adds a CSP nonce to scripts. Do not depend on attribute order.
  const graphs=Array.from(s.matchAll(/<script\b[^>]*\stype=["']application\/ld\+json["'][^>]*>([\s\S]+?)<\/script>/gi),m=>JSON.parse(m[1]));
@@ -78,13 +87,14 @@ await check(async()=>{
  assert(records.length<=1000&&new Set(records.map(r=>r.url)).size===records.length);
  assert(news.length>=110&&records.every(r=>news.includes(r.url)));
  assert(!news.some(x=>x.includes('saglabatie')));
+ assert(news.includes(origin+'/zinas/sports/cinas-sports/'));
  console.log('Google News articles in last 48 hours',records.length);
- for(const r of new Set([records[0],records.at(-1)]))if(r)await doc(r.url.slice(origin.length),r);
+ for(const r of new Set([records[0],records.at(-1)]))if(r)await doc(r.url.slice(origin.length),{publication:r});
 });
 await check(async()=>{
  const articles=JSON.parse(await get('/api/zinas'));
  assert(articles.length&&/^\/zinas\/[a-z-]+\/[a-z0-9-]+\/$/.test(articles[0].url));
- await doc(articles[0].url);
+ await doc(articles[0].url,{isStory:true});
 });
 const rows=[];
 for(const place of ['riga','liepaja'])await check(async()=>{
