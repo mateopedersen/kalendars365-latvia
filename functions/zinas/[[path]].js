@@ -12,7 +12,7 @@ export async function onRequest(ctx){
  if(/^\/zinas\/(karte|jaunumi|rss)\.xml$/.test(raw))return await editionXml(ctx,raw,await editionData(ctx));
  if(retired.has(path)){
   const message='<!doctype html><html lang="lv"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Raksts vairs nav pieejams | Kalendārs365</title><main><h1>Raksts vairs nav pieejams</h1><p><a href="/zinas/">Lasīt jaunākās ziņas Latvijā</a></p><p><a href="/">Kalendārs365 sākumlapa</a></p></main></html>';
-  return new Response(ctx.request.method==='HEAD'?null:message,{status:410,headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'public, max-age=600','X-Robots-Tag':'noindex'}});
+  return new Response(ctx.request.method==='HEAD'?null:message,{status:410,headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'public, max-age=600'}});
  }
  const k=path==='/zinas/'?'':directories.get(path);
  let a=manual.get(path);
@@ -41,6 +41,7 @@ export async function onRequest(ctx){
  if(a)crumbs.push([topicUrl(a.section),topics[a.section]]);
  if(a||k)crumbs.push([path,title]);
  const items=selected.map(b=>[articleUrl(b),b.title]);
- return send(ctx,base,{path,title,crumbs,description:a?.lead||focus[k]||title+' · Kalendārs365 ziņas un praktiski padomi Latvijā.',body:a?story(a,d):newsHub(d,k),cover:photo,share:social(path,card),...(a?{article:{...a,label:topics[a.section]}}:{items,...(k==='saglabatie'||!items.length?{robots:'noindex,follow',items:[]}:{})})},60);
+ return send(ctx,base,{path,title,crumbs,description:a?.lead||focus[k]||title+' · Kalendārs365 ziņas un praktiski padomi Latvijā.',
+   body:a?story(a,d):newsHub(d,k),cover:photo,share:social(path,card),...(a?{article:{...a,label:topics[a.section]}}:{items})},60);
  }catch(err){console.error('Ziņas',err.message);return temporary();}
 }

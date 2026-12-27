@@ -65,7 +65,7 @@ test('Archived withdrawals cannot be revived by cached sources or linked from li
  for(const path of retired){
   assert(!hub.includes(path));
   const r=await request(path);
-  assert.equal(r.status,410);assert.equal(r.headers.get('x-robots-tag'),'noindex');
+  assert.equal(r.status,410);assert.equal(r.headers.has('x-robots-tag'),false);
   assert.match(await r.text(),/href="\/zinas\/"/);
   assert.equal((await request(path.slice(0,-1),'HEAD')).status,410);
  }

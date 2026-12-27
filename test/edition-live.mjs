@@ -11,8 +11,10 @@ async function get(path){
  assert.equal(response.status,200,path+' '+payload.slice(0,82));
  if(base===origin&&response.headers.get('content-type')?.startsWith('text/html')){
   const directive=response.headers.get('x-robots-tag')||'';
-  if(path==='/zinas/saglabatie/')assert.match(directive,/\bnoindex\b/i,path);
-  else assert.doesNotMatch(directive,/\b(?:noindex|none)\b/i,path+' blocks indexing via its HTTP header');
+  assert.doesNotMatch(directive,/\b(?:noindex|none)\b/i,path+' blocks indexing via its HTTP header');
+  for(const [tag] of payload.matchAll(/<meta\b[^>]+>/gi)){
+   if(/\bname\s*=\s*["'](?:robots|googlebot(?:-news|-image)?)["']/i.test(tag))assert.doesNotMatch(tag,/\b(noindex|none)\b/i,path);
+  }
  }
  return payload;
 }
@@ -54,7 +56,7 @@ async function map(p){
 }
 let errors=0;
 async function check(fn){try{await fn();}catch(error){console.log('FAILED',error.message.slice(0,135));errors++;}}
-for(const p of ['/','/zinas/','/zinas/sports/','/zinas/saglabatie/','/laikapstakli/','/laikapstakli/riga/','/laikapstakli/abableva/'])await check(()=>doc(p));
+for(const p of ['/','/zinas/','/zinas/sports/','/zinas/sports/cinas-sports/','/zinas/saglabatie/','/laikapstakli/','/laikapstakli/riga/','/laikapstakli/abableva/'])await check(()=>doc(p));
 await check(async()=>{
  const urls=await map('/laikapstakli/karte.xml');
  assert(urls.length>=6800&&urls.every(x=>/^\/laikapstakli\/[a-z-]+\/$/.test(x.slice(origin.length))));

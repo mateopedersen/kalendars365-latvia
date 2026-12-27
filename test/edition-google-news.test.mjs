@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {DatabaseSync} from 'node:sqlite';
 import {Edition} from '../tooling/edition/database.mjs';
 import {onRequest} from '../functions/zinas/[[path]].js';
-import {combine,manual,editionData,service} from '../lib/edition/content.mjs';
+import {combine,manual,directories,editionData,service} from '../lib/edition/content.mjs';
 import {articleUrl} from '../lib/edition/topics.mjs';
 import {editionXml} from '../lib/edition/sitemaps.mjs';
 import {story} from '../lib/edition/render.mjs';
@@ -130,9 +130,12 @@ test('The public feed does not lose a report after the 270th recent article',()=
  }finally{sqlite.close();}
 });
 
-test('Only published canonical pages may drop a bare noindex inherited from the internal HTML shell',async()=>{
+test('News uses public indexing rules on the main domain, independent of shell and URL parameters',async()=>{
  const path=manual.keys().next().value;
- const source='<html><head><title>Kalendārs</title></head><body><main id="main">Ziņas</main></body></html>';
+ const source=`<html><head><title>Kalendārs</title>
+ <meta name="robots" content="noindex,follow,max-image-preview:large">
+ <meta content='none' name='Googlebot-News'><meta name="googlebot" content="NOINDEX">
+ </head><body><main id="main">Ziņas</main></body></html>`;
  const run=(url,method='GET',tag='noindex')=>onRequest({now,edge:false,request:new Request(url,{method}),env:{
   ASSETS:{fetch:async()=>new Response(source,{headers:{'Content-Type':'text/html','X-Robots-Tag':tag,'X-Content-Type-Options':'nosniff'}})}
  }});
@@ -142,8 +145,35 @@ test('Only published canonical pages may drop a bare noindex inherited from the 
   assert.equal(current.headers.get('X-Content-Type-Options'),'nosniff');
   assert.equal(current.headers.get('X-Robots-Tag'),null);
   assert.equal((await run('https://preview.example.pages.dev'+path,method)).headers.get('X-Robots-Tag'),'noindex');
-  assert.equal((await run(absolute('/zinas/saglabatie/'),method)).headers.get('X-Robots-Tag'),'noindex,follow');
-  assert.equal((await run(absolute(path+'?preview=1'),method)).headers.get('X-Robots-Tag'),'noindex');
+  for(const u of [absolute('/zinas/'),absolute('/zinas/saglabatie/'),absolute('/zinas/sports/cinas-sports/'),
+    absolute(path+'?utm_source=zinotne'),'https://www.kalendars365.lv'+path]){
+   const res=await run(u,method,'googlebot-news: noindex, googlebot: none, noarchive');
+   assert.equal(res.status,200);
+   assert.doesNotMatch(res.headers.get('X-Robots-Tag')||'',/\b(noindex|none)\b/i);
+   assert.match(res.headers.get('X-Robots-Tag')||'',/noarchive/);
+   const head=(await res.text()).split('</head>')[0];
+   if(method==='GET'){
+    assert.doesNotMatch(head,/<meta\b[^>]*\b(?:noindex|none)\b/i);
+    assert.match(head,/max-image-preview:large/);
+   }else assert.equal(head,'');
+  }
   assert.equal((await run(absolute(path),method,'noarchive')).headers.get('X-Robots-Tag'),'noarchive');
+  const preview='max-image-preview:none, googlebot: noindex';
+  assert.equal((await run(absolute(path),method,preview)).headers.get('X-Robots-Tag'),'max-image-preview:none, googlebot: index');
+ }
+});
+
+test('All news pages, including every published report, guide and section, allow indexing',async()=>{
+ const source='<html><head><title>Ziņas</title><meta name="robots" content="index,follow,max-image-preview:large"></head><body><main id="main">Ziņas</main></body></html>';
+ const env={ASSETS:{fetch:async()=>new Response(source,{headers:{'content-type':'text/html','X-Robots-Tag':'noindex, follow'}})}};
+ for(const path of ['/zinas/',...directories.keys(),...manual.keys()]){
+  const res=await onRequest({now,edge:false,request:new Request(absolute(path)),env});
+  assert.equal(res.status,200,path);
+  assert.doesNotMatch(res.headers.get('X-Robots-Tag')||'',/\b(?:noindex|none)\b/i,path);
+  const s=await res.text();
+  assert.doesNotMatch(s,/<meta\b[^>]*\b(?:noindex|none)\b/i,path);
+  assert.match(s,/<meta name="robots" content="index,follow,max-image-preview:large">/,path);
+  if(path==='/zinas/sports/cinas-sports/')assert.match(s,/href="\/zinas\/sports\/latvijas-sportam-pieskir/);
+  if(path==='/zinas/saglabatie/')assert.match(s,/<div data-saved data-nosnippet><\/div>/);
  }
 });
