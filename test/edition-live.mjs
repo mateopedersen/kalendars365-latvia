@@ -23,11 +23,12 @@ async function doc(p,publication){
  }
  if(/^\/zinas\/.+\/.+\/$/.test(p))assert(s.includes('data-share-open')&&s.includes('data-save'));
  if(/^\/laikapstakli\/.+\/$/.test(p))assert(s.includes('MET Norway'));
- for(const m of s.matchAll(/<script type="application\/ld\+json">([\s\S]+?)<\/script>/g))JSON.parse(m[1]);
+ // Production adds a CSP nonce to scripts. Do not depend on attribute order.
+ const graphs=Array.from(s.matchAll(/<script\b[^>]*\stype=["']application\/ld\+json["'][^>]*>([\s\S]+?)<\/script>/gi),m=>JSON.parse(m[1]));
+ assert(graphs.length>0,p+' has no JSON-LD');
  if(publication){
   assert(!/name="(?:robots|googlebot(?:-news)?)"[^>]*noindex/i.test(s));
   assert(s.includes('<title>'+publication.title+'</title>')&&s.includes('<h1>'+publication.title+'</h1>'));
-  const graphs=Array.from(s.matchAll(/<script type="application\/ld\+json">([\s\S]+?)<\/script>/g),m=>JSON.parse(m[1]));
   const article=graphs.flatMap(g=>g['@graph']||[]).find(n=>n['@type']==='NewsArticle');
   assert.equal(article?.url,origin+p);
   assert.equal(et(article.headline),publication.title);
