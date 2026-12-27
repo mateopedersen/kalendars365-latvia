@@ -30,6 +30,10 @@ test('Comparison tables appear once under the specified section of each article'
   assert(Number.isInteger(after)&&after>=1&&after<=a.body.length,path);
   const html=story(a,d), caption='<caption id="zn-data-title">';
   assert.equal(html.split(caption).length,2,path);
+  const {columns,rows,compact}=a.comparison;
+  const stack=columns.length>=3&&!compact;
+  const labels=html.match(/class="zn-cell-label" aria-hidden="true" data-column="[^"]*"/g)||[];
+  assert.equal(labels.length,stack?columns.length*rows.length:0,path);
   const before=html.slice(0,html.indexOf(caption));
   assert.equal((before.match(/<h2 id="temats-\d+">/g)||[]).length,after,path);
  }

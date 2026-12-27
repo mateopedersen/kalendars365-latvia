@@ -47815,6 +47815,8 @@
   "lead":"Čehija astoņus vārtus pret Norvēģiju sadalīja starp astoņiem hokejistiem. Kanādai uzvarā ar 7:3 pār Šveici trīs reizes izcēlās viens spēlētājs. Tā pirmo dienu Edmontonā aizvadīja abas Latvijas tuvākās pretinieces. Čehus un kanādiešus B grupas galvgalī šķir vieni vārti. Latvija savu pirmo spēli sāks svētdien, 27. decembrī, plkst. 20 pēc Rīgas laika.",
   "comparison":{
    "after":1,
+   "compact":true,
+   "numeric":true,
    "caption":"U20 pasaules čempionāta B grupa 27. decembra rītā pēc Latvijas laika, pirms Latvijas pirmās spēles",
    "columns":[
     "Izlase",
