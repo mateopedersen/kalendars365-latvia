@@ -38,6 +38,16 @@ test('Comparison tables appear once under the specified section of each article'
   assert.equal((before.match(/<h2 id="temats-\d+">/g)||[]).length,after,path);
  }
 });
+test('Public contact details in news and application text work without the CDN script',async()=>{
+ const [path]=[...manual].find(([,a])=>a.body.flat().some(s=>s.includes('iksd.izglitiba@riga.lv')));
+ const source='<html><head><title>Kalendārs</title></head><body><main id="main">Ziņas</main></body></html>';
+ const res=await onRequest({request:new Request('https://kalendars365.lv'+path),env:{ASSETS:{fetch:async()=>new Response(source,{headers:{'content-type':'text/html'}})}}});
+ assert.equal(res.status,200);
+ const html=await res.text();
+ assert.equal((html.match(/<!--email_off-->iksd\.izglitiba@riga\.lv<!--\/email_off-->/g)||[]).length,2);
+ assert(html.includes('<!--email_off-->ikvd@ikvd.gov.lv<!--/email_off-->'));
+ assert(!html.split('<main id="main">')[0].includes('email_off'));
+});
 test('Archived withdrawals cannot be revived by cached sources or linked from lists and sitemaps',async()=>{
  const ghosts=[...retired].map(path=>{
   const [, ,section,slug]=path.split('/');
