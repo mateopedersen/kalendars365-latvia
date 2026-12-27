@@ -17,6 +17,8 @@ const init=[sportTable,resultTable,
  'CREATE INDEX IF NOT EXISTS outlets ON entries(id, first DESC)',
  'CREATE INDEX IF NOT EXISTS arrivals ON entries(at DESC)',
  'CREATE INDEX IF NOT EXISTS pending ON entries(mark,at DESC)',
+ 'CREATE INDEX IF NOT EXISTS undated ON entries(first DESC) WHERE at=0',
+ 'CREATE INDEX IF NOT EXISTS expiry ON entries(first)',
  'CREATE TABLE IF NOT EXISTS stories (slug TEXT PRIMARY KEY, url TEXT UNIQUE, section TEXT, published INTEGER, updated INTEGER, item TEXT, brief TEXT)',
  'CREATE INDEX IF NOT EXISTS publications ON stories(published DESC)',
  'CREATE INDEX IF NOT EXISTS additions ON stories(updated DESC)',
@@ -33,6 +35,7 @@ const active=new Set(['stage','test','live']);
 export class Edition {
  constructor(sql,env={}){
    this.sql=sql;this.env=env;
+   this.usage={read:0,written:0,snapshots:0,hits:0};
    for(const query of init)sql.exec(query);
    if(!this.one("SELECT n FROM limits WHERE k='sources_v2'")){
      this.run("UPDATE feeds SET due=0,validators=NULL,fail=0 WHERE id in ('inbox','basket','tv3','csp','lhf')");
@@ -60,13 +63,23 @@ export class Edition {
    this.run("UPDATE entries SET mark='fixture' WHERE id='floor' AND mark IN ('lead','queue','done') AND at>?",now-30*H);
    this.run("INSERT INTO limits VALUES('features_v3',1)");
  }
- all(query,...args){return [...this.sql.exec(query,...args)];}
+ measure(cursor){
+  this.usage.read+=cursor.rowsRead||0;
+  this.usage.written+=cursor.rowsWritten||0;
+ }
+ all(query,...args){
+  const cursor=this.sql.exec(query,...args),rows=[...cursor];
+  this.measure(cursor);
+  return rows;
+ }
  one(query,...args){return this.all(query,...args)[0];}
- run(query,...args){this.sql.exec(query,...args);}
- status(){
+ run(query,...args){this.measure(this.sql.exec(query,...args));}
+ status(full=true){
   const rows=this.all('SELECT id,last,ok,n,fail,code FROM feeds ORDER BY id').filter(f=>byId.has(f.id));
   const checks=this.all('SELECT t,id,code FROM checks ORDER BY t DESC LIMIT 10');
-  const queue=this.all("SELECT mark,count(*) n FROM entries WHERE at>? GROUP BY mark",Date.now()-30*H);
+  // The intake runs every two minutes. Do not recount an entire day's
+  // worth of candidates for each routine log entry.
+  const queue=full?this.all("SELECT mark,count(*) n FROM entries WHERE at>? GROUP BY mark",Date.now()-30*H):[];
   return {sources:rows,calendars:calendarHealth(this),latest:checks,queue:Object.fromEntries(queue.map(r=>[r.mark,r.n])),active:rows.filter(s=>s.ok>0&&!s.fail).length,records:this.one('SELECT count(*) n FROM stories').n,
     latestRelease:this.one('SELECT max(updated) t FROM stories').t,mode:this.env.EDITION_MODE||'off'};
  }
@@ -79,8 +92,14 @@ export class Edition {
    const r=await loadFeed(s,old?.validators?parse(old.validators):{},http);
    let count=old?.n||0;
    if(!r.same){
-    const viewed=this.all('SELECT url,title,item,mark FROM entries WHERE id=? ORDER BY first DESC LIMIT 95',s.id);
-    const known=new Map(viewed.map(x=>[x.url,x]));
+    // Look up only links present in this response, including older feed
+    // entries. Stay under SQLite's parameter limit for large publisher maps.
+    const known=new Map();
+    for(let i=0;i<r.items.length;i+=90){
+     const urls=r.items.slice(i,i+90).map(r=>r.url);
+     const viewed=this.all('SELECT url,id,item,mark FROM entries WHERE url IN ('+urls.map(()=>'?').join(',')+')',...urls);
+     for(const x of viewed)if(x.id===s.id)known.set(x.url,x);
+    }
     count=r.items.length;
     const reports=await enrichSports(s,r.items,known,this.env.blocked,now,url=>publicPage(url,http));
     for(const row of reports){
@@ -115,6 +134,7 @@ export class Edition {
   if(!old&&this.one('SELECT 1 FROM stories WHERE slug=?',slug))throw Error('adrešu sakritība');
   if(old&&j({...x,updated:0})===j({...parse(old.item),updated:0}))return false;
   this.run('INSERT OR REPLACE INTO stories VALUES(?,?,?,?,?,?,?)',slug,source,x.section,x.published,x.updated,j(x),j(toPublic(x)));
+  this.cachedEdition=null;
   return true;
  }
  reserve(now){
@@ -167,6 +187,8 @@ export class Edition {
  }
  async process(now,http){
   if(!this.env.AI||!active.has(this.env.EDITION_MODE))return;
+  const day=new Date(now).toISOString().slice(0,10);
+  if(this.one('SELECT n FROM limits WHERE k=?',day)?.n>=(this.env.EDITION_MODE==='live'?10:5))return;
   const last=this.one("SELECT n FROM limits WHERE k='last'")?.n;
   if(last&&now-last<(this.env.EDITION_MODE==='live'?12:3)*60000)return;
   const rows=this.all("SELECT item FROM entries WHERE mark IN ('queue','lead') AND at>? ORDER BY at DESC LIMIT 240",now-30*H)
@@ -226,16 +248,35 @@ export class Edition {
   await this.match(now,options.http);
   if(idx%5===0)try{await previewEdition(this,now);}catch{this.record('spēles','nav apskata');}
   await this.process(now,options.http);
-  return this.status();
+  this.cachedEdition=null;
+  return this.status(false);
+ }
+ // The public feed is shared by every edge location. Cache it in the
+ // singleton between intake cycles. A publication invalidates it immediately.
+ publicSnapshot(now){
+  if(this.cachedEdition?.until>now){
+   this.usage.hits++;
+   return this.cachedEdition.value;
+  }
+  this.usage.snapshots++;
+  const value=this.snapshot(now);
+  this.cachedEdition={value,until:now+120000};
+  return value;
  }
  snapshot(now){
-  const items=this.all('SELECT brief FROM stories ORDER BY updated DESC LIMIT 270').map(r=>parse(r.brief));
+  const rows=this.all('SELECT published,brief FROM stories ORDER BY published DESC LIMIT 271');
+  const items=rows.slice(0,270).map(r=>parse(r.brief));
+  // Do not truncate the Google News window at the archive's UI limit.
+  if(rows[270]?.published>now-48*H){
+   const extra=this.all('SELECT brief FROM stories WHERE published>? ORDER BY published DESC LIMIT 730 OFFSET 270',now-48*H);
+   items.push(...extra.map(r=>parse(r.brief)));
+  }
   const last=this.all('SELECT item FROM entries WHERE at>? ORDER BY at DESC LIMIT 360',now-24*H).map(r=>parse(r.item));
   const groups=groupLinks(last,now);
-  const recent=this.all('SELECT item FROM entries WHERE at=0 AND first>? ORDER BY first DESC LIMIT 150',now-48*H).map(r=>parse(r.item));
+  const recent=this.all('SELECT item FROM entries INDEXED BY undated WHERE at=0 AND first>? ORDER BY first DESC LIMIT 150',now-48*H).map(r=>parse(r.item));
   const links=groupLinks(recent.map(r=>({...r,at:now})),now).map(g=>({key:g.key,label:g.label,section:g.section,beat:g.beat,links:g.links.map(v=>v.slice(0,2))}));
   const polled=this.one('SELECT max(ok) t FROM feeds').t||null;
-  return {items,groups,links,polled,pulse:pulse(last,now),games:gameCards(this,now)};
+  return {items,complete:rows.length<=270,groups,links,polled,pulse:pulse(last,now),games:gameCards(this,now)};
  }
  get(slug){const row=this.one('SELECT item FROM stories WHERE slug=?',slug);return row?parse(row.item):null;}
  sitemap(before=Number.MAX_SAFE_INTEGER){

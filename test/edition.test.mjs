@@ -167,8 +167,9 @@ test('Kopīgošanas oriģināli, lasīšanas laiks un jautājumu navigācija',as
  assert(wordCount(a)>=450);
  assert(html.includes(Math.ceil(wordCount(a)/200)+' min lasīšanai'));
  const byline=html.split('class="zn-byline"')[1].split('class="zn-actions"')[0];
- assert.doesNotMatch(byline.replace(/<[^>]+>/g,''),/plkst|\d{1,2}:\d{2}/);
- assert.equal(byline.match(/<time /g)?.length,1);
+ assert.match(byline,/Publicēts <time datetime="2026-12-26T07:34:04.533Z"[^>]*>2026\. gada 26\. decembris, plkst.&nbsp;09:34<\/time>/);
+ assert.match(byline,/Atjaunināts <time datetime="2026-12-26T12:08:46.397Z"[^>]*>[^<]*14:08<\/time>/);
+ assert.equal(byline.match(/<time /g)?.length,2);
  const page=fs.readFileSync('_includes/app.html','utf8');
  const home=page.match(/<nav class="today-lv"[^>]*>([\s\S]*?)<\/nav>/)[1];
  assert.deepEqual([...home.matchAll(/href="([^"]+)"/g)].map(m=>m[1]),['/zinas/','/laikapstakli/']);

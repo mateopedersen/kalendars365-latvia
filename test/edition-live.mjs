@@ -1,5 +1,7 @@
 // Read-only checks for a release. Set the deployed URL as the first argument.
 import assert from 'node:assert/strict';
+import {dayTitle,hour} from '../lib/edition/topics.mjs';
+import {et} from '../assets/laiks/core.mjs';
 const base=process.argv[2], origin='https://kalendars365.lv';
 assert(base===origin||/^https:\/\/[a-z0-9-]+\.kalendars365-latvia-27t\.pages\.dev$/.test(base));
 async function get(path){
@@ -9,7 +11,7 @@ async function get(path){
  assert.equal(response.status,200,path+' '+payload.slice(0,82));
  return payload;
 }
-async function doc(p){
+async function doc(p,publication){
  const s=await get(p);
  assert.equal(s.match(/<h1[ >]/g)?.length,1,p);
  assert(s.includes('rel="canonical" href="'+origin+p+'"'),p);
@@ -22,6 +24,20 @@ async function doc(p){
  if(/^\/zinas\/.+\/.+\/$/.test(p))assert(s.includes('data-share-open')&&s.includes('data-save'));
  if(/^\/laikapstakli\/.+\/$/.test(p))assert(s.includes('MET Norway'));
  for(const m of s.matchAll(/<script type="application\/ld\+json">([\s\S]+?)<\/script>/g))JSON.parse(m[1]);
+ if(publication){
+  assert(!/name="(?:robots|googlebot(?:-news)?)"[^>]*noindex/i.test(s));
+  assert(s.includes('<title>'+publication.title+'</title>')&&s.includes('<h1>'+publication.title+'</h1>'));
+  const graphs=Array.from(s.matchAll(/<script type="application\/ld\+json">([\s\S]+?)<\/script>/g),m=>JSON.parse(m[1]));
+  const article=graphs.flatMap(g=>g['@graph']||[]).find(n=>n['@type']==='NewsArticle');
+  assert.equal(article?.url,origin+p);
+  assert.equal(et(article.headline),publication.title);
+  assert.equal(article.datePublished,publication.date);
+  assert.equal(article.author.name,'Kalendārs365');
+  const time=Date.parse(publication.date);
+  const byline=s.split('class="zn-byline"')[1].split('class="zn-actions"')[0];
+  assert(byline.includes('datetime="'+publication.date+'"'));
+  assert(byline.replaceAll('&nbsp;',' ').replaceAll('\u00a0',' ').includes(dayTitle(time)+', plkst. '+hour(time)));
+ }
 }
 async function map(p){
  const s=await get(p);
@@ -38,10 +54,24 @@ await check(async()=>{
  assert(urls.length>=6800&&urls.every(x=>/^\/laikapstakli\/[a-z-]+\/$/.test(x.slice(origin.length))));
 });
 await check(async()=>{
- const [news,recent]=await Promise.all([map('/zinas/karte.xml'),map('/zinas/jaunumi.xml')]);
- assert(news.length>=110&&recent.every(x=>news.includes(x)));
+ const start=Date.now();
+ const [news,xml]=await Promise.all([map('/zinas/karte.xml'),get('/zinas/jaunumi.xml')]);
+ assert(xml.includes('xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"'));
+ const records=Array.from(xml.matchAll(/<url>([\s\S]+?)<\/url>/g),([,s])=>{
+  const url=s.match(/<loc>([^<]+)<\/loc>/)[1];
+  assert.equal(s.match(/<news:news>/g)?.length,1);
+  assert(s.includes('<news:name>Kalendārs365</news:name><news:language>lv</news:language>'));
+  const date=s.match(/<news:publication_date>([^<]+)<\/news:publication_date>/)[1];
+  const title=s.match(/<news:title>([^<]+)<\/news:title>/)[1];
+  assert(Date.parse(date)>start-48*3600000&&Date.parse(date)<=Date.now(),url);
+  return {url,date,title};
+ });
+ assert.equal(records.length,(xml.match(/<loc>/g)||[]).length);
+ assert(records.length<=1000&&new Set(records.map(r=>r.url)).size===records.length);
+ assert(news.length>=110&&records.every(r=>news.includes(r.url)));
  assert(!news.some(x=>x.includes('saglabatie')));
- if(recent.length)await doc(recent.at(-1).slice(origin.length));
+ console.log('Google News articles in last 48 hours',records.length);
+ for(const r of new Set([records[0],records.at(-1)]))if(r)await doc(r.url.slice(origin.length),r);
 });
 await check(async()=>{
  const articles=JSON.parse(await get('/api/zinas'));

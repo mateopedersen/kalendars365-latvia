@@ -9,12 +9,15 @@ export class Newsroom extends DurableObject {
  constructor(ctx,env){super(ctx,env);this.db=new Edition(ctx.storage.sql,{EDITION_MODE:env.EDITION_MODE,AI:env.AI,blocked:new Set(used),covered:new Set(covered)});}
  async collect(at){
    const s=await this.db.tick(at,{regions});
-   if(s)console.log(JSON.stringify({active:s.active,records:s.records,queue:s.queue,checks:s.latest.slice(0,5),
-    unavailable:s.sources.filter(x=>x.fail).map(r=>[r.id,r.code])}));
+   if(s){
+    console.log(JSON.stringify({active:s.active,records:s.records,sql:this.db.usage,checks:s.latest.slice(0,5),
+     unavailable:s.sources.filter(x=>x.fail).map(r=>[r.id,r.code])}));
+    this.db.usage={read:0,written:0,snapshots:0,hits:0};
+   }
    return !!s;
  }
  async read(path){
-  if(path==='/snapshot')return this.db.snapshot(Date.now());
+  if(path==='/snapshot')return this.db.publicSnapshot(Date.now());
   if(path.startsWith('/matches/'))return followGames(this.db,path.slice(9).split(','),Date.now());
   if(path==='/status')return this.db.status();
   if(path==='/paths')return this.db.sitemap();

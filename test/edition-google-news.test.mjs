@@ -1,0 +1,131 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {DatabaseSync} from 'node:sqlite';
+import {Edition} from '../tooling/edition/database.mjs';
+import {onRequest} from '../functions/zinas/[[path]].js';
+import {combine,manual,editionData,service} from '../lib/edition/content.mjs';
+import {articleUrl} from '../lib/edition/topics.mjs';
+import {editionXml} from '../lib/edition/sitemaps.mjs';
+import {story} from '../lib/edition/render.mjs';
+import {pageGraph,absolute} from '../lib/edition/shell.mjs';
+
+const H=3600000, now=Date.parse('2031-01-07T00:00:00Z');
+const entry=(slug,time=now)=>({...manual.values().next().value,slug,section:'latvija',title:'Sākums & fināls <Rīgā>',kind:'news',published:time,updated:time});
+const request=(path='jaunumi',method='GET')=>new Request(absolute('/zinas/'+path+'.xml'),{method});
+const dbForTest=()=>{
+ const sqlite=new DatabaseSync(':memory:');
+ const queries=[];
+ const db=new Edition({exec(sql,...args){queries.push(sql);return sqlite.prepare(sql).all(...args);}});
+ return {db,queries,sqlite};
+};
+test('48-hour feed expires on the original instant, escapes XML, and excludes withdrawn, future, guide and duplicate records',async()=>{
+ const old={...entry('vakardienas-raksts',now-48*H),updated:now};
+ const last=entry('pedejais-raksts',now-48*H+1749);
+ const rows=[old,last,{...last},{...last,slug:'abc?&'},entry('ritdienas-raksts',now+1),
+   {...entry('ieteikumi'),kind:'guide'},entry('svaigs-raksts'),{...last,section:'nezinama'},null];
+ const d=combine({items:rows},now);
+ const res=await editionXml({request:request()},'jaunumi.xml',d);
+ assert.equal(res.headers.get('Cache-Control'),'public, max-age=1, must-revalidate');
+ const xml=await res.text();
+ assert.equal(xml.match(/<news:news>/g).length,2);
+ assert.equal(xml.match(/<news:publication_date>/g).length,2);
+ assert(xml.includes('<news:name>Kalendārs365</news:name><news:language>lv</news:language>'));
+ assert(xml.includes('<news:title>Sākums &amp; fināls &lt;Rīgā&gt;</news:title>'));
+ assert(xml.includes('2031-01-05T00:00:01.749Z'));
+ assert(xml.includes('svaigs-raksts/'));
+ assert(!/vakardienas|ritdienas|ieteikumi|nezinama|abc\?|<lastmod>/.test(xml));
+ const left=await editionXml({request:request()},'jaunumi.xml',combine({items:[last]},now+1748));
+ assert.match(left.headers.get('Cache-Control'),/max-age=0,/);
+ const zero=await editionXml({request:request()},'jaunumi.xml',combine({items:[last]},now+1749));
+ assert.match(await zero.text(),/<urlset [^>]*><\/urlset>$/);
+});
+test('Most recent 1000 eligible records appear once, even under a burst',async()=>{
+ const items=Array.from({length:1003},(_,i)=>entry('izrades-'+i,now-1003+i));
+ const d=combine({items},now);
+ const xml=await(await editionXml({request:request()},'jaunumi.xml',d)).text();
+ assert.equal(xml.match(/<news:news>/g).length,1000);
+ assert(!xml.includes('/izrades-2/'));assert(xml.includes('/izrades-3/'));assert(xml.includes('/izrades-1002/'));
+ const res=await editionXml({request:request('jaunumi','HEAD')},'jaunumi.xml',d);
+ assert.equal(await res.text(),'');assert.match(res.headers.get('Content-Type'),/^application\/xml/);
+});
+test('Both maps remain valid when the history backend is unavailable, a warm snapshot never presents stale scores',async()=>{
+ let failed=true;
+ const item=entry('jauna-zina',now);
+ const calls=[];
+ const env={K365_EDITION:{async fetch(u){
+  const path=new URL(u).pathname;
+  calls.push(path);
+  if(failed)return new Response('Temporarily unavailable',{status:503});
+  if(path==='/snapshot')return Response.json({items:[item],complete:true,games:[{id:1}],polled:now});
+  if(path.startsWith('/matches/'))return Response.json([{id:1}]);
+  return Response.json(item);
+ }}};
+ const ctx={request:request('karte'),env,edge:false,now};
+ const res=await onRequest(ctx);
+ assert.equal(res.status,200);
+ const cold=await res.text();
+ assert(cold.includes([...manual.keys()][0]));assert(!cold.includes('/jauna-zina/'));
+ assert.equal((await onRequest({...ctx,request:request('jaunumi')})).status,200);
+ assert.deepEqual(calls,['/snapshot','/paths']);
+ failed=false;
+ const warm={...ctx,now:now+21000};
+ assert((await(await onRequest(warm)).text()).includes('/jauna-zina/'));
+ assert.equal(calls.filter(u=>u==='/paths').length,1);
+ assert.equal((await service(warm,'/article/jauna-zina')).title,item.title);
+ assert.equal((await service(warm,'/matches/sc:1')).length,1);
+ failed=true;
+ const outage={...ctx,now:now+2*H};
+ const d=await editionData(outage);
+ assert.equal(d.latest[0].slug,item.slug);
+ assert.equal(d.games.length,0);assert(!d.polled);
+ assert.equal((await service(outage,'/article/jauna-zina')).published,item.published);
+ await assert.rejects(service(outage,'/matches/sc:1'));
+ const expired=await editionData({...ctx,now:now+25*H});
+ assert(!expired.all.some(a=>a.slug===item.slug));
+});
+test('Byline follows Latvia in summer and winter, and a rebuild cannot move either instant',()=>{
+ for(const [input,expect] of [['2027-06-22T21:05:00Z','2027. gada 23. jūnijs, plkst.&nbsp;00:05'],['2027-12-26T21:05:00Z','2027. gada 26. decembris, plkst.&nbsp;23:05']]){
+  const ms=Date.parse(input),a=entry('laiks-latvija',ms);
+  const detail=story(a,combine({items:[a]},now));
+  assert(detail.includes(expect));assert(!detail.includes('Atjaunināts <time'));
+  const title=a.title,path=articleUrl(a);
+  const graph=pageGraph({title,path,description:a.lead,article:a,crumbs:[]},'/assets/blog/jurmala-960.webp')['@graph'];
+  const s=graph.find(n=>n['@type']==='NewsArticle');
+  assert.equal(s.datePublished,new Date(ms).toISOString());
+  assert.equal(s.datePublished,s.dateModified);
+  assert.equal(s.author.name,'Kalendārs365');assert.equal(s.publisher.url,absolute('/'));
+ }
+});
+test('Shared snapshot caches SQL across edge requests, is bounded and invalidates on publication',()=>{
+ const {db,queries,sqlite}=dbForTest();
+ try{
+  const a=entry('jauns-raksts');
+  db.save(a,'test',now);
+  const initial=db.publicSnapshot(now);
+  const count=queries.length;
+  assert(initial.complete);assert.equal(initial.items.length,1);
+  for(let n=1;n<501;n++)assert.equal(db.publicSnapshot(now+n*200),initial);
+  assert.equal(queries.length,count);assert.equal(db.usage.hits,500);
+  const b={...a,title:'Pārskatīts ziņojums'};
+  db.save(b,'test',now+105000);
+  const revised=db.publicSnapshot(now+106000);
+  assert.equal(revised.items[0].published,now);
+  assert.equal(revised.items[0].title,b.title);
+  assert.notEqual(db.publicSnapshot(now+227000),revised);
+  const plan=sqlite.prepare('EXPLAIN QUERY PLAN '+queries.find(q=>q.includes('INDEXED BY undated'))).all(now);
+  assert(plan.some(p=>p.detail.includes('INDEX undated')));
+  assert(!plan.some(p=>p.detail.includes('TEMP B-TREE')));
+  queries.length=0;db.status(false);
+  assert(!queries.some(q=>q.includes('GROUP BY mark')));
+ }finally{sqlite.close();}
+});
+test('The public feed does not lose a report after the 270th recent article',()=>{
+ const {db,sqlite}=dbForTest();
+ try{
+  for(let i=0;i<285;i++)db.save(entry('piemers-'+i,now-i),'row'+i,now-i);
+  const d=db.snapshot(now);
+  assert.equal(d.complete,false);assert.equal(d.items.length,285);
+  assert(d.items.some(r=>r.slug==='piemers-284'));
+  assert.equal(db.snapshot(now+49*H).items.length,270);
+ }finally{sqlite.close();}
+});
