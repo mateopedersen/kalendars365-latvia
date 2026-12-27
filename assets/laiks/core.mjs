@@ -11,6 +11,14 @@ const dates=dt({day:'numeric',month:'long'}),week=dt({weekday:'long'}),brief=dt(
 const instant=s=>typeof s==='string'?new Date(s+'T12:00:00Z'):s;
 export const dayName=s=>cap(week.format(instant(s)));
 export const shortDate=s=>dates.format(instant(s));
+// Annual daylight tables are a planning aid. Live readings and forecasts
+// always use their own Riga civil day, including across New Year.
+export const sunlightYear=key=>Math.max(2027,Number(key.slice(0,4)));
+const weekdaysShort=['Sv.','Pr.','Ot.','Tr.','Ce.','Pk.','Se.'];
+export const dateChoices=days=>days.map(({key},i)=>{
+ const day=instant(key),label=i===0?'Šodien':i===1?'Rīt':weekdaysShort[day.getUTCDay()];
+ return [key,label+' '+brief.format(day)];
+});
 export const shortTime=t=>hours.format(t);
 // Latvia repeats one local hour in autumn. Keep the offset on readings
 // for either occurrence, even if the first one has already passed.

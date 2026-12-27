@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {checkGuideLinks} from './guide-links.mjs';
 import crypto from 'node:crypto';
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const data=read('_data/event-guides.json'),guides=data.guides,photos=read('_data/event-guide-photos.json').photos;
@@ -41,12 +42,12 @@ test('unannounced editions do not expose invented future dates or downloadable r
  }
  const earth=fs.readFileSync('_site/kalendari/pasakumi/zemes-stunda.ics','utf8');assert(earth.includes('20270320T183000Z'),'20:30 Riga before DST is 18:30 UTC');
 });
-test('sources, image credits and internal targets resolve in the built site',()=>{
+test('sources, image credits and internal targets resolve in the built site',async()=>{
  const credits=html('/pilsetas-un-fotografijas/');assert(credits.includes('id="pasakumu-foto"'));
  for(const guide of guides){const page=html(guide.url);const picture=photos[guide.photo];assert(picture?.alt);assert(plain(page).includes(picture.caption));assert(credits.includes(picture.author));assert(credits.includes(picture.licenseUrl));
   const local='_site'+picture.src;assert(fs.statSync(local).size>0);if(picture.sha256)assert.equal(crypto.createHash('sha256').update(fs.readFileSync(local)).digest('hex'),picture.sha256);
   assert(page.includes(guide.sources[0].url.replaceAll('&','&amp;')));assert(!page.includes('guide-reference-section'));
-  for(const [,href] of page.matchAll(/<a\b[^>]*href="(\/(?!\/)[^"]*)"/g)){const path=href.split(/[?#]/)[0];if(!path)continue;assert(fs.existsSync('_site'+path+(path.endsWith('/')?'index.html':'')),guide.url+' broken link '+href);}
+  await checkGuideLinks(page,guide.url);
  }
 });
 test('new guide titles, summaries and social covers are unique and sitemap URLs have no parameters',()=>{

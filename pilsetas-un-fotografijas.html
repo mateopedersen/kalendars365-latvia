@@ -40,9 +40,9 @@ noindex: true
 
   <section class="content-card" id="pilsetas-fotografijas">
     <h2>82 Latvijas pilsētas</h2>
-    <p>Kalendārā vari izvēlēties jebkuru no 82 Latvijas pilsētām. Carnikavai pilsētas statuss piešķirts no 2026. gada 22. augusta — <a href="https://saeima.lv/en/news/saeima-news/36055-saeima-approves-city-status-for-carnikava">Saeimas paziņojums</a> un <a href="{{ site.data.cities.officialListSource }}">spēkā esošais likums</a>.</p>
+    <p>Kalendārā vari izvēlēties jebkuru no 82 Latvijas pilsētām. Sarakstā ir arī Carnikava. Tās pilsētas statusu apstiprina <a href="https://saeima.lv/en/news/saeima-news/36055-saeima-approves-city-status-for-carnikava">Saeimas paziņojums</a> un <a href="{{ site.data.cities.officialListSource }}">spēkā esošais likums</a>.</p>
     <p>Visā Latvijā ir vienāda laika josla — Europe/Riga (EET ziemā, EEST vasarā). Pilsētu fotogrāfijas ir arhīva attēli, nevis tiešraides kameras vai pašreizējo laikapstākļu attēlojums. Saules laiki tiek aprēķināti katras pilsētas centra koordinātām.</p>
-    <p class="fineprint">Pilsētu fotogrāfijas iegūtas no Wikimedia Commons. Tām izveidotas mazākas Attēla kopijas; saskarnē iespējams kadrējums. Katrai fotogrāfijai norādīts autors, avota fails, licence un koordinātu atsauce. Pilsētu koordinātu avots: Wikidata P625. Pārbaudīts 2026. gada 9. novembrī.</p>
+    <p class="fineprint">Pilsētu fotogrāfijas iegūtas no Wikimedia Commons. Tām izveidotas mazākas kopijas. Dažos skatos redzama daļa kadra. Katrai fotogrāfijai norādīts autors, avota fails, licence un koordinātu atsauce. Koordinātas iegūtas no Wikidata lauka P625.</p>
   </section>
 
   <div class="photo-catalog">
@@ -91,31 +91,30 @@ noindex: true
   {% include staro-riga-photo-credits.html %}
 
   <section class="content-card university-photo-credits" id="augstskolu-fotografijas">
-    <div class="university-photo-heading"><div><span class="eyebrow">VALSTS AUGSTSKOLU KALENDĀRI</span><h2>Augstskolu fotogrāfijas, emblēmas un licences</h2><p>Pieejamajiem attēliem šeit norādīts fotogrāfs, oriģinālais avota fails un lietošanas nosacījumi. Atvērtie attēli ir arī katras augstskolas 2026./2027. gada studiju kalendāra kartītē.</p></div><a class="link-card" href="/studiju-kalendars/#augstskolas">Atvērt augstskolu kalendārus <span aria-hidden="true">→</span></a></div>
+    <div class="university-photo-heading"><div><span class="eyebrow">VALSTS AUGSTSKOLU KALENDĀRI</span><h2>Augstskolu fotogrāfijas, emblēmas un licences</h2><p>Pieejamajiem attēliem šeit norādīts fotogrāfs, oriģinālais avota fails un lietošanas nosacījumi. Tie paši attēli redzami visu 11 valsts augstskolu 2027. gada kalendāros.</p></div><a class="link-card" href="/studiju-kalendars/#augstskolas">Atvērt augstskolu kalendārus <span aria-hidden="true">→</span></a></div>
     <div class="photo-catalog university-photo-catalog">
       {% for calendar in site.data.university-calendars.calendars %}
       {% if calendar.photo %}
+      {% assign photo = calendar.photo %}
+      {% assign campus = site.data.university-card-images.photos | where: 'source', photo.src | first %}
       <article id="university-photo-{{ calendar.id }}">
-        <img src="{{ calendar.photo.src }}" alt="{{ calendar.photo.alt | escape }}" width="960" height="560" loading="lazy" decoding="async">
-        <div><h3>{{ calendar.institution }}</h3><p>{{ calendar.photo.caption | escape }}</p><p><a href="{{ calendar.photo.pageUrl | escape }}" target="_blank" rel="noopener">{{ calendar.photo.author | escape }} · attēla avots</a></p><p><a href="{{ calendar.photo.licenseUrl | escape }}" target="_blank" rel="noopener">{{ calendar.photo.license | escape }} · licences noteikumi</a></p></div>
-      </article>
-      {% endif %}
-      {% endfor %}
-      {% for institution in site.data.university-calendars.stateUniversities %}
-      {% if institution.photo %}
-      <article id="university-photo-{{ institution.id }}">
-        <img{% if institution.photo.kind == "emblem" %} class="university-official-emblem"{% endif %} src="{{ institution.photo.src }}" alt="{{ institution.photo.alt | escape }}" width="960" height="560" loading="lazy" decoding="async">
-        <div><h3>{{ institution.name }}</h3><p>{{ institution.photo.caption | escape }}</p><p><a href="{{ institution.photo.pageUrl | escape }}" target="_blank" rel="noopener">{{ institution.photo.author | escape }} · attēla avots</a></p><p><a href="{{ institution.photo.licenseUrl | escape }}" target="_blank" rel="noopener">{{ institution.photo.license | escape }} · lietošanas nosacījumi</a></p>{% if institution.photo.officialUrl %}<p><a href="{{ institution.photo.officialUrl | escape }}" target="_blank" rel="noopener">Akadēmijas oficiālā vietne ↗</a></p>{% endif %}</div>
-      </article>
-      {% elsif institution.id == "lka" %}
-      <article class="photo-license-pending" id="university-photo-lka">
-        <div class="photo-license-pending__art" aria-hidden="true"><span>RĪGA · MIERA IELA 58A</span><strong>Tabakas fabrikas kvartāls</strong></div>
-        <div><h3>{{ institution.name }}</h3><p>Akadēmijas jaunais TabFab kvartāls atrodas Miera ielā 58a. Oficiālajā lapā ir aktuāls foto, bet atvērtu tālākizmantošanas licenci neizdevās apstiprināt, tāpēc attēlu šeit nepārpublicējam.</p><p><a href="https://www.lka.edu.lv/lv/par-akademiju/attistiba/tabakas-fabrika/" target="_blank" rel="noopener">Skatīt akadēmijas oficiālo TabFab lapu ↗</a></p><small>Foto publicēšanai gaida tiesību turētāja atļauju vai pārbaudītu atvērtu licenci.</small></div>
+        <img src="{{ campus.src }}" srcset="{{ campus.srcset }}" sizes="(max-width:650px) 96vw, 415px" alt="{{ photo.alt | escape }}" width="{{ campus.width }}" height="{{ campus.height }}" loading="lazy" decoding="async">
+        <div><h3>{{ calendar.institution }}</h3><p>{{ photo.caption | escape }}</p>
+          <p>Foto · <a href="{{ photo.pageUrl | escape }}" target="_blank" rel="noopener">{{ photo.author | escape }}</a></p>
+          <p><a href="{{ photo.licenseUrl | escape }}" target="_blank" rel="noopener">{{ photo.license | escape }}</a></p>
+          {% if photo.officialUrl %}<p><a href="{{ photo.officialUrl | escape }}" target="_blank" rel="noopener">{% if calendar.id == 'lka' %}Teātra muzejs akadēmijas vietnē{% else %}Augstskolas vietne{% endif %}</a></p>{% endif %}
+          <p><a href="/studiju-kalendars/?augstskola={{ calendar.id }}#study-{{ calendar.id }}">Studiju kalendārs</a></p>
+        </div>
       </article>
       {% endif %}
       {% endfor %}
     </div>
-    <p class="fineprint">Deviņu augstskolu fotogrāfijām norādīti pārbaudāmi avoti un licences. NAA kartītē izmantota akadēmijas oficiālā emblēma, kuras avots ir Latvijas Aizsardzības ministrija. Oficiālā zīme izmantota iestādes identificēšanai; tā nenozīmē akadēmijas atbalstu šai vietnei. LKA ēkas fotogrāfijai vēl nepieciešama pārbaudīta pārpublicēšanas atļauja.</p>
+    <p class="fineprint">Kartītēs izmantotas mazākas WebP kopijas. Atkarībā no ekrāna platuma var būt redzama daļa kadra. Attēlu publicēšana nenozīmē, ka augstskolas atbalsta šo vietni.</p>
+    {% for institution in site.data.university-calendars.stateUniversities %}
+      {% if institution.emblem %}
+        <p id="university-emblem-{{ institution.id }}" class="fineprint"><a href="{{ institution.emblem.pageUrl | escape }}">{{ institution.emblem.caption | escape }}</a> {{ institution.emblem.author | escape }} · <a href="{{ institution.emblem.licenseUrl | escape }}">{{ institution.emblem.license | escape }}</a></p>
+      {% endif %}
+    {% endfor %}
   </section>
 </div>
 {% include garden-photo-credits.html %}

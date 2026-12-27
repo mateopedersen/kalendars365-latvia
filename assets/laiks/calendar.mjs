@@ -3,7 +3,7 @@
 import {addDays,dateKey,daylight,shortDate,dayName,shortTime,duration,finite,temp,mm,pct,et} from './core.mjs';
 import {icon} from './ui.mjs';
 
-const fullDate=key=>key.slice(0,4)+'. gada '+shortDate(key);
+const fullDate=key=>key<'2027-01-01'?shortDate(key):key.slice(0,4)+'. gada '+shortDate(key);
 const valid=value=>finite(value?.min)&&finite(value?.max)&&value.min<=value.max;
 const monthLength=key=>new Date(Date.UTC(+key.slice(0,4),+key.slice(5,7),0)).getUTCDate();
 export function outlook({data,days,meta},count){

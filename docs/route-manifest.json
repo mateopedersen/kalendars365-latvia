@@ -286,12 +286,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Uzzini, no kurienes iegūti svētku un vārda dienu datumi un kā aprēķināti Saules un Mēness laiki. Katram datu veidam norādīts avots un tā izmantojums.",
-    "lastmod": "2026-12-20",
+    "lastmod": "2026-12-27",
     "canonicalPath": "/avoti-un-metodika/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "check-methodology",
-    "significantModifiedAt": "2026-12-20"
+    "significantModifiedAt": "2026-12-27"
   },
   {
     "url": "/biezak-uzdotie-jautajumi/",
@@ -300,12 +300,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Atbildes uz jautājumiem par kalendāra drukāšanu, pilsētas izvēli, datu avotiem un personīgo plānu saglabāšanu pārlūkā.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-27",
     "canonicalPath": "/biezak-uzdotie-jautajumi/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-27"
   },
   {
     "url": "/darba-dienu-kalendars/",
@@ -1056,12 +1056,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Aprēķini darba dienas izvēlētajā periodā un pielāgo darba nedēļu. Pārbaudi svētku dienu ietekmi un atsevišķi ievēro pārceltās darba dienas.",
-    "lastmod": "2026-12-20",
+    "lastmod": "2026-12-27",
     "canonicalPath": "/darba-laika-kalendars/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-20"
+    "significantModifiedAt": "2026-12-27"
   },
   {
     "url": "/datumu-kalkulators/",
@@ -1098,12 +1098,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Izvēlies datumu un pārskati dienas notikumus, uzdevumus un piezīmes. Personīgos ierakstus vari glabāt savā pārlūkā un izdrukāt dienas plānu.",
-    "lastmod": "2026-12-20",
+    "lastmod": "2026-12-27",
     "canonicalPath": "/dienas-kalendars/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-20"
+    "significantModifiedAt": "2026-12-27"
   },
   {
     "url": "/dienas-planotajs/",
@@ -1112,12 +1112,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Saplāno savu dienu ar notikumiem, uzdevumiem un piezīmēm. Ieraksti paliek tavā pārlūkā; dienas plānu vari sagatavot arī drukāšanai.",
-    "lastmod": "2026-12-20",
+    "lastmod": "2026-12-27",
     "canonicalPath": "/dienas-planotajs/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-20"
+    "significantModifiedAt": "2026-12-27"
   },
   {
     "url": "/dienu-skaititajs/",
@@ -1812,12 +1812,12 @@
     "indexable": true,
     "status": "ready",
     "description": "2027. gada kalendārā ir 365 dienas, un 1. janvāris ir piektdiena. Apskati Latvijas svētku dienas, ISO nedēļas un lejupielādē gada kalendāru.",
-    "lastmod": "2026-12-20",
+    "lastmod": "2026-12-27",
     "canonicalPath": "/kalendars/2027/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "view-year",
-    "significantModifiedAt": "2026-12-20"
+    "significantModifiedAt": "2026-12-27"
   },
   {
     "url": "/kalendars/2027/aprilis/",
@@ -7664,12 +7664,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Lejupielādē 2027. gada kalendāru drukāšanai A3 formātā. Izvēlies kādu no 15 dizainiem, apskati priekšskatījumu un saglabā PDF dokumentu vai augstas izšķirtspējas attēlu.",
-    "lastmod": "2026-12-20",
+    "lastmod": "2026-12-27",
     "canonicalPath": "/pdf-kalendari/2027/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "download-year",
-    "significantModifiedAt": "2026-12-20"
+    "significantModifiedAt": "2026-12-27"
   },
   {
     "url": "/pdf-kalendari/2027/aprilis/",
@@ -7734,12 +7734,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Lejupielādē 2027. gada janvāra kalendāru drukāšanai. Pieejami 15 dizaini A3 formātā ar PDF un 600 dpi attēlu katram dizainam.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-27",
     "canonicalPath": "/pdf-kalendari/2027/janvaris/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "download-month",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-27"
   },
   {
     "url": "/pdf-kalendari/2027/julijs/",
@@ -8420,12 +8420,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Uzzini par vietnes Kalendārs365 lietošanu ar tastatūru, datumu un vadīklu nosaukumiem un iespējām ziņot par piekļūstamības problēmu.",
-    "lastmod": "2026-12-12",
+    "lastmod": "2026-12-27",
     "canonicalPath": "/pieklustamiba/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-12"
+    "significantModifiedAt": "2026-12-27"
   },
   {
     "url": "/pilnmeness/",
@@ -8448,12 +8448,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Uzzini, kā Kalendārs365 glabā personīgos notikumus, piezīmes un iestatījumus un kā tiek apstrādāti vietnes pieprasījumi un saziņas dati.",
-    "lastmod": "2026-12-19",
+    "lastmod": "2026-12-27",
     "canonicalPath": "/privatuma-politika/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-19"
+    "significantModifiedAt": "2026-12-27"
   },
   {
     "url": "/pulkstena-pargriesana/",
@@ -8462,12 +8462,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kad Latvijā maina laiku un kurā virzienā pagriezt pulksteni? Apskati pāreju datumus un Latvijas laika joslu Europe/Riga.",
-    "lastmod": "2026-12-20",
+    "lastmod": "2026-12-27",
     "canonicalPath": "/pulkstena-pargriesana/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-20"
+    "significantModifiedAt": "2026-12-27"
   },
   {
     "url": "/redakcijas-politika/",
@@ -10072,12 +10072,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Skaidrojums par vietnes Kalendārs365 pārlūkā saglabātajām izvēlēm un personīgajiem plāniem. Pārvaldi izvēles un uzzini, kā izveidot datu dublējumu.",
-    "lastmod": "2026-12-26",
+    "lastmod": "2026-12-27",
     "canonicalPath": "/sikdatnu-politika/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-26"
+    "significantModifiedAt": "2026-12-27"
   },
   {
     "url": "/skolas-brivlaiki/",
@@ -10086,12 +10086,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Skolēnu brīvlaiki Latvijā 2027. gadā un 2027./2028. mācību gadā. Izvēlies klasi, apskati brīvdienas un pievieno tās savam kalendāram.",
-    "lastmod": "2026-12-20",
+    "lastmod": "2026-12-27",
     "canonicalPath": "/skolas-brivlaiki/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-school-holidays",
-    "significantModifiedAt": "2026-12-20"
+    "significantModifiedAt": "2026-12-27"
   },
   {
     "url": "/skolas-brivlaiki/2027-28/",
@@ -10226,12 +10226,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Latvijas valsts augstskolu studiju kalendārs 2027. gadam: semestri, sesijas, brīvdienas un programmu izņēmumi ar oficiālajiem avotiem.",
-    "lastmod": "2026-12-20",
+    "lastmod": "2026-12-27",
     "canonicalPath": "/studiju-kalendars/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "find-university-calendar",
-    "significantModifiedAt": "2026-12-20"
+    "significantModifiedAt": "2026-12-27"
   },
   {
     "url": "/stundu-saraksts/",
@@ -13376,13 +13376,13 @@
     "indexable": true,
     "status": "ready",
     "description": "Praktiski raksti par Latvijas svētkiem, skolas un studiju kalendāriem, laika plānošanu, debesīm un dārzu. Autors Silvis Balodis.",
-    "lastmod": "2026-12-20",
-    "contentSha256": "08c1e261ef957114b08ce0f07ddeb08bca9efe3c77b4edfa573811a0d9356666",
+    "lastmod": "2026-12-27",
+    "contentSha256": "b91121a4349a6be4e617bfafee1560d1734c22accf9ff2510da83d1afa011c2a",
     "canonicalPath": "/blogs/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "choose-guide",
-    "significantModifiedAt": "2026-12-20"
+    "significantModifiedAt": "2026-12-27"
   },
   {
     "url": "/blogs/kora-skates-diena-2027-laika-plans/",
@@ -13556,13 +13556,13 @@
     "indexable": true,
     "status": "ready",
     "description": "Kur savas augstskolas kalendārā meklēt semestra sākumu, sesiju un brīvlaiku? Salīdzini publicētos datumus ar savas programmas lekcijām un pārbaudījumiem.",
-    "lastmod": "2026-12-20",
-    "contentSha256": "8393aa5ca6ea76dfc9a30113af2f032ea2499f90066c434550360289541f6bd9",
+    "lastmod": "2026-12-27",
+    "contentSha256": "7b1d399e7f52096895d4c10806378aaac6faf1db7d40dbbb548c2adfcac1134b",
     "canonicalPath": "/blogs/studiju-kalendars-sesija-un-brivlaiks/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "read-guide",
-    "significantModifiedAt": "2026-12-20"
+    "significantModifiedAt": "2026-12-27"
   },
   {
     "url": "/blogs/gimenes-kalendars-nedelas-planosana/",

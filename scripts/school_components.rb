@@ -8,41 +8,13 @@ def school_share_button(kind, label)
   %(<button type="button" class="share-inline-button" data-share-open data-share-kind="#{h(kind)}"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 14v6a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6"/></svg><span>#{h(label)}</span></button>)
 end
 
-def university_explorer_markup
-  data = JSON.parse(File.read('_data/university-calendars.json'))
-  # Only show periods reaching the planning year. Keep the real start in the ICS.
-  data.fetch('calendars').each do |calendar|
-    calendar['events'].select! { |event| (event['end'] || event.fetch('start')) >= '2027-01-01' }
-  end
-  media = JSON.parse(File.read('_data/university-card-images.json')).fetch('photos')
-  cards = data.fetch('stateUniversities').map do |institution|
-    calendars = data.fetch('calendars').select { |item| item['id'] == institution['calendarId'] || item['id'].start_with?(institution['id'] + '-') }
-    photo = calendars.find { |item| item['photo'] }&.fetch('photo') || institution['photo']
-    image = photo && media.find { |item| item['source'] == photo['src'] }
-    illustration = if image
-      %(<figure class="school-campus#{photo['kind']=='emblem' ? ' school-campus--emblem' : ''}"><img src="#{h(image['src'])}" srcset="#{h(image['srcset'])}" sizes="(max-width:650px) calc(100vw - 36px), (max-width:1050px) 45vw, 420px" alt="#{h(photo['alt'])}" width="#{image['width']}" height="#{image['height']}" loading="lazy" decoding="async"></figure>)
-    else
-      %(<div class="school-campus school-campus--identity"><span>#{ui_icon('school')}</span><strong>#{h(institution['name'])}</strong><a href="#{h(institution['url'])}" target="_blank" rel="noopener">Augstskolas oficiālā vietne ↗</a></div>)
-    end
-    variants = calendars.each_with_index.map do |calendar, index|
-      rows = calendar.fetch('events').map do |event|
-        kind = { 'holiday'=>'Brīvlaiks / brīvdiena', 'study'=>'Studiju periods', 'exam'=>'Sesija / pārbaudījumi', 'registration'=>'Reģistrācija' }.fetch(event['kind'])
-        ongoing = event.fetch('start') < '2027-01-01'
-        ending = !ongoing && event['end'] && event['end'] != event['start'] ? " – #{Date.parse(event['end']).strftime('%d.%m.%Y.') }" : ''
-        %(<li class="school-uni-event school-uni-event--#{event['kind']}" data-uni-event-kind="#{event['kind']}"><span>#{kind}</span><strong>#{h(event['label'])}</strong><time datetime="#{ongoing ? event['end'] : event['start']}">#{ongoing ? 'Līdz ' + Date.parse(event['end']).strftime('%d.%m.%Y.') : Date.parse(event['start']).strftime('%d.%m.%Y.')}#{ending}</time>#{event['scope'] ? "<small>#{h(event['scope'])}</small>" : ''}</li>)
-      end.join
-      %(<div data-uni-variant="#{calendar['id']}"#{index.zero? ? '' : ' hidden'}><p class="school-uni-scope">#{h(calendar['scope'])}</p><ul class="school-uni-events" id="university-dates-#{h(calendar['id'])}">#{rows}</ul><button type="button" class="school-more-dates" data-more-dates hidden aria-controls="university-dates-#{h(calendar['id'])}" aria-expanded="false">Visi datumi</button><p class="school-uni-filter-empty" hidden>Šajā grafikā atlasītajam perioda veidam nav publicētu datumu.</p><div class="school-uni-actions"><a href="#{h(calendar['source']['url'])}" target="_blank" rel="noopener">Oficiālais kalendārs ↗</a><button type="button" data-uni-export="#{calendar['id']}">#{school_download_icon} Kalendārs · ICS</button>#{school_share_button("university", "Kopīgot grafiku")}</div></div>)
-    end.join
-    if calendars.empty?
-      confirmed = institution.fetch('confirmedDates', []).select { |event| event['start'] >= '2027-01-01' }.map { |event| %(<li><time datetime="#{event['start']}">#{Date.parse(event['start']).strftime('%d.%m.%Y.')}</time>#{h(event['label'])}</li>) }.join
-      variants = %(<p class="school-uni-scope">Publisks studiju brīvlaiku grafiks 2027. gadam pārbaudītajos avotos nav atrasts. Datumus precizē augstskolā.</p>)
-      variants += %(<details><summary>Apstiprinātie ievadpasākumi</summary><ul class="school-confirmed-dates">#{confirmed}</ul><p>Tie ir studiju uzsākšanas datumi, nevis brīvlaiks.</p><a href="#{h(institution['dateSource']['url'])}" target="_blank" rel="noopener">Publisko datumu avots ↗</a></details>) unless confirmed.empty?
-    end
-    picker = calendars.length > 1 ? %(<label class="school-uni-variant-label">Grafiks<select data-uni-variant-picker>#{calendars.map { |calendar| %(<option value="#{calendar['id']}">#{h(calendar['id'].end_with?('doctoral') ? 'Doktorantūras skola' : calendar['variantLabel'] || 'Vispārējais grafiks')}</option>) }.join}</select></label>) : ''
-    %(<article class="school-uni-card" id="study-#{institution['id']}" data-university="#{institution['id']}" data-uni-verified="#{!calendars.empty?}" data-uni-search="#{h(institution['name']+' '+institution['city']+' '+institution['id'])}">#{illustration}<div class="school-uni-body"><div class="school-uni-meta"><span>#{ui_icon('pin')} #{h(institution['city'])}</span><span>2027</span></div><h3>#{h(institution['name'])}</h3><span class="school-uni-status#{calendars.empty? ? ' is-pending' : ''}">#{calendars.empty? ? 'Brīvlaiku grafiks nav publicēts' : 'Oficiālā avota datumi'}</span>#{picker}#{variants}</div></article>)
-  end.join
-  payload = JSON.generate(data).gsub('<','\\u003c')
-  %(<section class="school-universities" id="augstskolas" data-university-explorer aria-labelledby="school-uni-title"><div class="school-section-heading"><div><span class="hub-kicker">STUDENTIEM · 2027</span><h2 id="school-uni-title">Augstskolas. Katram savs grafiks.</h2><p>11 valsts augstskolas no IZM saraksta. Semestri, sesijas un brīvlaiki ir norādīti atsevišķi; katras programmas grafiks var atšķirties.</p></div><a href="/studiju-kalendars/">Studiju kalendāra pārskats ↗</a></div><div class="school-uni-toolbar"><label>Augstskola<select data-uni-choice><option value="all">Visas augstskolas</option>#{data['stateUniversities'].map { |item| %(<option value="#{item['id']}">#{h(item['name'])}</option>) }.join}</select></label><label>Meklēt augstskolu vai pilsētu<input type="search" data-uni-search-input placeholder="Piemēram, Jelgava vai LU"></label><label>Perioda veids<select data-uni-kind><option value="all">Visi periodi</option><option value="holiday">Brīvlaiki un brīvdienas</option><option value="study">Studiju periodi</option><option value="exam">Sesijas un pārbaudījumi</option><option value="registration">Reģistrācija</option></select></label><label class="school-uni-check"><input type="checkbox" data-uni-verified-only> Tikai ar publicētu grafiku</label></div><p class="school-uni-result" data-uni-result role="status">Parādītas 11 augstskolas</p><div class="school-uni-grid">#{cards}</div><p class="school-empty" data-uni-empty hidden>Neviena augstskola neatbilst meklējumam. Maini nosaukumu vai filtrus.</p><aside class="school-uni-note"><strong>Sesija ir studiju pienākumu laiks.</strong><p>Eksāmenu periodu nedrīkst uzskatīt par brīvlaiku. Ja avots nenosaka vienotu brīvlaika termiņu, datumus neizsecinām. LU doktorantūrai ir atsevišķs grafiks. Privātās augstskolas, koledžas un aktuālais iestāžu statuss: <a href="#{h(data['directorySource']['registerUrl'])}" target="_blank" rel="noopener">AIKA reģistrs ↗</a>.</p><p><a href="#{h(data['directorySource']['url'])}" target="_blank" rel="noopener">IZM valsts augstskolu saraksts ↗</a></p></aside><script type="application/json" data-university-data>#{payload}</script></section>)
+require_relative 'university_explorer'
+
+def university_explorer_markup(study_page: false)
+  UniversityExplorer.section({
+    pin: ui_icon('pin'), download: school_download_icon,
+    share: school_share_button('university', 'Kopīgot grafiku')
+  }, study_page: study_page)
 end
 
 def school_period_markup(year, academic, breaks)

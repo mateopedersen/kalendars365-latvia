@@ -1,11 +1,10 @@
 {
-  "academicYear": "2026./2027.",
   "directorySource": {
     "title": "Augstākās izglītības iestādes Latvijā",
     "url": "https://www.izm.gov.lv/lv/augstakas-izglitibas-iestades",
     "registerTitle": "AIKA oficiālais augstskolu un koledžu reģistrs",
     "registerUrl": "https://eplatforma.aika.lv/index.php?r=site/hei/list",
-    "checkedAt": "2026-11-10"
+    "checkedAt": "2026-12-27"
   },
   "stateUniversities": [
     {
@@ -13,7 +12,11 @@
       "name": "Latvijas Universitāte",
       "city": "Rīga",
       "url": "https://www.lu.lv/",
-      "calendarId": "lu"
+      "calendarId": "lu",
+      "programmes": {
+        "count": 7,
+        "url": "/assets/augstskolas/lu.json?v=e94177fe6dc8"
+      }
     },
     {
       "id": "rtu",
@@ -27,36 +30,21 @@
       "name": "Vidzemes Augstskola",
       "city": "Valmiera",
       "url": "https://va.lv/",
-      "calendarId": "via"
+      "calendarId": "via",
+      "programmes": {
+        "count": 1,
+        "url": "/assets/augstskolas/via.json?v=c8ce29ad8e19"
+      }
     },
     {
       "id": "venta",
       "name": "Ventspils Augstskola",
       "city": "Ventspils",
       "url": "https://www.venta.lv/",
-      "calendarStatus": "not-found",
-      "photo": {
-        "src": "/assets/universities/venta.jpg",
-        "caption": "Ventspils Augstskolas ēka",
-        "alt": "Ventspils Augstskolas ēka Inženieru ielā",
-        "author": "Katyushka",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ventspils_University_College,_May_2014.jpg"
-      },
-      "confirmedDates": [
-        {
-          "start": "2026-08-31",
-          "label": "Pirmkursnieku rallijs"
-        },
-        {
-          "start": "2026-09-01",
-          "label": "Studiju gada atklāšana · plkst. 12.00"
-        }
-      ],
-      "dateSource": {
-        "url": "https://www.venta.lv/1-septembri-atklasim-jauno-studiju-gadu",
-        "title": "VeA 2026./2027. studiju gada atklāšana"
+      "calendarId": "venta",
+      "programmes": {
+        "count": 36,
+        "url": "/assets/augstskolas/venta.json?v=ee5aecfee0a9"
       }
     },
     {
@@ -64,7 +52,11 @@
       "name": "Daugavpils Universitāte",
       "city": "Daugavpils",
       "url": "https://du.lv/",
-      "calendarId": "du"
+      "calendarId": "du",
+      "programmes": {
+        "count": 148,
+        "url": "/assets/augstskolas/du.json?v=da4402de16f0"
+      }
     },
     {
       "id": "jvlma",
@@ -78,21 +70,33 @@
       "name": "Latvijas Biozinātņu un tehnoloģiju universitāte",
       "city": "Jelgava",
       "url": "https://www.lbtu.lv/",
-      "calendarId": "lbtu"
+      "calendarId": "lbtu",
+      "programmes": {
+        "count": 16,
+        "url": "/assets/augstskolas/lbtu.json?v=0e09546444e1"
+      }
     },
     {
       "id": "rsu",
       "name": "Rīgas Stradiņa universitāte",
       "city": "Rīga",
       "url": "https://www.rsu.lv/",
-      "calendarId": "rsu"
+      "calendarId": "rsu",
+      "programmes": {
+        "count": 1,
+        "url": "/assets/augstskolas/rsu.json?v=15e2144ee493"
+      }
     },
     {
       "id": "lka",
       "name": "Latvijas Kultūras akadēmija",
       "city": "Rīga",
       "url": "https://www.lka.edu.lv/",
-      "calendarId": "lka"
+      "calendarId": "lka",
+      "programmes": {
+        "count": 1,
+        "url": "/assets/augstskolas/lka.json?v=2f6b06fb1dc0"
+      }
     },
     {
       "id": "lma",
@@ -106,22 +110,7 @@
       "name": "Latvijas Nacionālā aizsardzības akadēmija",
       "city": "Rīga",
       "url": "https://www.naa.mil.lv/lv/studijas",
-      "calendarStatus": "not-found",
-      "confirmedDates": [
-        {
-          "start": "2026-08-24",
-          "label": "Imatrikulācija īsā cikla programmā"
-        },
-        {
-          "start": "2027-02-15",
-          "label": "Imatrikulācija pirmā cikla programmās"
-        }
-      ],
-      "dateSource": {
-        "url": "https://www.naa.mil.lv/lv/uznemsanas-noteikumi",
-        "title": "NAA uzņemšanas noteikumi 2026./2027. gadam · 10. punkts"
-      },
-      "photo": {
+      "emblem": {
         "kind": "emblem",
         "src": "/assets/universities/naa-emblem.svg",
         "caption": "Latvijas Nacionālās aizsardzības akadēmijas oficiālā emblēma. Attēls izmantots akadēmijas identificēšanai.",
@@ -131,18 +120,192 @@
         "licenseUrl": "https://commons.wikimedia.org/wiki/File:Nacion%C4%81l%C4%81_aizsardz%C4%ABbas_akad%C4%93mija_emblem.svg#Licensing",
         "pageUrl": "https://commons.wikimedia.org/wiki/File:Nacion%C4%81l%C4%81_aizsardz%C4%ABbas_akad%C4%93mija_emblem.svg",
         "officialUrl": "https://www.naa.mil.lv/lv/kontakti"
-      }
+      },
+      "calendarId": "naa"
     }
   ],
   "calendars": [
     {
       "id": "lu",
       "institution": "Latvijas Universitāte",
-      "scope": "Vispārējais studiju kalendārs. Atsevišķām fakultātēm un studiju programmām var būt savi grafiki.",
+      "scope": "Vispārējā grafikā pavasara semestris sākas 8. februārī. Doktorantūras skolai ir atsevišķs kalendārs. Izlaidumu datumi attiecas tikai uz norādītajām fakultātēm un programmām.",
       "source": {
-        "title": "2026./2027. akadēmiskā gada kalendārs",
-        "url": "https://www.lu.lv/studijas/studiju-celvedis/akademiskais-kalendars/2026/2027-akademiska-gada-kalendars/"
+        "title": "LU 2026./2027. akadēmiskā gada kalendārs",
+        "url": "https://www.lu.lv/studijas/studiju-celvedis/akademiskais-kalendars/2026/2027-akademiska-gada-kalendars/",
+        "academicYear": "2026./2027.",
+        "scope": "Studiju nedēļas, pārbaudījumi, reģistrācija un brīvdienas. Vasaras studijas ir paredzētas tikai daļā programmu."
       },
+      "sources": [
+        {
+          "title": "LU 2026./2027. akadēmiskā gada kalendārs",
+          "url": "https://www.lu.lv/studijas/studiju-celvedis/akademiskais-kalendars/2026/2027-akademiska-gada-kalendars/",
+          "academicYear": "2026./2027.",
+          "scope": "Studiju nedēļas, pārbaudījumi, reģistrācija un brīvdienas. Vasaras studijas ir paredzētas tikai daļā programmu."
+        },
+        {
+          "title": "LU Ekonomikas un sociālo zinātņu fakultātes ziemas izlaidumi 2027. gada 5. februārī",
+          "url": "https://eszf.lu.lv/notikumi/notikums/e/ekonomikas-un-socialo-zinatnu-fakultates-ziemas-izlaidumi-2/",
+          "academicYear": "2026./2027.",
+          "scope": "Fakultātes ziemas izlaidumu laiki pa studiju vietām un programmām."
+        },
+        {
+          "title": "LU Izglītības zinātņu un psiholoģijas fakultātes ziemas izlaidumi 2027. gada februārī",
+          "url": "https://izpf.lu.lv/par-mums/zinas/zina/t/112401/",
+          "academicYear": "2026./2027.",
+          "scope": "Izlaidumu laiki 22. un 23. februārī pa programmām un studiju vietām."
+        },
+        {
+          "title": "LU Eksakto zinātņu un tehnoloģiju fakultātes izlaidums 2027. gada 17. jūnijā",
+          "url": "https://eztf.lu.lv/izstrade/eksakto-zinatnu-un-tehnologiju-fakultate/notikumi/notikums/e/eztf-izlaidums-2027/",
+          "academicYear": "2026./2027.",
+          "scope": "Ģeogrāfijas, ģeoloģijas un vides zinātnes studiju programmu absolventiem."
+        }
+      ],
+      "events": [
+        {
+          "kind": "holiday",
+          "label": "Ziemassvētku un Jaungada brīvdienas",
+          "start": "2026-12-21",
+          "end": "2027-01-03",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "exam",
+          "label": "Rudens semestra individuālās studijas un pārbaudījumi",
+          "start": "2027-01-04",
+          "end": "2027-01-30",
+          "scope": "Rudens semestra pēdējā diena ir sestdiena, 30. janvāris.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "registration",
+          "label": "Reģistrācija pavasara semestrim",
+          "start": "2027-02-02",
+          "end": "2027-02-07",
+          "scope": "Reģistrācijas nedēļa sākas otrdienā.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "graduation",
+          "label": "ESZF izlaidums Aspazijas bulvāra programmu absolventiem",
+          "start": "2027-02-05",
+          "scope": "Ekonomikas un sociālo zinātņu fakultātes programmām, kuru studijas notika Aspazijas bulvārī 5. Izlaidums LU Lielajā aulā, Raiņa bulvārī 19, Rīgā.",
+          "sourceIndex": 1,
+          "timeStart": "10:00"
+        },
+        {
+          "kind": "graduation",
+          "label": "ESZF izlaidums Lauvas ielas un LU filiāļu programmu absolventiem",
+          "start": "2027-02-05",
+          "scope": "Ekonomikas un sociālo zinātņu fakultātes programmām, kuru studijas notika Lauvas ielā 4 un LU filiālēs. Izlaidums LU Lielajā aulā, Raiņa bulvārī 19, Rīgā.",
+          "sourceIndex": 1,
+          "timeStart": "13:00"
+        },
+        {
+          "kind": "graduation",
+          "label": "ESZF izlaidums programmas “Sabiedrības vadība” maģistrantiem",
+          "start": "2027-02-05",
+          "scope": "Tikai tiesībaizsardzības, kriminālsodu izpildes un glābšanas dienestu vadības apakšprogrammai. LU Lielajā aulā, Raiņa bulvārī 19, Rīgā.",
+          "sourceIndex": 1,
+          "timeStart": "15:00"
+        },
+        {
+          "kind": "study",
+          "label": "Pavasara semestra studijas līdz Lieldienu brīvdienām",
+          "start": "2027-02-08",
+          "end": "2027-03-21",
+          "scope": "Pirmās sešas studiju nedēļas.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "graduation",
+          "label": "IZPF izlaidums skolotājiem, sporta treneriem un izglītības zinātņu maģistriem",
+          "start": "2027-02-22",
+          "scope": "Programmu “Sporta treneris” (Rīga), “Skolotājs”, “Latviešu valodas kā svešvalodas skolotājs” un “Izglītības zinātnes” absolventiem. LU Lielajā aulā, Raiņa bulvārī 19, Rīgā.",
+          "sourceIndex": 2,
+          "timeStart": "10:00"
+        },
+        {
+          "kind": "graduation",
+          "label": "IZPF izlaidums psiholoģijas un mākslas programmu absolventiem",
+          "start": "2027-02-22",
+          "scope": "Psiholoģijas bakalaura un profesionālās maģistra programmas, kā arī mākslas profesionālās bakalaura programmas absolventiem. LU Lielajā aulā, Raiņa bulvārī 19, Rīgā.",
+          "sourceIndex": 2,
+          "timeStart": "13:00"
+        },
+        {
+          "kind": "graduation",
+          "label": "IZPF izlaidums Rīgā studējušajiem pirmsskolas skolotājiem",
+          "start": "2027-02-22",
+          "scope": "Īsā cikla programma “Pirmsskolas skolotājs”. LU Lielajā aulā, Raiņa bulvārī 19, Rīgā.",
+          "sourceIndex": 2,
+          "timeStart": "16:00"
+        },
+        {
+          "kind": "graduation",
+          "label": "IZPF izlaidums sākumizglītības skolotājiem un Kuldīgas sporta treneriem",
+          "start": "2027-02-23",
+          "scope": "Programmu “Sākumizglītības skolotājs” (Rīga, Bauska, Cēsis, Kuldīga un Tukums) un “Sporta treneris” (Kuldīga) absolventiem. LU Lielajā aulā, Raiņa bulvārī 19, Rīgā.",
+          "sourceIndex": 2,
+          "timeStart": "10:00"
+        },
+        {
+          "kind": "graduation",
+          "label": "IZPF izlaidums Jēkabpilī, Kuldīgā un Tukumā studējušajiem pirmsskolas skolotājiem",
+          "start": "2027-02-23",
+          "scope": "Īsā cikla programma “Pirmsskolas skolotājs”. LU Lielajā aulā, Raiņa bulvārī 19, Rīgā.",
+          "sourceIndex": 2,
+          "timeStart": "13:00"
+        },
+        {
+          "kind": "graduation",
+          "label": "IZPF izlaidums Bauskā un Cēsīs studējušajiem pirmsskolas skolotājiem",
+          "start": "2027-02-23",
+          "scope": "Īsā cikla programma “Pirmsskolas skolotājs”. LU Lielajā aulā, Raiņa bulvārī 19, Rīgā.",
+          "sourceIndex": 2,
+          "timeStart": "16:00"
+        },
+        {
+          "kind": "holiday",
+          "label": "Lieldienu brīvdienas",
+          "start": "2027-03-22",
+          "end": "2027-03-29",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Pavasara semestra studijas pēc Lieldienu brīvdienām",
+          "start": "2027-03-30",
+          "end": "2027-06-06",
+          "scope": "No 7. līdz 16. studiju nedēļai.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "exam",
+          "label": "Pavasara semestra individuālās studijas un pārbaudījumi",
+          "start": "2027-06-07",
+          "end": "2027-07-04",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "graduation",
+          "label": "Ģeogrāfijas, ģeoloģijas un vides zinātnes programmu izlaidums",
+          "start": "2027-06-17",
+          "scope": "Eksakto zinātņu un tehnoloģiju fakultātē no plkst. 14 līdz 16.",
+          "sourceIndex": 3,
+          "timeStart": "14:00",
+          "timeEnd": "16:00"
+        },
+        {
+          "kind": "study",
+          "label": "Vasaras studijas",
+          "start": "2027-07-05",
+          "end": "2027-08-29",
+          "scope": "Tikai tad, ja tās paredz studiju programma.",
+          "sourceIndex": 0
+        }
+      ],
+      "checkedAt": "2026-12-27",
       "photo": {
         "src": "/assets/universities/lu.jpg",
         "caption": "Latvijas Universitātes centrālā ēka",
@@ -151,128 +314,159 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "pageUrl": "https://commons.wikimedia.org/wiki/File:Latvijas_Universit%C4%81tes_centr%C4%81l%C4%81_%C4%93ka.JPG"
-      },
-      "events": [
-        {
-          "kind": "registration",
-          "label": "Rudens reģistrācijas nedēļa",
-          "start": "2026-08-24",
-          "end": "2026-08-30"
-        },
-        {
-          "kind": "study",
-          "label": "Rudens semestra studijas",
-          "start": "2026-08-31",
-          "end": "2026-12-20"
-        },
-        {
-          "kind": "holiday",
-          "label": "Ziemassvētku un Jaungada brīvdienas",
-          "start": "2026-12-21",
-          "end": "2027-01-03"
-        },
-        {
-          "kind": "exam",
-          "label": "Individuālās studijas un eksāmenu sesija",
-          "start": "2027-01-04",
-          "end": "2027-01-30"
-        },
-        {
-          "kind": "registration",
-          "label": "Pavasara semestra reģistrācijas nedēļa",
-          "start": "2027-02-02",
-          "end": "2027-02-07"
-        },
-        {
-          "kind": "study",
-          "label": "Pavasara semestra studijas",
-          "start": "2027-02-08",
-          "end": "2027-03-21"
-        },
-        {
-          "kind": "holiday",
-          "label": "Lieldienu brīvdienas",
-          "start": "2027-03-22",
-          "end": "2027-03-29"
-        },
-        {
-          "kind": "study",
-          "label": "Pavasara semestra studijas",
-          "start": "2027-03-30",
-          "end": "2027-06-06"
-        },
-        {
-          "kind": "exam",
-          "label": "Individuālās studijas un eksāmenu sesija",
-          "start": "2027-06-07",
-          "end": "2027-07-04"
-        },
-        {
-          "kind": "study",
-          "label": "Vasaras studijas, ja paredz studiju programma",
-          "start": "2027-07-05",
-          "end": "2027-08-29",
-          "scope": "Tikai programmās, kurām paredzētas vasaras studijas."
-        }
-      ],
-      "checkedAt": "2026-11-10"
+      }
     },
     {
       "id": "lu-doctoral",
       "institution": "LU Doktorantūras skola",
-      "scope": "Doktorantūras studiju un pētniecības grafiks; tas neaizstāj LU vispārējo kalendāru.",
+      "scope": "LU Doktorantūras skolā studiju un pētniecības posmi atšķiras no vispārējā LU grafika. Pavasara semestris turpinās arī pēc vasaras brīvlaika.",
       "source": {
-        "title": "Doktorantūras akadēmiskā gada kalendārs",
-        "url": "https://doktorantura.lu.lv/en/study-and-research/doctoral-studies/academic-year-calendar/"
+        "title": "LU Doktorantūras skolas 2026./2027. akadēmiskā gada plānojums",
+        "url": "https://doktorantura.lu.lv/studijas-un-petnieciba/studijas-doktorantura/akademiska-gada-kalendars/",
+        "academicYear": "2026./2027.",
+        "scope": "Doktorantu reģistrācija, studijas, pētniecība un brīvlaiks."
       },
+      "sources": [
+        {
+          "title": "LU Doktorantūras skolas 2026./2027. akadēmiskā gada plānojums",
+          "url": "https://doktorantura.lu.lv/studijas-un-petnieciba/studijas-doktorantura/akademiska-gada-kalendars/",
+          "academicYear": "2026./2027.",
+          "scope": "Doktorantu reģistrācija, studijas, pētniecība un brīvlaiks."
+        }
+      ],
       "events": [
         {
-          "kind": "registration",
-          "label": "Rudens reģistrācijas nedēļa",
-          "start": "2026-09-28",
-          "end": "2026-10-04"
-        },
-        {
           "kind": "study",
-          "label": "Studijas un pētniecība",
+          "label": "Rudens semestra studijas un pētniecība",
           "start": "2026-10-05",
-          "end": "2027-02-21"
+          "end": "2027-02-21",
+          "sourceIndex": 0
         },
         {
           "kind": "registration",
-          "label": "Pavasara reģistrācijas nedēļa",
+          "label": "Doktorantu reģistrācija pavasara semestrim",
           "start": "2027-02-22",
-          "end": "2027-02-28"
+          "end": "2027-02-28",
+          "sourceIndex": 0
         },
         {
           "kind": "study",
-          "label": "Studijas un pētniecība",
+          "label": "Pavasara semestra studijas un pētniecība",
           "start": "2027-03-01",
-          "end": "2027-08-01"
+          "end": "2027-08-01",
+          "sourceIndex": 0
         },
         {
           "kind": "holiday",
-          "label": "Vasaras brīvdienas",
+          "label": "Doktorantu vasaras brīvlaiks",
           "start": "2027-08-02",
-          "end": "2027-08-29"
+          "end": "2027-08-29",
+          "sourceIndex": 0
         },
         {
           "kind": "study",
-          "label": "Studijas un pētniecība",
+          "label": "Studijas un pētniecība pēc vasaras brīvlaika",
           "start": "2027-08-30",
-          "end": "2027-09-26"
+          "end": "2027-09-26",
+          "scope": "Vēl pavasara semestra ietvaros.",
+          "sourceIndex": 0
         }
       ],
-      "checkedAt": "2026-11-10"
+      "checkedAt": "2026-12-27",
+      "variantLabel": "Doktorantūras skola"
     },
     {
       "id": "rtu",
       "institution": "Rīgas Tehniskā universitāte",
-      "scope": "Vispārējais studiju gada kalendārs; fakultāšu, programmu un nodarbību grafiki var atšķirties.",
+      "scope": "Semestra sākuma un beigu datumi ietver arī attiecīgā semestra brīvdienas. Eksāmenu laiki jāskatās savas programmas grafikā.",
       "source": {
-        "title": "RTU studiju gada kalendārs",
-        "url": "https://www.rtu.lv/lv/studijas/studiju-gada-kalendars"
+        "title": "RTU 2026./2027. studiju gada darba grafiks",
+        "url": "https://www.rtu.lv/lv/studijas/studiju-gada-kalendars",
+        "academicYear": "2026./2027.",
+        "scope": "Rudens, pavasara un vasaras semestris, ziemas un pavasara brīvdienas."
       },
+      "sources": [
+        {
+          "title": "RTU 2026./2027. studiju gada darba grafiks",
+          "url": "https://www.rtu.lv/lv/studijas/studiju-gada-kalendars",
+          "academicYear": "2026./2027.",
+          "scope": "Rudens, pavasara un vasaras semestris, ziemas un pavasara brīvdienas."
+        },
+        {
+          "title": "RTU 2026./2027. studiju gada kalendārs angļu valodā",
+          "url": "https://www.rtu.lv/en/studies/academic-calendar-1",
+          "academicYear": "2026./2027.",
+          "scope": "Pavasara semestra iepazīšanās nedēļa."
+        },
+        {
+          "title": "RTU Liepājas akadēmijas ziemas izlaidumi 2027. gada 22. janvārī",
+          "url": "https://www.rtu.lv/lv/liepaja/par-mums-liepaja/kalendars--/atvert/ziemas-izlaidums-2027",
+          "academicYear": "2026./2027.",
+          "scope": "Tikai RTU Liepājas akadēmijas paziņojumā minēto programmu absolventiem."
+        }
+      ],
+      "events": [
+        {
+          "kind": "holiday",
+          "label": "Ziemas brīvdienas",
+          "start": "2026-12-28",
+          "end": "2027-01-03",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Rudens semestris",
+          "start": "2026-08-31",
+          "end": "2027-01-24",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Iepazīšanās nedēļa pirms pavasara semestra",
+          "start": "2027-01-18",
+          "end": "2027-01-22",
+          "scope": "RTU angļu valodas kalendārā norādītā “Orientation Week”.",
+          "sourceIndex": 1
+        },
+        {
+          "kind": "graduation",
+          "label": "Liepājas akadēmijas izlaidums skolotājiem, datorzinātņu un vadības programmu absolventiem",
+          "start": "2027-01-22",
+          "scope": "Programmām “Pirmsskolas skolotājs”, “Sākumizglītības skolotājs”, “Skolotājs”, “Datorzinātnes”, “Uzņēmējdarbība un vadīšana” un “Biznesa un organizācijas vadība”. Lielajā ielā 14, Liepājā.",
+          "sourceIndex": 2,
+          "timeStart": "12:00"
+        },
+        {
+          "kind": "graduation",
+          "label": "Liepājas akadēmijas izlaidums sociālā darba un logopēdijas programmu absolventiem",
+          "start": "2027-01-22",
+          "scope": "Programmām “Sociālais darbinieks”, “Logopēdija” un “Sociālā darba vadība”. Lielajā ielā 14, Liepājā.",
+          "sourceIndex": 2,
+          "timeStart": "15:00"
+        },
+        {
+          "kind": "study",
+          "label": "Pavasara semestris",
+          "start": "2027-01-25",
+          "end": "2027-06-20",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "holiday",
+          "label": "Pavasara brīvdienas",
+          "start": "2027-03-22",
+          "end": "2027-03-29",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Vasaras semestris",
+          "start": "2027-06-28",
+          "end": "2027-08-22",
+          "sourceIndex": 0
+        }
+      ],
+      "checkedAt": "2026-12-27",
       "photo": {
         "src": "/assets/universities/rtu.jpg",
         "caption": "RTU galvenā pilsētiņa Ķīpsalā",
@@ -281,211 +475,135 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "pageUrl": "https://commons.wikimedia.org/wiki/File:Riga_Technical_University.jpg"
-      },
-      "events": [
-        {
-          "kind": "study",
-          "label": "Rudens semestris",
-          "start": "2026-08-31",
-          "end": "2027-01-24"
-        },
-        {
-          "kind": "holiday",
-          "label": "Ziemas brīvdienas",
-          "start": "2026-12-28",
-          "end": "2027-01-03"
-        },
-        {
-          "kind": "study",
-          "label": "Pavasara semestris",
-          "start": "2027-01-25",
-          "end": "2027-03-21"
-        },
-        {
-          "kind": "holiday",
-          "label": "Pavasara brīvdienas",
-          "start": "2027-03-22",
-          "end": "2027-03-29"
-        },
-        {
-          "kind": "study",
-          "label": "Pavasara semestris",
-          "start": "2027-03-30",
-          "end": "2027-06-20"
-        },
-        {
-          "kind": "study",
-          "label": "Vasaras semestris",
-          "start": "2027-06-28",
-          "end": "2027-08-22"
-        }
-      ],
-      "checkedAt": "2026-11-10"
+      }
     },
     {
-      "id": "rsu",
-      "institution": "Rīgas Stradiņa universitāte",
-      "scope": "Vispārējais grafiks; Medicīnas fakultātes 6. kursam un noslēguma gadiem pārbaudi atsevišķos RSU ierakstus. Izņēmumi norādīti pie katra perioda.",
+      "id": "via",
+      "institution": "Vidzemes Augstskola",
+      "scope": "No 25. janvāra līdz 7. februārim lekcijas nav plānotas. Ārvalstu un apmaiņas studentu ievadnedēļa ir no 1. līdz 7. februārim. Pārbaudījumi notiek kursu noslēgumā, tāpēc visai augstskolai nav vienotas eksāmenu sesijas.",
       "source": {
-        "title": "RSU akadēmiskais kalendārs 2026/2027",
-        "url": "https://www.rsu.lv/akademiskais-kalendars/26"
-      },
-      "photo": {
-        "src": "/assets/universities/rsu.jpg",
-        "caption": "Rīgas Stradiņa universitātes galvenā ēka",
-        "alt": "Rīgas Stradiņa universitātes galvenās ēkas fasāde",
-        "author": "Rīgas pašvaldības aģentūra Rīgas investīciju un tūrisma aģentūra",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:RSU-campus.jpg"
+        "title": "ViA 2026./2027. akadēmiskā gada grafiks un reģistrācija 2027. gada rudenim",
+        "url": "https://va.lv/images/2024/Studiju%20grupa/Citi%20studiju%20procesi/ViA_studiju_kalen_grafiks_2026-2027-APST-red25052026.pdf",
+        "scope": "2026. gada 25. maija rīkojuma Nr. 4-5/212 pielikums. Semestri, reģistrācijas nedēļas, ziemas brīvlaiks un dienas bez plānotām lekcijām."
       },
       "events": [
+        {
+          "kind": "holiday",
+          "label": "Ziemas brīvlaiks",
+          "start": "2026-12-23",
+          "end": "2027-01-03",
+          "sourceIndex": 0
+        },
         {
           "kind": "study",
           "label": "Rudens semestris",
           "start": "2026-09-01",
           "end": "2027-01-24",
-          "scope": "Visiem, izņemot Medicīnas fakultātes 6. studiju gadu."
+          "sourceIndex": 0
+        },
+        {
+          "kind": "registration",
+          "label": "Reģistrēšanās pavasara semestrim",
+          "start": "2027-01-18",
+          "end": "2027-01-24",
+          "scope": "Reģistrācija noslēdzas rudens semestra pēdējā dienā.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Nedēļa bez lekcijām pēc rudens semestra",
+          "start": "2027-01-25",
+          "end": "2027-01-31",
+          "scope": "Augstskola šajā laikā neplāno lekcijas. Grafiks to nenosauc par brīvlaiku.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Nedēļa bez lekcijām pirms pavasara semestra",
+          "start": "2027-02-01",
+          "end": "2027-02-07",
+          "scope": "Ārvalstu un apmaiņas programmu studentiem šajā laikā paredzēts ievads studijās.",
+          "sourceIndex": 0
         },
         {
           "kind": "study",
           "label": "Pavasara semestris",
-          "start": "2027-02-01",
-          "end": "2027-06-27",
-          "scope": "Visiem, izņemot pēdējā gada pamatstudiju un maģistra programmu studentus."
+          "start": "2027-02-08",
+          "end": "2027-06-30",
+          "scope": "Pārbaudījumu datumus nosaka katram studiju kursam atsevišķi.",
+          "sourceIndex": 0
         },
         {
           "kind": "holiday",
-          "label": "Ziemas brīvlaiks",
-          "start": "2026-12-24",
-          "end": "2027-01-03"
+          "label": "Lielā piektdiena",
+          "start": "2027-03-26",
+          "sourceIndex": 0
         },
         {
           "kind": "holiday",
-          "label": "Brīvā nedēļa",
-          "start": "2027-01-25",
-          "end": "2027-01-31"
+          "label": "Pirmās Lieldienas",
+          "start": "2027-03-28",
+          "sourceIndex": 0
         },
         {
           "kind": "holiday",
-          "label": "Pavasara brīvlaiks",
-          "start": "2027-03-22",
-          "end": "2027-03-29",
-          "scope": "Visiem, izņemot Medicīnas fakultātes 6. kursu."
+          "label": "Otrās Lieldienas",
+          "start": "2027-03-29",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "holiday",
+          "label": "Darba svētki",
+          "start": "2027-05-01",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "holiday",
+          "label": "Latvijas Republikas Neatkarības atjaunošanas diena",
+          "start": "2027-05-04",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "registration",
+          "label": "Reģistrēšanās 2027./2028. gada rudens semestrim",
+          "start": "2027-06-21",
+          "end": "2027-06-30",
+          "scope": "Reģistrēšanās attiecas uz nākamo rudens semestri. Tā nav jauno studentu uzņemšana.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "graduation",
+          "label": "Vidzemes Augstskolas izlaidums",
+          "start": "2027-06-22",
+          "scope": "Izlaiduma dienā lekcijas nav plānotas.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "holiday",
+          "label": "Līgo diena",
+          "start": "2027-06-23",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "holiday",
+          "label": "Jāņu diena",
+          "start": "2027-06-24",
+          "sourceIndex": 0
         }
       ],
-      "checkedAt": "2026-11-10"
-    },
-    {
-      "id": "du",
-      "institution": "Daugavpils Universitāte",
-      "scope": "Oficiālajā kalendārā studiju, pārbaudījumu un brīvlaika periodi norādīti atsevišķi.",
-      "source": {
-        "title": "DU 2026/2027. studiju gada akadēmiskais kalendārs",
-        "url": "https://du.lv/en/studies/academic-calendar/"
-      },
-      "photo": {
-        "src": "/assets/universities/du.jpg",
-        "caption": "Daugavpils Universitātes galvenā fasāde",
-        "alt": "Daugavpils Universitātes galvenās ēkas fasāde",
-        "author": "Alma Pater",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Daugavpils_University.JPG"
-      },
-      "events": [
+      "checkedAt": "2026-12-27",
+      "sources": [
         {
-          "kind": "study",
-          "label": "Rudens semestra studijas",
-          "start": "2026-09-01",
-          "end": "2026-12-20"
+          "title": "ViA 2026./2027. akadēmiskā gada grafiks un reģistrācija 2027. gada rudenim",
+          "url": "https://va.lv/images/2024/Studiju%20grupa/Citi%20studiju%20procesi/ViA_studiju_kalen_grafiks_2026-2027-APST-red25052026.pdf",
+          "scope": "2026. gada 25. maija rīkojuma Nr. 4-5/212 pielikums. Semestri, reģistrācijas nedēļas, ziemas brīvlaiks un dienas bez plānotām lekcijām."
         },
         {
-          "kind": "exam",
-          "label": "Pārbaudījumu un gala eksāmenu laiks",
-          "start": "2026-12-21",
-          "end": "2027-01-12"
-        },
-        {
-          "kind": "holiday",
-          "label": "Ziemas brīvlaiks",
-          "start": "2027-01-13",
-          "end": "2027-01-24"
-        },
-        {
-          "kind": "study",
-          "label": "Pavasara semestra studijas",
-          "start": "2027-01-25",
-          "end": "2027-05-16"
-        },
-        {
-          "kind": "exam",
-          "label": "Pārbaudījumu un gala eksāmenu laiks",
-          "start": "2027-05-17",
-          "end": "2027-06-16"
+          "title": "ViA studiju ceļvedis par pārbaudījumu kārtību",
+          "url": "https://va.lv/en/studies/study-guide",
+          "scope": "Atsevišķu eksāmenu nedēļu vietā studenti pārbaudījumus kārto, noslēdzot katru kursu."
         }
       ],
-      "checkedAt": "2026-11-10"
-    },
-    {
-      "id": "lbtu",
-      "institution": "Latvijas Biozinātņu un tehnoloģiju universitāte",
-      "scope": "Studiju, sesiju un ziemas brīvlaika datumi no LBTU publicētā grafika. Vasaras brīvlaiks norādīts pēc studiju plāna; vienots datumu diapazons nav publicēts.",
-      "source": {
-        "title": "LBTU nodarbību grafiki un 2026/2027 studiju gada iedalījums",
-        "url": "https://www.lbtu.lv/lv/nodarbibu-grafiki"
-      },
-      "photo": {
-        "src": "/assets/universities/lbtu.jpg",
-        "caption": "Jelgavas pils, LBTU vēsturiskais komplekss",
-        "alt": "Jelgavas pils pie Lielupes",
-        "author": "Dejelnieks",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:JelgavaPalace2024.jpg"
-      },
-      "events": [
-        {
-          "kind": "study",
-          "label": "Rudens semestra studijas",
-          "start": "2026-09-01",
-          "end": "2026-12-21"
-        },
-        {
-          "kind": "exam",
-          "label": "Individuālās studijas un pārbaudījumi",
-          "start": "2026-12-22",
-          "end": "2027-01-22"
-        },
-        {
-          "kind": "holiday",
-          "label": "Ziemas brīvlaiks",
-          "start": "2027-01-25",
-          "end": "2027-01-31"
-        },
-        {
-          "kind": "study",
-          "label": "Pavasara semestra studijas",
-          "start": "2027-02-01",
-          "end": "2027-05-21"
-        },
-        {
-          "kind": "exam",
-          "label": "Individuālās studijas un pārbaudījumi",
-          "start": "2027-05-24",
-          "end": "2027-06-18"
-        }
-      ],
-      "checkedAt": "2026-11-10"
-    },
-    {
-      "id": "via",
-      "institution": "Vidzemes Augstskola",
-      "scope": "Kalendārais grafiks nosaka semestra periodu un datumus, kad lekcijas netiek plānotas; atsevišķi pasākumi nav automātiski brīvlaiks.",
-      "source": {
-        "title": "ViA studiju kalendārais grafiks 2026./2027. akadēmiskajam gadam",
-        "url": "https://va.lv/images/2024/Studiju%20grupa/Citi%20studiju%20procesi/ViA_studiju_kalen_grafiks_2026-2027-APST-red25052026.pdf"
-      },
       "photo": {
         "src": "/assets/universities/via.jpg",
         "caption": "Vidzemes Augstskolas galvenā ēka Valmierā",
@@ -494,188 +612,353 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "pageUrl": "https://commons.wikimedia.org/wiki/File:Vidzeme_University_of_Applied_Sciences.jpg"
+      }
+    },
+    {
+      "id": "venta",
+      "institution": "Ventspils Augstskola",
+      "variantLabel": "Rudens semestra noslēgums",
+      "scope": "Janvāris ir rudens semestra noslēgums. Izvēlies programmu un kursu, lai redzētu konkrētās grupas nodarbības un pārbaudījumus. Izmaiņas pārbaudi VeA nodarbību plānā vai Moodle. Studiju nodaļas e-pasts ir studijas@venta.lv.",
+      "source": {
+        "title": "VeA nodarbību plāns 2026./2027. gada rudens semestrim",
+        "url": "https://docs.google.com/spreadsheets/d/1TzDadICA48W1HEACh0Q8Z-ojiicbGn4q_RpqNj0zAcw/edit?usp=sharing",
+        "scope": "Pirmajā cilnē dots nedēļu dalījums un svētku dienas. Katras grupas cilnē zem nodarbībām ir pārbaudījumu tabula."
       },
+      "sources": [
+        {
+          "title": "VeA nodarbību plāns 2026./2027. gada rudens semestrim",
+          "url": "https://docs.google.com/spreadsheets/d/1TzDadICA48W1HEACh0Q8Z-ojiicbGn4q_RpqNj0zAcw/edit?usp=sharing",
+          "scope": "Pirmajā cilnē dots nedēļu dalījums un svētku dienas. Katras grupas cilnē zem nodarbībām ir pārbaudījumu tabula."
+        },
+        {
+          "title": "VeA informācija, uzsākot studijas 2026./2027. gadā",
+          "url": "https://www.venta.lv/augstskola/noderigi-uzsakot-studijas",
+          "scope": "Sadaļā “Nodarbību laiki” augstskola publicē saiti uz aktuālo grafiku un brīdina par iespējamām izmaiņām."
+        },
+        {
+          "title": "VeA studiju kārtības nolikums",
+          "url": "https://irp.cdn-website.com/f6b5d556/files/uploaded/Nolikums+par+studiju+k%C4%81rt%C4%ABbu+Ventspils+Augstskol%C4%81_25-25.pdf",
+          "scope": "4.1.3. un 4.1.16. punkts par rektora apstiprināto gada plānu un nodarbību grafika publicēšanu."
+        },
+        {
+          "title": "VeA uzņemšanas kārtība 2027./2028. gadam",
+          "url": "https://irp.cdn-website.com/f6b5d556/files/uploaded/Uznemsanas_noteikumi_LV_2027-28-8c02b295.pdf",
+          "scope": "Pamatstudiju un maģistra studiju vispārīgie noteikumi. Gada sākumu saskaņā ar 1.19. punktu nosaka rektors."
+        },
+        {
+          "title": "VeA Moodle studiju vide",
+          "url": "https://learn.venta.lv/?lang=lv",
+          "scope": "Studējošajiem pieejamā informācija par kursiem un nodarbībām."
+        },
+        {
+          "title": "VeA Studiju nodaļa",
+          "url": "https://www.venta.lv/augstskola/kontakti",
+          "scope": "Jautājumi par studijām. E-pasts studijas@venta.lv, tālrunis +371 63629646."
+        }
+      ],
       "events": [
         {
+          "kind": "holiday",
+          "label": "Jaungada diena",
+          "start": "2027-01-01",
+          "sourceIndex": 0
+        },
+        {
           "kind": "study",
-          "label": "Rudens semestris",
-          "start": "2026-09-01",
-          "end": "2027-01-24"
+          "label": "Rudens semestra 17. nedēļa",
+          "start": "2027-01-04",
+          "end": "2027-01-10",
+          "scope": "Nepāra nedēļa.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Rudens semestra 18. nedēļa",
+          "start": "2027-01-11",
+          "end": "2027-01-17",
+          "scope": "Pāra nedēļa.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Rudens semestra 19. nedēļa",
+          "start": "2027-01-18",
+          "end": "2027-01-24",
+          "scope": "Nepāra nedēļa.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Rudens semestra 20. nedēļa",
+          "start": "2027-01-25",
+          "end": "2027-01-31",
+          "scope": "Pāra nedēļa.",
+          "sourceIndex": 0
+        }
+      ],
+      "checkedAt": "2026-12-27",
+      "photo": {
+        "src": "/assets/universities/venta.jpg",
+        "caption": "Ventspils Augstskolas ēka",
+        "alt": "Ventspils Augstskolas ēka Inženieru ielā",
+        "author": "Katyushka",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ventspils_University_College,_May_2014.jpg"
+      }
+    },
+    {
+      "id": "du",
+      "institution": "Daugavpils Universitāte",
+      "scope": "DU vispārējais akadēmiskais kalendārs. Konkrētai programmai un studiju gadam pārbaudījumi vai prakse var būt citā laikā. Detalizētajā grafikā katrai grupai paredzēta atsevišķa aile.",
+      "source": {
+        "title": "DU 2026./2027. studiju gada akadēmiskais kalendārs",
+        "url": "https://du.lv/en/studies/academic-calendar/",
+        "academicYear": "2026./2027.",
+        "scope": "Vispārējais studiju, pārbaudījumu un brīvlaika grafiks angļu valodā."
+      },
+      "sources": [
+        {
+          "title": "DU 2026./2027. studiju gada akadēmiskais kalendārs",
+          "url": "https://du.lv/en/studies/academic-calendar/",
+          "academicYear": "2026./2027.",
+          "scope": "Vispārējais studiju, pārbaudījumu un brīvlaika grafiks angļu valodā."
+        },
+        {
+          "title": "DU 2026./2027. studiju gada grafiki pa programmām",
+          "url": "https://du.lv/wp-content/uploads/2026/11/DU_studiju_grafiki_2026_2027_studiju-gadam_ar-izmainam-05.10.2026.pdf",
+          "academicYear": "2026./2027.",
+          "scope": "Pamatstudiju, maģistrantūras, doktorantūras un viengadīgās programmas “Skolotājs” grafiki latviešu valodā."
+        }
+      ],
+      "events": [
+        {
+          "kind": "exam",
+          "label": "Rudens semestra pārbaudījumi un gala eksāmeni",
+          "start": "2026-12-21",
+          "end": "2027-01-12",
+          "sourceIndex": 0
         },
         {
           "kind": "holiday",
           "label": "Ziemas brīvlaiks",
-          "start": "2026-12-23",
-          "end": "2027-01-03"
-        },
-        {
-          "kind": "study",
-          "label": "Pavasara semestris",
-          "start": "2027-02-08",
-          "end": "2027-06-30"
-        },
-        {
-          "kind": "holiday",
-          "label": "Lielā piektdiena",
-          "start": "2027-03-26"
-        },
-        {
-          "kind": "holiday",
-          "label": "Pirmās Lieldienas",
-          "start": "2027-03-28"
-        },
-        {
-          "kind": "holiday",
-          "label": "Otrās Lieldienas",
-          "start": "2027-03-29"
-        },
-        {
-          "kind": "holiday",
-          "label": "Latvijas Republikas Neatkarības atjaunošanas diena",
-          "start": "2027-05-04"
-        },
-        {
-          "kind": "holiday",
-          "label": "Līgo diena un Jāņu diena",
-          "start": "2027-06-23",
-          "end": "2027-06-24"
-        }
-      ],
-      "checkedAt": "2026-11-10"
-    },
-    {
-      "id": "lka",
-      "institution": "Latvijas Kultūras akadēmija",
-      "scope": "Bakalaura pārbaudījumu sesijas un akadēmiskās izcilības nedēļas nav pielīdzināmas brīvlaikam. Maģistra programmu pārbaudījumi var notikt studiju laikā.",
-      "source": {
-        "title": "LKA studiju kalendārs 2026./2027. gadam",
-        "url": "https://www.lka.edu.lv/lv/akademijas-studentiem/studiju-process/sk/"
-      },
-      "events": [
-        {
-          "kind": "registration",
-          "label": "Rudens reģistrācijas nedēļa",
-          "start": "2026-08-24",
-          "end": "2026-08-30"
-        },
-        {
-          "kind": "study",
-          "label": "Rudens semestra studijas",
-          "start": "2026-08-31",
-          "end": "2026-12-20"
-        },
-        {
-          "kind": "exam",
-          "label": "Bakalaura programmu ziemas sesija",
-          "start": "2026-12-21",
-          "end": "2027-01-24"
-        },
-        {
-          "kind": "registration",
-          "label": "Pavasara reģistrācijas nedēļa",
-          "start": "2027-01-25",
-          "end": "2027-01-31"
+          "start": "2027-01-13",
+          "end": "2027-01-24",
+          "sourceIndex": 0
         },
         {
           "kind": "study",
           "label": "Pavasara semestra studijas",
-          "start": "2027-02-01",
-          "end": "2027-05-23"
+          "start": "2027-01-25",
+          "end": "2027-05-16",
+          "sourceIndex": 0
         },
         {
           "kind": "exam",
-          "label": "Bakalaura programmu vasaras sesija",
-          "start": "2027-05-24",
-          "end": "2027-06-20"
+          "label": "Pavasara semestra pārbaudījumi un gala eksāmeni",
+          "start": "2027-05-17",
+          "end": "2027-06-16",
+          "sourceIndex": 0
         }
       ],
-      "checkedAt": "2026-11-10"
-    },
-    {
-      "id": "lma",
-      "institution": "Latvijas Mākslas akadēmija",
-      "scope": "Akadēmiskajā kalendārā nodalītas studijas, eksāmeni un valsts svētku dienas.",
-      "source": {
-        "title": "Latvijas Mākslas akadēmijas akadēmiskais kalendārs 2026/2027",
-        "url": "https://www.lma.lv/en/studies/academic-calendar-"
-      },
+      "checkedAt": "2026-12-27",
       "photo": {
-        "src": "/assets/universities/lma.jpg",
-        "caption": "Latvijas Mākslas akadēmijas vēsturiskā ēka",
-        "alt": "Latvijas Mākslas akadēmijas vēsturiskā ēka Rīgā",
-        "author": "Paul Bischoff",
-        "license": "Public domain",
-        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Riga_makslas_akademija_academy_of_art.jpg"
-      },
-      "events": [
-        {
-          "kind": "study",
-          "label": "Rudens semestris",
-          "start": "2026-08-31",
-          "end": "2027-01-13"
-        },
-        {
-          "kind": "holiday",
-          "label": "Ziemas brīvdienas",
-          "start": "2026-12-19",
-          "end": "2027-01-03"
-        },
-        {
-          "kind": "exam",
-          "label": "Rudens semestra eksāmeni",
-          "start": "2026-11-30",
-          "end": "2026-12-18"
-        },
-        {
-          "kind": "exam",
-          "label": "Rudens semestra eksāmeni",
-          "start": "2027-01-04",
-          "end": "2027-01-13"
-        },
-        {
-          "kind": "study",
-          "label": "Pavasara semestris",
-          "start": "2027-01-18",
-          "end": "2027-05-21"
-        },
-        {
-          "kind": "exam",
-          "label": "Pavasara semestra eksāmeni",
-          "start": "2027-04-26",
-          "end": "2027-05-21"
-        },
-        {
-          "kind": "holiday",
-          "label": "Lielā piektdiena",
-          "start": "2027-03-26"
-        },
-        {
-          "kind": "holiday",
-          "label": "Pirmās Lieldienas",
-          "start": "2027-03-28"
-        },
-        {
-          "kind": "holiday",
-          "label": "Otrās Lieldienas",
-          "start": "2027-03-29"
-        },
-        {
-          "kind": "holiday",
-          "label": "Latvijas Republikas Neatkarības atjaunošanas diena",
-          "start": "2027-05-04"
-        }
-      ],
-      "checkedAt": "2026-11-10"
+        "src": "/assets/universities/du.jpg",
+        "caption": "Daugavpils Universitātes galvenā fasāde",
+        "alt": "Daugavpils Universitātes galvenās ēkas fasāde",
+        "author": "Alma Pater",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Daugavpils_University.JPG"
+      }
     },
     {
       "id": "jvlma",
       "institution": "Jāzepa Vītola Latvijas Mūzikas akadēmija",
-      "scope": "Studiju kalendārā norādīti arī prakses, patstāvīgā darba un svētku dienu periodi; skolēnu brīvlaiki nav JVLMA brīvlaiki.",
+      "scope": "Prakses nedēļas ir daļa no studijām. Skolēnu pavasara brīvlaikā akadēmijas studentiem turpinās nodarbības. Patstāvīgā darba un pārbaudījumu periods katrā semestrī ilgst piecas nedēļas.",
       "source": {
         "title": "JVLMA 2026./2027. akadēmiskā gada studiju kalendārs",
-        "url": "https://www.jvlma.lv/data/doc_studiju_procesu_reglamentejosie_ieksejie_normativie_akti/studiju-kalendars-2026-2027-31082026.pdf"
+        "url": "https://www.jvlma.lv/data/doc_studiju_procesu_reglamentejosie_ieksejie_normativie_akti/studiju-kalendars-2026-2027-31082026.pdf",
+        "scope": "Apstiprināts 2026. gada 31. augustā. Semestri, studiju un prakses nedēļas, pārbaudījumi, atsevišķas svētku dienas, brīvlaiki un izlaidums."
       },
+      "events": [
+        {
+          "kind": "holiday",
+          "label": "Vecgada diena un Jaungada diena",
+          "start": "2026-12-31",
+          "end": "2027-01-01",
+          "scope": "Pārējās dienas šajā nedēļā ir patstāvīgā darba un pārbaudījumu periodā.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Rudens semestris",
+          "start": "2026-09-07",
+          "end": "2027-01-24",
+          "scope": "Šis ir akadēmijas vispārējais grafiks. Ienākošo Erasmus+ studentu lapā norādīts cits noslēguma datums.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "exam",
+          "label": "Patstāvīgais darbs un rudens semestra pārbaudījumi",
+          "start": "2026-12-21",
+          "end": "2027-01-24",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "holiday",
+          "label": "Ziemas brīvlaiks",
+          "start": "2027-01-25",
+          "end": "2027-01-31",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Studiju nedēļas",
+          "start": "2027-02-01",
+          "end": "2027-02-14",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Pavasara semestris",
+          "start": "2027-02-01",
+          "end": "2027-06-20",
+          "scope": "Semestrī ietilpst studiju un prakses nedēļas, patstāvīgais darbs un pārbaudījumi.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Prakses nedēļa",
+          "start": "2027-02-15",
+          "end": "2027-02-21",
+          "scope": "20. februārī paredzēts konkursa «Saxophonia» noslēguma pasākums.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Studiju nedēļa",
+          "start": "2027-02-22",
+          "end": "2027-02-28",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Prakses nedēļa",
+          "start": "2027-03-01",
+          "end": "2027-03-07",
+          "scope": "No 1. līdz 5. martam paredzēts simfoniskā orķestra projekts.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Studiju nedēļa",
+          "start": "2027-03-08",
+          "end": "2027-03-14",
+          "scope": "Akadēmijas studentiem šajā nedēļā studijas turpinās.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Prakses nedēļa",
+          "start": "2027-03-15",
+          "end": "2027-03-21",
+          "scope": "No 15. līdz 19. martam notiks festivāls «Decibels».",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Studiju nedēļas Lieldienu laikā",
+          "start": "2027-03-22",
+          "end": "2027-04-04",
+          "scope": "Katrā no šīm nedēļām paredzētas četras darbdienas.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "holiday",
+          "label": "Lielā piektdiena",
+          "start": "2027-03-26",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "holiday",
+          "label": "Otrās Lieldienas",
+          "start": "2027-03-29",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Prakses nedēļa",
+          "start": "2027-04-05",
+          "end": "2027-04-11",
+          "scope": "No 5. līdz 11. aprīlim paredzēts simfoniskā orķestra projekts sadarbībā ar EAMT.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Studiju nedēļas",
+          "start": "2027-04-12",
+          "end": "2027-04-25",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Prakses nedēļa",
+          "start": "2027-04-26",
+          "end": "2027-05-02",
+          "scope": "No 26. līdz 30. aprīlim paredzēta ANMA konference.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "holiday",
+          "label": "Darba svētki",
+          "start": "2027-05-01",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Studiju nedēļas",
+          "start": "2027-05-03",
+          "end": "2027-05-16",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "holiday",
+          "label": "Latvijas Republikas Neatkarības atjaunošanas diena",
+          "start": "2027-05-04",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "exam",
+          "label": "Patstāvīgais darbs un pavasara semestra pārbaudījumi",
+          "start": "2027-05-17",
+          "end": "2027-06-20",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "graduation",
+          "label": "JVLMA izlaidums",
+          "start": "2027-06-17",
+          "scope": "Pārbaudījumu periods turpinās līdz 20. jūnijam.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "holiday",
+          "label": "Vasaras brīvlaiks",
+          "start": "2027-06-21",
+          "end": "2027-09-01",
+          "scope": "Kalendārā 1. septembris vēl ir brīvlaikā.",
+          "sourceIndex": 0
+        }
+      ],
+      "checkedAt": "2026-12-27",
+      "sources": [
+        {
+          "title": "JVLMA 2026./2027. akadēmiskā gada studiju kalendārs",
+          "url": "https://www.jvlma.lv/data/doc_studiju_procesu_reglamentejosie_ieksejie_normativie_akti/studiju-kalendars-2026-2027-31082026.pdf",
+          "scope": "Apstiprināts 2026. gada 31. augustā. Semestri, studiju un prakses nedēļas, pārbaudījumi, atsevišķas svētku dienas, brīvlaiki un izlaidums."
+        }
+      ],
       "photo": {
         "src": "/assets/universities/jvlma.jpg",
         "caption": "Jāzepa Vītola Latvijas Mūzikas akadēmijas ēka",
@@ -684,63 +967,633 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "pageUrl": "https://commons.wikimedia.org/wiki/File:Latvian_Academy_of_Music.JPG"
+      }
+    },
+    {
+      "id": "lbtu",
+      "institution": "Latvijas Biozinātņu un tehnoloģiju universitāte",
+      "scope": "Pamatstudiju un maģistra studiju vispārējais grafiks. Vasaras brīvlaiku nosaka katras programmas studiju plāns. Nepilna laika studijās un moduļu programmās pārbaudījumu datumi var atšķirties.",
+      "source": {
+        "title": "LBTU Studiju padomes lēmums par 2026./2027. studiju gadu un 2027./2028. gada sākumu",
+        "url": "https://www.lbtu.lv/sites/default/files/2026-06/Studiju_gada_iedal%C4%ABjums_2026_2027.pdf",
+        "scope": "Lēmuma Nr. 2.4.-12.2/2 pirmajā punktā noteikti studiju, pārbaudījumu un ziemas brīvlaika periodi, otrajā punktā nākamā gada reģistrācija un sākuma datums."
       },
       "events": [
         {
-          "kind": "study",
-          "label": "Rudens semestris",
-          "start": "2026-09-07",
-          "end": "2027-01-24"
-        },
-        {
           "kind": "exam",
-          "label": "Patstāvīgais darbs un pārbaudījumi",
-          "start": "2026-12-21",
-          "end": "2027-01-24"
+          "label": "Rudens semestra individuālās studijas un pārbaudījumi",
+          "start": "2026-12-22",
+          "end": "2027-01-22",
+          "scope": "Moduļu programmās pārbaudījumi notiek pēc attiecīgā moduļa plāna.",
+          "sourceIndex": 0
         },
         {
           "kind": "holiday",
           "label": "Ziemas brīvlaiks",
           "start": "2027-01-25",
-          "end": "2027-01-31"
+          "end": "2027-01-31",
+          "scope": "Brīvlaika nedēļā 27. janvārī paredzēts konkurss uz valsts finansētajām studiju vietām.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Pavasara semestra studijas",
+          "start": "2027-02-01",
+          "end": "2027-05-21",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "exam",
+          "label": "Pavasara semestra individuālās studijas un pārbaudījumi",
+          "start": "2027-05-24",
+          "end": "2027-06-18",
+          "scope": "Nepilna laika studijās sesijas datumi jāskatās savas programmas plānā. Konkurss uz valsts finansētajām studiju vietām plānots 28. jūnijā.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "registration",
+          "label": "Reģistrācija 2027./2028. studiju gadam",
+          "start": "2027-08-23",
+          "end": "2027-09-03",
+          "scope": "Pilna un nepilna laika pamatstudiju un maģistra studiju turpinātājiem.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "2027./2028. studiju gada sākums",
+          "start": "2027-09-06",
+          "scope": "Studiju padome apstiprinājusi sākuma datumu. Pilns rudens semestra grafiks šajā lēmumā nav norādīts.",
+          "sourceIndex": 0
+        }
+      ],
+      "checkedAt": "2026-12-27",
+      "sources": [
+        {
+          "title": "LBTU Studiju padomes lēmums par 2026./2027. studiju gadu un 2027./2028. gada sākumu",
+          "url": "https://www.lbtu.lv/sites/default/files/2026-06/Studiju_gada_iedal%C4%ABjums_2026_2027.pdf",
+          "scope": "Lēmuma Nr. 2.4.-12.2/2 pirmajā punktā noteikti studiju, pārbaudījumu un ziemas brīvlaika periodi, otrajā punktā nākamā gada reģistrācija un sākuma datums."
+        },
+        {
+          "title": "LBTU nodarbību grafiki un reģistrācija 2026./2027. studiju gadā",
+          "url": "https://www.lbtu.lv/lv/nodarbibu-grafiki",
+          "scope": "Studiju gada iedalījums, reģistrēšanās kārtība un saite uz atsevišķu nepilna laika sesiju grafiku."
+        }
+      ],
+      "photo": {
+        "src": "/assets/universities/lbtu.jpg",
+        "caption": "Jelgavas pils, LBTU vēsturiskais komplekss",
+        "alt": "Jelgavas pils pie Lielupes",
+        "author": "Dejelnieks",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:JelgavaPalace2024.jpg"
+      }
+    },
+    {
+      "id": "rsu",
+      "institution": "Rīgas Stradiņa universitāte",
+      "scope": "Semestra ilgums un pavasara brīvlaiks var atšķirties atkarībā no studiju programmas un kursa. Medicīnas fakultātes sestā gada studentiem ir savs brīvlaika grafiks.",
+      "source": {
+        "title": "RSU 2026./2027. akadēmiskā gada kalendārs",
+        "url": "https://www.rsu.lv/akademiskais-kalendars/26",
+        "academicYear": "2026./2027.",
+        "scope": "Rudens un pavasara semestris, studējošo grupu atšķirības, izlaidumi un brīvdienas."
+      },
+      "sources": [
+        {
+          "title": "RSU 2026./2027. akadēmiskā gada kalendārs",
+          "url": "https://www.rsu.lv/akademiskais-kalendars/26",
+          "academicYear": "2026./2027.",
+          "scope": "Rudens un pavasara semestris, studējošo grupu atšķirības, izlaidumi un brīvdienas."
+        },
+        {
+          "title": "RSU Medicīnas fakultātes un Zobārstniecības fakultātes ziemas izlaidums 2027. gada 5. februārī",
+          "url": "https://www.rsu.lv/notikumi/ziemas-izlaidums-medicinas-fakultatei-un-zobarstniecibas-fakultatei",
+          "academicYear": "2026./2027.",
+          "scope": "Izlaiduma laiks un norises vieta abu fakultāšu absolventiem."
+        },
+        {
+          "title": "RSU Veselības un sporta zinātņu fakultātes ziemas izlaidums 2027. gada 5. februārī",
+          "url": "https://www.rsu.lv/notikumi/ziemas-izlaidums-veselibas-un-sporta-zinatnu-fakultatei",
+          "academicYear": "2026./2027.",
+          "scope": "Izlaiduma laiks un norises vieta fakultātes absolventiem."
+        },
+        {
+          "title": "RSU Sociālo zinātņu fakultātes un Sporta akadēmijas ziemas izlaidums 2027. gada 5. februārī",
+          "url": "https://www.rsu.lv/notikumi/ziemas-izlaidums-socialo-zinatnu-fakultatei-un-rsu-sporta-akademijai",
+          "academicYear": "2026./2027.",
+          "scope": "Izlaiduma laiks un norises vieta abu struktūrvienību absolventiem."
+        }
+      ],
+      "events": [
+        {
+          "kind": "holiday",
+          "label": "Ziemas brīvlaiks",
+          "start": "2026-12-24",
+          "end": "2027-01-03",
+          "scope": "Visiem studējošajiem.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Rudens semestris Medicīnas fakultātes 6. kursam",
+          "start": "2026-08-24",
+          "end": "2027-01-24",
+          "scope": "Tikai Medicīnas fakultātes sestā studiju gada studentiem.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Rudens semestris",
+          "start": "2026-09-01",
+          "end": "2027-01-24",
+          "scope": "Visiem, izņemot Medicīnas fakultātes sestā studiju gada studentus.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "holiday",
+          "label": "Brīvā nedēļa",
+          "start": "2027-01-25",
+          "end": "2027-01-31",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Pavasara semestris pēdējā studiju gadā",
+          "start": "2027-02-01",
+          "end": "2027-05-30",
+          "scope": "Pamatstudiju un maģistra programmu pēdējā gada studentiem.",
+          "sourceIndex": 0
         },
         {
           "kind": "study",
           "label": "Pavasara semestris",
           "start": "2027-02-01",
-          "end": "2027-06-20"
+          "end": "2027-06-27",
+          "scope": "Izņemot pamatstudiju un maģistra programmu pēdējā gada studentus.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "graduation",
+          "label": "Medicīnas fakultātes un Zobārstniecības fakultātes ziemas izlaidums",
+          "start": "2027-02-05",
+          "scope": "No plkst. 10 līdz 12 RSU aulā, Dzirciema ielā 16, Rīgā.",
+          "sourceIndex": 1,
+          "timeStart": "10:00",
+          "timeEnd": "12:00"
+        },
+        {
+          "kind": "graduation",
+          "label": "Veselības un sporta zinātņu fakultātes ziemas izlaidums",
+          "start": "2027-02-05",
+          "scope": "No plkst. 13.30 līdz 15 RSU aulā, Dzirciema ielā 16, Rīgā.",
+          "sourceIndex": 2,
+          "timeStart": "13:30",
+          "timeEnd": "15:00"
+        },
+        {
+          "kind": "graduation",
+          "label": "Sociālo zinātņu fakultātes un RSU Sporta akadēmijas ziemas izlaidums",
+          "start": "2027-02-05",
+          "scope": "No plkst. 16.30 līdz 18.30 RSU aulā, Dzirciema ielā 16, Rīgā.",
+          "sourceIndex": 3,
+          "timeStart": "16:30",
+          "timeEnd": "18:30"
+        },
+        {
+          "kind": "study",
+          "label": "Rudens semestra beigas Doktorantūras nodaļā",
+          "start": "2027-02-28",
+          "scope": "Doktorantūras nodaļas kalendārā norādītā pēdējā semestra diena.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "holiday",
+          "label": "Pavasara brīvlaiks",
+          "start": "2027-03-22",
+          "end": "2027-03-29",
+          "scope": "Visiem, izņemot Medicīnas fakultātes sestā studiju gada studentus.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "holiday",
+          "label": "Pavasara brīvlaiks Medicīnas fakultātes 6. kursam",
+          "start": "2027-03-26",
+          "end": "2027-03-29",
+          "scope": "Tikai Medicīnas fakultātes sestā studiju gada studentiem.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "holiday",
+          "label": "Latvijas Republikas Satversmes sapulces sasaukšanas diena",
+          "start": "2027-05-01",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "holiday",
+          "label": "Latvijas Republikas Neatkarības atjaunošanas diena",
+          "start": "2027-05-04",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "graduation",
+          "label": "Vasaras izlaidumi",
+          "start": "2027-06-16",
+          "end": "2027-06-18",
+          "scope": "Konkrētais datums un laiks jāskatās savas fakultātes paziņojumā.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "holiday",
+          "label": "Līgo diena un Jāņi",
+          "start": "2027-06-23",
+          "end": "2027-06-24",
+          "sourceIndex": 0
+        }
+      ],
+      "checkedAt": "2026-12-27",
+      "photo": {
+        "src": "/assets/universities/rsu.jpg",
+        "caption": "Rīgas Stradiņa universitātes galvenā ēka",
+        "alt": "Rīgas Stradiņa universitātes galvenās ēkas fasāde",
+        "author": "Rīgas pašvaldības aģentūra Rīgas investīciju un tūrisma aģentūra",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:RSU-campus.jpg"
+      }
+    },
+    {
+      "id": "lka",
+      "institution": "Latvijas Kultūras akadēmija",
+      "variantLabel": "Studiju gads un bakalaura sesijas",
+      "scope": "Studiju semestri ietver arī pārbaudījumus. Īsā cikla, maģistra un doktora studijās pārbaudījumus kārto pēc attiecīgā kursa apguves. Kopīgo programmu kārtību nosaka augstskolu vienošanās.",
+      "source": {
+        "title": "LKA studiju kalendārs 2026./2027. gadam",
+        "url": "https://lka.edu.lv/lv/akademijas-studentiem/studiju-process/sk/",
+        "scope": "Reģistrācija, abu semestru nedēļas, izcilības nedēļas un bakalaura sesijas."
+      },
+      "sources": [
+        {
+          "title": "LKA studiju kalendārs 2026./2027. gadam",
+          "url": "https://lka.edu.lv/lv/akademijas-studentiem/studiju-process/sk/",
+          "scope": "Reģistrācija, abu semestru nedēļas, izcilības nedēļas un bakalaura sesijas."
+        },
+        {
+          "title": "LKA studiju kursu noslēguma pārbaudījumi",
+          "url": "https://lka.edu.lv/lv/akademijas-studentiem/studiju-process/studiju-kursu-gala-parbaudijumi/",
+          "scope": "Sesijas kārtība bakalaura programmās un pārbaudījumi citos studiju posmos."
+        },
+        {
+          "title": "LKA studējošo informācijas platformas",
+          "url": "https://lka.edu.lv/lv/akademijas-studentiem/",
+          "scope": "Lekciju saraksti, e-studijas un piekļuve LAIS."
+        }
+      ],
+      "events": [
+        {
+          "kind": "study",
+          "label": "Rudens semestris",
+          "start": "2026-08-31",
+          "end": "2027-01-24",
+          "scope": "Semestra pēdējās nedēļās paredzētas individuālās studijas un pārbaudījumi.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "exam",
+          "label": "Ziemas sesija bakalaura programmās",
+          "start": "2026-12-21",
+          "end": "2027-01-24",
+          "scope": "Katra kursa pārbaudījuma dienu un laiku norāda grupas grafikā.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "registration",
+          "label": "Reģistrācija pavasara semestrim",
+          "start": "2027-01-25",
+          "end": "2027-01-31",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Pavasara semestra 1.–7. studiju nedēļa",
+          "start": "2027-02-01",
+          "end": "2027-03-21",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Pavasara semestris",
+          "start": "2027-02-01",
+          "end": "2027-06-20",
+          "scope": "Pēdējās četras nedēļas paredzētas individuālajām studijām un pārbaudījumiem.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Izcilības nedēļa",
+          "start": "2027-03-22",
+          "end": "2027-03-28",
+          "scope": "Teorētiskajās programmās notiek akadēmiskās izcilības nedēļa, radošajās programmās – radošās izcilības nedēļa.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Pavasara semestra 9.–16. studiju nedēļa",
+          "start": "2027-03-30",
+          "end": "2027-05-23",
+          "scope": "Devītā studiju nedēļa sākas otrdien, 30. martā.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "exam",
+          "label": "Vasaras sesija bakalaura programmās",
+          "start": "2027-05-24",
+          "end": "2027-06-20",
+          "scope": "Pārbaudījumi notiek pavasara semestra 17.–20. nedēļā.",
+          "sourceIndex": 0
+        }
+      ],
+      "checkedAt": "2026-12-27",
+      "photo": {
+        "src": "/assets/universities/lka.jpg",
+        "alt": "Eduarda Smiļģa Teātra muzeja pagalms ar teātra fotogrāfijām Rīgā",
+        "caption": "Latvijas Kultūras akadēmijas Eduarda Smiļģa Teātra muzejs Rīgā. Skats uz pagalmu.",
+        "author": "Olgerts V",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Ed.Smi%C4%BC%C4%A3a_Te%C4%81tra_muzejs_(2023)_03.jpg",
+        "officialUrl": "https://www.lka.edu.lv/lv/par-akademiju/struktura/muzeji/eduarda-smilga-teatra-muzejs/"
+      }
+    },
+    {
+      "id": "lma",
+      "institution": "Latvijas Mākslas akadēmija",
+      "scope": "Pēc LMA Senāta apstiprinātā plāna otrais semestris aptver arī vasaras studijas. Skates un eksāmeni beidzas 21. maijā, vasaras studijas turpinās līdz 18. jūnijam.",
+      "source": {
+        "title": "LMA 2026./2027. studiju gada plāns",
+        "url": "https://www.lma.lv/uploads/lectures/lv/108/files/2026-2027-st-g-studiju-plans..pdf",
+        "scope": "Senāta 2026. gada 20. janvāra sēdes protokols Nr. 16. Abu semestru robežas, nodarbības, sesijas, brīvlaiks, vasaras studijas un diplomdarbi."
+      },
+      "events": [
+        {
+          "kind": "holiday",
+          "label": "Ziemas brīvlaiks",
+          "start": "2026-12-19",
+          "end": "2027-01-03",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Rudens un ziemas semestris",
+          "start": "2026-08-31",
+          "end": "2027-01-17",
+          "scope": "Eksāmeni beidzas 13. janvārī, semestris noslēdzas 17. janvārī.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "exam",
+          "label": "Rudens semestra eksāmeni pēc brīvlaika",
+          "start": "2027-01-04",
+          "end": "2027-01-13",
+          "scope": "Pārbaudījuma dienu katrā priekšmetā nosaka specialitātes grafiks.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "exam",
+          "label": "Sesijas rezultātu apkopošana",
+          "start": "2027-01-14",
+          "end": "2027-01-15",
+          "scope": "Eksāmeni ir noslēgušies. Šajās dienās akadēmija apkopo rezultātus.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Pavasara lekcijas, nodarbības un starpskates",
+          "start": "2027-01-18",
+          "end": "2027-04-23",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Pavasara un vasaras semestris",
+          "start": "2027-01-18",
+          "end": "2027-06-19",
+          "scope": "Ietver lekcijas, sesiju un vasaras studijas.",
+          "sourceIndex": 0
         },
         {
           "kind": "holiday",
           "label": "Lielā piektdiena",
-          "start": "2027-03-26"
+          "start": "2027-03-26",
+          "sourceIndex": 1
+        },
+        {
+          "kind": "holiday",
+          "label": "Pirmās Lieldienas",
+          "start": "2027-03-28",
+          "sourceIndex": 1
         },
         {
           "kind": "holiday",
           "label": "Otrās Lieldienas",
-          "start": "2027-03-29"
+          "start": "2027-03-29",
+          "sourceIndex": 1
         },
         {
           "kind": "exam",
-          "label": "Patstāvīgais darbs un pārbaudījumi",
-          "start": "2027-05-17",
-          "end": "2027-06-20"
+          "label": "Pavasara semestra skates un eksāmeni",
+          "start": "2027-04-26",
+          "end": "2027-05-21",
+          "sourceIndex": 0
         },
         {
           "kind": "holiday",
-          "label": "Vasaras brīvlaiks",
-          "start": "2027-06-21",
-          "end": "2027-09-01"
+          "label": "Latvijas Republikas Neatkarības atjaunošanas diena",
+          "start": "2027-05-04",
+          "sourceIndex": 1
+        },
+        {
+          "kind": "exam",
+          "label": "Bakalaura un maģistra diplomdarbu iesniegšana",
+          "start": "2027-05-24",
+          "end": "2027-05-28",
+          "scope": "Darbs jāiesniedz specialitātes grafikā norādītajā dienā.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "study",
+          "label": "Vasaras studijas mākslā un jaunradē",
+          "start": "2027-05-24",
+          "end": "2027-06-18",
+          "scope": "Pēc pavasara sesijas paredzētas vēl četras studiju nedēļas.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "exam",
+          "label": "Bakalaura diplomdarbu aizstāvēšana",
+          "start": "2027-05-31",
+          "end": "2027-06-04",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "exam",
+          "label": "Maģistra diplomdarbu aizstāvēšana",
+          "start": "2027-06-07",
+          "end": "2027-06-11",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "graduation",
+          "label": "Bakalaura un maģistra diplomu izsniegšana",
+          "start": "2027-06-18",
+          "scope": "Akadēmija plānā norādījusi diplomu izsniegšanas datumu.",
+          "sourceIndex": 0
         }
       ],
-      "checkedAt": "2026-11-10"
+      "checkedAt": "2026-12-27",
+      "sources": [
+        {
+          "title": "LMA 2026./2027. studiju gada plāns",
+          "url": "https://www.lma.lv/uploads/lectures/lv/108/files/2026-2027-st-g-studiju-plans..pdf",
+          "scope": "Senāta 2026. gada 20. janvāra sēdes protokols Nr. 16. Abu semestru robežas, nodarbības, sesijas, brīvlaiks, vasaras studijas un diplomdarbi."
+        },
+        {
+          "title": "LMA 2026./2027. akadēmiskais kalendārs angļu valodā",
+          "url": "https://www.lma.lv/en/studies/academic-calendar-",
+          "scope": "Svētku dienas un sesijas. Angļu kopsavilkumā katrs semestris parādīts līdz eksāmenu beigām."
+        },
+        {
+          "title": "LMA 2026./2027. gada rudens sesijas grafiki pa specialitātēm",
+          "url": "https://www.lma.lv/studentiem/sesijas-grafiks",
+          "scope": "Bakalaura un maģistra teorētisko priekšmetu pārbaudījumi. Katras specialitātes grafiks pieejams atsevišķi."
+        }
+      ],
+      "photo": {
+        "src": "/assets/universities/lma.jpg",
+        "caption": "Latvijas Mākslas akadēmijas vēsturiskā ēka",
+        "alt": "Latvijas Mākslas akadēmijas vēsturiskā ēka Rīgā",
+        "author": "Paul Bischoff",
+        "license": "Public domain",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Riga_makslas_akademija_academy_of_art.jpg"
+      }
+    },
+    {
+      "id": "naa",
+      "institution": "Latvijas Nacionālā aizsardzības akadēmija",
+      "variantLabel": "Uzņemšana un imatrikulācija",
+      "scope": "2027./2028. akadēmiskā gada uzņemšanas datumi. Par uzņemšanu akadēmija informē katru kandidātu atsevišķi. Nodarbību sarakstu studējošie var saņemt ne vēlāk kā nedēļu pirms semestra sākuma NAA informācijas sistēmā, partneraugstskolu e-vidē vai NAA Administrācijas pārvaldē.",
+      "source": {
+        "title": "NAA uzņemšanas noteikumi 2027./2028. akadēmiskajam gadam",
+        "url": "https://www.naa.mil.lv/sites/naa/files/document/NAA-uznemsanas-noteikumi-2027-2028-akademiskajam-gadam.pdf",
+        "scope": "2026. gada 27. novembra Senāta lēmums. Reģistrācija, kandidātu atlase un imatrikulācija atsevišķos studiju ciklos."
+      },
+      "sources": [
+        {
+          "title": "NAA uzņemšanas noteikumi 2027./2028. akadēmiskajam gadam",
+          "url": "https://www.naa.mil.lv/sites/naa/files/document/NAA-uznemsanas-noteikumi-2027-2028-akademiskajam-gadam.pdf",
+          "scope": "2026. gada 27. novembra Senāta lēmums. Reģistrācija, kandidātu atlase un imatrikulācija atsevišķos studiju ciklos."
+        },
+        {
+          "title": "NAA uzņemšanas kārtība 2027./2028. gadam tīmekļvietnē",
+          "url": "https://www.naa.mil.lv/lv/uznemsanas-noteikumi",
+          "scope": "Pieteikšanās kārtība un atšķirības starp studiju programmām."
+        },
+        {
+          "title": "NAA iekšējās kārtības noteikumi",
+          "url": "https://www.naa.mil.lv/sites/naa/files/document/NAA-ieksejas-kartibas-noteikumi-2026.pdf",
+          "scope": "Kopš 2026. gada 8. septembra spēkā esošo noteikumu 17. un 20. punkts par nodarbību sarakstu un imatrikulāciju."
+        },
+        {
+          "title": "NAA Mācību daļa",
+          "url": "https://www.naa.mil.lv/lv/kontakti",
+          "scope": "Jautājumi par iestāšanos. E-pasts studijas@mil.lv, tālrunis +371 28305726."
+        }
+      ],
+      "events": [
+        {
+          "kind": "registration",
+          "label": "Sākas reģistrācija un atlase īsā un pirmā cikla studijām",
+          "start": "2027-07-05",
+          "scope": "Īsajā ciklā uzņem programmā “Praktiskā militārā vadība”. Pirmajā ciklā ir četras profesionālās programmas.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "registration",
+          "label": "Īsā cikla uzņemšanas komisijas lēmuma termiņš",
+          "start": "2027-07-23",
+          "scope": "Līdz šim datumam komisija izvērtē iesniegtos dokumentus programmā “Praktiskā militārā vadība”.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "registration",
+          "label": "Imatrikulācija programmā “Praktiskā militārā vadība”",
+          "start": "2027-08-24",
+          "scope": "Īsā cikla studijās uzņemtajiem.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "registration",
+          "label": "Pirmā cikla kandidātu atlases termiņš",
+          "start": "2027-09-03",
+          "scope": "Līdz šai dienai komisija veic atlasi. Uzņemšana studijās paredzēta pēc pirmsstudiju posma.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "registration",
+          "label": "Pieteikšanās termiņš maģistra programmā “Militārā vadība un drošība”",
+          "start": "2027-09-18",
+          "scope": "Baltijas Aizsardzības koledžas Apvienotā vadības un augstākā štāba virsnieku kursa studentiem dokumentu iesniegšanu organizē atsevišķi.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "registration",
+          "label": "Uzņemšanas komisijas termiņš programmā “Militārā vadība un drošība”",
+          "start": "2027-11-03",
+          "scope": "Līdz šai dienai komisija izvērtē dokumentus un vajadzības gadījumā rīko pārrunas.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "registration",
+          "label": "Uzņemšanas komisijas termiņš programmā “Militāro procesu vadīšana”",
+          "start": "2028-01-17",
+          "scope": "Līdz šai dienai komisija izvērtē kandidātu iesniegtos dokumentus.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "registration",
+          "label": "Pirmā cikla uzņemšanas termiņš Atlases komisijai",
+          "start": "2028-02-11",
+          "scope": "Komisija ņem vērā pabeigto pirmsstudiju posmu vai iepriekš apgūtos atbilstošos kursus.",
+          "sourceIndex": 0
+        },
+        {
+          "kind": "registration",
+          "label": "Imatrikulācija pirmā cikla programmās",
+          "start": "2028-02-14",
+          "scope": "Attiecas uz programmām “Gaisa spēku militārā vadība”, “Jūras spēku militārā vadība”, “Sauszemes spēku militārā vadība” un “Komandējošā sastāva virsnieks”.",
+          "sourceIndex": 0
+        }
+      ],
+      "checkedAt": "2026-12-27",
+      "photo": {
+        "src": "/assets/universities/naa.jpg",
+        "alt": "Uzruna Melnās kafijas vakarā pie Nacionālās aizsardzības akadēmijas karoga un emblēmas",
+        "caption": "Melnās kafijas vakars Latvijas Nacionālajā aizsardzības akadēmijā 2022. gada 30. novembrī. Foto izmantots informatīvi, atspoguļojot akadēmijas tradīciju.",
+        "author": "Ieva Ābele, Saeima",
+        "license": "Saeimas foto izmantošana informatīvos nolūkos ar atsauci",
+        "licenseUrl": "https://www.saeima.lv/lv/autortiesibas",
+        "pageUrl": "https://www.saeima.lv/lv/aktualitates/31672-saeimas-priekssedetajs-melnas-kafijas-vakara-briva-neatkariga-valsts-katra-upura-verta/",
+        "officialUrl": "https://www.naa.mil.lv/lv/kontakti"
+      }
     }
   ],
   "notes": [
-    "Pārskats ietver Izglītības un zinātnes ministrijas publicētajā sarakstā norādītās 11 valsts augstskolas; tas nav visu privāto augstskolu un koledžu pilns katalogs.",
-    "Ventspils Augstskolas un Latvijas Nacionālās aizsardzības akadēmijas 2026./2027. gada publisku akadēmisko brīvlaiku grafiku pārbaudītajās oficiālajās lapās neatradām. Datumi netiek izsecināti no iepriekšējiem gadiem.",
-    "Atvaļinājumi, studiju pārtraukumi, sesija un lekcijām brīvās dienas dažādās programmās var atšķirties. Skatiet konkrētās augstskolas pirmavotu.",
-    "LBTU vasaras brīvlaika vienots datumu diapazons nav publicēts; ievēro savas programmas studiju plānu."
+    "Pārskats aptver IZM sarakstā norādītās 11 valsts augstskolas. Katrā grafikā atsevišķi norādīts tā tvērums un pirmavoti.",
+    "Kopīgajā grafikā norādīti augstskolas publicētie periodi. Fakultāšu, programmu un grupu datumi var atšķirties. Sesija vai diena bez lekcijām pati par sevi nav brīvlaiks.",
+    "Ventspils Augstskolas grupu grafiki un pavasara semestra dati ir atsevišķās atlasēs. Nacionālajai aizsardzības akadēmijai norādīts uzņemšanas grafiks. NAA nodarbību saraksts studējošajiem ir pieejams akadēmijā.",
+    "Datumus nepārnes no agrākiem studiju gadiem. Gada robežu šķērsojošiem periodiem kalendāra failos saglabā pilnu termiņu."
   ],
-  "checkedAt": "2026-11-10"
+  "checkedAt": "2026-12-27",
+  "planningYear": 2027
 }

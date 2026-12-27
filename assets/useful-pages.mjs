@@ -59,6 +59,8 @@ if(node){
  }
  if(config.kind==='reflection'){
   const form=$('[data-useful-journal]'),key='k365-reflection:'+config.url;let items=[];try{items=safeJournal(JSON.parse(localStorage.getItem(key)||'[]'));}catch{}
+  const today=C.todayRiga();
+  if(form.elements.date.value===form.elements.date.defaultValue)form.elements.date.value=today<'2027-01-01'?'2027-01-01':today;
   const render=()=>{$('[data-useful-journal-list]').innerHTML=items.slice().sort((a,b)=>b.date.localeCompare(a.date)).slice(0,10).map(i=>`<article><time>${E(C.dateLabel(i.date))}</time><p>${E(i.note)}</p><button type="button" data-useful-journal-edit="${E(i.date)}">Labot</button><button type="button" data-useful-journal-remove="${E(i.date)}">Noņemt</button></article>`).join('');};
   const save=()=>{try{localStorage.setItem(key,JSON.stringify(items));return true;}catch{status('Krātuve nav pieejama. Nokopē tekstu vai lejupielādē pierakstus.');return false;}};
   form.addEventListener('submit',e=>{e.preventDefault();const v=Object.fromEntries(new FormData(form));if(!v.note.trim())return;items=safeJournal([...items.filter(i=>i.date!==v.date),{date:v.date,note:v.note.trim()}]);if(save())status('Dienas pieraksts saglabāts šajā ierīcē.');render();});

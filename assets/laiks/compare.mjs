@@ -1,4 +1,4 @@
-import {forecastDays,daylight,et,shortDate,shortTime,mm,temp,wind,pct,duration,finite,dayName,stamp,num} from './core.mjs';
+import {forecastDays,daylight,et,shortDate,shortTime,mm,temp,wind,pct,duration,finite,dayName,stamp,num,dateChoices} from './core.mjs';
 import {icon,url,field,options,search,chevron} from './ui.mjs';
 import {getPlaces} from './directory.mjs';
 export const choice=(value,label,mode,slug='',exclude='')=>search(mode,'Ievadi vietas nosaukumu')
@@ -9,7 +9,7 @@ export const choice=(value,label,mode,slug='',exclude='')=>search(mode,'Ievadi v
   .replace('>Meklēt<',' aria-label="Izvēlēties"><span>Izvēlēties</span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><');
 export function comparison(model) {
   const {meta,days}=model,p=meta.place,selected=p.slug==='riga'?['liepaja','Liepāja']:['riga','Rīga'];
-  const from=days[0].key,to=days.at(-1).key;
+  const from=days[0].key,to=days.at(-1).key,dates=dateChoices(days);
   return `<section class="wx-block wx-compare" id="salidzinat">
     <div class="wx-line"><h2>Salīdzini laikapstākļus divās vietās</h2><span class="wx-tag">15 dienas</span></div>
     <p>Izvēlies divas vietas un ceļojuma datumus. Salīdzini temperatūru, nokrišņus, vēju un laiku līdz saulrietam.</p>
@@ -19,8 +19,8 @@ export function comparison(model) {
       ${choice(selected[1],'Otrā vieta','to',selected[0])}
     </div>
     <div class="wx-range">
-      <label>No<input data-range-from type="date" min="${from}" max="${to}" value="${from}"></label>
-      <label>Līdz<input data-range-to type="date" min="${from}" max="${to}" value="${to}"></label>
+      <label>No<select data-range-from>${options(dates,from)}</select></label>
+      <label>Līdz<select data-range-to>${options(dates,to)}</select></label>
       <button type="button" class="wx-action wx-primary" data-compare>Salīdzināt</button>
       <button class="wx-action" type="button" data-all-days>Visas 15 dienas</button>
     </div>
@@ -64,6 +64,7 @@ export function setupComparison(scope,getModel,loadForecast,fragment) {
   const box=scope.querySelector('#salidzinat');if(!box)return;
   const q=s=>box.querySelector(s);
   const from=q('[data-pick="from"] input'),to=q('[data-pick="to"] input'),start=q('[data-range-from]'),end=q('[data-range-to]'),status=q('[data-compare-status]'),result=q('[data-comparison]');
+  const firstDate=start.options[0].value,lastDate=end.options[end.options.length-1].value;
   const clear=()=>{result.replaceChildren();status.textContent='';rev++;};
   const set=(input,p)=>{input.value=p.name;input.dataset.slug=p.slug;input.form.querySelector('.wx-choice-parent').textContent=p.label.slice(p.name.length+2);};
   let rev=0,share='';
@@ -96,7 +97,7 @@ export function setupComparison(scope,getModel,loadForecast,fragment) {
   box.addEventListener('placechosen',()=>{clear();if(from.dataset.slug&&to.dataset.slug)compare();});
   box.addEventListener('change',e=>{if(e.target===start||e.target===end){if(e.target===start&&start.value>end.value)end.value=start.value;compare();}});
   q('[data-compare]').addEventListener('click',()=>compare());
-  q('[data-all-days]').addEventListener('click',()=>{start.value=start.min;end.value=end.max;compare();});
+  q('[data-all-days]').addEventListener('click',()=>{start.value=firstDate;end.value=lastDate;compare();});
   q('[data-swap]').addEventListener('click',()=>{
     const val=from.value,slug=from.dataset.slug;
     const fa=from.form.querySelector('.wx-choice-parent'),fb=to.form.querySelector('.wx-choice-parent');
@@ -118,9 +119,9 @@ export function setupComparison(scope,getModel,loadForecast,fragment) {
       if(!a||!b)return;
       set(from,a);set(to,b);
       const low=args.get('no'),high=args.get('lidz');
-      if(low&&high&&high>=start.min&&low<=end.max&&low<=high){
-        start.value=low>=start.min?low:start.min;end.value=high<=end.max?high:end.max;
-      }else if(high&&high<start.min){
+      if(low&&high&&high>=firstDate&&low<=lastDate&&low<=high){
+        start.value=low>=firstDate?low:firstDate;end.value=high<=lastDate?high:lastDate;
+      }else if(high&&high<firstDate){
         status.textContent='Šie datumi ir pagājuši. Izvēlies jaunus datumus.';box.scrollIntoView();return;
       }
       box.scrollIntoView();compare(false);

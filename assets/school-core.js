@@ -37,16 +37,51 @@
   }
   const escape=value=>String(value??'').replace(/\\/g,'\\\\').replace(/\r\n|\r|\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;');
   function fold(line){let text='',bytes=0;for(const char of line){const length=new TextEncoder().encode(char).length;if(bytes+length>75){text+='\r\n ';bytes=1}text+=char;bytes+=length}return text;}
+  function universityEvents(calendar,kind='all'){
+    return calendar.events.map((item,index)=>({
+      ...item,id:'university-'+calendar.id+'-'+index+'-'+item.start,
+      scope:[calendar.institution,calendar.variantLabel,calendar.scope,item.scope].filter(Boolean).join('\n'),
+      source:calendar.sources[item.sourceIndex].url
+    })).filter(item=>kind==='all'||item.kind===kind);
+  }
+  // Use UTC for timed events so imports in other time zones follow the Riga
+  // clock (including summer time). An unspecified end stays unspecified.
+  function rigaUTC(date,time){
+    if(!/^([01]\d|2[0-3]):[0-5]\d$/.test(time))throw RangeError('Nederīgs pulksteņa laiks.');
+    const format=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Riga',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+    const wall=Date.parse(date+'T'+time+':00Z');
+    let result=wall;
+    for(let step=0;step<3;step++){
+      const v=Object.fromEntries(format.formatToParts(result).map(p=>[p.type,p.value]));
+      const delta=wall-Date.UTC(+v.year,v.month-1,+v.day,+v.hour,+v.minute);
+      if(!delta)return new Date(result).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+      result+=delta;
+    }
+    throw RangeError('Šāds laiks Rīgā nepastāv.');
+  }
   function makeICS(events,title,stamp=new Date()){
     if(!Array.isArray(events)||!events.length)throw RangeError('Nav publicētu datumu eksportam.');
     const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Kalendars365//Latvijas macibu kalendars//LV','CALSCALE:GREGORIAN','METHOD:PUBLISH',`X-WR-CALNAME:${escape(title)}`];
     for(const [index,event] of events.entries()){
       const start=iso(event.start),end=iso(event.end||event.start);if(end<start)throw RangeError('Nederīgs notikuma periods.');
-      lines.push('BEGIN:VEVENT',`UID:${escape(event.id||index+'-'+start+'-'+end)}@kalendars365.lv`,`DTSTAMP:${stamp.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')}`,`DTSTART;VALUE=DATE:${start.replace(/-/g,'')}`,`DTEND;VALUE=DATE:${add(end,1).replace(/-/g,'')}`,`SUMMARY:${escape(event.label)}`);
+      lines.push('BEGIN:VEVENT',`UID:${escape(event.id||index+'-'+start+'-'+end)}@kalendars365.lv`,`DTSTAMP:${stamp.toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')}`);
+      if(event.timeStart){
+        const first=rigaUTC(start,event.timeStart);
+        lines.push('DTSTART:'+first);
+        if(event.timeEnd){
+          const last=rigaUTC(end,event.timeEnd);
+          if(last<=first)throw RangeError('Pārbaudi notikuma beigu laiku.');
+          lines.push('DTEND:'+last);
+        }
+      }else{
+        lines.push('DTSTART;VALUE=DATE:'+start.replace(/-/g,''),'DTEND;VALUE=DATE:'+add(end,1).replace(/-/g,''));
+      }
+      lines.push('SUMMARY:'+escape(event.label));
+      if(/^https:\/\/[^\s\\]+$/i.test(event.source||''))lines.push('URL:'+event.source);
       if(event.scope||event.source)lines.push(`DESCRIPTION:${escape([event.scope,event.source].filter(Boolean).join('\n'))}`);
       lines.push('END:VEVENT');
     }
     lines.push('END:VCALENDAR');return lines.map(fold).join('\r\n')+'\r\n';
   }
-  return {iso,add,normalize,periods,gradeEnd,classify,countRange,nextBreak,makeICS};
+  return {iso,add,normalize,periods,gradeEnd,classify,countRange,nextBreak,universityEvents,makeICS};
 });

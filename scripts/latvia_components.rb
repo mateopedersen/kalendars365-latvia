@@ -34,7 +34,7 @@ def memorial_month_markup(month)
 end
 
 def day_of_year_markup
-  today = Date.today.iso8601
+  today = [Date.today, Date.new(2027,1,1)].max.iso8601
   %(<section class="tool-panel extra-tool" data-day-of-year><h2>Nosaki datuma vietu gadā</h2><form class="extra-tool-form"><label>Datums pēc Latvijas laika<input type="date" name="date" data-riga-today value="#{today}" required></label><button class="primary">Aprēķināt</button></form><div class="extra-result" aria-live="polite"></div><p class="print-hint">Dienas kārtas numurs tiek skaitīts no 1. janvāra. Atlikušajā dienu skaitā izvēlēto datumu neieskaita.</p></section>)
 end
 
@@ -49,7 +49,7 @@ end
 
 def clock_change_markup
   rows = LATVIA_VERIFIED.fetch('clockChange').fetch('rows').select { |row| row['year'] >= 2027 }
-  options = rows.map { |row| %(<option value="#{row['year']}"#{row['year'] == Date.today.year ? ' selected' : ''}>#{row['year']}</option>) }.join
+  options = rows.map { |row| %(<option value="#{row['year']}"#{row['year'] == [Date.today.year, 2027].max ? ' selected' : ''}>#{row['year']}</option>) }.join
   embedded_rows = rows.map do |row|
     status = 'Eiropas Komisijas vasaras laika grafiks'
     %(<span hidden data-dst-row data-year="#{row['year']}" data-start-date="#{row['startDate']}" data-start-before="#{row['startBefore']}" data-start-after="#{row['startAfter']}" data-end-date="#{row['endDate']}" data-end-before="#{row['endBefore']}" data-end-after="#{row['endAfter']}" data-status="#{status}"></span>)
@@ -120,7 +120,7 @@ def exam_calendar_markup
 end
 
 def study_calendar_markup
-  university_explorer_markup
+  university_explorer_markup(study_page: true)
 end
 
 def lunar_print_gallery(year, month=nil)

@@ -114,7 +114,9 @@ async function stationPage(root) {
       qa('[data-rain-step]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn===b)));
       q('[data-rain-detail]').innerHTML=fc.rainDetail(fc.next12(model.data,model.now)[+d.rainStep]);
     }else if('dry'in d){
-      q('[data-trip-day]').value=dateKey(new Date(+d.dry));
+      const date=dateKey(new Date(+d.dry));
+      q('[data-trip-day]').value=date;
+      q('[data-trip-quick]').value=date;
       q('[data-start]').value=+shortTime(+d.dry).slice(0,2);q('[data-dur]').value=2;plan();
     }else if('wxRefresh'in d)refresh();
     else if('fetchAgain'in d)resolve(b.closest('[data-observe]'));
@@ -126,6 +128,15 @@ async function stationPage(root) {
   root.addEventListener('change',e=>{
     if(e.target.matches('[data-wx-day]'))chooseDay(e.target.value);
     else if(e.target.matches('[data-volume-month]'))litres();
+    else if(e.target.matches('[data-trip-quick]')){
+      const input=q('[data-trip-day]');
+      if(e.target.value==='other'){
+        e.target.parentElement.hidden=true;
+        input.parentElement.hidden=false;
+        input.focus();
+        try{input.showPicker?.()}catch{}
+      }else{input.value=e.target.value;plan()}
+    }
     else if(e.target.closest('.wx-trip'))plan();
   });
   root.addEventListener('input',e=>{if(e.target.matches('[data-area]'))litres();});

@@ -23,6 +23,7 @@
     "dvi-cookies": {
       "title": "DVI vadlīnijas sīkdatņu izmantošanai",
       "url": "https://www.dvi.gov.lv/lv/media/1517/download?attachment=",
+      "summary": "Datu valsts inspekcijas skaidrojums par piekrišanu un sīkdatņu izvēli",
       "note": "DVI resursu saraksts atjaunināts 2026. gada februārī"
     },
     "dvi": {
@@ -33,6 +34,7 @@
     "access-law": {
       "title": "Preču un pakalpojumu piekļūstamības likums",
       "url": "https://likumi.lv/ta/id/340554-precu-un-pakalpojumu-pieklustamibas-likums",
+      "summary": "Likuma piemērošanas joma un piekļūstamības prasības",
       "note": "2026. gada 12. novembrī spēkā esošā redakcija no 2026. gada 5. jūnija"
     },
     "ptac": {
@@ -58,11 +60,13 @@
     "openfreemap": {
       "title": "OpenFreeMap privātuma politika",
       "url": "https://openfreemap.org/privacy/",
+      "summary": "Informācija par privātumu, izmantojot kartes datus",
       "note": "2026. gada 8. oktobra redakcija; attiecas arī uz kartes datu pakalpojumu"
     },
     "met": {
       "title": "MET Norway API noteikumi",
       "url": "https://api.met.no/doc/TermsOfService",
+      "summary": "Personas datu apstrāde un starpniekservera lietošana",
       "note": "2026. gada 5. novembra redakcija; personas dati un starpniekservera izmantošana"
     },
     "google": {
@@ -279,7 +283,7 @@
           "id": "izmainas",
           "title": "Politikas atjauninājumi",
           "paragraphs": [
-            "2026. gada 19. decembrī precizējām, kā Google pārvalda reklāmu izvēles un kur vari mainīt apmeklējumu statistikas iestatījumu."
+            "Precizējām, kā Google pārvalda reklāmu izvēles un kur vari mainīt apmeklējumu statistikas iestatījumu."
           ]
         }
       ],
@@ -420,7 +424,7 @@
           "title": "Paziņojuma statuss",
           "paragraphs": [
             "Kalendārs365 ir privāta kalendāru un plānošanas vietne. Piekļūstamību uzlabojam, par orientieri izmantojot WCAG 2.2 AA līmeņa kritērijus. Šis ir vietnes pašnovērtējuma un lietošanas palīdzības paziņojums, nevis neatkarīgas sertifikācijas vai pilnīgas atbilstības apliecinājums.",
-            "Paziņojums pārskatīts 2026. gada 12. novembrī. Pārbaudītas šo informācijas lapu pamatdarbības, saišu un lauku nosaukumi, tastatūras fokuss un izkārtojums dažādos ekrānu platumos. Pilna visu rīku pārbaude ar visām ekrānlasīšanas programmām un visu lejupielāžu piekļūstamības audits nav pabeigts."
+            "Pārbaudītas šo informācijas lapu pamatdarbības, saišu un lauku nosaukumi, tastatūras fokuss un izkārtojums dažādos ekrānu platumos. Pilna visu rīku pārbaude ar visām ekrānlasīšanas programmām un visu lejupielāžu piekļūstamības audits nav pabeigts."
           ]
         },
         {
@@ -510,7 +514,7 @@
           "title": "Latvijas regulējums un turpmāka rīcība",
           "paragraphs": [
             "Preču un pakalpojumu piekļūstamības likums nosaka prasības konkrētām preču un pakalpojumu kategorijām; tā piemērošana nav automātiski vienāda visām privātām tīmekļvietnēm. Šajā vietnē pašlaik nenotiek preču pirkšana vai maksājumu līgumu slēgšana. Neapgalvojam ne universālu atbrīvojumu, ne nepārbaudītu atbilstības statusu.",
-            "Par likuma piemērošanu un sūdzības iesniegšanu attiecīgajā pakalpojumu jomā informāciju sniedz kompetentā uzraudzības iestāde. PTAC skaidrojums un 2026. gada novembrī spēkā esošā likuma redakcija norādīti avotos. Ja vietnes pakalpojumu modelis mainīsies, pārskatīsim arī paziņojumu."
+            "Par likuma piemērošanu un sūdzības iesniegšanu attiecīgajā pakalpojumu jomā informāciju sniedz kompetentā uzraudzības iestāde. Avotos ir saites uz PTAC skaidrojumu un likuma tekstu. Ja vietnes pakalpojumu modelis mainīsies, pārskatīsim arī paziņojumu."
           ]
         }
       ]

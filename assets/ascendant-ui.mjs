@@ -216,7 +216,7 @@ for (const root of roots) {
       $('[data-ascendant-sign-link]').href = `/horoskops/${value.sign.slug}/`;
       const pointer = $('[data-ascendant-pointer]'); pointer.setAttribute('transform', `rotate(${value.longitude} 220 220)`); pointer.setAttribute('visibility', 'visible');
       root.querySelectorAll('[data-ascendant-sector]').forEach(node => node.setAttribute('fill', Number(node.dataset.ascendantSector) === value.signIndex ? '#b8657f' : 'transparent'));
-      setText($('[data-ascendant-tz-version]'), core.timeZoneVersion);
+      root.dataset.timeZoneVersion=core.timeZoneVersion;
       root.dataset.hasResult = 'true';
       show($('[data-ascendant-intro]'), false); show(result);
       setText(feedback, `Ascendents: ${value.sign.name}, ${value.degrees} ${singular(value.degrees) ? 'grāds' : 'grādi'} un ${value.minutes} loka ${singular(value.minutes) ? 'minūte' : 'minūtes'}.${analysis.signs.length > 1 ? ' Laika kļūdas intervālā zīme var mainīties.' : ''}`);

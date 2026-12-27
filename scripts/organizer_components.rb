@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 def family_planner_markup
-  today = Date.today.iso8601
+  today = [Date.today, Date.new(2027,1,4)].max.iso8601
   %(<section class="organizer-app" data-family-planner>
   <header class="organizer-hero"><div><span class="eyebrow">ĢIMENES NEDĒĻAS PLĀNS</span><h2>Vienā ritmā, katram savs krāsu kods.</h2><p>Pievieno ģimenes locekļus, kopīgus notikumus, darbus un maltīšu idejas. Ieraksti tiek glabāti tikai šajā pārlūkā.</p></div><svg class="icon organizer-hero-icon" aria-hidden="true"><use href="#i-family"/></svg></header>
   <section class="organizer-toolbar"><div><button type="button" data-family-step="-7" aria-label="Iepriekšējā nedēļa">‹</button><button type="button" data-family-today>Šī nedēļa</button><button type="button" data-family-step="7" aria-label="Nākamā nedēļa">›</button><label>Nedēļas datums<input type="date" data-family-date data-riga-today value="#{today}"></label></div><div class="actions"><button type="button" data-family-export>Lejupielādēt JSON</button><label class="button organizer-file-button">Atjaunot dublējumu<input type="file" data-family-import accept="application/json,.json" hidden></label><button type="button" data-family-ics>Eksportēt ICS</button><button type="button" data-family-print>Drukāt nedēļu</button></div></section>
@@ -13,8 +13,8 @@ def family_planner_markup
 end
 
 def timetable_planner_markup
-  today = Date.today.iso8601
-  period_end = (Date.today + 120).iso8601
+  today = [Date.today, Date.new(2027,1,4)].max.iso8601
+  period_end = (Date.iso8601(today) + 120).iso8601
   %(<section class="organizer-app" data-timetable-planner>
   <header class="organizer-hero timetable-hero"><div><span class="eyebrow">MĀCĪBAS · NEDĒĻAS RITMS</span><h2>Stundu saraksts, ko pielāgo pats.</h2><p>Saliec nodarbības un termiņus, pārbaudi pārklāšanos un saglabā mācību plānu šajā pārlūkā.</p></div><svg class="icon organizer-hero-icon" aria-hidden="true"><use href="#i-school"/></svg></header>
   <section class="organizer-toolbar"><div><button type="button" data-class-week-step="-7" aria-label="Iepriekšējā nedēļa">‹</button><button type="button" data-class-today>Šī nedēļa</button><button type="button" data-class-week-step="7" aria-label="Nākamā nedēļa">›</button><label>Nedēļas datums<input type="date" data-class-date data-riga-today value="#{today}"></label></div><div class="actions"><button type="button" data-class-export>Lejupielādēt JSON</button><label class="button organizer-file-button">Atjaunot dublējumu<input type="file" data-class-import accept="application/json,.json" hidden></label><label>ICS tvērums<select data-class-ics-scope><option value="week">Izvēlētā nedēļa</option><option value="period">Viss mācību periods</option></select></label><button type="button" data-class-ics>Eksportēt ICS</button><button type="button" data-class-print>Drukāt nedēļu</button></div></section>

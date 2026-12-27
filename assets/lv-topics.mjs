@@ -146,7 +146,7 @@ function calculations(form,d,sky){
   form.addEventListener('input',render);
   form.addEventListener('change',render);
   form.addEventListener('reset',()=>setTimeout(render,0));
-  if(id==='age'||id==='golden')today();else render();
+  if((id==='age'||id==='golden')&&d.local(new Date()).day>='2027-01-01')today();else render();
 }
 // The reminder date is a calendar day, independent of the device time zone.
 function reminderWeek(input,week){

@@ -16,7 +16,7 @@ const fold=line=>{let text='',length=0;for(const character of line){const bytes=
 const calendar=(events,title)=>['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Kalendars365//Latvia//LV','CALSCALE:GREGORIAN',`X-WR-CALNAME:${icsEscape(title)}`,...events.flatMap(event=>['BEGIN:VEVENT',`UID:${icsEscape(event.id)}@kalendars365.lv`,`DTSTAMP:${new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')}`,`DTSTART;VALUE=DATE:${dateOnly(event.start)}`,event.end ? `DTEND;VALUE=DATE:${dateOnly(addDays(event.end,1))}` : 'DURATION:P1D',`SUMMARY:${icsEscape(event.title)}`,event.description?`DESCRIPTION:${icsEscape(event.description)}`:'','END:VEVENT'].filter(Boolean)),'END:VCALENDAR'].map(fold).join('\r\n')+'\r\n';
 const download=(text,name,type)=>globalThis.Calendar365Downloads.save(text,name,type);
 
-document.querySelectorAll('[data-riga-today]').forEach(input=>{input.value=today();});
+document.querySelectorAll('[data-riga-today]').forEach(input=>{const real=today();input.value=real<'2027-01-01'?input.defaultValue||'2027-01-01':real;});
 
 document.querySelectorAll('[data-day-of-year]').forEach(root => {
   const input = $(root, 'input[name="date"]');

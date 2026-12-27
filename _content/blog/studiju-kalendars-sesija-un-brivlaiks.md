@@ -1,12 +1,20 @@
-Studentam vārds “brīvlaiks” var nozīmēt pavisam ko citu nekā skolēnam. Lekciju pārtraukumā var turpināties patstāvīgie darbi, prakse, pārbaudījumi vai gatavošanās sesijai. Lai plānotu darbu, braucienu un atpūtu, jāskatās [konkrētās augstskolas akadēmiskais kalendārs](/studiju-kalendars/) un savas programmas norādījumi, nevis tikai vispārējā svētku tabula.
+Vai 2027. gada 25. janvārī var ieplānot brīvu nedēļu? Daugavpils Universitātē šajā pirmdienā sākas pavasara semestris. Latvijas Universitātes vispārējā grafikā vēl turpinās rudens semestra pārbaudījumi. Pirms piesakies maiņai vai pērc vilciena biļeti, [studiju kalendārā](/studiju-kalendars/) atrodi savu augstskolu, programmu un kursu.
 
-Studiju kalendārs kļūst noderīgs tad, kad tajā kopā redzami institūcijas noteiktie posmi un paša studenta reālie termiņi. Šeit aprakstīts, kā tos savienot vienā pārskatā, nepārvēršot katru semestra dienu par vienādu steidzamu uzdevumu un neatstājot svarīgu informāciju vairākās savstarpēji pretrunīgās piezīmēs.
+## Pavasara semestris Latvijas Universitātē
 
-## Izvēlies savu iestādi un studiju gadu
+[Latvijas Universitātes akadēmiskajā kalendārā](https://www.lu.lv/studijas/studiju-celvedis/akademiskais-kalendars/2026/2027-akademiska-gada-kalendars/) individuālajām studijām un pārbaudījumiem paredzēts laiks no 4. līdz 30. janvārim. Pavasara semestrim jāreģistrējas **no otrdienas, 2. februāra, līdz svētdienai, 7. februārim**. Studijas sākas pirmdien, 8. februārī. Konkrēto eksāmena dienu meklē sava kursa sarakstā.
 
-Latvijā augstskolas publicē savus studiju gada kalendārus. [Latvijas Universitātes](https://www.lu.lv/en/studies/study-process/academic-calendar/2026/2027-academic-year-calendar/) vai Rīgas Tehniskās universitātes pārskats nav kopīgs grafiks visām iestādēm. Atver konkrēto akadēmisko gadu un pārbaudi dokumenta tvērumu: tas var attiekties uz visu augstskolu, noteiktu studiju līmeni vai atsevišķu studējošo grupu.
+[LU Doktorantūras skolā](/studiju-kalendars/?augstskola=lu&grafiks=lu-doctoral#study-lu) ir cits ritms. Reģistrācija notiek no 22. līdz 28. februārim, studijas un pētniecība pavasara semestrī sākas 1. martā. Arī vasarā vērts pārbaudīt [doktorantu kalendāru](https://doktorantura.lu.lv/studijas-un-petnieciba/studijas-doktorantura/akademiska-gada-kalendars/). Pēc augusta brīvlaika pavasara semestris atsākas 30. augustā un ilgst līdz 26. septembrim.
 
-Arī vienas iestādes informācijā var būt lapas apmaiņas studentiem, pilna laika programmām un citiem mērķiem. Ja datumi atšķiras, neizvēlies ērtāko variantu pēc patikas. Saglabā abas saites un noskaidro savā fakultātē vai programmas administrācijā, kurš grafiks attiecas uz tevi. Atšķirīgs tvērums ne vienmēr nozīmē datu kļūdu.
+## Kad Daugavpilī sākas prakse un eksāmeni?
+
+[Daugavpils Universitātes kopējā grafikā](https://du.lv/en/studies/academic-calendar/) ziemas brīvlaiks ilgst no 13. līdz 24. janvārim. Pavasarī studijām atvēlētais posms turpinās līdz 16. maijam. Atsevišķu programmu studentiem šajā laikā paredzēta arī prakse.
+
+Piemēram, programmas [“Sākumizglītības skolotājs” ceturtā kursa grafikā](/studiju-kalendars/?augstskola=du&grafiks=du-pl-d139s-4#study-du) pilna laika studentiem kvalifikācijas prakse paredzēta **no 22. marta līdz 2. maijam**. Jau nākamajā nedēļā no 3. līdz 9. maijam ir eksāmeni un ieskaites. Ja plāno strādāt paralēli studijām, par maija pirmās nedēļas maiņām vienojies pirms došanās praksē.
+
+### Kā saglabāt tikai sava kursa datumus?
+
+Atver programmu grafikus un meklē pēc programmas nosaukuma vai koda, piemēram, D139S. Pārbaudi studiju formu un kursu. Izvēloties “Visi periodi”, iegūsi visu izvēlētā grafika datumu sarakstu. Ja vajag tikai pārbaudījumus, nomaini perioda veidu un nospied “Lejupielādēt ICS”. Importēto failu kalendāra lietotne automātiski neatjaunina. Pirms pārbaudes darba atver saiti “Avots” pie datuma un pārbaudi, vai fakultāte nav mainījusi grafiku.
 
 ## Nodali trīs laika slāņus
 

@@ -23,6 +23,26 @@ const fixedCity=root.dataset.skyCityRoute==='true';
 const routeCity=cities.find(c=>c.id===root.dataset.skyCity)||cities[0];
 let city=(!fixedCity&&cities.find(c=>c.id===query.get('city')))||routeCity,day=query.get('date')||dateKey(),sky,live=!query.has('date'),playFrame=0,lastFrame=0,elapsed=0,minutes=720;let scene,sceneSnapshot,requestedInstant=Date.parse(query.get('time')||''),lastValid;const motion=matchMedia('(prefers-reduced-motion: reduce)');const sceneRoot=q('[data-sun-experience]'),player=sceneRoot?createSunPlayer(sceneRoot):null;if(sceneRoot)import(new URL('./sun-scene.mjs?v='+encodeURIComponent(version),import.meta.url)).then(({createSunScene})=>{scene=createSunScene(sceneRoot);if(sceneSnapshot)scene.update(sceneSnapshot);}).catch(()=>{q('[data-sun-mode]').textContent='Arhīva fotogrāfija';q('[data-sun-render-status]').textContent='3D skats nav pieejams. Laika izvēle un grafiks darbojas.';});
 function status(text){q('[data-sky-status]').textContent=text;}
+// Keep live observations and the sky player on the actual Riga day.
+// The compact label opens the native date input for any historical or future day.
+const livePicker=document.createElement('button');
+livePicker.type='button';livePicker.className='sky-current-date';livePicker.hidden=true;
+livePicker.setAttribute('aria-label','Izvēlēties datumu šodienas vietā');
+dateInput.setAttribute('aria-label','Datums');dateInput.before(livePicker);
+function syncPicker(){
+ const current=live&&day===dateKey()&&day<'2027-01-01';
+ livePicker.hidden=!current;dateInput.hidden=current;
+ if(current){
+  const label=new Intl.DateTimeFormat('lv-LV',{timeZone:'UTC',day:'numeric',month:'short'}).format(new Date(day+'T12:00:00Z'));
+  livePicker.textContent='Šodien · '+label;
+  livePicker.setAttribute('aria-label',livePicker.textContent+'. Izvēlēties citu datumu');
+ }
+}
+livePicker.addEventListener('click',()=>{
+  livePicker.hidden=true;dateInput.hidden=false;dateInput.focus();
+  try{dateInput.showPicker?.()}catch{}
+});
+dateInput.addEventListener('blur',()=>{if(dateInput.value===day)syncPicker()});
 function playbackState(playing){const button=q('[data-sky-play]');button.setAttribute('aria-pressed',String(playing));button.setAttribute('aria-label',playing?'Apturēt simulāciju':'Atskaņot dienas simulāciju');const label=q('[data-sky-play-label]'),icon=q('[data-sky-play-icon]');if(label)label.textContent=playing?'Pauze':'Atskaņot';if(icon)icon.setAttribute('d',playing?'M8 5v14M16 5v14':'m9 5 11 7-11 7Z');if(sceneRoot)sceneRoot.dataset.playing=String(playing);}
 function stop(){cancelAnimationFrame(playFrame);playFrame=0;playbackState(false);} 
 function instant(){return new Date(sky.start.getTime()+Number(slider.value)*60000);}
@@ -100,7 +120,7 @@ function dailyStrip(){
   }
   q('[data-sky-strip]').hidden=false;
 }
-function render(updateUrl=false,preserve=false){const previous=sky?instant():null;let warning='';try{sky=citySky(day,city);}catch(error){if(lastValid){({city,day,sky}=lastValid);select.value=city.id;dateInput.value=day;status(error.message);return;}warning=error.message+' Parādīta šodiena.';day=dateKey();sky=citySky(day,city);}lastValid={city,day,sky};stop();select.value=city.id;dateInput.value=day;
+function render(updateUrl=false,preserve=false){const previous=sky?instant():null;let warning='';try{sky=citySky(day,city);}catch(error){if(lastValid){({city,day,sky}=lastValid);select.value=city.id;dateInput.value=day;status(error.message);return;}warning=error.message+' Parādīta šodiena.';day=dateKey();sky=citySky(day,city);}lastValid={city,day,sky};stop();select.value=city.id;dateInput.value=day;syncPicker();
 qa('[data-sky-step]').forEach(b=>{b.disabled=day===(b.dataset.skyStep==='-1'?'1901-01-01':'2099-12-31');});
 q('[data-sky-place-name]').textContent=city.name;q('[data-sky-heading]').textContent=city.name+' · '+liveDate(day);
 q('[data-sky-zone]').textContent=sky.timeZone+' · '+((sky.end-sky.start)/3600000)+' h';const photo=q('[data-sky-photo]');photo.srcset=city.photo.srcset;photo.src=city.photo.src;photo.alt=city.photo.alt;qa('[data-sky-value]').forEach(el=>el.textContent=formatTime(sky.sun[el.dataset.skyValue]));q('[data-sky-daylight]').textContent=dailyText(sky.daylightMinutes);q('[data-sky-golden="morning"]').textContent=sky.sun.goldenMorningStart&&sky.sun.goldenHourEnd?formatTime(sky.sun.goldenMorningStart)+'–'+formatTime(sky.sun.goldenHourEnd):'Nav šajā datumā';q('[data-sky-golden="evening"]').textContent=sky.sun.goldenHour&&sky.sun.goldenEveningEnd?formatTime(sky.sun.goldenHour)+'–'+formatTime(sky.sun.goldenEveningEnd):'Nav šajā datumā';q('[data-sky-moon-rise]').textContent=eventLabel(sky.moon.rises,'Šajā dienā neuzlec',sky);q('[data-sky-moon-set]').textContent=eventLabel(sky.moon.sets,'Šajā dienā nenoriet',sky);q('[data-sky-phase]').textContent=sky.moon.name;q('[data-sky-illumination]').textContent=(sky.moon.fraction*100).toLocaleString('lv-LV',{useGrouping:false,maximumFractionDigits:1})+' % apgaismots';q('[data-sky-moon-path]').setAttribute('d',moonPath(sky.moon.phase,sky.moon.fraction));slider.max=Math.round((sky.end-sky.start)/60000)-1;minutes=live&&day===dateKey()?Math.max(0,Math.min(Number(slider.max),(Date.now()-sky.start)/60000)):(rigaInstant(day,12)-sky.start)/60000;if(preserve&&previous>=sky.start&&previous<sky.end)minutes=(previous-sky.start)/60000;if(Number.isFinite(requestedInstant)&&requestedInstant>=sky.start&&requestedInstant<sky.end){minutes=(requestedInstant-sky.start)/60000;live=false;}requestedInstant=NaN;slider.value=Math.max(0,Math.min(Number(slider.max),Math.round(minutes)));qa('[data-sun-moment]').forEach(button=>{const event=sky.sun[button.dataset.sunMoment];button.disabled=!event;const label=q('[data-sun-moment-time="'+button.dataset.sunMoment+'"]');if(label)label.textContent=formatTime(event);});dailyStrip();paintPath();updatePosition();document.dispatchEvent(new CustomEvent('k365:sky-datechange',{detail:{date:day,city:city.id}}));status(warning);if(updateUrl){const url=new URL(location.href);url.searchParams.set('date',day);url.searchParams.set('city',city.id);url.searchParams.delete('time');history.replaceState(null,'',url);}}

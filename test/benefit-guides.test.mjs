@@ -1,16 +1,17 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {checkGuideLinks} from './guide-links.mjs';
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const data=read('_data/benefit-guides.json'),guides=data.guides, routes=read('docs/route-manifest.json');
 const page=u=>fs.readFileSync('_site'+u+'index.html','utf8');
-test('each benefit has one indexed route, accurate parent, sources and unique content',()=>{
+test('each benefit has one indexed route, accurate parent, sources and unique content',async()=>{
  const nav=read('_data/internal-navigation.json').pages, text=new Set();
  assert.equal(guides.length,8);
  for(const g of guides){const html=page(g.url); assert.equal(routes.filter(r=>r.url===g.url).length,1);assert.equal(nav[g.url].parent,'/pabalstu-izmaksas/');assert(routes.find(r=>r.url===g.url).indexable);assert.equal((html.match(/<h1\b/g)||[]).length,1);assert(html.includes(`data-benefit-guide="${g.slug}"`));
   for(const c of g.sections){assert(!text.has(c.text));text.add(c.text);assert(html.includes(c.title));}
   for(const s of g.sources){assert(['www.vsaa.gov.lv','www.lm.gov.lv','www.nva.gov.lv','www.mk.gov.lv','ld.riga.lv'].includes(new URL(s.url).hostname));}
-  for(const [,href] of html.matchAll(/<a\b[^>]*href="(\/(?!\/)[^"]*)"/g)){const path=href.split(/[?#]/)[0];if(path)assert(fs.existsSync('_site'+path+(path.endsWith('/')?'index.html':'')),g.url+' '+href);}
+  await checkGuideLinks(html,g.url);
  }
 });
 test('existing payment hub discovers all guides without fabricated common payment dates',()=>{

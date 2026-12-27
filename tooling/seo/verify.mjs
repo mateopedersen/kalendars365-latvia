@@ -79,7 +79,7 @@ export async function verifyHttp(){
  }
  const redirects=read('_redirects').split('\n').filter(v=>v.startsWith('/')).map(v=>v.trim().split(/\s+/));
  const map=new Map(redirects.map(([from,to])=>[from,to]));
- for(const [from]of redirects){const seen=new Set([from]);let target=map.get(from),steps=1;while(map.has(target)){if(seen.has(target)){errors.push({type:'redirect-loop',from});break;}seen.add(target);target=map.get(target);steps++;}if(steps>1)errors.push({type:'redirect-chain',from,steps});if(!fs.existsSync(path.join(root,physical(target))))errors.push({type:'redirect-missing-target',from,target});}
+ for(const [from]of redirects){const seen=new Set([from]);let target=map.get(from),steps=1;while(map.has(target)){if(seen.has(target)){errors.push({type:'redirect-loop',from});break;}seen.add(target);target=map.get(target);steps++;}if(steps>1)errors.push({type:'redirect-chain',from,steps});if(!fs.existsSync(path.join(root,physical(decodeURI(target)))))errors.push({type:'redirect-missing-target',from,target});}
  return {scope:'loopback simulation; no deployment or CDN assertions',requests:results.length,results,errors};
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){

@@ -3,7 +3,7 @@
 # Do not let the CDN replace public contact links with crawlable
 # /cdn-cgi/l/email-protection paths. Do not change scripts, structured data,
 # user input or unrelated addresses.
-public_contacts = %w[kalendars365@gmail.com soc@riga.lv pasts@dvi.gov.lv].freeze
+public_contacts = %w[kalendars365@gmail.com soc@riga.lv pasts@dvi.gov.lv studijas@venta.lv studijas@mil.lv].freeze
 address = Regexp.union(public_contacts)
 contact = /(?<![\w.+-])#{address}(?![\w.-]*[\w-])/
 tokens = %r{<script\b[^>]*>.*?</script>|<style\b[^>]*>.*?</style>|<!--.*?-->|<a\b[^>]*href="mailto:#{address}"[^>]*>.*?</a>|<[^>]*>|#{contact}}m

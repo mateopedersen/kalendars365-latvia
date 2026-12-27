@@ -6,10 +6,10 @@
     "/404.html",
     "/500.html"
   ],
-  "publicImageFiles": 12028,
-  "sitemapImages": 5023,
-  "imageReferences": 10274,
-  "imageSitemapBytes": 1433256,
+  "publicImageFiles": 12034,
+  "sitemapImages": 5026,
+  "imageReferences": 10280,
+  "imageSitemapBytes": 1433920,
   "pages": [
     {
       "url": "/",
@@ -3265,7 +3265,7 @@
     },
     {
       "url": "/skolas-brivlaiki/",
-      "images": 28
+      "images": 31
     },
     {
       "url": "/skolas-brivlaiki/2027-28/",
@@ -3309,7 +3309,7 @@
     },
     {
       "url": "/studiju-kalendars/",
-      "images": 20
+      "images": 23
     },
     {
       "url": "/stundas-likmes-kalkulators/",

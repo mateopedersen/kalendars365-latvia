@@ -318,3 +318,7 @@
  .sky-observatory .sky-chart-panel{padding:10px}
 }
 @media print{.sky-date-strip button{color:#151515!important;background:white!important;box-shadow:none}}
+
+.sky-date-controls [hidden]{display:none!important}
+.sky-console .sky-date-controls .sky-current-date{font-size:.91rem;font-weight:650;line-height:1.3;min-width:0;padding:.3rem;border-radius:8px;color:#642039;background:#fff8f4}
+.sky-console .sky-date-controls .sky-current-date:is(:hover,:focus-visible){color:#fff;background:#761d39}

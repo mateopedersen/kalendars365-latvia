@@ -3,7 +3,7 @@
 'use strict';
 function period(from,to,options={}){
  const a=C.parseISO(from),b=C.parseISO(to);if(a>b)throw Error('Beigu datumam jābūt pēc sākuma datuma.');
- if(a.getUTCFullYear()<2026||b.getUTCFullYear()>2030)throw Error('Izvēlies datumus no 2026. līdz 2030. gadam.');
+ if(a.getUTCFullYear()<2026||b.getUTCFullYear()>2030)throw Error('Izvēlies datumus no 2027. līdz 2030. gadam.');
  let days=0,work=0,hours=0,shortened=0;const rows=[];
  for(let d=a;d<=b;d=C.addDays(d,1)){const date=C.dateISO(d),isWork=C.isWorkday(d,options),h=C.workHours(d,options),full=C.workHours(d,{...options,shorten:false});days++;if(isWork)work++;hours+=h;if(h<full)shortened++;rows.push({date,work:isWork,hours:h,shortened:h<full});}
  return{days,work,rest:days-work,hours,shortened,rows};
@@ -24,7 +24,7 @@ function suggestions(year,budget,options={}){
  candidates.sort((a,b)=>b.days-a.days||a.leave-b.leave||a.start.localeCompare(b.start));
  const chosen=[];for(const r of candidates){if(chosen.some(x=>r.start<=x.end&&r.end>=x.start))continue;chosen.push(r);if(chosen.length===12)break;}return chosen;
 }
-function overrides(text,value){const result={};for(const date of String(text||'').split(/[\s,;]+/).filter(Boolean)){C.parseISO(date);if(date<'2026-01-01'||date>'2030-12-31')throw Error('Īpašajiem datumiem jābūt 2026.–2030. gadā.');result[date]=value;}return result;}
+function overrides(text,value){const result={};for(const date of String(text||'').split(/[\s,;]+/).filter(Boolean)){C.parseISO(date);if(date<'2026-01-01'||date>'2030-12-31')throw Error('Īpašajiem datumiem jābūt 2027.–2030. gadā.');result[date]=value;}return result;}
 function escape(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function settings(fd){const off=overrides(fd.get('off'),false),on=overrides(fd.get('on'),true);if(Object.keys(on).some(k=>k in off))throw Error('Viens datums nevar būt gan darba diena, gan brīvdiena.');return{weekLength:Number(fd.get('week')),hours:Number(fd.get('hours')||8),saturdayHours:5,shorten:fd.get('shorten')==='on',overrides:{...off,...on}};}
 function fields(){return `<div class="field-grid"><label>Darba nedēļa<select name="week"><option value="5">5 dienas (pirmdiena–piektdiena)</option><option value="6">6 dienas (pirmdiena–sestdiena)</option></select></label><label>Stundas darba dienā<input type="number" name="hours" value="8" min="1" max="12" step="0.5" required></label></div><label class="check-label"><input type="checkbox" name="shorten" checked>Saīsināt pirmssvētku darba dienu par vienu stundu</label><details><summary>Mana darba devēja īpašie datumi</summary><p class="print-hint">Ievadi datumus GGGG-MM-DD formātā, atdalot tos ar komatu. Šie iestatījumi aizstāj pamatkalendāru tikai šajā aprēķinā.</p><div class="field-grid"><label>Papildu brīvdienas<textarea name="off" rows="2" placeholder="2027-06-25"></textarea></label><label>Papildu darba dienas<textarea name="on" rows="2" placeholder="2027-06-19"></textarea></label></div></details>`;}
@@ -40,12 +40,12 @@ function resultMarkup(kind,result){
 function initialMarkup(kind,year){
  if(!['work','leave'].includes(kind)||!Number.isInteger(year)||year<2026||year>2030)throw Error('Nederīgs sākotnējais plānotājs.');
  const result=kind==='leave'?suggestions(year,3):period(`${year}-01-01`,`${year}-12-31`);
- return `<section class="tool-panel"><h2>${kind==='leave'?'Vairāk atpūtas ar pārdomātu atvaļinājumu':'Darba dienas un stundas pēc tava grafika'}</h2><form class="planning-form">${kind==='leave'?`<div class="field-grid"><label>Gads<select name="year">${[2027,2028,2029,2030].map(y=>`<option${y===year?' selected':''}>${y}</option>`).join('')}</select></label><label>Pieejamās atvaļinājuma darba dienas<input type="number" name="budget" value="3" min="0" max="20" required></label></div>`:`<div class="field-grid"><label>No<input type="date" name="from" min="2026-01-01" max="2030-12-31" value="${year}-01-01" required></label><label>Līdz<input type="date" name="to" min="2026-01-01" max="2030-12-31" value="${year}-12-31" required></label></div>`}${fields()}<button class="primary">${kind==='leave'?'Atrast atpūtas periodus':'Aprēķināt dienas un stundas'}</button><p class="planning-status" role="status">${resultStatus(kind,result)}</p></form><div class="planning-result">${resultMarkup(kind,result)}</div>${assumptions()}</section>`;
+ return `<section class="tool-panel"><h2>${kind==='leave'?'Vairāk atpūtas ar pārdomātu atvaļinājumu':'Darba dienas un stundas pēc tava grafika'}</h2><form class="planning-form">${kind==='leave'?`<div class="field-grid"><label>Gads<select name="year">${[2027,2028,2029,2030].map(y=>`<option${y===year?' selected':''}>${y}</option>`).join('')}</select></label><label>Pieejamās atvaļinājuma darba dienas<input type="number" name="budget" value="3" min="0" max="20" required></label></div>`:`<div class="field-grid"><label>No<input type="date" name="from" min="2027-01-01" max="2030-12-31" value="${year}-01-01" required></label><label>Līdz<input type="date" name="to" min="2027-01-01" max="2030-12-31" value="${year}-12-31" required></label></div>`}${fields()}<button class="primary">${kind==='leave'?'Atrast atpūtas periodus':'Aprēķināt dienas un stundas'}</button><p class="planning-status" role="status">${resultStatus(kind,result)}</p></form><div class="planning-result">${resultMarkup(kind,result)}</div>${assumptions()}</section>`;
 }
 function mount(){
  if(typeof document==='undefined')return;
  const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Riga',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
- document.querySelectorAll('[data-riga-today]').forEach(input=>{input.value=today;});
+ document.querySelectorAll('[data-riga-today]').forEach(input=>{input.value=today<'2027-01-01'?input.defaultValue||'2027-01-01':today;});
  document.querySelectorAll('[data-planning]').forEach(el=>{
   if(el.dataset.planningMounted==='true')return;
   const kind=el.dataset.planning,year=Math.max(2027,Math.min(2030,Number(document.body.dataset.year)||2027));let result;

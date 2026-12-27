@@ -1,4 +1,4 @@
-import {H,et,finite,num,units,temp,mm,pct,wind,shortDate,shortTime,readingTime,stamp,duration,longDirection,daylight,months,addDays,trip,dateKey,conditions,dayName} from './core.mjs';
+import {H,et,finite,num,units,temp,mm,pct,wind,shortDate,shortTime,readingTime,stamp,duration,longDirection,daylight,months,addDays,trip,dateKey,conditions,dayName,sunlightYear,dateChoices} from './core.mjs';
 import {url,icon,outside,field,link,options,table,search,loading,kindName,roadsMap,chevron,instrument} from './ui.mjs';
 import {climateFigure} from './visual.mjs';
 import {next12} from './forecast.mjs';
@@ -63,7 +63,8 @@ export function tripForm(model) {
     <h2>Vai izbraucienam pietiks dienas gaismas?</h2>
     <div class="wx-trip">
       <label>Galamērķis<select data-dest>${options(dests.map(v=>[v.slug,v.name]),dests[0].slug)}</select></label>
-      <label>Datums<input data-trip-day type="date" value="${day}" min="${days[0].key}" max="${addDays(days[0].key,365)}"></label>
+      <label>Datums<select data-trip-quick>${options(dateChoices(days),day)}<option value="other">Cits datums…</option></select></label>
+      <label hidden>Datums<input data-trip-day type="date" value="${day}" min="${days[0].key}" max="${addDays(days[0].key,365)}"></label>
       <label>Izbraukšana<select data-start>${options(Array.from({length:24},(_,h)=>[h,String(h).padStart(2,'0')+':00']),10)}</select></label>
       <label>Kopējais ilgums<select data-dur>${options(Array.from({length:16},(_,h)=>[h+1,(h+1)+' st.']),2)}</select></label>
     </div>
@@ -76,7 +77,7 @@ function observation(saved,part,caption,render){
   return `<div data-observe="${part}" data-ready="1">${render(saved[part])}</div>`;
 }
 export function sunlight({meta,days,conditions:observed}) {
-  const y=days[0].key.slice(0,4),p=meta.place;
+  const y=sunlightYear(days[0].key),p=meta.place;
   const seasons=['03-20','06-21','09-22','12-21'].map(d=>{const k=y+'-'+d;return {key:k,...daylight(k,p)};});
   return `<section class="wx-block" id="dienasgaisma"><h2>Dienas garums · ${et(p.name)}</h2>
     <p>21. jūnijā starp saullēktu un saulrietu ir par <strong>${duration(seasons[1].minutes-seasons[3].minutes)}</strong> vairāk gaismas nekā 21. decembrī.</p>

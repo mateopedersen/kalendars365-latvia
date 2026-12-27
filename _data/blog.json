@@ -1421,8 +1421,8 @@
         "nativeEditorReviewed": false
       },
       "url": "/blogs/studiju-kalendars-sesija-un-brivlaiks/",
-      "wordCount": 876,
-      "readingMinutes": 5,
+      "wordCount": 969,
+      "readingMinutes": 6,
       "photo": {
         "id": "university",
         "sourceFile": "/assets/universities/lu.jpg",
@@ -1465,34 +1465,38 @@
       "toc": [
         {
           "id": "section-1",
-          "title": "Izvēlies savu iestādi un studiju gadu"
+          "title": "Pavasara semestris Latvijas Universitātē"
         },
         {
           "id": "section-2",
-          "title": "Nodali trīs laika slāņus"
+          "title": "Kad Daugavpilī sākas prakse un eksāmeni?"
         },
         {
           "id": "section-3",
-          "title": "Sesiju sadali atpakaļ no termiņa"
+          "title": "Nodali trīs laika slāņus"
         },
         {
           "id": "section-4",
-          "title": "Salāgo studijas ar darbu"
+          "title": "Sesiju sadali atpakaļ no termiņa"
         },
         {
           "id": "section-5",
-          "title": "Neaizmirsti praksi un īpašos termiņus"
+          "title": "Salāgo studijas ar darbu"
         },
         {
           "id": "section-6",
-          "title": "Atpūtai vajadzīgs reāls intervāls"
+          "title": "Neaizmirsti praksi un īpašos termiņus"
         },
         {
           "id": "section-7",
-          "title": "Izmēģinājums pirms pirmā eksāmena"
+          "title": "Atpūtai vajadzīgs reāls intervāls"
         },
         {
           "id": "section-8",
+          "title": "Izmēģinājums pirms pirmā eksāmena"
+        },
+        {
+          "id": "section-9",
           "title": "Uzturi vienu pārbaudītu versiju"
         }
       ],
@@ -1521,7 +1525,7 @@
           "href": "/studiju-kalendars/"
         }
       },
-      "contentSha256": "8393aa5ca6ea76dfc9a30113af2f032ea2499f90066c434550360289541f6bd9"
+      "contentSha256": "7b1d399e7f52096895d4c10806378aaac6faf1db7d40dbbb548c2adfcac1134b"
     },
     {
       "order": 13,
@@ -2966,6 +2970,6 @@
     }
   ],
   "count": 24,
-  "wordCount": 20814,
+  "wordCount": 20907,
   "publishedAt": "2026-12-16"
 }

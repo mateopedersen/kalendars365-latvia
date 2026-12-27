@@ -49,12 +49,13 @@
 @media(max-width:380px){.school-selection{grid-template-columns:1fr}.school-month-nav{flex-wrap:wrap}.school-month-nav label{min-width:140px}.school-opening-actions>*{width:100%;justify-content:center}.school-planner form{grid-template-columns:1fr}}
 @media print{body.school-printing>*:not(#school-print-sheet){display:none!important}body.school-printing>#school-print-sheet{display:block!important;width:100%;margin:0;padding:8mm;color:#29232b;background:#fff;font-family:Arial,sans-serif}#school-print-sheet h1{margin:0 0 4mm;font-size:23pt}#school-print-sheet p{font-size:10pt}#school-print-sheet .school-day{min-height:22mm;border:1px solid #d7c4c4;border-radius:0;font-size:15pt;break-inside:avoid}#school-print-sheet .school-weekdays{margin:6mm 0 3mm}#school-print-sheet .school-calendar-legend{margin-top:5mm}#school-print-sheet footer{margin-top:7mm;text-align:right;font-size:11pt;color:#81243a}.school-day.is-break{print-color-adjust:exact;-webkit-print-color-adjust:exact;background:#f1dfdc!important}.school-opening,.school-uni-toolbar,.school-jump-links,.school-feedback{display:none}.school-uni-grid{grid-template-columns:repeat(2,1fr)}.school-uni-card{break-inside:avoid;box-shadow:none}}
 
-/* Each long independent section can render when it approaches the viewport. */
+/* Only defer content below the interactive calendar. A placeholder above
+   the university filter can otherwise move the control during a click. */
 @media screen {
- .school-month-section,.school-universities,.school-planner,.school-sources,.school-explorer~.hub-section,.school-explorer~.v2-answers { content-visibility:auto;contain-intrinsic-block-size:auto 1000px; }
+ .school-planner,.school-sources,.school-explorer~.hub-section,.school-explorer~.v2-answers { content-visibility:auto;contain-intrinsic-block-size:auto 1000px; }
 }
 @media print {
- .school-month-section,.school-universities,.school-planner,.school-sources,.school-explorer~.hub-section,.school-explorer~.v2-answers { content-visibility:visible;contain:none; }
+ .school-planner,.school-sources,.school-explorer~.hub-section,.school-explorer~.v2-answers { content-visibility:visible;contain:none; }
 }
 
 .school-campus--emblem{background:linear-gradient(135deg,#fffdfa,#f4e9e2)}
@@ -63,3 +64,75 @@
 .school-campus--emblem figcaption a{color:#7c2b42}
 
 .school-planner form>button:is(:hover,:focus-visible){background:#621c33;color:#fff;border-color:#621c33}
+
+/* Campus photography and timetables. Expanding a school gives its dates the
+   full row, so adjacent campus cards never inherit a long timetable's height. */
+.school-universities .school-uni-toolbar {grid-template-columns:1.1fr 1fr .9fr minmax(145px,.7fr)}
+.school-universities .school-uni-toolbar label:not(.school-uni-check),.school-universities .school-uni-variant-label{grid-template-columns:minmax(0,1fr)}
+.school-universities .school-uni-toolbar label {min-width:0;font-size:.87rem;color:#54343d}
+.school-universities .school-uni-toolbar :is(input:not([type="checkbox"]),select),
+.school-universities .uni-programmes :is(select,input){width:100%;max-width:100%;min-width:0;min-height:44px;font-size:.94rem;text-overflow:ellipsis}
+.school-universities .uni-result-bar{display:flex;align-items:center;flex-wrap:wrap;gap:8px 22px;margin:.7rem 0 1rem}
+.school-universities .school-uni-result{margin:0;color:#6c4451;font-size:.88rem;line-height:1.5}
+.school-universities :is(.uni-result-bar button,.uni-load){background:#fff8f3;color:#75223e;border:1px solid #d7b2b3;padding:.58rem .75rem;min-height:44px;font-weight:700;font-size:.9rem;line-height:1.25;border-radius:9px}
+.school-universities .school-campus{aspect-ratio:2.05;overflow:hidden;flex:none}
+.school-universities .school-campus figcaption{padding:2rem .85rem .7rem;font-size:.76rem;line-height:1.25;font-weight:620;background:linear-gradient(transparent,rgba(20,12,17,.87) 70%)}
+.school-universities .school-campus figcaption a,.school-universities .school-campus figcaption a:is(:visited,:focus,:hover){color:white;text-decoration:underline;text-decoration-color:#ffffff96;text-underline-offset:3px}
+.school-universities .school-uni-meta{font-size:.81rem;line-height:1.3;color:#734553}
+.school-universities .school-uni-card h3{margin:.57rem 0 .9rem;font-size:clamp(1.17rem,1.5vw,1.42rem);line-height:1.21;text-wrap:balance}
+.school-universities .school-uni-scope{font-size:.94rem;line-height:1.48;color:#5e5058;overflow-wrap:anywhere}
+.school-universities .uni-programmes{min-width:0;scroll-margin-top:1.25rem}
+.school-universities .school-uni-card:focus-within{border-color:#c6a29e}
+.school-universities .uni-programmes select,.school-universities .school-uni-toolbar select{white-space:nowrap;overflow:hidden}
+.school-universities [data-uni-back]{display:block;width:max-content;max-width:100%;min-height:44px;margin:1rem auto 0;color:#7a203a;padding:.75rem .9rem;border:1px solid #d6b3b5;border-radius:.65rem;background:#fffdfa;font-weight:700}
+.school-universities [data-uni-back]:is(:hover,:focus-visible){color:white;background:#771833}
+.school-universities .school-uni-variant-label{min-width:0;font-size:.84rem}
+.school-universities .uni-load{align-self:stretch;margin:0 0 .8rem}
+.school-universities .uni-message{font-size:.88rem;margin:0 0 .55rem;color:#5d4348}
+.school-universities .uni-message:empty{display:none}
+.school-universities .school-uni-event{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto auto;gap:4px 12px;align-content:start;position:relative;padding:.85rem .5rem .85rem .87rem;overflow-wrap:anywhere;border-left-width:3px}
+.school-universities .school-uni-event>span{grid-column:1;font-size:.72rem;line-height:1.5;color:#6a4252;letter-spacing:.055em;align-self:center}
+.school-universities .school-uni-event strong,.school-universities .school-uni-event small,.school-universities .uni-date{grid-column:1/-1}
+.school-universities .school-uni-event strong{font-size:1rem;line-height:1.33;color:#36252e}
+.school-universities .school-uni-event small{font-size:.88rem;line-height:1.46;color:#5c4851}
+.school-universities .school-uni-event--graduation{border-left-color:#42756b}
+.school-universities .school-uni-event--consultation{border-left-color:#648cb1}
+.school-universities .uni-date,.school-universities .uni-date time{font-size:.96rem;line-height:1.4;font-weight:725;color:#772037}
+.school-universities .uni-date time{white-space:nowrap}
+.school-universities .uni-evidence{grid-row:1;grid-column:2;align-self:center;font-size:.8rem;line-height:1.5;font-weight:650;padding:.23rem 0;text-decoration:underline;text-underline-offset:3px;color:#762541}
+.school-universities .school-uni-actions{justify-content:flex-start;gap:.6rem}
+.school-universities .school-uni-actions>a{width:100%;font-size:.91rem;padding:.2rem 0;text-decoration:underline}
+.school-universities .school-uni-actions>button{margin:0;min-height:44px;padding:.6rem .72rem;font-size:.88rem}
+.school-universities :is(.uni-result-bar button,.uni-load,.school-uni-actions>button):is(:hover,:focus-visible):not(:disabled){background:#771833;color:#fff;border-color:#771833}
+.school-universities button:disabled{opacity:.66;cursor:default}
+.school-universities :is(a,button,input,select):focus-visible{outline:3px solid #90465e;outline-offset:3px}
+.school-universities .uni-single{grid-template-columns:minmax(0,1fr)}
+.school-universities .uni-single .school-campus{aspect-ratio:3.3;max-height:310px}
+.school-universities .uni-single .school-uni-scope{max-width:87ch}
+.school-universities .school-uni-note p,.school-universities .school-uni-filter-empty{font-size:.94rem;color:#583c46;line-height:1.55}
+@media(min-width:800px){
+  .school-universities .uni-single .school-uni-events{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 18px}
+  .school-universities .uni-single .school-uni-event{background-color:#fcf8f6}
+  .school-universities .uni-single .school-uni-body{padding:1.6rem}
+  .school-universities .uni-single .school-uni-card h3{font-size:1.7rem}
+  .school-universities .uni-single .uni-programmes{display:flex;gap:16px}
+  .school-universities .uni-single .uni-programmes .school-uni-variant-label{flex:1}
+  .school-universities .uni-single .uni-programmes [data-programme-filter]{flex:0 1 310px}
+  .school-universities .uni-single .school-uni-actions{margin-top:1.3rem}
+  .school-universities .uni-single .school-uni-actions>a{width:auto;margin-right:auto}
+}
+@media(max-width:1024px){
+  .school-universities .school-uni-toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:650px){
+  .school-universities .school-uni-toolbar{grid-template-columns:minmax(0,1fr)}
+  .school-universities .school-uni-body{padding:.94rem}
+  .school-universities .uni-single .school-campus{aspect-ratio:2}
+  .school-universities .school-uni-toolbar :is(input:not([type="checkbox"]),select),
+  .school-universities .uni-programmes :is(select,input){font-size:1rem}
+}
+@media print{
+  .school-universities :is(.uni-result-bar,.school-more-dates,.uni-load,.uni-programmes,.uni-message,.school-uni-actions){display:none!important}
+  .school-universities .school-uni-grid{display:block}
+  .school-universities .school-uni-event{break-inside:avoid}
+}

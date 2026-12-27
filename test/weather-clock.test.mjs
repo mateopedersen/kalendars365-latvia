@@ -50,3 +50,28 @@ for (const [day,expected] of [['2026-12-31',24],['2027-03-28',23],['2027-10-31',
  assert.equal(six.amounts,undefined);
  });
 }
+
+test('forecast dates keep Riga time while the annual daylight reference opens on 2027',async()=>{
+ const {dateChoices,sunlightYear}=await import('../assets/laiks/core.mjs');
+ const {weatherVisual,visualData}=await import('../lib/lv-weather/visual.mjs');
+ const {comparison}=await import('../assets/laiks/compare.mjs');
+ const {tripForm,sunlight}=await import('../assets/laiks/travel.mjs');
+ const m=modelFor(meta,null,Date.parse('2026-12-27T22:05:00Z'));
+ assert.equal(m.days[0].key,'2026-12-28');
+ const dates=dateChoices(m.days);
+ assert.deepEqual(dates.map(([k])=>k),Array.from({length:15},(_,i)=>addDays('2026-12-28',i)));
+ assert.equal(dates[4][1],'Pk. 01.01.');
+ assert.equal(dates[7][1],'Pr. 04.01.');
+ const c=comparison(m);
+ assert(c.includes('data-range-from><option value="2026-12-28" selected'));
+ assert(c.includes('value="2027-01-11" selected'));
+ const trip=tripForm(m);
+ assert(trip.includes('value="2026-12-29" selected'));
+ assert(trip.includes('max="2027-12-28"'));
+ assert.equal(sunlightYear(m.days[0].key),2027);
+ assert.equal(sunlightYear('2028-01-01'),2028);
+ assert(sunlight(m).includes('2027. gada saullēkts'));
+ const svg=weatherVisual(visualData(m.meta.place),sunlightYear(m.days[0].key));
+ assert(svg.includes('DIENAS GARUMS 2027. GADĀ'));
+ assert(!svg.includes('2026. gada 21.'));
+});
