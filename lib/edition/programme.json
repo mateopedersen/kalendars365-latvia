@@ -12,6 +12,126 @@
       "streams": []
     }
   },
+  "balinska-panthers-uzvar-girgensona-lightning-floridas-derbija-141-soda-minute": {
+    "broadcast": {
+      "event": "Floridas derbijs NHL ar Uvi Balinski un Zemgu Girgensonu",
+      "sources": [
+        "https://www.sportazinas.com/balinskis-nedod-celu-girgensonam-lightning-un-panthers-parsniedz-100-soda-minusu-atzimi/",
+        "https://www.nhl.com/panthers/video/fla-vs-tbl-brady-strikes-early-in-second-6410207020112",
+        "https://www.nhl.com/lightning/video/tbl-at-fla-carlson-converts-on-the-power-play-6410207978112"
+      ],
+      "status": "confirmed",
+      "streams": [
+        {
+          "access": "Spēles apskats angļu valodā. Video nosaukumā norādīts 26. decembris pēc Floridas laika.",
+          "channel": "NHL · YouTube",
+          "date": "2026-12-27",
+          "event": "Floridas “Panthers” un Tampabejas “Lightning”",
+          "kind": "vod",
+          "source": "https://www.sportazinas.com/balinskis-nedod-celu-girgensonam-lightning-un-panthers-parsniedz-100-soda-minusu-atzimi/",
+          "time": "01:00",
+          "url": "https://www.youtube.com/watch?v=sv_YaAAkaTc"
+        },
+        {
+          "access": "Vārtu guvums otrās trešdaļas 37. sekundē.",
+          "channel": "Floridas “Panthers” · NHL",
+          "date": "2026-12-27",
+          "event": "Breidija Tkačaka 500. punkts NHL",
+          "kind": "vod",
+          "source": "https://www.nhl.com/panthers/news/recap-panthers-score-three-power-play-goals-in-win-over-rival-lightning",
+          "time": null,
+          "url": "https://www.nhl.com/panthers/video/fla-vs-tbl-brady-strikes-early-in-second-6410207020112"
+        },
+        {
+          "access": "Vārtu guvums otrās trešdaļas izskaņā un atkārtojumi.",
+          "channel": "Tampabejas “Lightning” · NHL",
+          "date": "2026-12-27",
+          "event": "Džons Karlsons realizē Tampabejas vairākumu",
+          "kind": "vod",
+          "source": "https://www.nhl.com/lightning/news/the-backcheck-battle-of-florida-loss-filled-with-penalties-power-play-offense-dec-26-2026",
+          "time": null,
+          "url": "https://www.nhl.com/lightning/video/tbl-at-fla-carlson-converts-on-the-power-play-6410207978112"
+        }
+      ]
+    }
+  },
+  "cehija-norvegija-kanada-sveice-u20-hokejs-b-grupas-tabula-pirms-latvijas-speles": {
+    "broadcast": {
+      "event": "Latvija un Čehija U20 pasaules čempionātā hokejā",
+      "sources": [
+        "https://tv3.lv/sports/hokejs/latvijas-u20-hokeja-izlase-pasaules-cempionata-visas-speles-tiesraide-tv6-un-tv3-lv/",
+        "https://tv3.lv/sports/hokejs/latvijas-u20-hokejisti-pasaules-cempionata-pirmaja-maca-tiekas-ar-perno-finalisti-cehiju/"
+      ],
+      "status": "confirmed",
+      "streams": [
+        {
+          "access": "TV3 pārraižu grafiks. Spēli tiešraidē rādīs TV6 un tv3.lv.",
+          "channel": "TV6 un tv3.lv",
+          "date": "2026-12-27",
+          "event": "Latvija un Čehija U20 pasaules čempionātā hokejā",
+          "kind": "live",
+          "source": "https://tv3.lv/sports/hokejs/latvijas-u20-hokeja-izlase-pasaules-cempionata-visas-speles-tiesraide-tv6-un-tv3-lv/",
+          "time": "20:00",
+          "url": "https://tv3.lv/sports/hokejs/latvijas-u20-hokeja-izlase-pasaules-cempionata-visas-speles-tiesraide-tv6-un-tv3-lv/"
+        }
+      ]
+    }
+  },
+  "darjuss-songaila-pirmaja-spele-zalgiris-jonava-siauliai-lietuvas-liga-belgrada": {
+    "broadcast": {
+      "event": "Kauņas “Žalgiris” Eirolīgā un Lietuvas čempionāta spēļu apskati",
+      "sources": [
+        "https://lkl.lt/straipsniai/9141/d-songailos-debiutas-pazymetas-zalgirio-pergale-jonavoje",
+        "https://lkl.lt/straipsniai/9142/v-sirvydzio-perimti-siauliai-paskutiniame-kelinyje-palauze-tauragiecius",
+        "https://www.tv.lv/kanals/go3-sport-1/2026-12-29",
+        "https://lkl.lt/",
+        "https://zalgiris.lt/rungtynes/1db6b255-1405-4fc0-a9e0-d4818f33c1b0?tab=media"
+      ],
+      "status": "confirmed",
+      "streams": [
+        {
+          "access": "Pārraides sākums plkst. 21.30, spēles sākums plkst. 21.45. Kanālam vajadzīgs atbilstošs abonements.",
+          "channel": "Go3 Sport 1",
+          "date": "2026-12-29",
+          "event": "Belgradas “Partizan” un Kauņas “Žalgiris” Eirolīgā",
+          "kind": "live",
+          "source": "https://www.tv.lv/kanals/go3-sport-1/2026-12-29",
+          "time": "21:30",
+          "url": "https://go3.lv/deeplink/catalog/live_tv/advert"
+        },
+        {
+          "access": "Spēles apskats lietuviski.",
+          "channel": "Lietuvas Basketbola līga · YouTube",
+          "date": "2026-12-26",
+          "event": "Jonavas “Hipocredit” un Kauņas “Žalgiris”",
+          "kind": "vod",
+          "source": "https://lkl.lt/straipsniai/9141/d-songailos-debiutas-pazymetas-zalgirio-pergale-jonavoje",
+          "time": "16:50",
+          "url": "https://www.youtube.com/watch?v=g0bh0f0V6gw"
+        },
+        {
+          "access": "Spēles apskats lietuviski.",
+          "channel": "Lietuvas Basketbola līga · YouTube",
+          "date": "2026-12-26",
+          "event": "“Tauragė” un “Šiauliai”",
+          "kind": "vod",
+          "source": "https://lkl.lt/straipsniai/9142/v-sirvydzio-perimti-siauliai-paskutiniame-kelinyje-palauze-tauragiecius",
+          "time": "19:10",
+          "url": "https://www.youtube.com/watch?v=wJn1-wm-XUc"
+        },
+        {
+          "access": "Trenera komentārs lietuviski.",
+          "channel": "Lietuvas Basketbola līga · YouTube",
+          "date": "2026-12-26",
+          "event": "Darjuss Songaila pēc pirmās spēles Kauņas klubā",
+          "kind": "vod",
+          "source": "https://lkl.lt/straipsniai/9141/d-songailos-debiutas-pazymetas-zalgirio-pergale-jonavoje",
+          "time": null,
+          "url": "https://www.youtube.com/watch?v=jA0-CcVpDJk"
+        }
+      ]
+    }
+  },
   "dzenifera-lopesa-westlife-nickelback-arzemju-zvaigznu-koncerti-riga-2027-biletes": {
     "broadcast": {
       "event": "Dženifera Lopesa, “Westlife”, “Nickelback”, Ludoviko Einaudi un “Thirty Seconds to Mars” Rīgā",
@@ -219,6 +339,100 @@
         "ticket": "https://www.bilesuparadize.lv/lv/event/183955",
         "time": "13:00",
         "venue": "Tukuma pilsētas Kultūras nams, Tukums"
+      }
+    ]
+  },
+  "jaunais-gads-daugavpili-2027-saluts-vienibas-laukuma-muzikalais-tramvajs-koncerti-biletes": {
+    "events": [
+      {
+        "date": "2026-12-27",
+        "name": "Sniega karalienes muzikālais tramvajs",
+        "price": "No 10 €",
+        "source": "https://www.visitdaugavpils.lv/pasakumi/muzikalais-tramvajs/",
+        "ticket": "https://www.bilesuparadize.lv/lv/location/2315",
+        "time": "17:00 un 18:00",
+        "venue": "Pietura “Vienības nams” pie teātra"
+      },
+      {
+        "date": "2026-12-28",
+        "name": "Sniega karalienes muzikālais tramvajs",
+        "price": "No 10 €",
+        "source": "https://www.visitdaugavpils.lv/pasakumi/muzikalais-tramvajs/",
+        "ticket": "https://www.bilesuparadize.lv/lv/location/2315",
+        "time": "17:00 un 18:00",
+        "venue": "Pietura “Vienības nams” pie teātra"
+      },
+      {
+        "date": "2026-12-28",
+        "name": "Daugavpils teātra Jaungada koncerts",
+        "price": "No 8,50 €",
+        "source": "https://www.daugavpils.lv/afisa/daugavpils-teatra-jaungada-koncerts-30122026-2",
+        "ticket": "https://www.bilesuparadize.lv/lv/performance/41043",
+        "time": "19:00",
+        "venue": "Kultūras pils, Smilšu iela 92"
+      },
+      {
+        "date": "2026-12-29",
+        "name": "“Sirds, kas izkausē ledu”",
+        "price": "Papildvietas par 15 €",
+        "source": "https://www.daugavpils.lv/kultura/kulturas-zinas/sirds-kas-izkause-ledu",
+        "ticket": "https://www.bilesuparadize.lv/lv/event/181863",
+        "time": "18:00",
+        "venue": "Vienības nama koncertzāle, Rīgas iela 22A"
+      },
+      {
+        "date": "2026-12-29",
+        "name": "Daugavpils teātra Jaungada koncerts",
+        "price": "No 8,50 €",
+        "source": "https://www.daugavpils.lv/afisa/daugavpils-teatra-jaungada-koncerts-30122026-2",
+        "ticket": "https://www.bilesuparadize.lv/lv/performance/41043",
+        "time": "19:00",
+        "venue": "Kultūras pils, Smilšu iela 92"
+      },
+      {
+        "date": "2026-12-30",
+        "name": "Daugavpils teātra Jaungada koncerts",
+        "price": "No 8,50 €",
+        "source": "https://www.daugavpils.lv/afisa/daugavpils-teatra-jaungada-koncerts-30122026-2",
+        "ticket": "https://www.bilesuparadize.lv/lv/performance/41043",
+        "time": "15:00 un 19:00",
+        "venue": "Kultūras pils, Smilšu iela 92"
+      },
+      {
+        "date": "2026-12-30",
+        "name": "Sniega karalienes muzikālais tramvajs",
+        "price": "No 10 €",
+        "source": "https://www.visitdaugavpils.lv/pasakumi/muzikalais-tramvajs/",
+        "ticket": "https://www.bilesuparadize.lv/lv/location/2315",
+        "time": "17:00 un 18:00",
+        "venue": "Pietura “Vienības nams” pie teātra"
+      },
+      {
+        "date": "2026-12-31",
+        "name": "Sniega karalienes Jaungada balle",
+        "price": "25 €",
+        "source": "https://www.visitdaugavpils.lv/pasakumi/sniega-karalienes-jaungada-balle-daugavpils-kulturas-pili/",
+        "ticket": "https://www.bilesuparadize.lv/lv/event/178395",
+        "time": "20:00",
+        "venue": "Kultūras pils, Smilšu iela 92"
+      },
+      {
+        "date": "2027-01-02",
+        "name": "Ziemassvētku muzikālais tramvajs",
+        "price": "No 10 €",
+        "source": "https://www.visitdaugavpils.lv/pasakumi/muzikalais-tramvajs/",
+        "ticket": "https://www.bilesuparadize.lv/lv/location/2315",
+        "time": "17:00 un 18:00",
+        "venue": "Pietura “Vienības nams” pie teātra"
+      },
+      {
+        "date": "2027-01-03",
+        "name": "Ziemassvētku muzikālais tramvajs",
+        "price": "No 10 €",
+        "source": "https://www.visitdaugavpils.lv/pasakumi/muzikalais-tramvajs/",
+        "ticket": "https://www.bilesuparadize.lv/lv/location/2315",
+        "time": "17:00 un 18:00",
+        "venue": "Pietura “Vienības nams” pie teātra"
       }
     ]
   },
@@ -560,6 +774,38 @@
       ]
     }
   },
+  "mats-buzelis-bulls-pistons-106-115-sesas-piespeles-cikaga-nba": {
+    "broadcast": {
+      "event": "Čikāgas “Bulls” un Detroitas “Pistons” spēles fragmenti",
+      "sources": [
+        "https://www.nba.com/bulls/videos/five-early-points-from-matas-buzelis",
+        "https://www.nba.com/bulls/videos/buzelis-to-claxton-on-the-fastbreak"
+      ],
+      "status": "confirmed",
+      "streams": [
+        {
+          "access": "Kluba video, 10 sekundes.",
+          "channel": "Čikāgas “Bulls”",
+          "date": "2026-12-27",
+          "event": "Mata Buzeļa pirmie pieci punkti pret Detroitu",
+          "kind": "vod",
+          "source": "https://www.nba.com/bulls/videos/five-early-points-from-matas-buzelis",
+          "time": null,
+          "url": "https://www.nba.com/bulls/videos/five-early-points-from-matas-buzelis"
+        },
+        {
+          "access": "Kluba video, 11 sekundes.",
+          "channel": "Čikāgas “Bulls”",
+          "date": "2026-12-27",
+          "event": "Buzeļa piespēle Nikam Klekstonam ātrajā uzbrukumā",
+          "kind": "vod",
+          "source": "https://www.nba.com/bulls/videos/buzelis-to-claxton-on-the-fastbreak",
+          "time": null,
+          "url": "https://www.nba.com/bulls/videos/buzelis-to-claxton-on-the-fastbreak"
+        }
+      ]
+    }
+  },
   "purva-enas-ltv-serials-brali-abeles-aktieri-iecava-zlekas-2027": {
     "broadcast": {
       "event": "LTV daudzsēriju filma “Purva ēnas”",
@@ -582,6 +828,18 @@
           "url": "https://www.lsm.lv/raksts/kultura/kino-foto-un-tv/03.11.2026-purva-ierodas-detektivs-un-gaisrege-top-bralu-abelu-daudzseriju-filma-purva-enas.a670420/"
         }
       ]
+    }
+  },
+  "roberts-strombahs-bali-m15-finala-uzvar-teisu-bogartu-izcina-ceturto-titulu-sezona": {
+    "broadcast": {
+      "event": "Roberta Štrombaha un Teisa Bogārta vienspēļu fināls Bali",
+      "note": "Nav atrasts apstiprināts fināla videoieraksts.",
+      "sources": [
+        "https://www.world.tennis/en/tournament/m15-bali/ina/2026/m-itf-ina-2026-005/draws-and-results/",
+        "https://sportacentrs.com/teniss/27122026-strombahs_bali_finala"
+      ],
+      "status": "unconfirmed",
+      "streams": []
     }
   },
   "sapnis-vecgada-nakti-2-ogre-rezekne-sigulda-tukums-cenas-sovs": {

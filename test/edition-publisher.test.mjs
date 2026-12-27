@@ -146,6 +146,14 @@ test('City cards use hourly temperature, all local photographs and valid forecas
  assert(!cityForecast({...doc.met,rows:rows.map(({start,...r})=>r)}).includes('zn-city-temp'));
 });
 
+test('long-form articles count body copy and keep the automatic edition limit',()=>{
+ const report=n=>({longform:true,lead:'Vārds '.repeat(n),body:[['Virsraksts']],detail:['Lasīt arī','']});
+ for(const n of [1500,1732,2000])assert(withinEditionRange(report(n)),n);
+ for(const n of [1499,2001])assert(!withinEditionRange(report(n)),n);
+ assert(!withinEditionRange({...report(1600),auto:true}));
+ assert(!withinEditionRange({...report(1600),longform:false}));
+ assert(!withinEditionRange({...report(1499),detail:['Vairāk vārdu virsrakstā','– – –']}));
+});
 test('900–1500 words of editorial copy, never counting headings or duplicated metadata',()=>{
  const db=store({EDITION_MODE:'live'});
  const make=n=>({title:'virsraksts '.repeat(88),slug:'apjoma-parbaude',section:'latvija',auto:true,lead:'Ziņas',body:[['Ilgs virsraksts','vārdi '.repeat(n-1)]]});

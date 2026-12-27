@@ -6,18 +6,32 @@ import {onRequest} from '../functions/zinas/[[path]].js';
 
 test('Local articles cite Latvian newsrooms, associations or institutions',()=>{
  const approved=new Set(['sportacentrs.com','www.sportazinas.com','biathlonmadona.com','rimirigamarathon.com','www.riga-airport.com','liepaja.travel','www.dienvidkurzeme.travel','visittalsi.com']);
+ const supplements=new Set(['www.delfi.lt','www.iihf.com','www.nba.com','www.nhl.com','www.zuzeum.com','lkl.lt','sodra.lt','socmin.lrv.lt','eur-lex.europa.eu','vilnius.lt','rothkomuseum.com','www.ynet.co.il','zalgiris.lt','www.world.tennis']);
+ const latvian=host=>host.endsWith('.lv')||approved.has(host);
  for(const [path,a]of manual){
   assert(!retired.has(path),path);
-  assert(a.links.length);
+  assert(a.links.some(([u])=>latvian(new URL(u).hostname)),path);
   for(const [u]of a.links){
    const url=new URL(u);
    assert(url.protocol==='https:'&&!url.username&&!url.password&&!url.port);
-   assert(url.hostname.endsWith('.lv')||approved.has(url.hostname),u);
+   assert(latvian(url.hostname)||(a.longform&&!a.auto&&supplements.has(url.hostname)),u);
   }
   for(const [label,target]of a.anchors||[]){
    if(typeof target==='number')assert(a.links[target],label);
    else assert(!retired.has(target),target);
   }
+ }
+});
+test('Comparison tables appear once under the specified section of each article',()=>{
+ const d=combine();
+ for(const [path,a] of manual){
+  if(!a.comparison)continue;
+  const {after}=a.comparison;
+  assert(Number.isInteger(after)&&after>=1&&after<=a.body.length,path);
+  const html=story(a,d), caption='<caption id="zn-data-title">';
+  assert.equal(html.split(caption).length,2,path);
+  const before=html.slice(0,html.indexOf(caption));
+  assert.equal((before.match(/<h2 id="temats-\d+">/g)||[]).length,after,path);
  }
 });
 test('Archived withdrawals cannot be revived by cached sources or linked from lists and sitemaps',async()=>{

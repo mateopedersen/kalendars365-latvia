@@ -230,6 +230,21 @@
     ],
     "title": "Kā pieteikt vietu apmeklētājam ratiņkrēslā?"
   },
+  "jaunais-gads-daugavpili-2027-saluts-vienibas-laukuma-muzikalais-tramvajs-koncerti-biletes": {
+    "deadline": "2026-12-30",
+    "links": [
+      [
+        "https://www.daugavpils.lv/afisa/jaungada-skrejiens-2026",
+        "Daugavpils Jaungada skrējiena norise un pieteikšanās laiks"
+      ]
+    ],
+    "source": "https://www.daugavpils.lv/afisa/jaungada-skrejiens-2026",
+    "steps": [
+      "30. decembrī līdz plkst. 17.30 dodieties uz rīkotāju telti Daugavpils Vienības laukumā.",
+      "Piesakiet savu tērpu konkursam klātienē. Skrējiena un nūjošanas starts paredzēts plkst. 18.00."
+    ],
+    "title": "Kā pieteikties skrējiena tērpu konkursam"
+  },
   "jelgava-aspazijas-vidusskola-maksligais-intelekts-izgudrojums-iwis-2026-varsava": {
     "deadline": null,
     "links": [
@@ -378,6 +393,26 @@
       "Portālā Latvija.gov.lv izvēlies apgādnieka zaudējuma pensijas piešķiršanu. Klātienē iesniegumu pieņem arī VSAA un vienotajos klientu apkalpošanas centros, uzrādot pasi vai ID karti."
     ],
     "title": "Kā pirmoreiz pieprasīt apgādnieka zaudējuma pensiju?"
+  },
+  "kapec-latvija-pec-65-gadiem-turpina-stradat-un-ka-vienoties-par-mazaku-slodzi": {
+    "deadline": null,
+    "links": [
+      [
+        "https://www.nva.gov.lv/lv/darba-mekletajs",
+        "NVA atbalsts darba meklētājiem"
+      ],
+      [
+        "https://cvvp.nva.gov.lv/",
+        "NVA CV un vakanču portāls"
+      ]
+    ],
+    "source": "https://www.nva.gov.lv/lv/darba-mekletajs",
+    "steps": [
+      "Zvaniet uz NVA bezmaksas tālruni 80200206 vai izvēlieties konsultāciju NVA vietnē.",
+      "Norādiet, vai vēlaties konsultāciju klātienē vai attālināti. Iezīmējiet mērķi, piemēram, pāreju uz īsāku darba nedēļu.",
+      "Sagatavojiet informāciju par līdzšinējo darbu un prasmēm, kuras vēlaties izmantot nākamajā darbā."
+    ],
+    "title": "Kā pieteikties bezmaksas karjeras konsultācijai"
   },
   "koncerti-2027-gada-latvija-riga-jurmala-liepaja-datumi-un-bilesu-cenas": {
     "deadline": null,
@@ -771,6 +806,61 @@
     ],
     "title": "Kā pieteikt grupu atsevišķai nodarbībai Rāznas dabas centrā?"
   },
+  "riga-dzivesvietas-deklaresana-31-decembri-plkst-23-57-un-nekustama-ipasuma-nodoklis-2027-gada": {
+    "dates": [
+      [
+        "2026-12-31",
+        "Pirms plkst. 23.57 pabeidziet elektronisko deklarēšanos, ja ziņām jāmainās līdz gadumijai"
+      ],
+      [
+        "2027-01-01",
+        "Plkst. 0.00 nosaka deklarēto personu skaitu Rīgas NĪN likmei"
+      ],
+      [
+        "2027-12-15",
+        "Pieteikums par jaunieti no 19 gadu vecuma līdz 24 gadu sasniegšanai, ja izpildīti nosacījumi"
+      ]
+    ],
+    "deadline": "2027-12-15",
+    "links": [
+      [
+        "https://latvija.gov.lv/Services/12291",
+        "Pārbaudīt savus un bērna datus"
+      ],
+      [
+        "https://latvija.gov.lv/Services/12209",
+        "Deklarēt dzīvesvietu portālā Latvija.gov.lv"
+      ],
+      [
+        "https://latvija.gov.lv/Services/12306",
+        "Pārbaudīt savā īpašumā deklarētos cilvēkus"
+      ],
+      [
+        "https://www.riga.lv/lv/pakalpojumi/dzivesvietas-deklaresana",
+        "Noskaidrot, kā Rīgā deklarēties klātienē"
+      ],
+      [
+        "https://www.epakalpojumi.lv/Category.aspx?cat=NIP",
+        "Atvērt NĪN pakalpojumus un izvēlēties «E-pasta un SMS pieteikums»"
+      ],
+      [
+        "https://pip.riga.lv/atvieglojumi-gimenem-ar-berniem/",
+        "Pārbaudīt ģimenes atvieglojuma nosacījumus un vajadzīgos dokumentus"
+      ],
+      [
+        "https://pip.riga.lv/iesniegums-iestadei/",
+        "Izvēlēties, kā iesniegt dokumentus Finanšu departamentam"
+      ]
+    ],
+    "source": "https://www.riga.lv/lv/jaunums/rigas-pasvaldiba-aicina-iedzivotajus-savlaicigi-parliecinaties-par-iespejam-sanemt-nekustama-ipasuma-nodokla-atvieglojumus-2027-gada",
+    "steps": [
+      "Pārbaudiet savu un nepilngadīgā bērna adresi Fizisko personu reģistrā. Deklarējiet vietu, kur tiešām dzīvojat un kur jums ir tiesības dzīvot. Pēc pārcelšanās tas jāizdara mēneša laikā.",
+      "Portālā izvēlieties «Dzīvesvietas deklarēšana vai norādīšana», piekrītiet noteikumiem un nospiediet «Pieprasīt pakalpojumu». Iesniedziet veidlapu un vēlreiz pārbaudiet ierakstu. Lai ziņas mainītos pirms gadumijas, pabeidziet to pirms 31. decembra plkst. 23.57.",
+      "Ja uz jums attiecas saziņas prasība, līdz 1. janvārim aktivizējiet e-adresi vai portālā Epakalpojumi.lv izvēlieties «E-pasta un SMS pieteikums» un iesniedziet veidlapu. Ja tas objektīvi nav iespējams, līdz tam pašam datumam iesniedziet pamatojumu Finanšu departamentam.",
+      "Par bērnu, kurš sasniedzis 19, bet vēl nav sasniedzis 24 gadu vecumu, pārbaudiet mācību vai dienesta nosacījumus. Ja dati pārbaudāmi Latvijā, līdz 2027. gada 15. decembrim zvaniet pa tālruni 1201. Ja vajadzīga izziņa, iesniegumu ar pielikumiem nosūtiet Finanšu departamentam e-adresē vai ar drošu e-parakstu uz pip@riga.lv."
+    ],
+    "title": "Kā deklarēt dzīvesvietu un pieteikties NĪN atvieglojumam Rīgā?"
+  },
   "riga-ieklauta-eiropas-mobilitates-izmeginajumu-programma-raptor-2027": {
     "deadline": null,
     "links": [
@@ -916,6 +1006,26 @@
     ],
     "title": "Kā pieteikt bērnu istabu 28. decembrī?"
   },
+  "sesgadnieks-mazaku-bernu-grupa-pirmsskolas-pienakumi-un-atbalsts-bernam-ar-diabetu": {
+    "deadline": null,
+    "links": [
+      [
+        "https://iksd.riga.lv/lv/rd-iksd/kontakti",
+        "Sazināties ar Rīgas Izglītības pārvaldi"
+      ],
+      [
+        "https://www.ikvd.gov.lv/lv/form/elektroniskais-iesniegums",
+        "Aizpildīt IKVD elektronisko sūdzību vai uzdot jautājumu"
+      ]
+    ],
+    "source": "https://www.ikvd.gov.lv/lv/kados-jautajumos-un-gadijumos-versties-pie-izglitibas-kvalitates-valsts-dienesta",
+    "steps": [
+      "Ikdienas jautājumu vispirms pārrunājiet ar bērnudārza vadītāju. Norādiet, kad radusies problēma un kādu risinājumu lūdzat.",
+      "Ja vienošanās nav panākta, vērsieties pie dibinātāja. Par Rīgas pašvaldības bērnudārzu var rakstīt Izglītības pārvaldei uz iksd.izglitiba@riga.lv vai departamenta e-adresē.",
+      "Ja jautājums palicis neatrisināts, IKVD veidlapā aprakstiet notikušo un iepriekšējās atbildes. Ja apdraudēta bērna veselība vai dzīvība, nekavējoties ziņojiet policijai, Bērnu aizsardzības centram, bāriņtiesai vai sociālajam dienestam."
+    ],
+    "title": "Kā iesniegt sūdzību par mācībām vai atbalstu bērnudārzā?"
+  },
   "siguldas-novada-mainas-atkritumu-izvesanas-marsruti-kad-izlikt-konteineru": {
     "deadline": null,
     "links": [
@@ -983,6 +1093,23 @@
     ],
     "title": "Kā pieteikties mācībām “Sudraba karjeras”?"
   },
+  "suna-adopcija-latvija-piecu-patversmju-izmaksas-dokumenti-un-pieraksts": {
+    "deadline": null,
+    "links": [
+      [
+        "https://otramaja.lv/category/mekle-maju/suni/?lang=lv",
+        "Atvērt “Otrās mājas” suņu profilus ar adopcijas anketām"
+      ]
+    ],
+    "source": "https://otramaja.lv/patversme-otra-maja/pamatnoteikumi/5419/pravila-adopczii/?lang=lv",
+    "steps": [
+      "Suņu sarakstā izvēlieties dzīvnieku, pie kura nav atzīmes par rezervāciju. Atveriet aprakstu, pierakstiet suņa vārdu un identifikācijas numuru.",
+      "Profilā izvēlieties “Anketa adopcijas līgumam”. To aizpilda cilvēks, kurš uzņems suni. Ja veidlapa prasa pierakstīties un netiekat tai klāt, sazinieties ar patversmi.",
+      "Nākamajā darba dienā sazinieties ar patversmi pa tālruni 20045442, lai pārliecinātos, ka anketa saņemta, un vienotos par laiku. Zvaniet no plkst. 8 līdz 12 vai no 13 līdz 17.",
+      "Norunātajā laikā ierodieties patversmē “Otrā māja” Demenes pagastā ar pasi vai personas apliecību. Ja plānojat vest suni mājās, ņemiet līdzi arī kakla siksnu un pavadu."
+    ],
+    "title": "Kā pieteikt tikšanos patversmē “Otrā māja”?"
+  },
   "talsu-novada-centrala-parvalde-30-decembri-apmekletajus-gaidis-lidz-pulksten-14": {
     "deadline": null,
     "links": [
@@ -1024,6 +1151,31 @@
       "VTPC klientu portālā aizpildiet un nosūtiet arī savu iesniegumu. To var izdarīt pilnvarots pārstāvis. Projekta beigu datums nav iesniegumu pieņemšanas termiņš."
     ],
     "title": "Kā pieteikties tehniskajam palīglīdzeklim?"
+  },
+  "uzbrukums-rigas-tirdzniecibas-centra-ka-darbiniekam-zinot-par-traumu-darba-un-sanemt-atlidzibu": {
+    "deadline": null,
+    "links": [
+      [
+        "https://www.vdi.gov.lv/lv/veidlapas",
+        "Atvērt VDI veidlapas un izvēlēties «iesniegums_3.doc»"
+      ],
+      [
+        "https://latvija.gov.lv/Services/45686?lang=lv",
+        "Atvērt VSAA e-pakalpojumu un pieprasīt slimības pabalstu"
+      ],
+      [
+        "https://www.vsaa.gov.lv/lv/pakalpojumi/atlidzibas-par-arstesanas-un-rehabilitacijas-izdevumiem-nelaimes-gadijuma-darba-vai-arodslimibas-del-pieskirsana-un-izmaksasana",
+        "Atvērt VSAA izdevumu atlīdzības aprakstu un veidlapas"
+      ]
+    ],
+    "source": "https://www.vsaa.gov.lv/lv/pakalpojumi/atlidzibas-par-arstesanas-un-rehabilitacijas-izdevumiem-nelaimes-gadijuma-darba-vai-arodslimibas-del-pieskirsana-un-izmaksasana",
+    "steps": [
+      "Ja darba devējs neizmeklē notikušo, Valsts darba inspekcijas veidlapu lapā izvēlieties «iesniegums_3.doc». Norādiet laiku, vietu, darba devēju un lieciniekus. Elektroniski parakstītu iesniegumu var sūtīt uz vdi@vdi.gov.lv.",
+      "Par noslēgtu darbnespējas lapu B pieprasiet VSAA slimības pabalstu sešu mēnešu laikā no pirmās darbnespējas dienas.",
+      "VSAA pakalpojuma aprakstā sadaļā «Veidlapas un citi dokumenti» izvēlieties pirmo saiti «Iesniegums atlīdzības piešķiršanai par ārstēšanās un rehabilitācijas izdevumiem nelaimes gadījuma darbā vai arodslimības dēļ».",
+      "Iesniegumu ar medicīniskajiem un maksājuma dokumentiem nosūtiet VSAA sešu mēnešu laikā no katra maksājuma dokumenta izsniegšanas. Varat lietot drošu elektronisko parakstu un aģentūras e-adresi."
+    ],
+    "title": "Kā pēc traumas darbā pieprasīt slimības pabalstu un izdevumu atlīdzību?"
   },
   "vai-rigas-zoodarzs-ziema-ir-vala-pirmdienas-svetku-laika-grafiks-mainas": {
     "deadline": null,
@@ -1092,5 +1244,42 @@
       "Ja nevarat ierasties, aizpildiet veidlapu F-KAC 11 un nosūtiet uz noteikumu 35. punktā norādīto e-pastu. Termiņu nosaka vēstules saņemšanas laiks. Biļeti anulēs."
     ],
     "title": "Kā pieteikt neizmantotas «Vivi» e-biļetes atgriešanu?"
+  },
+  "ziemas-brivlaika-celojums-ptac-turisma-operatora-atbildiba-un-atcelts-lidojums": {
+    "deadline": null,
+    "links": [
+      [
+        "https://www.ptac.gov.lv/lv/kompleksie-un-saistitie-turisma-pakalpojumi",
+        "Izlasīt PTAC skaidrojumu par ceļojuma rīkotāja licenci"
+      ],
+      [
+        "https://registri.ptac.gov.lv/",
+        "Atvērt PTAC publiskos reģistrus"
+      ],
+      [
+        "https://www.ptac.gov.lv/lv/form/kontaktforma-pateretajam",
+        "Uzdot jautājumu PTAC"
+      ],
+      [
+        "https://www.ptac.gov.lv/lv/media/1321/download#page=1",
+        "Atvērt aviopasažiera sūdzības veidlapu PDF formātā"
+      ],
+      [
+        "https://www.ptac.gov.lv/lv/dokumentu-paraugi",
+        "Atrast veidlapu PTAC dokumentu paraugos"
+      ],
+      [
+        "https://www.ptac.gov.lv/lv/aviopasazieru-tiesibas",
+        "Pārbaudīt sūdzības iesniegšanas kārtību PTAC"
+      ]
+    ],
+    "source": "https://www.ptac.gov.lv/lv/aviopasazieru-tiesibas",
+    "steps": [
+      "PTAC reģistru sākumlapā atveriet «Tūrisma pakalpojumu sniedzēji» un pārbaudiet ceļojuma rīkotāja licenci un nodrošinājumu. Ja reģistrs nav pieejams, uzdodiet jautājumu PTAC vai zvaniet uz 65452554.",
+      "Par atceltu lidojumu sešu mēnešu laikā no plānotā lidojuma dienas nosūtiet rakstisku pretenziju aviosabiedrībai, kurai reiss bija jāveic.",
+      "Aizpildiet PDF veidlapu vai PTAC dokumentu paraugos izvēlieties «Gaisa transporta pasažieru sūdzību veidlapa LV». Norādiet reisa numuru, datumu un prasījumu. Pievienojiet rezervāciju, paziņojumu par atcelšanu un attiecīgos izdevumu dokumentus.",
+      "Ja atbilde neapmierina vai sešu nedēļu laikā to nesaņemat, nosūtiet sūdzību un sarakstes kopijas PTAC."
+    ],
+    "title": "Kā pārbaudīt ceļojuma rīkotāju un kur iesniegt sūdzību par atceltu reisu no Rīgas?"
   }
 }
