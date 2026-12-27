@@ -208,7 +208,7 @@ def audit(site, source, today=None):
             paths = [v.text for v in tree.findall(S+'url/'+S+'loc')]
             if len(paths)!=len(points) or len(paths)!=len(expected_places) or set(paths)!=expected_places or not 0<len(paths)<=50000:
                 fail('place-sitemap-coverage')
-            images = {ORIGIN+'/laikapstakli/'+p[1]+'/':ORIGIN+'/laikapstakli/atteli/'+p[1]+'.svg' for p in points}
+            images = {ORIGIN+'/laikapstakli/'+p[1]+'/':ORIGIN+'/laikapstakli/atteli/klimats/'+p[1]+'.svg' for p in points}
             for row in tree.findall(S+'url'):
                 loc = row.findtext(S+'loc')
                 if [e.text for e in row.findall('{%s}image/{%s}loc'%(IMAGE_NS,IMAGE_NS))] != [images.get(loc)]:

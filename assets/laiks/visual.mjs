@@ -1,6 +1,6 @@
 import {et,units,months,mm,temp} from './core.mjs';
 
-export const visualPath=p=>'/laikapstakli/atteli/'+p.slug+'.svg';
+export const visualPath=p=>'/laikapstakli/atteli/klimats/'+p.slug+'.svg';
 export const visualSize={width:1280,height:880};
 export const visualTitle=meta=>(meta.loc?'Laikapstākļi '+meta.loc+' gada gaitā':'Laikapstākļi gada gaitā · '+meta.place.name)
   +(meta.parents.length?' ('+[...meta.parents].reverse().map(p=>p.name).join(', ')+')':'');

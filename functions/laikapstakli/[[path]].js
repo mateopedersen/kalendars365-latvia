@@ -1,6 +1,7 @@
 import {countryCard,weatherCard,posterResponse,social} from '../../lib/edition/social.mjs';
 import {places,children,placeData,url,ancestors,kindName} from '../../lib/lv-weather/places.mjs';
 import {imageResponse} from '../../lib/lv-weather/visual.mjs';
+import {visualPath} from '../../assets/laiks/visual.mjs';
 import {latestItems,weatherNews} from '../../lib/lv-weather/news.mjs';
 import datasets from '../../lib/lv-weather/datasets.cjs';
 import {currentConditions} from '../../lib/lv-weather/conditions.mjs';
@@ -11,11 +12,12 @@ import {redirect,send,shell,temporary,unsupported,shareHub} from '../../lib/edit
 
 export async function onRequest(ctx){
  const path=new URL(ctx.request.url).pathname;
- const image=path.match(/^\/laikapstakli\/atteli\/([a-z-]+)\.svg$/)?.[1];
+ const image=path.match(/^\/laikapstakli\/atteli\/(?:klimats\/)?([a-z-]+)\.svg$/)?.[1];
  if(image){
    const place=places.get(image);
    if(!place)return new Response(null,{status:404});
-   return unsupported(ctx)||imageResponse(ctx,place);
+   const canonical=visualPath(place);
+   return unsupported(ctx)||(path===canonical?imageResponse(ctx,place):redirect(ctx,canonical));
  }
  const png=path.match(/^\/laikapstakli\/(?:([a-z-]+)\/)?og-[a-z0-9]{1,7}\.png$/);
  if(path==='/laikapstakli/'||png&&!png[1]){

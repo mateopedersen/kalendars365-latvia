@@ -75,3 +75,33 @@ test('forecast dates keep Riga time while the annual daylight reference opens on
  assert(svg.includes('DIENAS GARUMS 2027. GADĀ'));
  assert(!svg.includes('2026. gada 21.'));
 });
+
+test('place graphics retain old links and expire at the Riga year boundary',async()=>{
+ const {onRequest}=await import('../functions/laikapstakli/[[path]].js');
+ const {visualPath,climateFigure}=await import('../assets/laiks/visual.mjs');
+ const host='https://kalendars365.lv';
+ const path=visualPath(meta.place);
+ assert.equal(path,'/laikapstakli/atteli/klimats/riga.svg');
+ const legacy=await onRequest({request:new Request(host+'/laikapstakli/atteli/riga.svg')});
+ assert.equal(legacy.status,301);
+ assert.equal(legacy.headers.get('Location'),host+path);
+ const card=climateFigure(meta);
+ assert(card.includes('src="'+path+'"'));
+ assert.equal(card.split('href="'+path+'"').length-1,3);
+ for(const [moment,year,seconds] of [
+  ['2026-12-27T10:15:00Z',2027,86400],
+  ['2027-12-31T21:58:57Z',2027,63],
+  ['2027-12-31T21:59:59.999Z',2027,0],
+  ['2027-12-31T22:00:00Z',2028,86400],
+  ['2028-12-31T21:59:59Z',2028,1],
+ ]){
+  const res=await onRequest({request:new Request(host+path),now:Date.parse(moment)});
+  assert.equal(res.status,200);
+  assert.equal(res.headers.get('Link'),'<'+host+path+'>; rel="canonical"');
+  assert.equal(res.headers.get('Cache-Control'),'public, max-age='+seconds+', must-revalidate');
+  assert((await res.text()).includes('DIENAS GARUMS '+year+'. GADĀ'));
+ }
+ const head=await onRequest({request:new Request(host+path,{method:'HEAD'})});
+ assert.equal(head.status,200);
+ assert.equal(await head.text(),'');
+});
