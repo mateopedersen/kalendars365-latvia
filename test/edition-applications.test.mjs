@@ -37,8 +37,9 @@ test('Form closes on the Riga calendar date and the invitation remains accessibl
  assert.match(story(a,d),/zn-actions[\s\S]*Aizpildīt LHF ziemas semināra pieteikumu/);
  const closed=application(a,d.now+1000);
  assert.match(closed,/Termiņš ir beidzies/);
- assert.match(closed,/https:\/\/handball\.lv\//);
- assert(!closed.includes('docs.google.com'));
+ // After closing, retain just the federation's original invitation.
+ const destinations=[...closed.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map(m=>m[1]);
+ assert.deepEqual(destinations,['https://handball.lv/news/ka-veidot-specigaku-handbolistu-lhf-aicina-uz-treneru-seminaru-dobele']);
 });
 test('Readers can reach the latest news directly',()=>{
  assert.match(newsHub(),/<a href="\/zinas\/jaunakas\/">Jaunākās ziņas<\/a>/);
