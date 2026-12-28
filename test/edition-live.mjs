@@ -25,7 +25,7 @@ async function doc(p,{publication,isStory=Boolean(publication)}={}){
  if(p==='/'){
   const shortcuts=s.match(/<nav class="today-lv"[^>]*>([\s\S]*?)<\/nav>/)[1];
   assert.deepEqual([...shortcuts.matchAll(/href="([^"]+)"/g)].map(m=>m[1]),['/zinas/','/laikapstakli/']);
-  assert.equal(shortcuts.replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim(),'Ziņas Laikapstākļi');
+  assert.deepEqual([...shortcuts.matchAll(/<span>([^<]+)<\/span>/g)].map(m=>m[1]),['Ziņas','Laikapstākļi']);
   assert.doesNotMatch(s,/data-front-|\/zinas\/home\.mjs/);
  }
  // A sports subsection and a story both have two path segments under /zinas/.

@@ -38,7 +38,7 @@ test('Form closes on the Riga calendar date and the invitation remains accessibl
  const closed=application(a,d.now+1000);
  assert.match(closed,/Termiņš ir beidzies/);
  assert.match(closed,/https:\/\/handball\.lv\//);
- assert.doesNotMatch(closed,/docs.google.com/);
+ assert(!closed.includes('docs.google.com'));
 });
 test('Readers can reach the latest news directly',()=>{
  assert.match(newsHub(),/<a href="\/zinas\/jaunakas\/">Jaunākās ziņas<\/a>/);

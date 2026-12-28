@@ -173,7 +173,7 @@ test('Kopīgošanas oriģināli, lasīšanas laiks un jautājumu navigācija',as
  const page=fs.readFileSync('_includes/app.html','utf8');
  const home=page.match(/<nav class="today-lv"[^>]*>([\s\S]*?)<\/nav>/)[1];
  assert.deepEqual([...home.matchAll(/href="([^"]+)"/g)].map(m=>m[1]),['/zinas/','/laikapstakli/']);
- assert.equal(home.replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim(),'Ziņas Laikapstākļi');
+ assert.deepEqual([...home.matchAll(/<span>([^<]+)<\/span>/g)].map(m=>m[1]),['Ziņas','Laikapstākļi']);
  assert.doesNotMatch(page,/data-front-|\/zinas\/home\.mjs/);
  assert(html.includes('data-share-kind="topic"'));
  for(const [id,sha] of Object.entries({

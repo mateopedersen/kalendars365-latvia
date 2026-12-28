@@ -110,11 +110,10 @@ if(root){
     if(item.period)detail.append(element('p',`${D.dateLabel(item.period.start)} – ${D.dateLabel(item.period.end)}`));
     if(item.period&&item.holiday)detail.append(element('p',`Arī svētku brīvdiena: ${item.holiday.title}`));
     detail.append(element('p',item.kind==='study'?'Mācību pamatgrafiks; pārbaudi savas skolas paziņojumus.':item.kind==='unknown'?'Nenoteikts periods netiek uzskatīts par brīvlaiku.':'Datums attiecas uz pašlaik izvēlēto klasi.'));
-    let source;
-    try{source=new URL(item.period?.source || (selected<'2027-09-01'?data.springSource:data.source.url));}catch{}
-    if(source?.protocol==='https:'){
+    const source=C.sourceURL(item.period?.source || (selected<'2027-09-01'?data.springSource:data.source.url));
+    if(source){
       const link=element('a','Oficiālais skolas datumu avots ↗');
-      link.href=source.href;link.target='_blank';link.rel='noopener';
+      link.href=source;link.target='_blank';link.rel='noopener';
       detail.append(link);
     }
   }
@@ -210,12 +209,15 @@ document.querySelectorAll('[data-university-explorer]').forEach(explorer=>{
       if(event.end&&event.end!==event.start)dates.append(' – ',date(event.end));
     }
     if(event.timeStart)dates.append(' plkst. '+[event.timeStart,event.timeEnd].filter(Boolean).join('–').replaceAll(':','.'));
-    const link=element('a','Avots','uni-evidence');
-    link.href=sources[event.sourceIndex].url;link.target='_blank';link.rel='noopener';
-    link.setAttribute('aria-label','Avots. '+event.label);
     li.append(element('span',data.kinds[event.kind]),element('strong',event.label),dates);
     if(event.scope)li.append(element('small',event.scope));
-    li.append(link);
+    const source=C.sourceURL(sources[event.sourceIndex]?.url);
+    if(source){
+      const link=element('a','Avots','uni-evidence');
+      link.href=source;link.target='_blank';link.rel='noopener';
+      link.setAttribute('aria-label','Avots. '+event.label);
+      li.append(link);
+    }
     return li;
   }
   function mount(card,calendar){
@@ -231,7 +233,11 @@ document.querySelectorAll('[data-university-explorer]').forEach(explorer=>{
     list.replaceChildren(...calendar.events.map(e=>row(e,calendar.sources)));
     $(panel,'[data-more-dates]').setAttribute('aria-controls',list.id);
     $(panel,'[data-uni-export]').dataset.uniExport=calendar.id;
-    $(panel,'.school-uni-actions>a').href=calendar.sources[calendar.sourceIndex].url;
+    const link=$(panel,'.school-uni-actions>a');
+    const source=C.sourceURL(calendar.sources[calendar.sourceIndex??0]?.url);
+    link.hidden=!source;
+    if(source)link.href=source;
+    else link.removeAttribute('href');
     $(panel,'.school-uni-scope').textContent=calendar.scope;
     return panel;
   }
@@ -293,10 +299,10 @@ document.querySelectorAll('[data-university-explorer]').forEach(explorer=>{
       const resp=await fetch(button.dataset.programmesUrl,{credentials:'same-origin'});
       if(!resp.ok)throw Error();
       const pack=await resp.json();
-      if(pack.institution!==code||!pack.calendars.length||!pack.sources.every(s=>s.url.startsWith('https://')))throw Error();
+      if(pack.institution!==code||!pack.calendars.length||!pack.sources.every(s=>C.sourceURL(s.url)))throw Error();
       const items=pack.calendars.sort((a,b)=>collator.compare(a.variantLabel,b.variantLabel));
       for(const item of items){
-        if(!item.id.startsWith(code+'-')||!item.events.every(e=>pack.sources[e.sourceIndex]&&data.kinds[e.kind]))throw Error();
+        if(!item.id.startsWith(code+'-')||!pack.sources[item.sourceIndex]||!item.events.every(e=>pack.sources[e.sourceIndex]&&data.kinds[e.kind]))throw Error();
         item.sources=pack.sources;item.institution=schedules.get(code).institution;
         schedules.set(item.id,item);
       }

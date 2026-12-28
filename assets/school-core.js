@@ -37,6 +37,15 @@
   }
   const escape=value=>String(value??'').replace(/\\/g,'\\\\').replace(/\r\n|\r|\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;');
   function fold(line){let text='',bytes=0;for(const char of line){const length=new TextEncoder().encode(char).length;if(bytes+length>75){text+='\r\n ';bytes=1}text+=char;bytes+=length}return text;}
+  // Source URLs come from both the embedded timetable and individual programme files.
+  function sourceURL(value){
+    if(typeof value!=='string'||!value.startsWith('https://')||/[\s\\]/u.test(value))return null;
+    try{
+      const url=new URL(value);
+      if(url.protocol!=='https:'||url.username||url.password)return null;
+      return url.href;
+    }catch{return null;}
+  }
   function universityEvents(calendar,kind='all'){
     return calendar.events.map((item,index)=>({
       ...item,id:'university-'+calendar.id+'-'+index+'-'+item.start,
@@ -83,5 +92,5 @@
     }
     lines.push('END:VCALENDAR');return lines.map(fold).join('\r\n')+'\r\n';
   }
-  return {iso,add,normalize,periods,gradeEnd,classify,countRange,nextBreak,universityEvents,makeICS};
+  return {iso,add,normalize,periods,gradeEnd,classify,countRange,nextBreak,sourceURL,universityEvents,makeICS};
 });

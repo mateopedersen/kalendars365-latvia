@@ -51,6 +51,21 @@ test('university dates do not turn exams or unpublished summer dates into holida
   assert.equal(universities.stateUniversities.length,11);
   assert.equal(universities.calendars.filter(item=>item.id==='lu-doctoral').length,1);
 });
+test('university evidence links accept valid sources and skip malformed or insecure values',()=>{
+  for(const value of [null,undefined,{},'','not a URL','/programme','http://example.org/','https://','https://name@example.org/','https://example.org/\n']){
+    assert.equal(C.sourceURL(value),null);
+  }
+  const groups=universities.calendars.map(c=>c.sources);
+  for(const school of universities.stateUniversities.filter(s=>s.programmes)){
+    const pack=JSON.parse(fs.readFileSync(path.join(__dirname,'..',school.programmes.url.split('?')[0]),'utf8'));
+    groups.push(pack.sources);
+    for(const calendar of pack.calendars){
+      assert.ok(pack.sources[calendar.sourceIndex],calendar.id);
+      for(const event of calendar.events)assert.ok(pack.sources[event.sourceIndex],calendar.id);
+    }
+  }
+  for(const source of groups.flat())assert.equal(C.sourceURL(source.url),new URL(source.url).href);
+});
 test('same-page university explorer includes sources and local campus derivatives',()=>{
   const page=fs.readFileSync(path.join(__dirname,'../_site/skolas-brivlaiki/index.html'),'utf8');
   assert.equal((page.match(/data-university="/g)||[]).length,11);
