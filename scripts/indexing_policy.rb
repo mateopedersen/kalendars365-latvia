@@ -22,6 +22,22 @@ module CalendarIndexingPolicy
     EXCLUDED_URLS.include?(url)
   end
 
+  # Only binary rendering data lives behind this rule. It is not a page
+  # exclusion and must never cover articles, photos or social previews.
+  EDITION_BINARY_RULE = '/assets/edition-cache/*.bin'
+
+  def self.validate_headers!(headers)
+    path = nil
+    headers.each_line do |line|
+      path = line.strip if line.match?(/\A[^\s#]/)
+      next unless line.match?(/\A\s+X-Robots-Tag:\s*[^\n]*(?:noindex|noimageindex|none)/i)
+      next if noindex?(path)
+      next if path == EDITION_BINARY_RULE && line.strip.match?(/\AX-Robots-Tag:\s*noindex\z/i)
+
+      raise "Response headers block public content: #{path}"
+    end
+  end
+
   def self.validate!(url, noindex)
     return if !!noindex == noindex?(url)
 

@@ -66,12 +66,7 @@ module CalendarImageSitemap
     robots = File.read(File.join(site.dest, 'robots.txt'))
     raise 'robots.txt blocks public content' if CalendarIndexingPolicy.public_crawl_blocked?(robots)
     headers = File.read(File.join(site.dest, '_headers'))
-    header_path = nil
-    headers.each_line do |line|
-      header_path = line.strip if line.start_with?('/')
-      next unless line.match?(/^\s+X-Robots-Tag:\s*[^\n]*(?:noindex|noimageindex|none)/i)
-      raise "Response headers block public content: #{header_path}" unless CalendarIndexingPolicy.noindex?(header_path)
-    end
+    CalendarIndexingPolicy.validate_headers!(headers)
 
     css_cache = {}
     records = []

@@ -36,6 +36,6 @@
   Content-Type: text/calendar; charset=utf-8
   Content-Disposition: attachment
 
-/assets/edition-cache/*
+/assets/edition-cache/*.bin
   X-Robots-Tag: noindex
   Cache-Control: public, max-age=0, must-revalidate

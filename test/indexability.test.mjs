@@ -84,7 +84,15 @@ test('robots and static response headers permit crawling all public image format
     ['Disallow: /cdn-cgi/l/email-protection']);
   assert(text.includes('Sitemap: ' + origin + '/sitemap.xml'));
   assert(text.includes('Sitemap: ' + origin + '/image-sitemap.xml'));
-  assert.doesNotMatch(read(path.join(site, '_headers')), /X-Robots-Tag:\s*[^\n]*(?:noindex|noimageindex|none)/i);
+  const exclusions = [];
+  let rule;
+  for (const line of read(path.join(site, '_headers')).split(/\r?\n/)) {
+    if (/^[^\s#]/.test(line)) rule = line.trim();
+    if (/^\s+X-Robots-Tag:\s*.*(?:noindex|noimageindex|none)/i.test(line)) exclusions.push([rule, line.trim()]);
+  }
+  assert.deepEqual(exclusions, [['/assets/edition-cache/*.bin', 'X-Robots-Tag: noindex']]);
+  assert(!records.some(row => row.url.includes('/assets/edition-cache/')));
+  assert(![...images].some(url => url.includes('/assets/edition-cache/')));
   const audit = JSON.parse(read('docs/indexability-audit.json'));
   assert.equal(audit.contentPages, manifest.filter(row => row.indexable).length);
   assert.equal(audit.sitemapImages, images.size);
@@ -97,6 +105,16 @@ test('build guard rejects unintended noindex, unsafe URLs and missing images whi
     require 'fileutils'
     require File.expand_path('scripts/image_sitemap', Dir.pwd)
     raise unless CalendarIndexingPolicy.noindex?('/pilsetas-un-fotografijas/')
+    CalendarIndexingPolicy.validate_headers!(File.read('_site/_headers'))
+    raise if CalendarIndexingPolicy.noindex?('/assets/edition-cache/*.bin')
+    %w[/* /assets/* /assets/edition-cache/* /assets/zinas/* /zinas/* /assets/edition-cache/*.jpg].each do |path|
+      begin
+        CalendarIndexingPolicy.validate_headers!("/assets/edition-cache/*.bin\n  X-Robots-Tag: noindex\n#{path}\n  X-Robots-Tag: noindex\n")
+        raise "Broad exclusion accepted: #{path}"
+      rescue RuntimeError => error
+        raise unless error.message.include?('Response headers block public content')
+      end
+    end
     expected = File.read('_site/robots.txt')
     raise if CalendarIndexingPolicy.public_crawl_blocked?(expected)
     %w[/ /assets/ /downloads/ /cdn-cgi/ /kalendars/2027/].each do |path|
