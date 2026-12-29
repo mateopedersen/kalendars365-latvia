@@ -21,4 +21,6 @@ bundle _4.0.20_ exec ruby scripts/generate.rb
 JEKYLL_ENV=production bundle _4.0.20_ exec jekyll build --trace
 node tooling/social-cards/edition.mjs --site
 node scripts/weather-preview.mjs
-node --test test/social-covers.test.cjs test/edition-social.test.mjs
+node scripts/edition-previews.mjs
+node scripts/edition-copy.mjs
+node --test test/social-covers.test.cjs test/edition-social.test.mjs test/edition-preparation.test.mjs
