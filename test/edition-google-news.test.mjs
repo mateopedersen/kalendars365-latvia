@@ -186,6 +186,17 @@ import {et} from '../assets/laiks/core.mjs';
 import datasets from '../lib/edition/datasets.cjs';
 import attributions from '../scripts/news_attributions.cjs';
 
+test('Only reviewed identities are published as image creators',()=>{
+ const entries=attributions();
+ const night=entries['event-riga-night'];
+ assert.deepEqual(night.creator,{'@type':'Person',name:'Ainars Brūvelis'});
+ assert.match(night.source,/Riga_at_the_night/);
+ assert.equal(night.terms,'CC BY-SA 3.0');
+ assert(!('creator' in entries['foto-orions']));
+ assert.deepEqual(entries.monthly.creator,{'@type':'Person',name:'Eric Rothermel'});
+ assert.deepEqual(entries.moon.creator,{'@type':'Organization',name:'NASA'});
+});
+
 test('Shared credit registry, public bylines, article images and archive entries stay aligned',async()=>{
  assert.deepEqual(datasets.attributions,attributions(),'Regenerate the photo credits with node scripts/news_attributions.cjs');
  const d=combine({},now),archive=newsHub(d,'arhivs');
@@ -209,6 +220,12 @@ test('Shared credit registry, public bylines, article images and archive entries
   assert.equal(image.contentUrl,item.image[0]);
   assert.equal(image.creditText,p.author);
   assert.equal(image.license,p.license);
+  assert.equal(image.isBasedOn,p.source);
+  assert.equal(image.acquireLicensePage,p.source);
+  assert.match(image.acquireLicensePage,/^https:\/\//);
+  assert.equal(image.copyrightNotice,p.author+' · '+p.terms);
+  assert.deepEqual(image.creator,p.creator);
+  if(!p.creator)assert(!('creator' in image));
   assert.equal(graph.find(g=>g['@type']==='WebPage').primaryImageOfPage['@id'],image['@id']);
  }
  assert(archive.includes('>Visi raksti</h1>'));

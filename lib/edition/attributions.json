@@ -2,2356 +2,3846 @@
  "flag": {
   "credit": "blog-photo-flag",
   "author": "Xil",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Latvia_photo_01.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Xil"
+  }
  },
  "monthly": {
   "credit": "blog-photo-monthly",
   "author": "Eric Rothermel erothermel",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Monthly_schedule_(Unsplash).jpg",
+  "terms": "CC0",
+  "creator": {
+   "@type": "Person",
+   "name": "Eric Rothermel"
+  }
  },
  "clock": {
   "credit": "blog-photo-clock",
   "author": "Shixart1985",
-  "license": "https://creativecommons.org/licenses/by/2.0"
+  "license": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_woman_holding_an_alarm_clock.jpg",
+  "terms": "CC BY 2.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Shixart1985"
+  }
  },
  "ligo": {
   "credit": "blog-photo-ligo",
   "author": "Heinrihsons",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:P%C5%ABdeles_iedeg%C5%A1ana.jpg",
+  "terms": "CC BY-SA 2.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Heinrihsons"
+  }
  },
  "flowers": {
   "credit": "blog-photo-flowers",
   "author": "George Chernilevsky",
-  "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+  "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Poppies_bouquet_2017_G1.jpg",
+  "terms": "Public domain",
+  "creator": {
+   "@type": "Person",
+   "name": "George Chernilevsky"
+  }
  },
  "school": {
   "credit": "blog-photo-school",
   "author": "Treisijs",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Olaines_1._vidusskola.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Treisijs"
+  }
  },
  "family": {
   "credit": "blog-photo-family",
   "author": "TKS",
-  "license": "https://creativecommons.org/licenses/by/4.0"
+  "license": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gruzni%C5%86i-%C4%A3imene-1024x683.jpg",
+  "terms": "CC BY 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "TKS"
+  }
  },
  "calculator": {
   "credit": "blog-photo-calculator",
   "author": "Jorge Franganillo",
-  "license": "https://creativecommons.org/licenses/by/2.0"
+  "license": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Calculator.jpg",
+  "terms": "CC BY 2.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Jorge Franganillo"
+  }
  },
  "jurmala": {
   "credit": "blog-photo-jurmala",
   "author": "Raul Cortez999",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Emilija_Racene_Former_Establishment,_Jurmala,_Latvia.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Raul Cortez999"
+  }
  },
  "burgundy-planner": {
   "credit": "blog-photo-burgundy-planner",
   "author": "Philippe Alès",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Agenda_et_crayon.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Philippe Alès"
+  }
  },
  "moon": {
   "credit": "blog-photo-moon",
   "author": "NASA · Apollo 17",
-  "license": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+  "license": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "source": "https://images.nasa.gov/details/as17-152-23311",
+  "terms": "NASA media usage guidelines",
+  "creator": {
+   "@type": "Organization",
+   "name": "NASA"
+  }
  },
  "summer": {
   "credit": "blog-photo-summer",
   "author": "Zanna Sulojeva",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Saulriets,_Vidzemes_Akme%C5%86ain%C4%81_j%C5%ABrmala.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Zanna Sulojeva"
+  }
  },
  "autumn": {
   "credit": "blog-photo-autumn",
   "author": "Toomas Tsamoot",
-  "license": "https://creativecommons.org/licenses/by/3.0"
+  "license": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hiking_trail_on_the_bank_of_river_Gauja_near_Sigulda_-_panoramio.jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Toomas Tsamoot"
+  }
  },
  "winter": {
   "credit": "pasakumu-foto-winter",
   "author": "Lee Vilenski",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Snowed_areas_of_Riga,_Latvia_(18092).jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Lee Vilenski"
+  }
  },
  "ring-planner": {
   "credit": "blog-photo-ring-planner",
   "author": "Old Photo Profile",
-  "license": "https://creativecommons.org/licenses/by/2.0"
+  "license": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Personal_organizer_with_metallic_ring_binder.jpg",
+  "terms": "CC BY 2.0"
  },
  "easter": {
   "credit": "blog-photo-easter",
   "author": "Nicolas G. Mertens",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Easter_Eggs_in_Latvia_1.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Nicolas G. Mertens"
+  }
  },
  "university": {
   "credit": "blog-photo-university",
   "author": "Evita wiki",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvijas_Universit%C4%81tes_centr%C4%81l%C4%81_%C4%93ka.JPG",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Evita wiki"
+  }
  },
  "riga": {
   "credit": "blog-photo-riga",
   "author": "Diego Delso",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vistas_desde_la_iglesia_de_San_Pedro,_Riga,_Letonia,_2012-08-07,_DD_12.JPG",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Diego Delso"
+  }
  },
  "carrots": {
   "credit": "blog-photo-carrots",
   "author": "Evan-Amos",
-  "license": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg#Licensing"
+  "license": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg#Licensing",
+  "source": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg",
+  "terms": "Public domain",
+  "creator": {
+   "@type": "Person",
+   "name": "Evan-Amos"
+  }
  },
  "tomatoes": {
   "credit": "blog-photo-tomatoes",
   "author": "Softeis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Softeis"
+  }
  },
  "perseids": {
   "credit": "blog-photo-perseids",
   "author": "NASA/Bill Ingalls",
-  "license": "https://www.flickr.com/commons/usage/"
+  "license": "https://www.flickr.com/commons/usage/",
+  "source": "https://commons.wikimedia.org/wiki/File:Perseid_Meteor_Shower_(29386554635).jpg",
+  "terms": "No known copyright restrictions (Flickr Commons)",
+  "creator": {
+   "@type": "Person",
+   "name": "Bill Ingalls"
+  }
  },
  "latvijas-karogi": {
   "credit": "blog-photo-latvijas-karogi",
   "author": "Reinis Inkēns, Saeimas Kanceleja / Saeima",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvijas_karogi.jpg",
+  "terms": "CC BY-SA 2.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Reinis Inkēns"
+  }
  },
  "jelgavas-stacija": {
   "credit": "blog-photo-jelgavas-stacija",
   "author": "Ken Eckert",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Jelgava_Train_Station%2C_Latvia.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Ken Eckert"
+  }
  },
  "doma-pulkstenis": {
   "credit": "blog-photo-doma-pulkstenis",
   "author": "Voytek S",
-  "license": "https://creativecommons.org/licenses/by-sa/2.5"
+  "license": "https://creativecommons.org/licenses/by-sa/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Riga_-_Dome_Cathedral_-_Tower.jpg",
+  "terms": "CC BY-SA 2.5",
+  "creator": {
+   "@type": "Person",
+   "name": "Voytek S"
+  }
  },
  "koru-estrade": {
   "credit": "blog-photo-koru-estrade",
   "author": "Ernests Dinka, Saeima",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dziesmu_un_deju_sv%C4%93tku_pas%C4%81kumi_2018_(43264700262).jpg",
+  "terms": "CC BY-SA 2.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Ernests Dinka"
+  }
  },
  "barikades": {
   "credit": "gada-foto-barikades",
   "author": "Apdency",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Riga_barricade_1991.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "bralu-kapi": {
   "credit": "gada-foto-bralu-kapi",
   "author": "Jānis Vilniņš",
-  "license": "https://creativecommons.org/licenses/by/3.0"
+  "license": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:M%C5%AB%C5%BE%C4%ABg%C4%81_uguns_Br%C4%81%C4%BCu_kapos.JPG",
+  "terms": "CC BY 3.0"
  },
  "svecites": {
   "credit": "gada-foto-svecites",
   "author": "Ernests Dinka, Saeimas Kanceleja",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Saeimas_priek%C5%A1s%C4%93d%C4%93t%C4%81ja_kop%C4%81_ar_%C4%A3imeni_noliek_svec%C4%ABtes_11.novembra_krastmal%C4%81_(15581545787).jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "karogi": {
   "credit": "gada-foto-karogi",
   "author": "Igor Chernov",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Flags_of_Latvia_photo_(vertical_version).jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "biblioteka": {
   "credit": "gada-foto-biblioteka",
   "author": "Yeti-Hunter",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:National_Bibliothek_Lettlands_1.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "tornis": {
   "credit": "gada-foto-tornis",
   "author": "Raul Cortez999",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dzintari_Park_Watch_Tower.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Raul Cortez999"
+  }
  },
  "ligo-uguns": {
   "credit": "gada-foto-ligo-uguns",
   "author": "Heinrihsons",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:P%C5%ABdeles_iedeg%C5%A1ana.jpg",
+  "terms": "CC BY-SA 2.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Heinrihsons"
+  }
  },
  "kuka": {
   "credit": "gada-foto-kuka",
   "author": "Tim-desser",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Birthday_Cake_Bloomsburg,_Pennsylvania.jpg",
+  "terms": "CC0"
  },
  "pulkstenis": {
   "credit": "gada-foto-pulkstenis",
   "author": "Diego Delso",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Reloj_Laima,_Riga,_Letonia,_2012-08-07,_DD_01.JPG",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Diego Delso"
+  }
  },
  "tulpes": {
   "credit": "gada-foto-tulpes",
   "author": "Naomi IBUKI",
-  "license": "https://creativecommons.org/licenses/by/2.0"
+  "license": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Red_and_yellow_tulips.jpg",
+  "terms": "CC BY 2.0"
  },
  "abolziedi": {
   "credit": "gada-foto-abolziedi",
   "author": "Maasaak",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Appletree_flower_bathes_in_spring_air.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "piparkukas": {
   "credit": "gada-foto-piparkukas",
   "author": "Jonik",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Freshly_baked_gingerbread_-_Christmas_2004.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "rudens": {
   "credit": "gada-foto-rudens",
   "author": "Markus Säynevirta",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Autumn_colours_in_Heinola,_Finland_(October_2018).jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "saules-aptumsums": {
   "credit": "gada-foto-saules-aptumsums",
   "author": "User:Kalan",
-  "license": "https://creativecommons.org/licenses/by/3.0"
+  "license": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2008-08-01_Solar_eclipse_progression_with_timestamps.jpg",
+  "terms": "CC BY 3.0"
  },
  "meness-aptumsums": {
   "credit": "gada-foto-meness-aptumsums",
   "author": "Sergei Mutovkin from Irvine, California, United States",
-  "license": "https://creativecommons.org/licenses/by/2.0"
+  "license": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Full_Eclipse_of_the_Moon_as_seen_in_from_Irvine,_CA,_USA_(52075715442)_(cropped).jpg",
+  "terms": "CC BY 2.0"
  },
  "perseidas": {
   "credit": "gada-foto-perseidas",
   "author": "ESO/S. Guisard",
-  "license": "https://creativecommons.org/licenses/by/4.0"
+  "license": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_2010_Perseids_over_the_VLT.jpg",
+  "terms": "CC BY 4.0"
  },
  "debesis": {
   "credit": "gada-foto-debesis",
   "author": "Jim Vajda from Oxford, Ohio, USA",
-  "license": "https://creativecommons.org/licenses/by/2.0"
+  "license": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Perseid_Meteor_Shower_at_Mojave_National_Preserve_(51374983157)_(cropped).jpg",
+  "terms": "CC BY 2.0"
  },
  "kafija": {
   "credit": "gada-foto-kafija",
   "author": "Julius Schorzman",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:A_small_cup_of_coffee.JPG",
+  "terms": "CC BY-SA 2.0"
  },
  "ragavas": {
   "credit": "gada-foto-ragavas",
   "author": "kallerna",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Snowracer_in_Yyteri_1.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "krasotas-olas": {
   "credit": "gada-foto-krasotas-olas",
   "author": "Ikonact",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Bg-easter-eggs.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "roze": {
   "credit": "gada-foto-roze",
   "author": "Qwert1234",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Rosa_rugosa_Tokyo.JPG",
+  "terms": "CC BY-SA 3.0"
  },
  "kanelmaizites": {
   "credit": "gada-foto-kanelmaizites",
   "author": "Anneli Salo",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cinnamon_rollsKorvapuusteja_DSC08061_C.JPG",
+  "terms": "CC BY-SA 3.0"
  },
  "margrietina": {
   "credit": "gada-foto-margrietina",
   "author": "© 2008 Derek Ramsey (Ram-Man) un Chanticleer Garden",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Leucanthemum_vulgare_%27Filigran%27_Flower_2200px.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "berzs": {
   "credit": "gada-foto-berzs",
   "author": "Willow",
-  "license": "https://creativecommons.org/licenses/by/2.5"
+  "license": "https://creativecommons.org/licenses/by/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Betula_pendula_001.jpg",
+  "terms": "CC BY 2.5"
  },
  "vasaras-ezers": {
   "credit": "gada-foto-vasaras-ezers",
   "author": "Timo Saarinen",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hietasaari,_Lake_Saimaa.JPG",
+  "terms": "CC BY-SA 4.0"
  },
  "maize": {
   "credit": "gada-foto-maize",
   "author": "FranHogan",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fresh_made_bread_05.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "garais-gads": {
   "credit": "gada-foto-garais-gads",
   "author": "Fluff",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Calendar-leapyeardate.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "jelgava-ice": {
   "credit": "pasakumu-foto-jelgava-ice",
   "author": "Igors Jefimovs",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ice_Sculpture_Festival_2008_-_panoramio.jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Igors Jefimovs"
+  }
  },
  "riga-marathon": {
   "credit": "pasakumu-foto-riga-marathon",
   "author": "Riga Marathon",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Riga_marathon_2019_start_photo.jpg",
+  "terms": "CC BY-SA 2.0",
+  "creator": {
+   "@type": "Organization",
+   "name": "Riga Marathon"
+  }
  },
  "event-city-riga": {
   "credit": "riga",
   "author": "Diego Delso",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vistas_desde_la_iglesia_de_San_Pedro,_Riga,_Letonia,_2012-08-07,_DD_12.JPG",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Diego Delso"
+  }
  },
  "event-riga-night": {
   "credit": "pasakumu-foto-event-riga-night",
   "author": "Ainars Brūvelis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Riga_at_the_night_-_panoramio_(2).jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Ainars Brūvelis"
+  }
  },
  "event-city-liepaja": {
   "credit": "liepaja",
   "author": "Edgars Šulcs",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Liepajas_Sveta_Jazepa_Romas_katolu_katedrale_2.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Edgars Šulcs"
+  }
  },
  "event-city-cesis": {
   "credit": "cesis",
   "author": "Guntars Mednis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Skats_no_Vidzemes_koncertz%C4%81le_C%C4%93sis_jumta_-_panoramio_(2).jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Guntars Mednis"
+  }
  },
  "independence": {
   "credit": "pasakumu-foto-independence",
   "author": "Ieva Ābele / Saeima",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvijas_Republikas_neatkar%C4%ABbas_atjauno%C5%A1anas_diena_(51157235998).jpg",
+  "terms": "CC BY-SA 2.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Ieva Ābele"
+  }
  },
  "christmas": {
   "credit": "pasakumu-foto-christmas",
   "author": "AleWi",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Christmas_market,_Riga_20241209_-_06.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "AleWi"
+  }
  },
  "forest": {
   "credit": "pasakumu-foto-tradition-pasaules-vides-diena",
   "author": "AgrisR",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Forest_near_Sieti%C5%86iezis.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "AgrisR"
+  }
  },
  "event-city-ventspils": {
   "credit": "ventspils",
   "author": "Edgars Šulcs",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ventspils_viduslaiku_pils_5.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Edgars Šulcs"
+  }
  },
  "language": {
   "credit": "pasakumu-foto-language",
   "author": "Savannah Rivka",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dainu_skapja_ori%C4%A3in%C4%81ls_LNB.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Savannah Rivka"
+  }
  },
  "melna-piektdiena": {
   "credit": "pasakumu-foto-melna-piektdiena",
   "author": "Kippelboy",
-  "license": "https://creativecommons.org/licenses/by/4.0"
+  "license": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Black_Friday_2015_Cerdanyola.jpg",
+  "terms": "CC BY 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Kippelboy"
+  }
  },
  "kiberpirmdiena": {
   "credit": "pasakumu-foto-kiberpirmdiena",
   "author": "© European Union, 2026 · Bogdan Hoyaux / European Commission",
-  "license": "https://creativecommons.org/licenses/by/4.0"
+  "license": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Shopping_online_with_bank_card.jpg",
+  "terms": "CC BY 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Bogdan Hoyaux"
+  }
  },
  "lv-riga": {
   "credit": "riga",
   "author": "Diego Delso",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vistas_desde_la_iglesia_de_San_Pedro,_Riga,_Letonia,_2012-08-07,_DD_12.JPG",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Diego Delso"
+  }
  },
  "lv-daugavpils": {
   "credit": "daugavpils",
   "author": "Ivo Kruusamägi",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Daugavpils_luter%C4%81%C5%86u_bazn%C4%ABca_01.JPG",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Ivo Kruusamägi"
+  }
  },
  "lv-liepaja": {
   "credit": "liepaja",
   "author": "Edgars Šulcs",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Liepajas_Sveta_Jazepa_Romas_katolu_katedrale_2.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Edgars Šulcs"
+  }
  },
  "lv-jelgava": {
   "credit": "jelgava",
   "author": "Igors Jefimovs",
-  "license": "https://creativecommons.org/licenses/by/3.0"
+  "license": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jelgava_aerial_view.jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Igors Jefimovs"
+  }
  },
  "lv-jurmala": {
   "credit": "jurmala",
   "author": "Raul Cortez999",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Emilija_Racene_Former_Establishment,_Jurmala,_Latvia.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Raul Cortez999"
+  }
  },
  "lv-ventspils": {
   "credit": "ventspils",
   "author": "Edgars Šulcs",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ventspils_viduslaiku_pils_5.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Edgars Šulcs"
+  }
  },
  "lv-rezekne": {
   "credit": "rezekne",
   "author": "ogre11",
-  "license": "https://creativecommons.org/licenses/by/3.0"
+  "license": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C4%93zekne_no_gaisa_-_ogre11_-_Panoramio.jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "ogre11"
+  }
  },
  "lv-valmiera": {
   "credit": "valmiera",
   "author": "AgrisR",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_Simon_in_Valmiera_(1).jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "AgrisR"
+  }
  },
  "lv-ogre": {
   "credit": "ogre",
   "author": "ogre11",
-  "license": "https://creativecommons.org/licenses/by/3.0"
+  "license": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ogre3.jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "ogre11"
+  }
  },
  "lv-jekabpils": {
   "credit": "jekabpils",
   "author": "Modris Frikmanis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:J%C4%93kabpils_pils%C4%93tas_laukums.JPG",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Modris Frikmanis"
+  }
  },
  "lv-adazi": {
   "credit": "adazi",
   "author": "Ilze Filipova",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Adazu_centrs_no_augsas_foto_Ilze_Filipova.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Ilze Filipova"
+  }
  },
  "lv-ainazi": {
   "credit": "ainazi",
   "author": "HendrixEesti",
-  "license": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+  "license": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Aina%C5%BEi_North_Pier_4.jpg",
+  "terms": "Public domain",
+  "creator": {
+   "@type": "Person",
+   "name": "HendrixEesti"
+  }
  },
  "lv-aizkraukle": {
   "credit": "aizkraukle",
   "author": "Kulmalukko",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aizkraukle,_L%C4%81%C4%8Dpl%C4%93%C5%A1a_iela.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Kulmalukko"
+  }
  },
  "lv-aizpute": {
   "credit": "aizpute",
   "author": "Jānis Sedols; sākotnējais augšupielādētājs Kikos",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tebras_upes_d%C4%AB%C4%B7is_Aizput%C4%93.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Jānis Sedols"
+  }
  },
  "lv-akniste": {
   "credit": "akniste",
   "author": "Aleksandrs Timofejevs",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Akniste7.JPG",
+  "terms": "CC0",
+  "creator": {
+   "@type": "Person",
+   "name": "Aleksandrs Timofejevs"
+  }
  },
  "lv-aloja": {
   "credit": "aloja",
   "author": "Ivo Kruusamägi",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aloja_evangeelne_luteriusu_kirik.JPG",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Ivo Kruusamägi"
+  }
  },
  "lv-aluksne": {
   "credit": "aluksne",
   "author": "User Exxu on de.wikipedia",
-  "license": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+  "license": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "source": "https://commons.wikimedia.org/wiki/File:AluksneNeuesSchloss.png",
+  "terms": "Public domain",
+  "creator": {
+   "@type": "Person",
+   "name": "Exxu"
+  }
  },
  "lv-ape": {
   "credit": "ape",
   "author": "Ingvar Pärnamäe",
-  "license": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+  "license": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ape_centrs.JPG",
+  "terms": "Public domain",
+  "creator": {
+   "@type": "Person",
+   "name": "Ingvar Pärnamäe"
+  }
  },
  "lv-auce": {
   "credit": "auce",
   "author": "Aldonis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Auce,_Rai%C5%86a_iela_(P96,_P104).jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Aldonis"
+  }
  },
  "lv-baldone": {
   "credit": "baldone",
   "author": "Kikos",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Balt%C4%81_pils.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Kikos"
+  }
  },
  "lv-balozi": {
   "credit": "balozi",
   "author": "Gvido Pētersons",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C4%ABgas_iela_Balo%C5%BEos_-_panoramio.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Gvido Pētersons"
+  }
  },
  "lv-balvi": {
   "credit": "balvi",
   "author": "Anakes",
-  "license": "https://creativecommons.org/licenses/by/3.0"
+  "license": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BB._%D0%91%D0%B5%D1%80%D0%B7%D0%BF%D0%B8%D0%BB%D1%81,_%D0%91%D0%B0%D0%BB%D0%B2%D0%B8_(P47).jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Anakes"
+  }
  },
  "lv-bauska": {
   "credit": "bauska",
   "author": "Daarznieks",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:3_Bauskas-pils-9apr04.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Daarznieks"
+  }
  },
  "lv-broceni": {
   "credit": "broceni",
   "author": "mikroskops",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Skats_uz_Broc%C4%93niem_-_mikroskops_-_Panoramio.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "mikroskops"
+  }
  },
  "lv-carnikava": {
   "credit": "carnikava",
   "author": "ScAvenger (Jānis Vilniņš)",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Carnikavas_stacija_03_(cropped).jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Jānis Vilniņš"
+  }
  },
  "lv-cesis": {
   "credit": "cesis",
   "author": "Guntars Mednis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Skats_no_Vidzemes_koncertz%C4%81le_C%C4%93sis_jumta_-_panoramio_(2).jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Guntars Mednis"
+  }
  },
  "lv-cesvaine": {
   "credit": "cesvaine",
   "author": "ScAvenger (Jānis Vilniņš)",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cesvaines_pils_2012.JPG",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Jānis Vilniņš"
+  }
  },
  "lv-dagda": {
   "credit": "dagda",
   "author": "kikos64",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dagdas_novada_dome.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "kikos64"
+  }
  },
  "lv-dobele": {
   "credit": "dobele",
   "author": "PROP1001",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dobeles_panor%C4%81ma_1.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "PROP1001"
+  }
  },
  "lv-durbe": {
   "credit": "durbe",
   "author": "Ainars Brūvelis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Durbe_ev.luth_church_-_panoramio.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Ainars Brūvelis"
+  }
  },
  "lv-grobina": {
   "credit": "grobina",
   "author": "aldonis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Grobi%C5%86as_baptistu_draudzes_l%C5%ABg%C5%A1anu_nams_1999.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "aldonis"
+  }
  },
  "lv-gulbene": {
   "credit": "gulbene",
   "author": "VaverovaNada",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gulbene_035,_opraven%C3%A1_%C4%8D%C3%A1st_z%C3%A1mesk%C3%A9ho_komplexu.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "VaverovaNada"
+  }
  },
  "lv-iecava": {
   "credit": "iecava",
   "author": "Jānis Katkevičs",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Iecava.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Jānis Katkevičs"
+  }
  },
  "lv-ikskile": {
   "credit": "ikskile",
   "author": "Dāvis Kļaviņš",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Skolas_iela,_Ik%C5%A1%C4%B7ile,_16.05.2013.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Dāvis Kļaviņš"
+  }
  },
  "lv-ilukste": {
   "credit": "ilukste",
   "author": "Modris Putns",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Il%C5%ABkste,_Il%C5%ABkstes_pils%C4%93ta,_Latvia_-_panoramio_(2).jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Modris Putns"
+  }
  },
  "lv-jaunjelgava": {
   "credit": "jaunjelgava",
   "author": "Dāvis Kļaviņš",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lauvas_skulpt%C5%ABra_Vecpils%C4%93tas_park%C4%81_un_Jaunjelgavas_pils%C4%93tas_dome,_23.05.2020.jpg",
+  "terms": "CC BY-SA 2.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Dāvis Kļaviņš"
+  }
  },
  "lv-kandava": {
   "credit": "kandava",
   "author": "Inārs Švarcs",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kandava._Kurzeme._Latvija_2.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Inārs Švarcs"
+  }
  },
  "lv-karsava": {
   "credit": "karsava",
   "author": "Karlis",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Katholische_Kirche_K%C4%81rsava.jpg",
+  "terms": "CC0",
+  "creator": {
+   "@type": "Person",
+   "name": "Karlis"
+  }
  },
  "lv-koknese": {
   "credit": "koknese",
   "author": "Daarznieks",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:12_Kokneses-pils-no-pret-kr-29sep07.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Daarznieks"
+  }
  },
  "lv-kraslava": {
   "credit": "kraslava",
   "author": "bontrager",
-  "license": "https://creativecommons.org/licenses/by/3.0"
+  "license": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kraslava_(pilsetas_centrs).jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "bontrager"
+  }
  },
  "lv-kuldiga": {
   "credit": "kuldiga",
   "author": "Inārs Švarcs",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kuld%C4%ABga,_Kurzeme,_Latvija.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Inārs Švarcs"
+  }
  },
  "lv-kegums": {
   "credit": "kegums",
   "author": "Laima Gūtmane (simka…",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%C4%B6egums_church.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Laima Gūtmane"
+  }
  },
  "lv-kekava": {
   "credit": "kekava",
   "author": "J. Sedols",
-  "license": "https://creativecommons.org/licenses/by/3.0"
+  "license": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%C4%B6ekavas_bazn%C4%ABca.jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "J. Sedols"
+  }
  },
  "lv-lielvarde": {
   "credit": "lielvarde",
   "author": "Jindřich Běťák",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Andreja_Pumpura_Lielvardes_muzejs.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Jindřich Běťák"
+  }
  },
  "lv-ligatne": {
   "credit": "ligatne",
   "author": "Ivars Indāns",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:L%C4%ABgantnes_Kult%C5%ABras_centrs_un_bibliot%C4%93ka._L%C4%ABgatne_Culture_centre_and_Library._June,_2015_-_panoramio.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Ivars Indāns"
+  }
  },
  "lv-limbazi": {
   "credit": "limbazi",
   "author": "Laima Gūtmane (simka)",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Limba%C5%BEu_vecpils%C4%93ta.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Laima Gūtmane"
+  }
  },
  "lv-livani": {
   "credit": "livani",
   "author": "Martins Smits",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:L%C4%ABv%C4%81ni_center_-_panoramio.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Martins Smits"
+  }
  },
  "lv-lubana": {
   "credit": "lubana",
   "author": "Tropakristina",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lub%C4%81na,_Oskara_Kalpaka_iela.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Tropakristina"
+  }
  },
  "lv-ludza": {
   "credit": "ludza",
   "author": "Joostik Pieter Joost Lemmens",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ludza_Panorama.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Pieter Joost Lemmens"
+  }
  },
  "lv-madona": {
   "credit": "madona",
   "author": "Apogs88 sākotnējais augšupielādētājs latviešu Vikipēdijā",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Madona_Stad.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Modris Frikmanis"
+  }
  },
  "lv-mazsalaca": {
   "credit": "mazsalaca",
   "author": "Pudelek (Marcin Szala)",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bazn%C4%ABcas_iela_(Mazsalaca).jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Marcin Szala"
+  }
  },
  "lv-marupe": {
   "credit": "marupe",
   "author": "Egilus",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:M%C4%81rupe,_near_Zeltr%C4%ABtu_street_(houses_N10,_4,_2,_8).jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Egilus"
+  }
  },
  "lv-olaine": {
   "credit": "olaine",
   "author": "Treisijs",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Olaines_1._vidusskola.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Treisijs"
+  }
  },
  "lv-pavilosta": {
   "credit": "pavilosta",
   "author": "Bruno Rijsman",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Baltic_Coast_Trail_(May-June_2019,_Latvia)_-_337_(49991628627).jpg",
+  "terms": "CC BY-SA 2.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Bruno Rijsman"
+  }
  },
  "lv-piltene": {
   "credit": "piltene",
   "author": "Sākotnēji augšupielādēja Kikos; uz Wikimedia Commons pārvietoja Furfur",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Piltenes_pilsdrupas_un_bazn%C4%ABca.jpg",
+  "terms": "CC BY-SA 3.0 de"
  },
  "lv-plavinas": {
   "credit": "plavinas",
   "author": "Edgars Šulcs",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:P%C4%BCavi%C5%86u_luter%C4%81%C5%86u_bazn%C4%ABca_(3).jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Edgars Šulcs"
+  }
  },
  "lv-preili": {
   "credit": "preili",
   "author": "Julo",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Preili_kosciol.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Julo"
+  }
  },
  "lv-priekule": {
   "credit": "priekule",
   "author": "Prometejs",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gates_at_The_Evening.JPG",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Prometejs"
+  }
  },
  "lv-rujiena": {
   "credit": "rujiena",
   "author": "J. Sedols",
-  "license": "https://creativecommons.org/licenses/by/3.0"
+  "license": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C5%ABjienas_pils%C4%93tas_dome_2000-08-05_-_panoramio.jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "J. Sedols"
+  }
  },
  "lv-sabile": {
   "credit": "sabile",
   "author": "Ainars Brūvelis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sabile_-_panoramio_(2).jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Ainars Brūvelis"
+  }
  },
  "lv-salacgriva": {
   "credit": "salacgriva",
   "author": "Otto Magnus",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:J%C5%ABras_iela_4_un_R%C4%ABgas_iela_8.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Otto Magnus"
+  }
  },
  "lv-salaspils": {
   "credit": "salaspils",
   "author": "ogre11",
-  "license": "https://creativecommons.org/licenses/by/3.0"
+  "license": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Salaspils_-_ogre11_-_Panoramio.jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "ogre11"
+  }
  },
  "lv-saldus": {
   "credit": "saldus",
   "author": "Modris Putns",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Saldus_-_panoramio_(1).jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Modris Putns"
+  }
  },
  "lv-saulkrasti": {
   "credit": "saulkrasti",
   "author": "User Exxu on de.wikipedia",
-  "license": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+  "license": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "source": "https://commons.wikimedia.org/wiki/File:SaulkrastiIncupeDelta.png",
+  "terms": "Public domain",
+  "creator": {
+   "@type": "Person",
+   "name": "Exxu"
+  }
  },
  "lv-seda": {
   "credit": "seda",
   "author": "Jindřich Běťák",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Seda_-_%C5%A1kola.JPG",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Jindřich Běťák"
+  }
  },
  "lv-sigulda": {
   "credit": "sigulda",
   "author": "PIERRE ANDRE LECLERCQ",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_new_Sigulda_castle_(2).JPG",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "PIERRE ANDRE LECLERCQ"
+  }
  },
  "lv-skrunda": {
   "credit": "skrunda",
   "author": "J. Sedols",
-  "license": "https://creativecommons.org/licenses/by/3.0"
+  "license": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Skrundas_bazn%C4%ABca_2000-05-13.jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "J. Sedols"
+  }
  },
  "lv-smiltene": {
   "credit": "smiltene",
   "author": "Uldis Osis",
-  "license": "https://creativecommons.org/licenses/by/3.0"
+  "license": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Smiltene._Bazn%C4%ABcas_laukums_(Church_square).jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Uldis Osis"
+  }
  },
  "lv-staicele": {
   "credit": "staicele",
   "author": "Līga Landsberga",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Staicele,_Staiceles_pils%C4%93ta,_LV-4043,_Latvia_-_panoramio.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Līga Landsberga"
+  }
  },
  "lv-stende": {
   "credit": "stende",
   "author": "Modris Putns",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Stendes_pils%C4%93ta_-_panoramio.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Modris Putns"
+  }
  },
  "lv-strenci": {
   "credit": "strenci",
   "author": "Liekņa",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C4%ABgas_iela_Stren%C4%8Dos.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Liekņa"
+  }
  },
  "lv-subate": {
   "credit": "subate",
   "author": "Dāvis Kļaviņš",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tirgus_laukuma_apb%C5%ABve,_30.05.2015.jpg",
+  "terms": "CC BY-SA 2.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Dāvis Kļaviņš"
+  }
  },
  "lv-talsi": {
   "credit": "talsi",
   "author": "Chmee2",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Talsi_panorama.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Chmee2"
+  }
  },
  "lv-tukums": {
   "credit": "tukums",
   "author": "Dezidor",
-  "license": "https://creativecommons.org/licenses/by/3.0"
+  "license": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tukums_(37).jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Dezidor"
+  }
  },
  "lv-valdemarpils": {
   "credit": "valdemarpils",
   "author": "Edgars Šulcs",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Valdemarpils_luteranu_baznica_2.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Edgars Šulcs"
+  }
  },
  "lv-valka": {
   "credit": "valka",
   "author": "Laima Gutmane",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2020_08_Valka_Valga_(10).jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Laima Gutmane"
+  }
  },
  "lv-vangazi": {
   "credit": "vangazi",
   "author": "J. Sedols",
-  "license": "https://creativecommons.org/licenses/by/3.0"
+  "license": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vanga%C5%BEu_bazn%C4%ABca_2000-12-10.jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "J. Sedols"
+  }
  },
  "lv-varaklani": {
   "credit": "varaklani",
   "author": "ScAvenger (Jānis Vilniņš)",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Varak%C4%BC%C4%81nu_pils_2015.JPG",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Jānis Vilniņš"
+  }
  },
  "lv-viesite": {
   "credit": "viesite",
   "author": "Roalds",
-  "license": "https://creativecommons.org/licenses/by/4.0"
+  "license": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Viesites_kulturas_pils.jpg",
+  "terms": "CC BY 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Roalds"
+  }
  },
  "lv-vilaka": {
   "credit": "vilaka",
   "author": "Biafra",
-  "license": "https://commons.wikimedia.org/wiki/Commons:Public_domain"
+  "license": "https://commons.wikimedia.org/wiki/Commons:Public_domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Vilaka_no_Semenovas.JPG",
+  "terms": "Public domain",
+  "creator": {
+   "@type": "Person",
+   "name": "Biafra"
+  }
  },
  "lv-vilani": {
   "credit": "vilani",
   "author": "Laima Gūtmane (simka…",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:St._Mi%C4%B7e%C4%BCa_Church_and_Monastery_in_Vi%C4%BC%C4%81ni_-_panoramio.jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Laima Gūtmane"
+  }
  },
  "lv-zilupe": {
   "credit": "zilupe",
   "author": "J. Sedols",
-  "license": "https://creativecommons.org/licenses/by/3.0"
+  "license": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Zilupes_kato%C4%BCu_bazn%C4%ABca_2000-07-22.jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "J. Sedols"
+  }
  },
  "foto-ostapenko": {
   "credit": "zinas-foto-ostapenko",
   "author": "Bonoahx",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Jelena_Ostapenko_serving_a_ball.jpg",
+  "terms": "CC0 1.0"
  },
  "foto-zemgus": {
   "credit": "zinas-foto-zemgus",
   "author": "Lisa Gansky",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Zemgus_Girgensons_-_Buffalo_Sabres.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-zagars": {
   "credit": "zinas-foto-zagars",
   "author": "Wang Yu Ching / Office of the President",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Art%C5%ABrs_%C5%BDagars_with_Latvia_men%27s_national_basketball_team_in_2023.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-bostona-maiami": {
   "credit": "zinas-foto-bostona-maiami",
   "author": "ReneS",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:NBA_Game.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-carlzs-nansledana": {
   "credit": "zinas-foto-carlzs-nansledana",
   "author": "Simon Dawson / No 10 Downing Street",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Charles_III,_Starmer_%26_Rayner_in_Nansledan_2025-02-10-14-25-A.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-kijivas-stadions": {
   "credit": "zinas-foto-kijivas-stadions",
   "author": "Əhməd Qurbanov",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Kiyev_Olimpiya_Stadionu.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-asares-grantscels": {
   "credit": "zinas-foto-asares-grantscels",
   "author": "Aleksandrs Timofejev…",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_Ce%C4%BC%C5%A1_-_panoramio.jpg",
+  "terms": "CC BY 3.0"
  },
  "foto-autobuss-pietura": {
   "credit": "zinas-foto-autobuss-pietura",
   "author": "Kevin.B",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Bus_in_Riga,_Solaris_Urbino_15_n%C2%B065241.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-krastmala": {
   "credit": "zinas-foto-krastmala",
   "author": "Rīgas pašvaldības aģentūra “Rīgas investīciju un tūrisma aģentūra”",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:11-novembra-krastmala.jpg",
+  "terms": "CC BY 4.0",
+  "creator": {
+   "@type": "Organization",
+   "name": "Rīgas pašvaldības aģentūra “Rīgas investīciju un tūrisma aģentūra”"
+  }
  },
  "foto-tramvajs": {
   "credit": "zinas-foto-tramvajs",
   "author": "Titāns",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:1._tramvajs_atiet_no_pieturas_%22Sporta_akad%C4%93mija%22_(8).jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-centraltirgus": {
   "credit": "zinas-foto-centraltirgus",
   "author": "David Holt, MrPanyGoff",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Riga_Central_Market_Hall.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-vacu-gimnazija": {
   "credit": "zinas-foto-vacu-gimnazija",
   "author": "Driver24",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C4%ABgas_Valsts_v%C4%81cu_%C4%A3imn%C4%81zija.JPG",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-satiksme": {
   "credit": "zinas-foto-satiksme",
   "author": "Kevin.B",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Bus_in_Riga,_Solaris_Urbino_18_n%C2%B079665.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-imanta": {
   "credit": "zinas-foto-imanta",
   "author": "Laurijs Svirskis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Imanta_Anninmuizas_bulvaris.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-handbola-bumba": {
   "credit": "zinas-foto-handbola-bumba",
   "author": "Armin Kuebelbeck",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Handball_the_ball.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-norvegijas-handbols": {
   "credit": "zinas-foto-norvegijas-handbols",
   "author": "User:Zafer",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Norway_men%27s_national_handball_team_20261108_(3).JPG",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-virsliga": {
   "credit": "zinas-foto-virsliga",
   "author": "Papuass",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Virsliga_2008_FK_Riga-Fk_Ventspils.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-izlases-futbols": {
   "credit": "zinas-foto-izlases-futbols",
   "author": "Latvijas Futbola federācija",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvia%27s_National_Team_Draws_Against_Switzerland.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-telpu-futbols": {
   "credit": "zinas-foto-telpu-futbols",
   "author": "Sandro Halank, Wikimedia Commons",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:2018-10-18_Futsal_(Boys_Bronze_medal_match)_at_2018_Summer_Youth_Olympics_by_Sandro_Halank%E2%80%930035.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-fiba-tribines": {
   "credit": "zinas-foto-fiba-tribines",
   "author": "Rocky Padila",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:2023_FIBA_Basketball_World_Cup_Latvia_vs_Spain_2-50.jpg",
+  "terms": "CC BY 3.0"
  },
  "foto-latvija-somija": {
   "credit": "zinas-foto-latvija-somija",
   "author": "Titāns",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:1._P%C4%81rbaudes_sp%C4%93le_LAT_-_FIN_(2).jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-tiesnesi": {
   "credit": "zinas-foto-tiesnesi",
   "author": "Bon hein, alors euh...",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Montreal_-_Burlington_3_decembre_2011_021.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-volejbols": {
   "credit": "zinas-foto-volejbols",
   "author": "Carlos Delgado",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Bilateral_Espa%C3%B1a-Portugal_de_voleibol_-_02.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-pludmales-volejbols": {
   "credit": "zinas-foto-pludmales-volejbols",
   "author": "Raul Cortez999",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:2017_European_Beach_Volleyball_Championships.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Raul Cortez999"
+  }
  },
  "foto-bobslejs": {
   "credit": "zinas-foto-bobslejs",
   "author": "Groman123",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:2015_Bobsleigh_World_Championships_in_Winterberg_-_Four_man_race_-_Canadian_team.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-vinterberga": {
   "credit": "zinas-foto-vinterberga",
   "author": "Frenkieb",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Piste_de_Winterberg.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-skeletons": {
   "credit": "zinas-foto-skeletons",
   "author": "Sandro Halank, Wikimedia Commons",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:2020-02-27_1st_run_Men%27s_Skeleton_(Bobsleigh_%26_Skeleton_World_Championships_Altenberg_2020)_by_Sandro_Halank%E2%80%93168.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-siguldas-trase": {
   "credit": "zinas-foto-siguldas-trase",
   "author": "SpeedKing",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Sigulda_track_lower_start.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-sprinta-finiss": {
   "credit": "zinas-foto-sprinta-finiss",
   "author": "Beat",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:100m_women_Golden_League_2007_in_Zurich.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-peldesanas-starts": {
   "credit": "zinas-foto-peldesanas-starts",
   "author": "Jmex60",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Depart4x100.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-baseins": {
   "credit": "zinas-foto-baseins",
   "author": "R. S.",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:DHM_2007_Alsterschwimmhalle.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-ziemas-rallijs": {
   "credit": "zinas-foto-ziemas-rallijs",
   "author": "Christopher Batt",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Peugeot_206_WRC.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-basketbola-bumba": {
   "credit": "zinas-foto-basketbola-bumba",
   "author": "Rayde15",
-  "license": "https://commons.wikimedia.org/wiki/File:BB9_4005.jpg#Licensing"
+  "license": "https://commons.wikimedia.org/wiki/File:BB9_4005.jpg#Licensing",
+  "source": "https://commons.wikimedia.org/wiki/File:BB9_4005.jpg",
+  "terms": "Publiskais domēns"
  },
  "foto-florbols": {
   "credit": "zinas-foto-florbols",
   "author": "Rolandhino1",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:WFC2018_Czech_Republic_vs_Finland_Adam_Delong_9.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-ukrainas-karogs": {
   "credit": "zinas-foto-ukrainas-karogs",
   "author": "President of Ukraine",
-  "license": "https://commons.wikimedia.org/wiki/File:In_the_Cherkasy_region,_the_President_took_part_in_the_festivities_on_the_occasion_of_the_Day_of_the_National_Flag._(51716890075).jpg#Licensing"
+  "license": "https://commons.wikimedia.org/wiki/File:In_the_Cherkasy_region,_the_President_took_part_in_the_festivities_on_the_occasion_of_the_Day_of_the_National_Flag._(51716890075).jpg#Licensing",
+  "source": "https://commons.wikimedia.org/wiki/File:In_the_Cherkasy_region,_the_President_took_part_in_the_festivities_on_the_occasion_of_the_Day_of_the_National_Flag._(51716890075).jpg",
+  "terms": "Publiskais domēns"
  },
  "foto-drons": {
   "credit": "zinas-foto-drons",
   "author": "Josh Sorenson",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "source": "https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg",
+  "terms": "CC0 1.0"
  },
  "foto-glikozes-sensors": {
   "credit": "zinas-foto-glikozes-sensors",
   "author": "Bubba73",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Libre_FreeStyle_2_sensor.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-talrunis": {
   "credit": "zinas-foto-talrunis",
   "author": "Sage Ross",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-nilzirgs": {
   "credit": "zinas-foto-nilzirgs",
   "author": "Muhammad Mahdi Karim",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-oberhofa": {
   "credit": "zinas-foto-oberhofa",
   "author": "Wikijunkie",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:2018-01-06_IBU_Biathlon_World_Cup_Oberhof_2018_-_Pursuit_Men_70.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-sahs": {
   "credit": "zinas-foto-sahs",
   "author": "Alan Light",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:ChessSet.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-bmx": {
   "credit": "zinas-foto-bmx",
   "author": "Geof Wilson",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:BMX_Nationals,_2008.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-saules-uzliesmojums": {
   "credit": "zinas-foto-saules-uzliesmojums",
   "author": "NASA Goddard Space Flight Center / SDO",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:X_Class_Solar_Flare_Sends_%E2%80%98Shockwaves%E2%80%99_on_The_Sun_(6819094556).jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-rigas-licis": {
   "credit": "zinas-foto-rigas-licis",
   "author": "Jalovisko",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Gulf_of_Riga.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-eiro-banknotes": {
   "credit": "zinas-foto-eiro-banknotes",
   "author": "Usien",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "source": "https://commons.wikimedia.org/wiki/File:50_Eurobanknoten_in_der_Hand_aufgefaechert.JPG",
+  "terms": "CC0 1.0"
  },
  "foto-zakusala": {
   "credit": "zinas-foto-zakusala",
   "author": "DennisHH",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Luftbild_Riga.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-abolu-gredzeni": {
   "credit": "zinas-foto-abolu-gredzeni",
   "author": "Xocolatl",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:AIMG_7804_Apfelk%C3%BCchle.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-rings": {
   "credit": "zinas-foto-rings",
   "author": "Ishono",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:BKFC_UK_Ring.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-jomas-iela": {
   "credit": "zinas-foto-jomas-iela",
   "author": "Ken Eckert",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Jomas_Street_Flowers,_Jurmala,_Latvia.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-iecavas-parks": {
   "credit": "zinas-foto-iecavas-parks",
   "author": "VardeCe",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Iecavas_mui%C5%BEas_parks_05.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-tastatura": {
   "credit": "zinas-foto-tastatura",
   "author": "Karl432",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Apple_Wireless_Keyboard_(German_QWERTZ_layout)_2012.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-nacionalais-teatris": {
   "credit": "zinas-foto-nacionalais-teatris",
   "author": "Somynameis",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Nacion%C4%81lais_te%C4%81tris.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-filmesana": {
   "credit": "zinas-foto-filmesana",
   "author": "Valsts kanceleja",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Filmas_%22Sap%C5%86u_komanda_1935%22_epizodes_film%C4%93%C5%A1ana_pie_Ministru_kabineta_%C4%93kas_(5925021441).jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-lielais-dzintars": {
   "credit": "zinas-foto-lielais-dzintars",
   "author": "MichalPL",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Great_Amber_Concert_Hall_in_Liep%C4%81ja,_Latvia,_May_2019.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-vijole": {
   "credit": "zinas-foto-vijole",
   "author": "Wouter Hagens",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:D800_A4339_viool.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-dnipra": {
   "credit": "zinas-foto-dnipra",
   "author": "Maksym Kozlenko",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:2018-07-15_Dniprovska_Embankment,_Berezniaky,_Kyiv_2.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-eiropas-komisija": {
   "credit": "zinas-foto-eiropas-komisija",
   "author": "EmDee",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-rigas-osta": {
   "credit": "zinas-foto-rigas-osta",
   "author": "Alet123",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Riga_free_port.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-rtu-zinatne": {
   "credit": "zinas-foto-rtu-zinatne",
   "author": "Ivars Indāns",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C4%ABgas_tehnisk%C4%81s_universit%C4%81tes_zin%C4%81tnisk%C4%81_bibliot%C4%93ka._Scientific_library_of_R%C4%ABga_Technical_University._November,_2013_-_panoramio.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-komitejas-zale": {
   "credit": "zinas-foto-komitejas-zale",
   "author": "JLogan",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Committee_Room_of_the_European_Parliament_in_Brussels.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-nato": {
   "credit": "zinas-foto-nato",
   "author": "© Ad Meskens / Wikimedia Commons",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Brussels_NATO_Headquarters_02.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-ngc-2264": {
   "credit": "zinas-foto-ngc-2264",
   "author": "ESO",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:NGC_2264_by_ESO.jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-curiosity": {
   "credit": "zinas-foto-curiosity",
   "author": "NASA / JPL-Caltech / MSSS",
-  "license": "https://commons.wikimedia.org/wiki/File:Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg#Licensing"
+  "license": "https://commons.wikimedia.org/wiki/File:Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg#Licensing",
+  "source": "https://commons.wikimedia.org/wiki/File:Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg",
+  "terms": "Publiskais domēns"
  },
  "foto-orions": {
   "credit": "zinas-foto-orions",
   "author": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team",
-  "license": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg#Licensing"
+  "license": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg#Licensing",
+  "source": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg",
+  "terms": "Publiskais domēns"
  },
  "foto-saeima": {
   "credit": "zinas-foto-saeima",
   "author": "Ernests Dinka, Saeimas Kanceleja",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Saeimas_s%C4%93%C5%BEu_z%C4%81le.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-purvciems": {
   "credit": "zinas-foto-purvciems",
   "author": "Laurijs Svirskis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Purvciema_mikrorajons.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-divi-eiro": {
   "credit": "zinas-foto-divi-eiro",
   "author": "Basilio",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Piece_Comm-2Euro_(pile).jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-eiropas-parlaments": {
   "credit": "zinas-foto-eiropas-parlaments",
   "author": "Trougnouf (Benoit Brummer)",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:European_Parliament_(DSC01793).jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-uzbrauktuve": {
   "credit": "zinas-foto-uzbrauktuve",
   "author": "Lionel Allorge",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Mairie_de_Boinville-le-Gaillard_4.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-ratinkresls": {
   "credit": "zinas-foto-ratinkresls",
   "author": "Summering2018",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:A_wheel_chair.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-pilsonu-iela": {
   "credit": "zinas-foto-pilsonu-iela",
   "author": "Ryabchuk",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:New_building_Pilsonu_Street,_13_WMID5877179_640.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-aptieka": {
   "credit": "zinas-foto-aptieka",
   "author": "Abel111222",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Klaukkalan_apteekki.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-eiro-monetas": {
   "credit": "zinas-foto-eiro-monetas",
   "author": "Lukasz Kobus - European Commission",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Euro_coins_(16).jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-lidosta": {
   "credit": "zinas-foto-lidosta",
   "author": "Avio2016",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Riga_Airport_2016.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-perons": {
   "credit": "zinas-foto-perons",
   "author": "Kārlis Dambrāns from Latvia",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Plane_spotter_day_at_Riga_Airport,_2018_(30364272178).jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-kravas-auto": {
   "credit": "zinas-foto-kravas-auto",
   "author": "bontrager",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:A14_near_Svente.jpg",
+  "terms": "CC BY 3.0"
  },
  "foto-cela-posms": {
   "credit": "zinas-foto-cela-posms",
   "author": "Ainars M - 2",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Gravel_roads_(P116).jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-opera": {
   "credit": "zinas-foto-opera",
   "author": "Diego Delso",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Opera_Nacional,_Riga,_Letonia,_2012-08-07,_DD_04.JPG",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Diego Delso"
+  }
  },
  "foto-stadions": {
   "credit": "zinas-foto-stadions",
   "author": "Dmitrij M",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Gr%C4%ABzi%C5%86kalns,_Latgale_Suburb,_Riga,_Latvia_-_panoramio.jpg",
+  "terms": "CC BY 3.0"
  },
  "foto-futbola-bumba": {
   "credit": "zinas-foto-futbola-bumba",
   "author": "Steffen Prößdorf",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:2022-04-24_Fu%C3%9Fball,_M%C3%A4nner,_3._Liga,_1._FC_Magdeburg_-_FSV_Zwickau_IMG_4343_by_Stepro.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-datu-centrs": {
   "credit": "zinas-foto-datu-centrs",
   "author": "Eclipse55",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Datove_centrum_TCP.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-akademiskais-centrs": {
   "credit": "zinas-foto-akademiskais-centrs",
   "author": "Latvijas Universitāte",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvijas_Universit%C4%81tes_Akad%C4%93miskais_centrs.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-depo": {
   "credit": "zinas-foto-depo",
   "author": "Mārtiņš Bruņenieks",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ugunsdz%C4%93s%C4%93ju_depo_tornis_Hanzas_iel%C4%81,_R%C4%ABg%C4%81.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-roboti": {
   "credit": "zinas-foto-roboti",
   "author": "Phasmatisnox",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:FANUC_6-axis_welding_robots.jpg",
+  "terms": "CC BY 3.0"
  },
  "foto-hibrids": {
   "credit": "zinas-foto-hibrids",
   "author": "オーバードライブ83",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:2022_Mitsubishi_Outlander_PHEV_P_4WD_2.4_5LA-GN0W_(20220904).jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-veikals": {
   "credit": "zinas-foto-veikals",
   "author": "Mtaylor848",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:ASDA_in_Keighley.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-hersona": {
   "credit": "zinas-foto-hersona",
   "author": "Oleg Marchuk",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:%D0%A5%D1%83%D0%B4%D0%BE%D0%B6%D0%BD%D1%96%D0%B9_%D0%BC%D1%83%D0%B7%D0%B5%D0%B9_%D0%A5%D0%B5%D1%80%D1%81%D0%BE%D0%BD.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-kahovka": {
   "credit": "zinas-foto-kahovka",
   "author": "Nataliya Shestakova",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Kahovka_Arboretum_03_(YDS_1299).jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-asambleja": {
   "credit": "zinas-foto-asambleja",
   "author": "Nils Huenerfuerst",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_in_2026.jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-sana": {
   "credit": "zinas-foto-sana",
   "author": "Dan from Brussels, Europe",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Sana%27a_(2286825748).jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-darvura": {
   "credit": "zinas-foto-darvura",
   "author": "Sudan Envoy",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Sudan_Envoy_-_UNICEF_Tent.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-ano": {
   "credit": "zinas-foto-ano",
   "author": "Kidfly182",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Midtown_Manhattan_Skyline_004_(cropped).jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-gaza": {
   "credit": "zinas-foto-gaza",
   "author": "Marcin Monko",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:2007_Gaza_-_5323908000.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-vecriga": {
   "credit": "zinas-foto-vecriga",
   "author": "Jorge Franganillo from Barcelona, Spain",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Riga_(33844464828).jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-projektors": {
   "credit": "zinas-foto-projektors",
   "author": "Roman Bonnefoy (Romanceor)",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Projecteur_cin%C3%A9matographique_35mm.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-skarnu-iela": {
   "credit": "zinas-foto-skarnu-iela",
   "author": "M.Strīķis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvian_Museum_of_Decorative_Arts_and_Design.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-makslas-muzejs": {
   "credit": "zinas-foto-makslas-muzejs",
   "author": "AS LNMM",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:The_main_entrance_of_the_Latvian_National_Museum_of_Art.jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-hokeja-cempionats": {
   "credit": "zinas-foto-hokeja-cempionats",
   "author": "Gustamons",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "source": "https://commons.wikimedia.org/wiki/File:2023_IIHF_World_Championship_Latvia_vs_Sweden.jpg",
+  "terms": "CC0 1.0"
  },
  "foto-biatlona-sautuve": {
   "credit": "zinas-foto-biatlona-sautuve",
   "author": "Götz A. Primke",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Biathlon-Weltcup_2006_Antholz_1.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-tour-de-ski": {
   "credit": "zinas-foto-tour-de-ski",
   "author": "Holapaco77",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Tour_de_Ski_2013_at_Lago_di_Tesero_Cross-country_Ski_Stadium.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-prata-vetra": {
   "credit": "zinas-foto-prata-vetra",
   "author": "Anna Hanks",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Brainstorm_2010_1.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-latvijas-banka": {
   "credit": "zinas-foto-latvijas-banka",
   "author": "Mettmann",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvias_Banka.JPG",
+  "terms": "CC BY 3.0"
  },
  "foto-mezs-sesks": {
   "credit": "zinas-foto-mezs-sesks",
   "author": "Keven Law",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:European_Polecat_(Mustela_putorius)-8.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-rigas-zoo": {
   "credit": "zinas-foto-rigas-zoo",
   "author": "Rīgas pašvaldības aģentūra “Rīgas investīciju un tūrisma aģentūra”",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Riga-zoo-2.jpg",
+  "terms": "CC BY 4.0",
+  "creator": {
+   "@type": "Organization",
+   "name": "Rīgas pašvaldības aģentūra “Rīgas investīciju un tūrisma aģentūra”"
+  }
  },
  "foto-lietuva": {
   "credit": "zinas-foto-lietuva",
   "author": "Augustas Didžgalvis",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:A1_by_Augustas_Didzgalvis.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-kurzemes-soseja": {
   "credit": "zinas-foto-kurzemes-soseja",
   "author": "Sula1",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:A10Latvia.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-apvedcels": {
   "credit": "zinas-foto-apvedcels",
   "author": "alinco_fan",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:A5-Kekava.jpg",
+  "terms": "CC BY 3.0"
  },
  "foto-lebrons": {
   "credit": "zinas-foto-lebrons",
   "author": "Erik Drost",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:LeBron_James_(51959977144)_(cropped2).jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-tenisa-bumba": {
   "credit": "zinas-foto-tenisa-bumba",
   "author": "Miscellaneous contributor",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "source": "https://commons.wikimedia.org/wiki/File:Closeup_of_a_tennis_ball_(2).jpg",
+  "terms": "CC0 1.0"
  },
  "foto-ray-ban-meta": {
   "credit": "zinas-foto-ray-ban-meta",
   "author": "CCadio",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ray-Ban_Meta_Gen_1_smart_glasses_with_charging_case.jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-rigas-cirks": {
   "credit": "zinas-foto-rigas-cirks",
   "author": "Dor Shabashewitz",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Riga_Circus.jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-arena": {
   "credit": "zinas-foto-arena",
   "author": "Papuass",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Arena_Riga_CAN-CZE-2006-05-14.JPG",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-gubumakoni": {
   "credit": "zinas-foto-gubumakoni",
   "author": "Rollcloud",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Altocumulus_stratiformis_clouds-01.jpg",
+  "terms": "CC BY 3.0"
  },
  "foto-dnipras-tilts": {
   "credit": "zinas-foto-dnipras-tilts",
   "author": "Gutsul",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Moskovskyj_mist_(Kyiv).jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-tartu-sporta-halle": {
   "credit": "zinas-foto-tartu-sporta-halle",
   "author": "Taurus404",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "source": "https://commons.wikimedia.org/wiki/File:Tartu_%C3%9Clikooli_Spordihoone.jpg",
+  "terms": "CC0 1.0"
  },
  "foto-porzingis-nujorka": {
   "credit": "zinas-foto-porzingis-nujorka",
   "author": "Keith Allison from Hanover, MD, USA",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Kristaps_Porzingis_and_Kris_Humphries.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-puansetija": {
   "credit": "zinas-foto-puansetija",
   "author": "Salil Kumar Mukherjee",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Poinsettia_01.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-davanu-kastites": {
   "credit": "zinas-foto-davanu-kastites",
   "author": "Tomasz Sienicki (tsca)",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Prezenty_EXP_096_(ubt).JPG",
+  "terms": "CC BY 4.0"
  },
  "foto-sapnu-komanda-filmesana": {
   "credit": "zinas-foto-sapnu-komanda-filmesana",
   "author": "Valsts kanceleja/ State Chancellery from Rīga, Latvija",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Filmas_%22Sap%C5%86u_komanda_1935%22_epizodes_film%C4%93%C5%A1ana_pie_Ministru_kabineta_%C4%93kas_(5925021441).jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-lu-akademiskais-centrs": {
   "credit": "zinas-foto-lu-akademiskais-centrs",
   "author": "Latvijas Universitāte",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvijas_Universit%C4%81tes_Akad%C4%93miskais_centrs.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-maxima-lietuva": {
   "credit": "zinas-foto-maxima-lietuva",
   "author": "Bearas",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:MAXIMA_in_Lithuania.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-rigas-zoodarza-varti": {
   "credit": "zinas-foto-rigas-zoodarza-varti",
   "author": "ScAvenger",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Zoodaarza_ieeja.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-policijas-auto-riga": {
   "credit": "zinas-foto-policijas-auto-riga",
   "author": "ПринцШотландии",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Police_car_in_Riga.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-mihals-probezs": {
   "credit": "zinas-foto-mihals-probezs",
   "author": "Roger Goraczniak",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Micha%C5%82_Probierz(2).jpg",
+  "terms": "CC BY 3.0"
  },
  "foto-pavilostas-osta": {
   "credit": "zinas-foto-pavilostas-osta",
   "author": "Kārlis Volkovskis",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:P%C4%81vilosta,_Dienvidkurzeme_(125).jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-tukuma-centrs": {
   "credit": "zinas-foto-tukuma-centrs",
   "author": "Dezidor",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Tukums_(37).jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Dezidor"
+  }
  },
  "foto-dziedatajs-dons": {
   "credit": "zinas-foto-dziedatajs-dons",
   "author": "Pedro J Pacheco",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Dons_01.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-marijas-iela-riga": {
   "credit": "zinas-foto-marijas-iela-riga",
   "author": "karel291",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Centrs,_Centra_rajons,_R%C4%ABga,_Latvia_-_panoramio_(65).jpg",
+  "terms": "CC BY 3.0"
  },
  "foto-latvijas-bruna": {
   "credit": "zinas-foto-latvijas-bruna",
   "author": "Ingrīda Briede",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvijas_bruna.JPG",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-dzintaru-zale": {
   "credit": "zinas-foto-dzintaru-zale",
   "author": "Gustamons",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "source": "https://commons.wikimedia.org/wiki/File:Dzintaru_koncertz%C4%81le_2022.jpg",
+  "terms": "CC0 1.0"
  },
  "foto-aidaprima-nakti": {
   "credit": "zinas-foto-aidaprima-nakti",
   "author": "Frans Berkelaar",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:AIDAprima_(ship,_2016)_006.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-ceturta-maija-ziedi": {
   "credit": "zinas-foto-ceturta-maija-ziedi",
   "author": "Saeima",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ziedu_nolik%C5%A1ana_pie_Br%C4%ABv%C4%ABbas_pieminek%C4%BCa,_2002-05-04.jpg",
+  "terms": "CC BY-SA 2.0",
+  "creator": {
+   "@type": "Organization",
+   "name": "Saeima"
+  }
  },
  "foto-riga-tec-divi": {
   "credit": "zinas-foto-riga-tec-divi",
   "author": "User:Gunars",
-  "license": "https://commons.wikimedia.org/wiki/File:TEC-2_2007.jpg#Licensing"
+  "license": "https://commons.wikimedia.org/wiki/File:TEC-2_2007.jpg#Licensing",
+  "source": "https://commons.wikimedia.org/wiki/File:TEC-2_2007.jpg",
+  "terms": "Publiskais domēns"
  },
  "foto-uzturlidzekli-eiro": {
   "credit": "zinas-foto-uzturlidzekli-eiro",
   "author": "Avij (talk · contribs)",
-  "license": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes.jpg#Licensing"
+  "license": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes.jpg#Licensing",
+  "source": "https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes.jpg",
+  "terms": "Publiskais domēns"
  },
  "foto-vasingtonas-arena": {
   "credit": "zinas-foto-vasingtonas-arena",
   "author": "Gregory Koch",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:2018_A-10_Final.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-telpu-futbola-laukums": {
   "credit": "zinas-foto-telpu-futbola-laukums",
   "author": "Sandro Halank, Wikimedia Commons",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:2018-10-18_Futsal_(Boys_Bronze_medal_match)_at_2018_Summer_Youth_Olympics_by_Sandro_Halank%E2%80%930035.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-volvo-halle": {
   "credit": "zinas-foto-volvo-halle",
   "author": "M.Strīķis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Volvo_halle,_R%C4%ABga,_Latvia_-_panoramio.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-vainodes-brivibas-iela": {
   "credit": "zinas-foto-vainodes-brivibas-iela",
   "author": "Laima Gūtmane (simka…",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Vai%C5%86ode,_Br%C4%ABv%C4%ABbas_iela.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-valmieras-olimpiskais-centrs": {
   "credit": "zinas-foto-valmieras-olimpiskais-centrs",
   "author": "Valmieras Olimpiskais centrs",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Valmieras_Olimpiskais_centrs.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-saldus-centrs": {
   "credit": "zinas-foto-saldus-centrs",
   "author": "Modris Putns",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Saldus_-_panoramio_(1).jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Modris Putns"
+  }
  },
  "foto-mairis-briedis-trenina": {
   "credit": "zinas-foto-mairis-briedis-trenina",
   "author": "Patriks Pauls Briķis",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Mairis_Briedis_2018.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-makslas-akademija": {
   "credit": "zinas-foto-makslas-akademija",
   "author": "Edgars2007",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvijas_M%C4%81kslas_akad%C4%93mija2.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-volejbola-piespele": {
   "credit": "zinas-foto-volejbola-piespele",
   "author": "Skipshearer",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Jump_Set.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-vergales-pamatskola": {
   "credit": "zinas-foto-vergales-pamatskola",
   "author": "J. Sedols",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:V%C4%93rgales_mui%C5%BEas_pils_2000-07-09.jpg",
+  "terms": "CC BY 3.0"
  },
  "foto-kristers-tobers": {
   "credit": "zinas-foto-kristers-tobers",
   "author": "Latvijas Futbola federācija",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvia_national_team_captain_Kristers_Tobers.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-garsvainais-kakis": {
   "credit": "zinas-foto-garsvainais-kakis",
   "author": "Pilarbini",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:A_domestic_longhair_cat.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-nikola-jokics": {
   "credit": "zinas-foto-nikola-jokics",
   "author": "All-Pro Reels",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Nikola_Jokic_free_throw_(cropped).jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-viktors-vembanjama": {
   "credit": "zinas-foto-viktors-vembanjama",
   "author": "Frenchieinportland",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-ogres-kalna-pamatskola": {
   "credit": "zinas-foto-ogres-kalna-pamatskola",
   "author": "Lasks",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ogres_Kalna_pamatskola.jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-iecavas-baznica": {
   "credit": "zinas-foto-iecavas-baznica",
   "author": "J. Sedols",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Iecavas_bazn%C4%ABca_2001-02-11.jpg",
+  "terms": "CC BY 3.0"
  },
  "foto-sems-altmens": {
   "credit": "zinas-foto-sems-altmens",
   "author": "TechCrunch",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Sam_Altman_CropEdit_James_Tamim.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-erglu-klintis": {
   "credit": "zinas-foto-erglu-klintis",
   "author": "Gatis Pāvils",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ergeljuklintis424aug037qg.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-stikla-skiedras-puskis": {
   "credit": "zinas-foto-stikla-skiedras-puskis",
   "author": "Acheolg",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Glass_fiber_bundle.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-irbenes-radioteleskops": {
   "credit": "zinas-foto-irbenes-radioteleskops",
   "author": "Sandis Spolītis",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Telescope_of_Ventspils_International_Radio_Astronomy_Centre.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-baldone-teleskopa-kupols": {
   "credit": "zinas-foto-baldone-teleskopa-kupols",
   "author": "Jeremy Keith from Brighton & Hove, United Kingdom",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Baldone_observatory_in_Latvia_-_The_dome_(14511700735).jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-mobilo-sakaru-tornis": {
   "credit": "zinas-foto-mobilo-sakaru-tornis",
   "author": "Wikideas1",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "source": "https://commons.wikimedia.org/wiki/File:Cell_tower_aerial.jpg",
+  "terms": "CC0 1.0"
  },
  "foto-lu-matematikas-instituts": {
   "credit": "zinas-foto-lu-matematikas-instituts",
   "author": "J. Sedols",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C4%ABga,_LU_matem%C4%81tikas_un_inform%C4%81tikas_instit%C5%ABts_2002-11-12_-_panoramio.jpg",
+  "terms": "CC BY 3.0"
  },
  "foto-vestures-arhiva-nams": {
   "credit": "zinas-foto-vestures-arhiva-nams",
   "author": "Dezidor",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvijas_Valsts_v%C4%93stures_arh%C4%ABvs.jpg",
+  "terms": "CC BY 3.0"
  },
  "foto-zunds-rtu": {
   "credit": "zinas-foto-zunds-rtu",
   "author": "Егор Журавлёв from Smarde, Latvia",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Riga_Zunds_and_RTU_(34183652963).jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-jelgava-ziema": {
   "credit": "zinas-foto-jelgava-ziema",
   "author": "Ivarsveilins",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "source": "https://commons.wikimedia.org/wiki/File:Jelgava_winter.jpg",
+  "terms": "CC0 1.0"
  },
  "foto-apals-viedpulkstenis": {
   "credit": "zinas-foto-apals-viedpulkstenis",
   "author": "User natchayapong from Pixabay.com",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "source": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Watch.jpg",
+  "terms": "CC0 1.0"
  },
  "foto-rigas-pirma-gimnazija": {
   "credit": "zinas-foto-rigas-pirma-gimnazija",
   "author": "Papuass",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:RV1G_building.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-rigas-dzemdibu-nams": {
   "credit": "zinas-foto-rigas-dzemdibu-nams",
   "author": "Solarislv",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C4%ABgas_Dzemd%C4%ABbu_Nams.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-vivi-vilciens-perons": {
   "credit": "zinas-foto-vivi-vilciens-perons",
   "author": "Phil Richards from London, UK",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:09.03.24_R%C4%ABga_Pasa%C5%BEieru_16EV-0004_(53583633513).jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-ukrainas-neatkaribas-iela": {
   "credit": "zinas-foto-ukrainas-neatkaribas-iela",
   "author": "Egilus",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ukrainas_neatkar%C4%ABbas_iela,_R%C4%ABga,_2022-03-19_(2).jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-liepajas-tirdzniecibas-kanals": {
   "credit": "zinas-foto-liepajas-tirdzniecibas-kanals",
   "author": "Laurijs Svirskis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Liep%C4%81ja_Tirdzniec%C4%ABbas_kan%C4%81ls.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-vinted-go-pakomats": {
   "credit": "zinas-foto-vinted-go-pakomats",
   "author": "Sn-wp78",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Vinted_Marly-le-Roi.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-maize-rigas-tirgu": {
   "credit": "zinas-foto-maize-rigas-tirgu",
   "author": "Ken Eckert",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Market_Bread,_Riga,_Latvia.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-citadele-gadumija": {
   "credit": "zinas-foto-citadele-gadumija",
   "author": "Guntars Mednis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Banka_Citadele_-_panoramio_(1).jpg",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Guntars Mednis"
+  }
  },
  "foto-vid-talejas-iela": {
   "credit": "zinas-foto-vid-talejas-iela",
   "author": "Olgerts V",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Valsts_ie%C5%86%C4%93mumu_dienests_Talejas_iel%C4%81.jpg",
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Olgerts V"
+  }
  },
  "foto-splendid-palace-portals": {
   "credit": "zinas-foto-splendid-palace-portals",
   "author": "Mārtiņš Bruņenieks",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Splendid_Palace_entrance,_Riga_2017.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-operas-jauna-zale": {
   "credit": "zinas-foto-operas-jauna-zale",
   "author": "Valju Aloel",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvijas_Natsion%C4%81l%C4%81_Opera.jpg",
+  "terms": "CC BY 3.0"
  },
  "foto-lma-jauks-nams": {
   "credit": "zinas-foto-lma-jauks-nams",
   "author": "Chris06",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:2025_Riga_Latvian_Academy_of_Arts_(2).jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-ivana-dorna-koncerta-publika": {
   "credit": "zinas-foto-ivana-dorna-koncerta-publika",
   "author": "Oleksiy Pavlenko",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:MRPL_City_2017_-_%D0%94%D0%B5%D0%BD%D1%8C_3_(95).jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-grobinas-pilsdrupas": {
   "credit": "zinas-foto-grobinas-pilsdrupas",
   "author": "Mārtiņš Bruņenieks",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Grobi%C5%86as_pilsdrupas,_2018._gada_vasara.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-gints-zilbalodis-londona": {
   "credit": "zinas-foto-gints-zilbalodis-londona",
   "author": "Raph_PH",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Gints_Zilbalodis_at_Curzon_Soho,_February_2,_2025.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-kemeru-tirela-laipa": {
   "credit": "zinas-foto-kemeru-tirela-laipa",
   "author": "Jolanta Liva",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:%C4%B6emeru_purva_laipa.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-intars-busulis": {
   "credit": "zinas-foto-intars-busulis",
   "author": "Veigueli",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Intars_Busulis_2017-03-16.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-dzenifera-lopesa": {
   "credit": "zinas-foto-dzenifera-lopesa",
   "author": "Chairman of the Joint Chiefs of Staff from Washington D.C, United States",
-  "license": "https://commons.wikimedia.org/wiki/File:210120-D-WD757-1975_-_Jennifer_Lopez_at_the_US_Capitol_(50860511978)_(cropped).jpg#Licensing"
+  "license": "https://commons.wikimedia.org/wiki/File:210120-D-WD757-1975_-_Jennifer_Lopez_at_the_US_Capitol_(50860511978)_(cropped).jpg#Licensing",
+  "source": "https://commons.wikimedia.org/wiki/File:210120-D-WD757-1975_-_Jennifer_Lopez_at_the_US_Capitol_(50860511978)_(cropped).jpg",
+  "terms": "Publiskais domēns"
  },
  "foto-kiritimati-atols": {
   "credit": "zinas-foto-kiritimati-atols",
   "author": "NASA",
-  "license": "https://commons.wikimedia.org/wiki/File:Kiritimati-EO.jpg#Licensing"
+  "license": "https://commons.wikimedia.org/wiki/File:Kiritimati-EO.jpg#Licensing",
+  "source": "https://commons.wikimedia.org/wiki/File:Kiritimati-EO.jpg",
+  "terms": "Publiskais domēns"
  },
  "foto-stundas-likme-kalkulators": {
   "credit": "zinas-foto-stundas-likme-kalkulators",
   "author": "Mc681",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Casio_calculator_JS-20WK_in_201901_002.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-jurmala-dzintaru-skatitaji": {
   "credit": "zinas-foto-jurmala-dzintaru-skatitaji",
   "author": "Okras",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Spectators_at_Laima_Rendez_Vous_Jurmala_2017.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-zemgales-olimpiskais-centrs": {
   "credit": "zinas-foto-zemgales-olimpiskais-centrs",
   "author": "Igors Jefimovs",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Zemgale_Olympic_Center.jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Igors Jefimovs"
+  }
  },
  "foto-eiro-banknotes-alga": {
   "credit": "zinas-foto-eiro-banknotes-alga",
   "author": "GreenZeb",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:EURObanknotes.JPG",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-xiaomi-arena-vakara": {
   "credit": "zinas-foto-xiaomi-arena-vakara",
   "author": "AliseArena",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "source": "https://commons.wikimedia.org/wiki/File:XIAOMI_ARENA.jpg",
+  "terms": "CC0 1.0"
  },
  "foto-arena-burgasa": {
   "credit": "zinas-foto-arena-burgasa",
   "author": "Olos88",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "source": "https://commons.wikimedia.org/wiki/File:Arena_Burgas.jpg",
+  "terms": "CC0 1.0"
  },
  "foto-formula-viens-malaizija": {
   "credit": "zinas-foto-formula-viens-malaizija",
   "author": "Morio",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:2010_Malaysian_GP_opening_lap.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-spilberga-no-augsa": {
   "credit": "zinas-foto-spilberga-no-augsa",
   "author": "Vanessa Machelett",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Luftaufnahme_(c)Red_Bull_Ring.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-spidveja-brauciens": {
   "credit": "zinas-foto-spidveja-brauciens",
   "author": "Wisniowy",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:%C5%81ukasz_S%C3%B3wka_wisniowy.JPG",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-raivis-melnis-aizsardzibas-ministrs": {
   "credit": "zinas-foto-raivis-melnis-aizsardzibas-ministrs",
   "author": "Laura Zaula, Saeima",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Raivis_Melnis.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-telnieks-aigars-bikse-saeima": {
   "credit": "zinas-foto-telnieks-aigars-bikse-saeima",
   "author": "Saeima",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Aigars_Bik%C5%A1e,_26.maija_Saeimas_s%C4%93de.jpg",
+  "terms": "CC BY-SA 2.0",
+  "creator": {
+   "@type": "Organization",
+   "name": "Saeima"
+  }
  },
  "foto-jazepa-vitola-muzikas-akademija-riga": {
   "credit": "zinas-foto-jazepa-vitola-muzikas-akademija-riga",
   "author": "Smig",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:J%C4%81zeps_V%C4%ABtols_Latvian_Academy_of_Music.JPG",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-ministru-kabinets-brivibas-bulvari": {
   "credit": "zinas-foto-ministru-kabinets-brivibas-bulvari",
   "author": "Diego Delso",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Gabinete_de_Ministerios_de_Letonia,_Riga,_Letonia,_2012-08-07,_DD_01.JPG",
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Diego Delso"
+  }
  },
  "foto-riga-lidostas-iekapsanas-varti": {
   "credit": "zinas-foto-riga-lidostas-iekapsanas-varti",
   "author": "Helmuts Rudzītis from Rīga, Latvia",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Letie_lidojumi_RIX_(120)_(23755392474).jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-latvijas-banka-riga-fasade": {
   "credit": "zinas-foto-latvijas-banka-riga-fasade",
   "author": "Bengt Oberger",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Bank_of_Latvia_01.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-bernudarza-telpa-somija": {
   "credit": "zinas-foto-bernudarza-telpa-somija",
   "author": "Anni Vartola from Helsinki, Finland",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:P%C3%A4iv%C3%A4koti_Taikurinhattu_(14780188937).jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-degvielas-stacija-ape": {
   "credit": "zinas-foto-degvielas-stacija-ape",
   "author": "Андрей Романенко",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Circle_K_petrol_station_in_Ape.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-darjuss-songaila-vasingtona": {
   "credit": "zinas-foto-darjuss-songaila-vasingtona",
   "author": "Keith Allison",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Darius_Songaila_Wizards.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-mats-buzelis-cikagas-bulls": {
   "credit": "zinas-foto-mats-buzelis-cikagas-bulls",
   "author": "Brady Saylor",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Matas_Buzelis_Jan_14_2026.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-vilnas-dzelzcela-stacija-laukums": {
   "credit": "zinas-foto-vilnas-dzelzcela-stacija-laukums",
   "author": "Augustas Didžgalvis",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Vln_Bahnhof_by_Augustas_Didzgalvis.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-vienibas-nams-daugavpili": {
   "credit": "zinas-foto-vienibas-nams-daugavpili",
   "author": "Anatolyvyalikh",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Vien%C4%ABbas_nams_092011.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-kalna-kaibeni-bralu-kaudzisu-maja": {
   "credit": "zinas-foto-kalna-kaibeni-bralu-kaudzisu-maja",
   "author": "Māris Nartišs",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Kalna_Kaib%C4%93nu_dz%C4%ABvojam%C4%81_m%C4%81ja.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-kremlis-maskava-vakara": {
   "credit": "zinas-foto-kremlis-maskava-vakara",
   "author": "Pavel Kazachkov from Moscow, Russia",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Moscow_Kremlin_(8281675670).jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-izraelas-parlaments-knesets": {
   "credit": "zinas-foto-izraelas-parlaments-knesets",
   "author": "Hagai Agmon-Snir حچاي اچمون-سنير חגי אגמון-שניר",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:KnessetBuildingNov152022.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-volodimirs-zelenskis-uzruna": {
   "credit": "zinas-foto-volodimirs-zelenskis-uzruna",
   "author": "The Presidential Office of Ukraine",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Address_by_the_President_of_Ukraine_to_the_Parliament_of_the_United_Kingdom.jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-labklajibas-ministrija-skolas-iela": {
   "credit": "zinas-foto-labklajibas-ministrija-skolas-iela",
   "author": "Egilus",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:RigaSkolasIela28.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-serbijas-parlaments-belgrada": {
   "credit": "zinas-foto-serbijas-parlaments-belgrada",
   "author": "Boris Dimitrov",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC_%D0%9D%D0%B0%D1%80%D0%BE%D0%B4%D0%BD%D0%B5_%D0%A1%D0%BA%D1%83%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B5_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B5.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-suns-aiz-patversmes-zoga": {
   "credit": "zinas-foto-suns-aiz-patversmes-zoga",
   "author": "Sonia Su",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Dog_in_Hildreth_Adoption_Center.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-lublinas-panoramas-skats": {
   "credit": "zinas-foto-lublinas-panoramas-skats",
   "author": "Kanion",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+  "source": "https://commons.wikimedia.org/wiki/File:Lublin_Panorama.jpg",
+  "terms": "CC0 1.0"
  },
  "foto-artis-abols-jauniesu-izlase": {
   "credit": "zinas-foto-artis-abols-jauniesu-izlase",
   "author": "ShinePhantom",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Artis_%C4%80bols_3274.JPG",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-valsts-policijas-auto-riga": {
   "credit": "zinas-foto-valsts-policijas-auto-riga",
   "author": "Kevin.B",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Policija_in_Riga,_Opel_Mokka_(2019).jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-teiss-bogarts-orange-bowl": {
   "credit": "zinas-foto-teiss-bogarts-orange-bowl",
   "author": "Autors nav norādīts (Orange Bowl 2025, Wikimedia Commons)",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Thijs_Boogaard_Orange_Bowl_2025-2.png",
+  "terms": "CC BY 4.0"
  },
  "foto-uvis-balinskis-floridas-panthers": {
   "credit": "zinas-foto-uvis-balinskis-floridas-panthers",
   "author": "The Kip",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:BalinskisApril25.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-plavnieki-jasmuizas-iela": {
   "credit": "zinas-foto-plavnieki-jasmuizas-iela",
   "author": "Ricardo Liberato",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Apartment_buildings_on_Jasmuizas_street,_Plavnieki,_Riga,_Latvia_during_sunrise_(2008).jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-kolegu-darba-sanaksme": {
   "credit": "zinas-foto-kolegu-darba-sanaksme",
   "author": "Amtec Photos",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Work_Meeting.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-latvijas-pasta-kaste": {
   "credit": "zinas-foto-latvijas-pasta-kaste",
   "author": "Bengt Oberger",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvia_Post.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-latvijas-zinatnu-akademija": {
   "credit": "zinas-foto-latvijas-zinatnu-akademija",
   "author": "acediscovery",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvia-Academy-Sciences_Riga.jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-vija-celmina-2023": {
   "credit": "zinas-foto-vija-celmina-2023",
   "author": "Erin Scott, The White House",
-  "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+  "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:F20230912ES-0605_(cropped).jpg",
+  "terms": "Public domain"
  },
  "foto-liepajas-stadions-daugava": {
   "credit": "zinas-foto-liepajas-stadions-daugava",
   "author": "Lietotaajs",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Daugava_stadium_Liepaja.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-sadigusi-ziemas-kviesi": {
   "credit": "zinas-foto-sadigusi-ziemas-kviesi",
   "author": "Nyttend",
-  "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+  "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Young_green_wheat_in_Eden_Township.jpg",
+  "terms": "Public domain"
  },
  "foto-ogre-pie-zelta-liepas": {
   "credit": "zinas-foto-ogre-pie-zelta-liepas",
   "author": "Atis Artmanis",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Zelta_liepa_ogre.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-tiesu-pils-riga": {
   "credit": "zinas-foto-tiesu-pils-riga",
   "author": "Rakoon",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:20181225_151446_palace_of_justice_riga.jpg",
+  "terms": "CC0 1.0"
  },
  "foto-robeza-kraslavas-novada": {
   "credit": "zinas-foto-robeza-kraslavas-novada",
   "author": "Ieva Ābele, Saeima",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvijas-Baltkrievijas_robe%C5%BEa_Kr%C4%81slavas_novad%C4%81.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-radio-fm": {
   "credit": "zinas-foto-radio-fm",
   "author": "Hideto KOBAYASHI",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Sony_ICF-B03.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-whatsapp-telefona": {
   "credit": "zinas-foto-whatsapp-telefona",
   "author": "microsiervos",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:WhatsApp_icon.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-valsts-policijas-buss": {
   "credit": "zinas-foto-valsts-policijas-buss",
   "author": "Tony Webster",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvian_State_Police_Citroen_Jumpy_in_Riga.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-bolt-drive-medemciems": {
   "credit": "zinas-foto-bolt-drive-medemciems",
   "author": "Андрей Романенко",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Bolt_Drive_cars_in_Medemciems.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-telefonu-litija-akumulatori": {
   "credit": "zinas-foto-telefonu-litija-akumulatori",
   "author": "Phrontis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Li-Ion_batteries_for_mobile_phones.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-handbola-metiens": {
   "credit": "zinas-foto-handbola-metiens",
   "author": "Mark Ferguson",
-  "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+  "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Mark_Goal_Final4.JPG",
+  "terms": "Public domain"
  },
  "foto-jelgavas-slimnica": {
   "credit": "zinas-foto-jelgavas-slimnica",
   "author": "Igors Jefimovs",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Jelgava_town_hospital_-_Igors_Jefimovs_-_Panoramio.jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Igors Jefimovs"
+  }
  },
  "foto-zerars-galans": {
   "credit": "zinas-foto-zerars-galans",
   "author": "Michael Miller",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Gerard_Gallant_2018-02-04_2.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-havirzovas-hokeja-halle": {
   "credit": "zinas-foto-havirzovas-hokeja-halle",
   "author": "Cloudz679",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:HC_Havirov_Panthers.JPG",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-akordeona-taustini": {
   "credit": "zinas-foto-akordeona-taustini",
   "author": "Øyvind Holmstad",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Accordionist_trekkspiller_trekkspill.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-telegram-ikona": {
   "credit": "zinas-foto-telegram-ikona",
   "author": "Yuri Samoilov",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Telegram_app_icon_on_smartphone_screen_(perspective_render)_(49896396508).jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-ziemassvetku-skrejiens": {
   "credit": "zinas-foto-ziemassvetku-skrejiens",
   "author": "Ben Kidlington",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Liverpool_Santa_Dash_2009.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-satiksmes-uzraudziba": {
   "credit": "zinas-foto-satiksmes-uzraudziba",
   "author": "Calle Eklund/V-wolf",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Police_officers_Riga.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-edgars-tavars": {
   "credit": "zinas-foto-edgars-tavars",
   "author": "Arno Mikkor (EU2017EE)",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Informal_meeting_of_competitiveness_and_telecommunications_ministers._Arrivals_Edgars_Tavars_(35866986341).jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-sostka-brivibas-parks": {
   "credit": "zinas-foto-sostka-brivibas-parks",
   "author": "Дмитро Загорулько",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Shostka_Park_Svobody.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-vokala-mikrofons": {
   "credit": "zinas-foto-vokala-mikrofons",
   "author": "Zzubnik",
-  "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+  "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Microphone_studio.jpg",
+  "terms": "Public domain"
  },
  "foto-rail-baltica-riga": {
   "credit": "zinas-foto-rail-baltica-riga",
   "author": "Cirkulis11",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Construction_of_Rail_Baltica_in_Riga_-_July_2023.jpg",
+  "terms": "CC0 1.0"
  },
  "foto-antoniu-guterress-cop30": {
   "credit": "zinas-foto-antoniu-guterress-cop30",
   "author": "Xuthoria",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:COP30_-_Ant%C3%B3nio_Guterres_06.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-havanas-malecon": {
   "credit": "zinas-foto-havanas-malecon",
   "author": "RenaatPeeters",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-uzkrajumi-eiro": {
   "credit": "zinas-foto-uzkrajumi-eiro",
   "author": "Eureka Slide",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:EURO_3_-_everyday_euro_(P-002561-00-12).jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-ugunosana-riga": {
   "credit": "zinas-foto-ugunosana-riga",
   "author": "Kārlis Dambrāns",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C4%ABgai_815_sal%C5%ABts_(28356529164).jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-maksas-autostavvieta-riga": {
   "credit": "zinas-foto-maksas-autostavvieta-riga",
   "author": "Imants",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvia,_Riga_-_Paid_parking_WMID4051268.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-rigas-tramvajs": {
   "credit": "zinas-foto-rigas-tramvajs",
   "author": "Benca",
-  "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+  "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:15T_Riga.jpg",
+  "terms": "Public domain"
  },
  "foto-vagnera-zale": {
   "credit": "zinas-foto-vagnera-zale",
   "author": "Alma Pater",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Riharda_V%C4%81gnera_iela_4_02.JPG",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-bolderaja-tilts": {
   "credit": "zinas-foto-bolderaja-tilts",
   "author": "Raivisf",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Bridge_Between_Bolderaja_and_Daugavgriva_Riga.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-apledojis-cels": {
   "credit": "zinas-foto-apledojis-cels",
   "author": "Triplec85",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:2023-01-19_Pl%C3%B6tzliches_Glatteis_und_gefrorene_Pf%C3%BCtzen_in_Tauberbischofsheim.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-datoru-klase": {
   "credit": "zinas-foto-datoru-klase",
   "author": "Luuseens at English Wikipedia",
-  "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+  "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Computers_in_IB_Diploma_Programme_class_in_Riga,_Latvia.jpg",
+  "terms": "Public domain"
  },
  "foto-handbola-trenins": {
   "credit": "zinas-foto-handbola-trenins",
   "author": "Godstime Elijah",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Handball_game_simulation_training_8.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-skonto-stadions": {
   "credit": "zinas-foto-skonto-stadions",
   "author": "Bendžamins",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Skonto_stadium_(20.10.2025.).jpg",
+  "terms": "CC0 1.0"
  },
  "foto-siguldas-renes-viraza": {
   "credit": "zinas-foto-siguldas-renes-viraza",
   "author": "Kallerna",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Sigulda_bobsleigh,_luge,_and_skeleton_track_3.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-latvijas-florbola-izlase": {
   "credit": "zinas-foto-latvijas-florbola-izlase",
   "author": "Rolandhino1",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:WFC2018_Sweden_vs_Latvia_Mattias_Samuelsson_and_Klavs_Jansons.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-florbola-laukums": {
   "credit": "zinas-foto-florbola-laukums",
   "author": "Gyokuro-du-Rhin",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:IFF_3v3_WFC_2025_Semifinal_Men_2_(cropped).jpg",
+  "terms": "CC0 1.0"
  },
  "foto-atkritumu-skirosanas-laukums": {
   "credit": "zinas-foto-atkritumu-skirosanas-laukums",
   "author": "Asurnipal",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Sulz-ASZ_Vorderland-waste_collection_center-container-01ASD.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-atkritumu-konteineri": {
   "credit": "zinas-foto-atkritumu-konteineri",
   "author": "Oto Zapletal",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Containers_for_separated_waste_in_Doln%C3%BD_Kub%C3%ADn,_Slovakia.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-slokas-baznica": {
   "credit": "zinas-foto-slokas-baznica",
   "author": "M.Strīķis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Slokas_eva%C5%86%C4%A3%C4%93liski_luterisk%C4%81_bazn%C4%ABca,_Rai%C5%86a_iela_4,_J%C5%ABrmala_-_panoramio.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-raznas-ezers": {
   "credit": "zinas-foto-raznas-ezers",
   "author": "M.Strīķis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C4%81znas_ezers,_M%C4%81ko%C5%86kalna_pagasts,_R%C4%93zeknes_novads,_Latvia_-_panoramio.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-lauris-reiniks": {
   "credit": "zinas-foto-lauris-reiniks",
   "author": "Rigaonline",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Lauris_Reiniks_-_musician,_TV_host,_actor.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-avizu-izdevumi": {
   "credit": "zinas-foto-avizu-izdevumi",
   "author": "Daniel R. Blume",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:A_stack_of_newspapers.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-ziemas-sniegs-riga": {
   "credit": "zinas-foto-ziemas-sniegs-riga",
   "author": "Edgars Košovojs",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Bastejkalns_ziema.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-lietus-laukums": {
   "credit": "zinas-foto-lietus-laukums",
   "author": "Daiga Ellaby daiga_ellaby",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C4%ABgas_pils%C4%93ta_rain_splashes_(Unsplash).jpg",
+  "terms": "CC0 1.0"
  },
  "foto-makoni-virs-rigas": {
   "credit": "zinas-foto-makoni-virs-rigas",
   "author": "mechanik",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvia,_Riga_-_%C2%AB%D0%9A%D1%80%D1%83%D0%B3%D0%BB%D0%B0%D1%8F_%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%BA%D0%B0%C2%BB_(%D0%A0%D0%B8%D0%B3%D0%B0)_WMID6106873.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-austinas-stastu-klausisanai": {
   "credit": "zinas-foto-austinas-stastu-klausisanai",
   "author": "Gpkp",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Audio_Technica_headphones_01.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-koki-rigas-iela": {
   "credit": "zinas-foto-koki-rigas-iela",
   "author": "Evita wiki",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:V%C4%81rves_iela,_R%C4%ABga,_Latvija.JPG",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-hokeja-nuja-un-ripa": {
   "credit": "zinas-foto-hokeja-nuja-un-ripa",
   "author": "Santeri Viinamäki",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ice_hockey_stick_and_puck_20181220.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-vecrigas-tirdzins": {
   "credit": "zinas-foto-vecrigas-tirdzins",
   "author": "Rīgas pašvaldības aģentūra “Rīgas investīciju un tūrisma aģentūra”",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Riga_Christmas_Market_stalls.jpg",
+  "terms": "CC BY 2.0",
+  "creator": {
+   "@type": "Organization",
+   "name": "Rīgas pašvaldības aģentūra “Rīgas investīciju un tūrisma aģentūra”"
+  }
  },
  "foto-televizora-pults": {
   "credit": "zinas-foto-televizora-pults",
   "author": "Shixart1985",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Person_uses_remote_control_to_watch_TV_at_home.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-eglites-pec-svetkiem": {
   "credit": "zinas-foto-eglites-pec-svetkiem",
   "author": "Marianne O'Leary",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Discarded_Christmas_trees_Stuyvesant_Town,_New_York.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-vingrosana-baseina": {
   "credit": "zinas-foto-vingrosana-baseina",
   "author": "Narodziny",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Aqua_Aerobik_z_Figur%C4%85_2.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-liepajas-muzeja-fasade": {
   "credit": "zinas-foto-liepajas-muzeja-fasade",
   "author": "Augustadels",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Saulain%C4%81_diena.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-kauguru-kulturas-nams": {
   "credit": "zinas-foto-kauguru-kulturas-nams",
   "author": "M. Strīķis",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Kauguru_kult%C5%ABras_nams,_Rai%C5%86a_iela_110,_J%C5%ABrmala.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-saluts-nakti": {
   "credit": "zinas-foto-saluts-nakti",
   "author": "CTracy0803",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Fireworks_Burst_Through_the_Night_Sky.jpg",
+  "terms": "CC0 1.0"
  },
  "foto-zizele-zua": {
   "credit": "zinas-foto-zizele-zua",
   "author": "HM Música Marketing",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Gisela_Jo%C3%A3o.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-konteineri-rigas-osta": {
   "credit": "zinas-foto-konteineri-rigas-osta",
   "author": "Егор Журавлёв",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Port_of_Riga._Containers_(44944083721).jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-lmt-eka-riga": {
   "credit": "zinas-foto-lmt-eka-riga",
   "author": "Jānis Vilniņš (ScAvenger)",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:6._tramvajs_pie_LMT_%C4%93kas.JPG",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-senioru-aprupe": {
   "credit": "zinas-foto-senioru-aprupe",
   "author": "Levi Clancy",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Holding_my_grandmother%27s_hand_when_she_was_87_and_I_was_27.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-nmpd-automasinas": {
   "credit": "zinas-foto-nmpd-automasinas",
   "author": "Tony Webster",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ambulance_-_Riga_-_Latvia_(53929015460).jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-zakusalas-tv-tornis": {
   "credit": "zinas-foto-zakusalas-tv-tornis",
   "author": "Romāns Kolduns",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C4%ABga_un_Za%C4%B7usalas_TV_tornis,_skats_no_Zilo_kalnu_skatu_tor%C5%86a_-_panoramio.jpg",
+  "terms": "CC BY 3.0"
  },
  "foto-latgales-vestnieciba": {
   "credit": "zinas-foto-latgales-vestnieciba",
   "author": "AgrisR",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Embassy_of_Latgale_GORS_(2).jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-parbaudes-darbs": {
   "credit": "zinas-foto-parbaudes-darbs",
   "author": "Pokéfan95",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:A_student_answering_a_test.jpg",
+  "terms": "CC0 1.0"
  },
  "foto-ugunsdzesibas-aparats": {
   "credit": "zinas-foto-ugunsdzesibas-aparats",
   "author": "Wasiul Bahar",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Fire_extinguisher_at_office_3.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-gaujas-pali": {
   "credit": "zinas-foto-gaujas-pali",
   "author": "Minnekon",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Flooding_Gauja_river.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-udrs": {
   "credit": "zinas-foto-udrs",
   "author": "Bernard Landgraf",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Fischotter,_Lutra_Lutra.JPG",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-blue-shock-race": {
   "credit": "zinas-foto-blue-shock-race",
   "author": "ArtisDaugins",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Blue_Shock_Race_-_worlds_fastest_electric_sports_kart.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-veja-parks-jura": {
   "credit": "zinas-foto-veja-parks-jura",
   "author": "SteKrueBe",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Alpha_Ventus_Windmills.JPG",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-jelgavas-pareizticigo-katedrale": {
   "credit": "zinas-foto-jelgavas-pareizticigo-katedrale",
   "author": "Igors Jefimovs",
-  "license": "https://creativecommons.org/licenses/by/3.0/"
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:St._Simeon_and_St._Ann_Orthodox_Cathedral_Iconostasis.jpg",
+  "terms": "CC BY 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Igors Jefimovs"
+  }
  },
  "foto-valmieras-piekta-vidusskola": {
   "credit": "zinas-foto-valmieras-piekta-vidusskola",
   "author": "Vidaga Āboliņa",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Valmieras_5.vidusskola.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-ziemassvetki-doma-laukuma": {
   "credit": "zinas-foto-ziemassvetki-doma-laukuma",
   "author": "Rīgas pašvaldības aģentūra “Rīgas investīciju un tūrisma aģentūra”",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Riga_Christmas_Market.jpg",
+  "terms": "CC BY 2.0",
+  "creator": {
+   "@type": "Organization",
+   "name": "Rīgas pašvaldības aģentūra “Rīgas investīciju un tūrisma aģentūra”"
+  }
  },
  "foto-martins-freimanis": {
   "credit": "zinas-foto-martins-freimanis",
   "author": "GreenZeb",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Martins_Freimanis_2009.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-ligatnes-dabas-takas": {
   "credit": "zinas-foto-ligatnes-dabas-takas",
   "author": "mikroskops",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:L%C4%81%C4%8Du_voljers.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-meza-seski": {
   "credit": "zinas-foto-meza-seski",
   "author": "David Castor (dcastor)",
-  "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+  "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Mustela_putorius-1.jpg",
+  "terms": "Public domain"
  },
  "foto-raznas-ezera-ainava": {
   "credit": "zinas-foto-raznas-ezera-ainava",
   "author": "Karlisjm",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C4%81znas_ezers.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-raznas-krasts": {
   "credit": "zinas-foto-raznas-krasts",
   "author": "Kikos",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:R%C4%81znas_ezers_pie_Ezerkrastiem.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-ogres-novada-dome": {
   "credit": "zinas-foto-ogres-novada-dome",
   "author": "Baisulis",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ogres_cielava_un_dome.jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-edmontonas-hokeja-arena": {
   "credit": "zinas-foto-edmontonas-hokeja-arena",
   "author": "Alexscuccato",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Rogers_Place_Arena.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-maxima-riga": {
   "credit": "zinas-foto-maxima-riga",
   "author": "Edgars Košovojs",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Maxima_store_in_Riga.JPG",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-berna-un-pieaugusa-rokas": {
   "credit": "zinas-foto-berna-un-pieaugusa-rokas",
   "author": "Steve Evans",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Family_(2384588608).jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-latvijas-siers": {
   "credit": "zinas-foto-latvijas-siers",
   "author": "Ken Eckert",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Latvian_Cheese.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-mikroklimata-sensors": {
   "credit": "zinas-foto-mikroklimata-sensors",
   "author": "Suyash Dwivedi",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:DHT22_digital_temperature_and_humidity_sensor_module_pcb.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-nogurums-biblioteka": {
   "credit": "zinas-foto-nogurums-biblioteka",
   "author": "Quinn Dombrowski",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Asleep_on_a_study_desk_(2341911944).jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-filmu-kamera": {
   "credit": "zinas-foto-filmu-kamera",
   "author": "Bubba73 (Jud McCranie)",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Panavision_movie_camera.JPG",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-gors-rezekne": {
   "credit": "zinas-foto-gors-rezekne",
   "author": "European1",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Gors_Rezekne_2015.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-ierakstu-studija": {
   "credit": "zinas-foto-ierakstu-studija",
   "author": "DavidABalch",
-  "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Control-room2.jpg",
+  "terms": "CC BY-SA 3.0"
  },
  "foto-rogers-place-ledus": {
   "credit": "zinas-foto-rogers-place-ledus",
   "author": "IQremix",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Inside_of_Rogers_Place.jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-satiksmes-barjeras": {
   "credit": "zinas-foto-satiksmes-barjeras",
   "author": "J. Triepke",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Road_block_(16890013557).jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-baltijas-valstu-karogi": {
   "credit": "zinas-foto-baltijas-valstu-karogi",
   "author": "Ernests Dinka, Saeimas Kanceleja",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Baltijas_Asamblejas_31.sesija_(8167452311).jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-patvertnes-buvnieciba-ukraina": {
   "credit": "zinas-foto-patvertnes-buvnieciba-ukraina",
   "author": "Kharkiv Regional State Administration",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Construction_of_an_underground_school-shelter_in_Kharkiv_Oblast,_2024-01-26.jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-lasisana": {
   "credit": "zinas-foto-lasisana",
   "author": "Shixart1985",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Child_reading_a_book_while_sitting_on_a_soft_surface.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-laboratorijas-darbs": {
   "credit": "zinas-foto-laboratorijas-darbs",
   "author": "Laurence Livermore",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Lancaster_University_Biology_253_Lab.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-brunais-lacis": {
   "credit": "zinas-foto-brunais-lacis",
   "author": "Flocci Nivis",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:20180613_Ursus_arctos.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-rotata-svetku-egle": {
   "credit": "zinas-foto-rotata-svetku-egle",
   "author": "FASTILY",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Christmas_Tree_Closeup_11_2017-12-27.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-pretterorisma-macibas": {
   "credit": "zinas-foto-pretterorisma-macibas",
   "author": "Petty Officer 2nd Class James Hong, U.S. Marine Corps",
-  "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+  "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:FASTEUR_U_S_Embassy_Security_Exercise_in_Latvia_(7618304).jpg",
+  "terms": "Public domain"
  },
  "foto-pumpuru-vidusskola-jurmala": {
   "credit": "zinas-foto-pumpuru-vidusskola-jurmala",
   "author": "Evita wiki",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Pumpuru_vidusskola,_J%C5%ABrmala.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-norobezots-sporta-laukums": {
   "credit": "zinas-foto-norobezots-sporta-laukums",
   "author": "Tricia63",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Outdoor_gym.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-sena-jelgava": {
   "credit": "zinas-foto-sena-jelgava",
   "author": "Autors nav zināms",
-  "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+  "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Jelgavas_iela_pirms_Pirm%C4%81_pasaules_kara.jpg",
+  "terms": "Public domain"
  },
  "foto-plastilina-darbnica": {
   "credit": "zinas-foto-plastilina-darbnica",
   "author": "Shixart1985",
-  "license": "https://creativecommons.org/licenses/by/2.0/"
+  "license": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Child_playing_with_blue_plasticine_on_an_orange_table_during_a_fun_activity_at_home.jpg",
+  "terms": "CC BY 2.0"
  },
  "foto-civilas-aizsardzibas-zime": {
   "credit": "zinas-foto-civilas-aizsardzibas-zime",
   "author": "Santeri Viinamäki",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:V%C3%A4est%C3%B6nsuoja_20171109.jpg",
+  "terms": "CC BY-SA 4.0"
  },
  "foto-kitija-laksa-skio": {
   "credit": "zinas-foto-kitija-laksa-skio",
   "author": "Zafer",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Kitija_Laksa_33_Pallacanestro_Femminile_Schio_EuroLeague_Women_20250226_(3).jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-kristaps-porzingis-wizards": {
   "credit": "zinas-foto-kristaps-porzingis-wizards",
   "author": "All-Pro Reels",
-  "license": "https://creativecommons.org/licenses/by-sa/2.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Porzingis_(51923477439)_(cropped).jpg",
+  "terms": "CC BY-SA 2.0"
  },
  "foto-a-gripas-viruss": {
   "credit": "zinas-foto-a-gripas-viruss",
   "author": "Phage1990",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Influenza_A_virions_on_cilia_human_nasal_epithelium_SEM_high_magnification.jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-anti-hekenens-somija": {
   "credit": "zinas-foto-anti-hekenens-somija",
   "author": "Fanni Uusitalo",
-  "license": "https://creativecommons.org/licenses/by/4.0/"
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Antti_H%C3%A4kk%C3%A4nen_(Antti-Hakkanen-O45A9052).jpg",
+  "terms": "CC BY 4.0"
  },
  "foto-valmieras-olimpiska-centra-basketbola-zale": {
   "credit": "zinas-foto-valmieras-olimpiska-centra-basketbola-zale",
   "author": "Valmieras Olimpiskais centrs",
-  "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Univers%C4%81l%C4%81_Z%C4%81le.jpg",
+  "terms": "CC BY-SA 4.0"
  }
 }

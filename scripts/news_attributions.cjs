@@ -5,6 +5,17 @@ const fs=require('node:fs');
 const path=require('node:path');
 const data=name=>require('../_data/'+name+'.json');
 
+// Match the same photo-specific overrides and reviewed names used by the
+// static pages. An uploader, agency or composite credit is not a byline.
+const names=require('../lib/creator_names.json');
+const overrides=require('../lib/source_creators.json');
+function creatorFor(item){
+ const record=overrides[item.sourceUrl];
+ if(record)return record.credit===item.author?record.creator:null;
+ if(!Object.hasOwn(names,item.author))return null;
+ const [type,name]=names[item.author];
+ return {'@type':type,name};
+}
 function attributions(){
  const sources=new Map();
  function add(item,credit){
@@ -12,7 +23,10 @@ function attributions(){
   const author=item.creditLv||item.author;
   const license=item.licenseUrl.replace(/^http:/,'https:');
   if(!license.startsWith('https://'))throw Error(item.src);
-  sources.set(item.src,{credit,author,license});
+  const creator=creatorFor(item);
+  const source=item.sourceUrl,terms=item.license;
+  if(!terms||!source?.startsWith('https://'))throw Error('Missing rights source for '+item.src);
+  sources.set(item.src,{credit,author,license,source,terms,...(creator?{creator}:{})});
  }
  for(const photo of Object.values(data('event-guide-photos').photos)){
   if(photo?.id)add(photo,'pasakumu-foto-'+photo.id);

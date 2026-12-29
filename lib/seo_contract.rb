@@ -21,39 +21,7 @@ module CalendarSeoContract
   # Reviewed identities from the source catalog and its original attribution
   # pages. A credit can contain an uploader, transfer history or an uncertain
   # photographer; do not turn arbitrary credit text into a Person.
-  SOURCE_CREATORS = {
-    'Ainars Brūvelis'=>['Person', 'Ainars Brūvelis'],
-    'AleWi'=>['Person', 'AleWi'],
-    'Avi1111 dr. avishai teicher'=>['Person', 'Avi1111 dr. avishai teicher'],
-    'Guntars Mednis'=>['Person', 'Guntars Mednis'],
-    'Ieva Ābele / Saeima'=>['Person', 'Ieva Ābele'],
-    'Jonas Rogowski'=>['Person', 'Jonas Rogowski'],
-    'Juris Vīgulis / Saeimas Kanceleja (Saeima)'=>['Person', 'Juris Vīgulis'],
-    'K.Kevrelis 2013.'=>['Person', 'K. Kevrelis'],
-    'Kritzolina'=>['Person', 'Kritzolina'],
-    'L.C. Nøttaasen'=>['Person', 'L.C. Nøttaasen'],
-    'Nicolas G. Mertens'=>['Person', 'Nicolas G. Mertens'],
-    'Raul Cortez999'=>['Person', 'Raul Cortez999'],
-    'Savannah Rivka'=>['Person', 'Savannah Rivka'],
-    'Spekozols'=>['Person', 'Spekozols'],
-    'Susan Slater'=>['Person', 'Susan Slater'],
-    'Treisijs'=>['Person', 'Treisijs'],
-    'Uldis Osis'=>['Person', 'Uldis Osis'],
-    'WikedKentaur'=>['Person', 'WikedKentaur'],
-    'Ymblanter'=>['Person', 'Ymblanter'],
-    'Diego Delso'=>['Person', 'Diego Delso'],
-    'Igors Jefimovs'=>['Person', 'Igors Jefimovs'],
-    'Riga Marathon'=>['Organization', 'Riga Marathon'],
-    'NASA · Apollo 17'=>['Organization', 'NASA'],
-    'NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans'=>['Organization', 'NASA'],
-    'NASA/Bill Ingalls'=>['Person', 'Bill Ingalls'],
-    'Saeima'=>['Organization', 'Saeima'],
-    'Ernests Dinka / Saeima'=>['Person', 'Ernests Dinka'],
-    'Reinis Inkēns / Saeima'=>['Person', 'Reinis Inkēns'],
-    'Olgerts V'=>['Person', 'Olgerts V'],
-    'Xil'=>['Person', 'Xil'],
-    'Rīgas pašvaldības aģentūra “Rīgas investīciju un tūrisma aģentūra”'=>['Organization', 'Rīgas pašvaldības aģentūra “Rīgas investīciju un tūrisma aģentūra”']
-  }.transform_values(&:freeze).freeze
+  SOURCE_CREATORS = JSON.parse(File.read(File.join(__dir__, 'creator_names.json'))).transform_values(&:freeze).freeze
   # Retain the catalogue credit verbatim. For photos with archive, agency or
   # transfer credits, bind the verified photographer to the original file.
   PHOTO_CREATORS = JSON.parse(File.read(File.join(__dir__, 'source_creators.json'))).freeze
