@@ -217,7 +217,7 @@ test('Shared credit registry, public bylines, article images and archive entries
 
 test('The 28 and 29 December news briefs fit the editorial character range without counting headlines or navigation',()=>{
  const articles=[...manual.values()].filter(a=>['2026-12-28','2026-12-29'].includes(a.sourceDay)&&!a.longform);
- assert.equal(articles.length,36);
+ assert.equal(articles.length,41);
  for(const a of articles){
   const body=a.body.flatMap(section=>section.slice(1)).join(' ').normalize('NFC');
   const full=writtenText(a).normalize('NFC');
@@ -228,13 +228,18 @@ test('The 28 and 29 December news briefs fit the editorial character range witho
 test('Selected photographs identify the actual subject and keep sourced illustrations separate from event photography',()=>{
  const d=combine();
  for(const [storyKey,id] of [
+  ['gripas-epidemija-latvija-no-30-decembra-spkc','foto-a-gripas-viruss'],
+  ['somija-dronu-radari-80-miljoni-eiro','foto-anti-hekenens-somija'],
+  ['porzingis-warriors-wizards-deiviss-nba-maina','foto-kristaps-porzingis-wizards'],
+  ['latvijas-basketbola-kauss-ogre-valmiera-liepaja-ceturtdalfinals','foto-valmieras-olimpiska-centra-basketbola-zale'],
+  ['kitija-laksa-skio-famila-italijas-superkauss-venecija','foto-kitija-laksa-skio'],
   ['tavi-draugi-dedzinasana-telegram-versijas-vdd-izmeklesana','foto-telegram-ikona'],
   ['ano-guterress-atklata-jura-plastmasas-piesarnojums-2027','foto-antoniu-guterress-cop30']
  ]){
   const a=d.all.find(i=>i.slug===storyKey);
   assert.equal(cover(a).src,datasets.photos[id].src);
   const html=story(a,d);
-  assert(html.includes('id="zn-caption">'+(id.includes('telegram')?'Ilustrācija.':'Arhīva foto.')));
+  assert(html.includes('id="zn-caption">'+(['foto-telegram-ikona','foto-a-gripas-viruss'].includes(id)?'Ilustrācija.':'Arhīva foto.')));
  }
  const old={slug:'laika-prognoze-latvijas-pilsetas-2026-12-28',photo:'lv-riga',title:'Lielākā nokrišņu summa'};
  assert.equal(cover(old).src,cover({...old,met:{rows:[]}}).src);

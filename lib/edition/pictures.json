@@ -3580,5 +3580,41 @@
   "width":1280,
   "height":960,
   "archive":true
+ },
+ "foto-kitija-laksa-skio":{
+  "src":"/assets/zinas/foto/kitija-laksa-skio.jpg",
+  "alt":"Kitija Laksa Skio “Famila” kreklā Eirolīgas spēlē 2025. gada 26. februārī.",
+  "width":1280,
+  "height":870,
+  "archive":true
+ },
+ "foto-kristaps-porzingis-wizards":{
+  "src":"/assets/zinas/foto/kristaps-porzingis-wizards.jpg",
+  "alt":"Kristaps Porziņģis ar bumbu Vašingtonas “Wizards” spēlē pret Indiānas “Pacers” 2022. gada 6. martā.",
+  "width":1500,
+  "height":724,
+  "archive":true
+ },
+ "foto-a-gripas-viruss":{
+  "src":"/assets/zinas/foto/a-gripas-viruss.jpg",
+  "alt":"A tipa gripas vīrusa daļiņas uz deguna gļotādas šūnu skropstiņām. Elektronmikroskopa attēlā vīruss iekrāsots zaļš.",
+  "width":1280,
+  "height":853,
+  "archive":true,
+  "illustration":true
+ },
+ "foto-anti-hekenens-somija":{
+  "src":"/assets/zinas/foto/anti-hekenens-somija.jpg",
+  "alt":"Somijas aizsardzības ministrs Anti Hekenens 2023. gada oficiālajā portretā.",
+  "width":1280,
+  "height":920,
+  "archive":true
+ },
+ "foto-valmieras-olimpiska-centra-basketbola-zale":{
+  "src":"/assets/zinas/foto/valmieras-olimpiska-centra-basketbola-zale.jpg",
+  "alt":"Valmieras Olimpiskā centra basketbola laukums 2017. gada novembrī. 29. decembra maču valmierieši aizvadīja Jelgavā.",
+  "width":1280,
+  "height":853,
+  "archive":true
  }
 }

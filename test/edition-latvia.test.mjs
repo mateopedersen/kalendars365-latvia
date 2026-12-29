@@ -9,6 +9,14 @@ test('Local articles cite Latvian newsrooms, associations or institutions',()=>{
  const supplements=new Set(['www.delfi.lt','www.iihf.com','www.nba.com','www.nhl.com','www.zuzeum.com','lkl.lt','sodra.lt','socmin.lrv.lt','eur-lex.europa.eu','vilnius.lt','rothkomuseum.com','www.ynet.co.il','zalgiris.lt','www.world.tennis']);
  // Supplement the local report with its exact international source.
  const reports=new Map([
+  ['https://yle.fi/a/74-20264335','/zinas/pasaule/somija-dronu-radari-80-miljoni-eiro/'],
+  ['https://www.presidentti.fi/tp-utva-kasitteli-venalaisen-risteilyohjuksen-tapausta-seka-kuuban-tilannetta/','/zinas/pasaule/somija-dronu-radari-80-miljoni-eiro/'],
+  ['https://www.presidentti.fi/presidentti-stubb-kavi-puhelinkeskustelun-presidentti-putinin-kanssa/','/zinas/pasaule/somija-dronu-radari-80-miljoni-eiro/'],
+  ['https://www.nbcsportsbayarea.com/nba/golden-state-warriors/breaking-anthony-davis-trade-wizards/1946604/','/zinas/sports/porzingis-warriors-wizards-deiviss-nba-maina/'],
+  ['https://www.compuserve.com/sports/story/0001/20261229/cbe999b818c2c8c6e2dbb33f99a10174','/zinas/sports/porzingis-warriors-wizards-deiviss-nba-maina/'],
+  ['https://familabasket.it/famila-schio-venezia-74-62-finale-supercoppa-2026/','/zinas/sports/kitija-laksa-skio-famila-italijas-superkauss-venecija/'],
+  ['https://www.reyer.it/news/femminile/2026-12-29/supercoppa-lbf-famila-wuber-schio-umana-reyer-venezia-74-62/','/zinas/sports/kitija-laksa-skio-famila-italijas-superkauss-venecija/'],
+  ['https://www.legabasketfemminile.it/it/news/il-famila-schio-travolge-roseto-e-vola-in-finale-di-supercoppa-a2a/','/zinas/sports/kitija-laksa-skio-famila-italijas-superkauss-venecija/'],
   ['https://www.nhl.com/news/jack-adams-award-winner-gerard-gallant-of-vegas-golden-knights-299141798','/zinas/sports/toronto-maple-leafs-hillers-galans-treneru-maina/'],
   ['https://www.nhl.com/panthers/news/recap-lundell-goes-shelf-top-in-overtime-as-panthers-beat-predators','/zinas/sports/balinskis-vilmanis-panthers-predators-uzvara-pagarinajuma/'],
   ['https://www.pravda.com.ua/news/2026/12/28/8069806/','/zinas/ukraina/sostka-sumu-apgabals-dronu-uzbrukums-28-decembris/'],
