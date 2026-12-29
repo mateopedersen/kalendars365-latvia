@@ -1,4 +1,5 @@
 import {topics,newsName,manual,retired,directories,publicEntry,service,editionData,isIn,cover} from '../../lib/edition/content.mjs';
+import {readCopy} from '../../lib/edition/prepared.mjs';
 import {newsHub,story} from '../../lib/edition/render.mjs';
 import {newsCard,posterResponse,social} from '../../lib/edition/social.mjs';
 import {articleUrl,topicUrl,focus,isBeat} from '../../lib/edition/topics.mjs';
@@ -26,8 +27,9 @@ export async function onRequest(ctx){
  if(a&&!publicEntry(a,ctx.now??Date.now()))return ctx.next();
  if(!png&&raw!==path)return redirect(ctx,path);
  const title=a?.title||topics[k]||newsName;
- const [base,d,scores]=await Promise.all([png?null:shell(ctx,'/zinas/'),png&&a?null:editionData(ctx),
-  !png&&a?.games?.length?service(ctx,'/matches/'+a.games.join(','),50).catch(()=>null):null]);
+ const [base,d,scores,copy]=await Promise.all([png?null:shell(ctx,'/zinas/'),png&&a?null:editionData(ctx),
+  !png&&a?.games?.length?service(ctx,'/matches/'+a.games.join(','),50).catch(()=>null):null,
+  !png&&a&&manual.get(path)===a?readCopy(ctx,a):null]);
  if(a&&Array.isArray(scores)){
   const confirmed=scores.filter(m=>a.games.includes(m.id)&&Number.isSafeInteger(m.changed)&&m.changed<=Date.now());
   a={...a,updated:Math.max(a.updated||a.published,...confirmed.map(m=>m.changed))};
@@ -42,6 +44,6 @@ export async function onRequest(ctx){
  if(a||k)crumbs.push([path,title]);
  const items=selected.map(b=>[articleUrl(b),b.title]);
  return send(ctx,base,{path,title,crumbs,description:a?.lead||focus[k]||title+' · Kalendārs365 ziņas un praktiski padomi Latvijā.',
-   body:a?story(a,d):newsHub(d,k),cover:photo,share:social(path,card),...(a?{article:{...a,label:topics[a.section]}}:{items})},60);
+   body:a?story(a,d,copy):newsHub(d,k),cover:photo,share:social(path,card),...(a?{article:{...a,label:topics[a.section]}}:{items})},60);
  }catch(err){console.error('Ziņas',err.message);return temporary();}
 }
