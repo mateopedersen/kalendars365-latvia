@@ -12,15 +12,15 @@
       <li><a href="https://upload.wikimedia.org/wikipedia/commons/3/3c/National_Basketball_Association_logo_2017-present.svg">NBA, Wikimedia Commons</a></li>
     </ul>
   </details>
-  <h2>Ziņu arhīva fotogrāfijas</h2>
-  <p>Arhīva foto rāda raksta tēmu, cilvēku vai vietu citā laikā. Attēli iegūti no Wikimedia Commons. Mainīts failu izmērs un saspiešana, kartītēs pielāgots kadrējums. Katras fotogrāfijas versijām piemēro pie tās norādīto licenci.</p>
+  <h2>Ziņu fotogrāfijas un ilustrācijas</h2>
+  <p>Arhīva kadros redzami cilvēki, vietas vai priekšmeti citā laikā. Ja attēls ir ilustrācija, to norādām pie raksta. Attēlu avots ir Wikimedia Commons. Mainīts failu izmērs un saspiešana, kartītēs pielāgots kadrējums. Katras fotogrāfijas versijām piemēro pie tās norādīto licenci.</p>
   <div class="photo-catalog">
     {% for row in site.data.news-photos %}{% assign item = row[1] %}
     <article id="zinas-{{ row[0] | escape }}">
       <img src="{{ item.preview | default: item.src | escape }}" alt="" width="480" height="300" loading="lazy" decoding="async">
       <div>
         <h3>{{ item.alt | escape }}</h3>
-        <p>{{ item.author | escape }}</p>
+        <p>{% if item.authorUrl %}<a href="{{ item.authorUrl | escape }}" rel="nofollow">{{ item.author | escape }}</a>{% else %}{{ item.author | escape }}{% endif %}</p>
         <p><a href="{{ item.sourceUrl | escape }}">Avota attēls Wikimedia Commons</a> · <a href="{{ item.licenseUrl | escape }}">{{ item.license | escape }}</a></p>
       </div>
     </article>

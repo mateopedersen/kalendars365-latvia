@@ -177,3 +177,71 @@ test('All news pages, including every published report, guide and section, allow
   if(path==='/zinas/saglabatie/')assert.match(s,/<div data-saved data-nosnippet><\/div>/);
  }
 });
+
+import {cover,summary,newsName} from '../lib/edition/content.mjs';
+import {newsHub} from '../lib/edition/render.mjs';
+import {writtenText} from '../lib/edition/reading.mjs';
+import {weatherPhoto} from '../lib/edition/photo-choice.mjs';
+import {et} from '../assets/laiks/core.mjs';
+import datasets from '../lib/edition/datasets.cjs';
+import attributions from '../scripts/news_attributions.cjs';
+
+test('Shared credit registry, public bylines, article images and archive entries stay aligned',async()=>{
+ assert.deepEqual(datasets.attributions,attributions(),'Regenerate the photo credits with node scripts/news_attributions.cjs');
+ const d=combine({},now),archive=newsHub(d,'arhivs');
+ const xml=await(await editionXml({request:request('karte')},'karte.xml',d)).text();
+ assert(xml.includes('xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"'));
+ assert.equal(xml.match(/<image:image>/g)?.length,manual.size);
+ const entries=new Map([...xml.matchAll(/<url><loc>([^<]+)<\/loc>(.*?)<\/url>/g)].map(m=>[m[1],m[2]]));
+ for(const [path,a] of manual){
+  const p=cover(a),html=story(a,d),title=a.title;
+  assert(p.author&&p.license.startsWith('https://'),path);
+  assert.equal(summary(a).photo,p.src);
+  assert(entries.get(absolute(path)).includes('<image:loc>'+absolute(p.src)+'</image:loc>'),path);
+  assert(archive.includes('href="'+path+'">'+et(title)+'</a>'),path);
+  assert(html.includes('rel="author" href="/redakcijas-politika/#zinas">Kalendārs365</a>'),path);
+  assert(html.includes('aria-describedby="zn-caption"'),path);
+  assert(html.includes('href="/pilsetas-un-fotografijas/#'+p.credit+'">'+et(p.author)+'</a>'),path);
+  const graph=pageGraph({title,path,article:a,crumbs:[],cover:p},p.src)['@graph'];
+  const item=graph.find(n=>n.headline),image=graph.find(n=>n['@type']==='ImageObject');
+  assert.equal(item.author.url,absolute('/redakcijas-politika/#zinas'));
+  assert.equal(item.headline,title);
+  assert.equal(image.contentUrl,item.image[0]);
+  assert.equal(image.creditText,p.author);
+  assert.equal(image.license,p.license);
+  assert.equal(graph.find(g=>g['@type']==='WebPage').primaryImageOfPage['@id'],image['@id']);
+ }
+ assert(archive.includes('>Visi raksti</h1>'));
+ assert(newsHub(d).includes('>'+newsName+'</h1>'));
+});
+
+test('The 28 and 29 December news briefs fit the editorial character range without counting headlines or navigation',()=>{
+ const articles=[...manual.values()].filter(a=>['2026-12-28','2026-12-29'].includes(a.sourceDay)&&!a.longform);
+ assert.equal(articles.length,36);
+ for(const a of articles){
+  const body=a.body.flatMap(section=>section.slice(1)).join(' ').normalize('NFC');
+  const full=writtenText(a).normalize('NFC');
+  assert(body.length>=1500&&full.length<=2000,a.slug);
+ }
+});
+
+test('Selected photographs identify the actual subject and keep sourced illustrations separate from event photography',()=>{
+ const d=combine();
+ for(const [storyKey,id] of [
+  ['tavi-draugi-dedzinasana-telegram-versijas-vdd-izmeklesana','foto-telegram-ikona'],
+  ['ano-guterress-atklata-jura-plastmasas-piesarnojums-2027','foto-antoniu-guterress-cop30']
+ ]){
+  const a=d.all.find(i=>i.slug===storyKey);
+  assert.equal(cover(a).src,datasets.photos[id].src);
+  const html=story(a,d);
+  assert(html.includes('id="zn-caption">'+(id.includes('telegram')?'Ilustrācija.':'Arhīva foto.')));
+ }
+ const old={slug:'laika-prognoze-latvijas-pilsetas-2026-12-28',photo:'lv-riga',title:'Lielākā nokrišņu summa'};
+ assert.equal(cover(old).src,cover({...old,met:{rows:[]}}).src);
+ assert.equal(cover(old).src,datasets.photos['foto-lietus-laukums'].src);
+ assert.equal(cover({...old,title:'Prognozē sausu laiku'}).src,datasets.photos['foto-makoni-virs-rigas'].src);
+ assert.equal(cover({slug:'latvijas-mediju-apskats-2026-12-28',photo:'latvijas-karogi'}).src,datasets.photos['foto-avizu-izdevumi'].src);
+ assert.equal(weatherPhoto([{min:-3,rain:0}]),'foto-makoni-virs-rigas');
+ assert.equal(weatherPhoto([{min:-3,rain:3,scene:{symbol:'heavysnow'}}]),'foto-ziemas-sniegs-riga');
+ assert.equal(weatherPhoto([{min:1,rain:1}]),'foto-lietus-laukums');
+});

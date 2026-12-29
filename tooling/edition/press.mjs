@@ -1,5 +1,6 @@
 // A day-specific analysis of media coverage, never an assertion that the
 // underlying claims are true or that the count is a poll of reader interest.
+import {pressPhoto} from '../../lib/edition/photo-choice.mjs';
 import {pulse} from './pulse.mjs';
 import {dayKey,hour,topicUrl} from '../../lib/edition/topics.mjs';
 import {desk} from './signals.mjs';
@@ -139,7 +140,7 @@ export function pressReport(rows,now){
   'Pēc atkārtojumu izslēgšanas izlasē palika '+heads(data.count)+'. Skaitām ziņas kopš pusnakts pēc Latvijas laika. Atlase aptver datētus ierakstus no Latvijas mediju plūsmām latviešu un krievu valodā. Vienādus virsrakstus skaitām vienreiz, bet vienas redakcijas valodu versijas apvienojam.',
   'Vienā virsrakstā var būt gan pilsētas vārds, gan svētki vai sporta veids. Šāds virsraksts pieskaitāms vairākiem tematiem. Ja tēmu nosauc tikai pašā rakstā, pēc virsraksta to nevaram ieskaitīt. Tādēļ procentu summu nevar izmantot visu ziņu sadalījuma noteikšanai.']);
  anchors.push(['dienas kopsavilkumā','/zinas/dienas-kopsavilkums/'],['jaunākās ziņas','/zinas/jaunakas/']);
- return {title,slug:'latvijas-mediju-apskats-'+day,lead,body,auto:true,section:'latvija',kicker:'Mediju apskats · '+period,photo:'latvijas-karogi',
+ return {title,slug:'latvijas-mediju-apskats-'+day,lead,body,auto:true,section:'latvija',kicker:'Mediju apskats · '+period,photo:pressPhoto,
   detail:['Pieminējumi un lasītāju interese','Skaitļi rāda, ko izcēluši ziņu veidotāji. Portālu apmeklējumus, lasīšanas ilgumu un meklējumu biežumu no šiem datiem noteikt nevar. Pašus notikumus vari apskatīt dienas kopsavilkumā vai atvērt jaunākās ziņas publicēšanas secībā.'],
   links,anchors,comparison,highlights:[...new Set([loc(a.count),percent(a.count,data.count),percent(b.count,data.count),heads(busiest[1].length),share(main.length,data.count),heads(data.count)])]};
 }

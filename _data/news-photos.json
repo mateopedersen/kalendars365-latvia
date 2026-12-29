@@ -2572,5 +2572,1046 @@
     "sha256": "b524ca4f5e83230fc9e459b03506defafc83296dd7202f511514bc08d4741765",
     "previewSha256": "ad7221e3bcdde8f55fbf5e5bfa27d6623fdec2c90d96608d223808290dec390d",
     "originalSha256": "9b0863118cbdcabfed8d279dbf2ca4674eb724212260043e1f465761398113a3"
+  },
+  "foto-latvijas-pasta-kaste": {
+    "src": "/assets/zinas/foto/latvijas-pasta-kaste.jpg",
+    "alt": "Latvijas Pasta dzeltenā vēstuļu kastīte Rīgas pasažieru ostā 2018. gadā.",
+    "author": "Bengt Oberger",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latvia_Post.jpg",
+    "originalSha256": "96753e8f4a907b2a0290c313f2d01e1634af4b6c4165c6cc1bbfd5daa1f8613d",
+    "sha256": "ee50779078c085f604741bc46345ad3f6e1eda62ffa7a7aeb69c85f5ebd263dc"
+  },
+  "foto-latvijas-zinatnu-akademija": {
+    "src": "/assets/zinas/foto/latvijas-zinatnu-akademija.jpg",
+    "alt": "Latvijas Zinātņu akadēmijas augstceltne Rīgā, skats uz fasādi un torni 2016. gadā.",
+    "author": "acediscovery",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latvia-Academy-Sciences_Riga.jpg",
+    "originalSha256": "5e4abeffe8476efad6864039d0fa6cca5a38fa6e9588de37dbb4fd83bdfc63a0",
+    "sha256": "d9ec34e090b415809e36b1a7b8c87283e5e210c13ae22fd4cdc8c87b2c59f645"
+  },
+  "foto-vija-celmina-2023": {
+    "src": "/assets/zinas/foto/vija-celmina-2023.jpg",
+    "alt": "Māksliniece Vija Celmiņa Baltajā namā 2023. gada septembrī.",
+    "author": "Erin Scott, The White House",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F20230912ES-0605_(cropped).jpg",
+    "originalSha256": "9dff690ace2443d5e2a400b58d79ca38ef56c27cd2c8d5e1903d6662e391bb6f",
+    "sha256": "edfb83854b7dd9c78fb7bddb84dc1458b732c33285ec91c9e218f62f84315786"
+  },
+  "foto-liepajas-stadions-daugava": {
+    "src": "/assets/zinas/foto/liepajas-stadions-daugava.jpg",
+    "alt": "Skrejceļš un tribīnes Liepājas stadionā “Daugava” 2019. gadā.",
+    "author": "Lietotaajs",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daugava_stadium_Liepaja.jpg",
+    "originalSha256": "0f4a15fa4ad0c9a26eadc6ca0052c97a49030e55ba97717304da4c3d07d053b8",
+    "sha256": "0604504572d201aaacb140c4f11a35eed62084b7fd25b776ce82d091ba70c1c6"
+  },
+  "foto-sadigusi-ziemas-kviesi": {
+    "src": "/assets/zinas/foto/sadigusi-ziemas-kviesi.jpg",
+    "alt": "Sadīguši ziemas kvieši oktobrī Ohaio štatā, ASV.",
+    "author": "Nyttend",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_green_wheat_in_Eden_Township.jpg",
+    "originalSha256": "643438d90c168dfe987ade8bd31bd388f411b5cefdee678594694bd4ecbf4aa8",
+    "sha256": "cd71fa9b379407cd34d518e380904aaa353fe18c59c1b49d32a903ea3fbc0f51"
+  },
+  "foto-ogre-pie-zelta-liepas": {
+    "src": "/assets/zinas/foto/ogre-pie-zelta-liepas.jpg",
+    "alt": "Kafejnīcas “Pie Zelta Liepas” ēka Ogrē 2022. gada aprīlī.",
+    "author": "Atis Artmanis",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zelta_liepa_ogre.jpg",
+    "originalSha256": "e576cf2e9e95194b461fe2870a24ddc06b78f7e15679c9ca0e33c94ba8bfcf1e",
+    "sha256": "ca50922c65f04a2101d8c04788d2674248c033c42536555ff2b4227cdaa23e57"
+  },
+  "foto-tiesu-pils-riga": {
+    "src": "/assets/zinas/foto/tiesu-pils-riga.jpg",
+    "alt": "Sniegā klātais laukums pie Tiesu pils Brīvības bulvārī Rīgā.",
+    "author": "Rakoon",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20181225_151446_palace_of_justice_riga.jpg",
+    "originalSha256": "a45df718fca71f0c9a60a15a027d62f4ec325f3ddb80e4042fcc9236f8a13e93",
+    "sha256": "73397220656f11560f561ecbbeebc36eee62fb446a03e22dba1cb3efe8b7e231"
+  },
+  "foto-robeza-kraslavas-novada": {
+    "src": "/assets/zinas/foto/robeza-kraslavas-novada.jpg",
+    "alt": "Latvijas un Baltkrievijas robežas nožogojums Krāslavas novadā 2023. gada augustā.",
+    "author": "Ieva Ābele, Saeima",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latvijas-Baltkrievijas_robe%C5%BEa_Kr%C4%81slavas_novad%C4%81.jpg",
+    "originalSha256": "95935cae3a11ddcaba74a187cb2f32a00dc146304623e776084241ccb356a692",
+    "sha256": "b1d24f53a97bb07ffe98e670354e3ea3af53367bfdb1df4c496f0dc92c5ea154"
+  },
+  "foto-radio-fm": {
+    "src": "/assets/zinas/foto/radio-fm.jpg",
+    "alt": "Portatīvais radio ar FM frekvenču skalu un regulēšanas pogu.",
+    "author": "Hideto KOBAYASHI",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sony_ICF-B03.jpg",
+    "originalSha256": "06760cc9f95bdeeb217a92332a82a805588bb756d934f1605c4c5735add81c39",
+    "sha256": "6390cd77e7f1d1d072d43dce9618f799117bfa4b7149bba2d3c496fccff3dee0"
+  },
+  "foto-whatsapp-telefona": {
+    "src": "/assets/zinas/foto/whatsapp-telefona.jpg",
+    "alt": "Lietotnes “WhatsApp” ikona tālruņa ekrānā.",
+    "author": "microsiervos",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:WhatsApp_icon.jpg",
+    "originalSha256": "79ce25953ac314b2bbf88a97597eadedc5dd7c2869e0f747da9cad2a565c0958",
+    "sha256": "3e5416409c43941d62996e2d19ba4494c05bf6f4edbce6c4a984506735eaff83"
+  },
+  "foto-valsts-policijas-buss": {
+    "src": "/assets/zinas/foto/valsts-policijas-buss.jpg",
+    "alt": "Valsts policijas mikroautobuss Rīgā 2024. gada jūlijā.",
+    "author": "Tony Webster",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latvian_State_Police_Citroen_Jumpy_in_Riga.jpg",
+    "originalSha256": "8b85efed3f338123934350426093dd33d06a12611fe7315f2248b75e4afdf24b",
+    "sha256": "6cd1ac7fcff8fd8956d8aad452c9eed111cb3723a1b76647cadf615066703e8a"
+  },
+  "foto-bolt-drive-medemciems": {
+    "src": "/assets/zinas/foto/bolt-drive-medemciems.jpg",
+    "alt": "“Bolt Drive” koplietošanas automašīnas Medemciemā 2024. gada maijā.",
+    "author": "Андрей Романенко",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolt_Drive_cars_in_Medemciems.jpg",
+    "originalSha256": "65aa6062b5ff97699362b0bf764b8a753f9c47e1ac4d43bcb89669b2c1bff86c",
+    "sha256": "846ca62739b206cf4929f34f78f8a52c4edf93fc63d2ea340f00b2a1ee8b1bb6"
+  },
+  "foto-telefonu-litija-akumulatori": {
+    "src": "/assets/zinas/foto/telefonu-litija-akumulatori.jpg",
+    "alt": "Dažādu modeļu mobilajiem tālruņiem paredzētie litija jonu akumulatori.",
+    "author": "Phrontis",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Li-Ion_batteries_for_mobile_phones.jpg",
+    "originalSha256": "24fee93522215a1e43fa278cd3a2f966434cf98bed20a1e4e437de3360486682",
+    "sha256": "d5694187168dbce061991a47b8682e2bb25db9e77e817fb81fa8e4213b7dece2"
+  },
+  "foto-handbola-metiens": {
+    "src": "/assets/zinas/foto/handbola-metiens.jpg",
+    "alt": "Handbolists izdara metienu pa vārtiem sporta zālē.",
+    "author": "Mark Ferguson",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mark_Goal_Final4.JPG",
+    "originalSha256": "42d7a714ac12aad3b4cf17e3d31587b927f877101ff4192fd13607ec4aa8b304",
+    "sha256": "0be7093cccea4b8df89ef6dd963d17b82233def2c77bfdd55819c2ef737d4c06"
+  },
+  "foto-jelgavas-slimnica": {
+    "src": "/assets/zinas/foto/jelgavas-slimnica.jpg",
+    "alt": "Jelgavas pilsētas slimnīcas ēka un piebraucamais ceļš.",
+    "author": "Igors Jefimovs",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jelgava_town_hospital_-_Igors_Jefimovs_-_Panoramio.jpg",
+    "originalSha256": "42c53600ec8af3a0f7de7372304df5db19831cd794677f479a9e9b762545861e",
+    "sha256": "1b074d4dd24a8175c27d2fb0a81084d68aa24081f08a51d4349d926fb4f8ea8c"
+  },
+  "foto-zerars-galans": {
+    "src": "/assets/zinas/foto/zerars-galans.jpg",
+    "alt": "Treneris Žerārs Galāns pie Vegasas “Golden Knights” soliņa 2018. gada februārī.",
+    "author": "Michael Miller",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gerard_Gallant_2018-02-04_2.jpg",
+    "originalSha256": "1d419703f5cebaae76249d651abdcbd8b74e6dd9764e2551ed09ddbd09afb751",
+    "sha256": "27e86083ee20017a48cd447e86aad358e8208820d27611c65123fdcd487739eb"
+  },
+  "foto-havirzovas-hokeja-halle": {
+    "src": "/assets/zinas/foto/havirzovas-hokeja-halle.jpg",
+    "alt": "Havīržovas hokeja halles ieeja Čehijā 2008. gadā.",
+    "author": "Cloudz679",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HC_Havirov_Panthers.JPG",
+    "originalSha256": "095477945012ef870db50e168af8413674800f76b81f2122819e18738c335d33",
+    "sha256": "e570629958cf103b763f32d87212ed772a46f6aa0b0926215c87561d70833a90"
+  },
+  "foto-akordeona-taustini": {
+    "src": "/assets/zinas/foto/akordeona-taustini.jpg",
+    "alt": "Mūziķa roka uz akordeona taustiņiem.",
+    "author": "Øyvind Holmstad",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Accordionist_trekkspiller_trekkspill.jpg",
+    "originalSha256": "5901a35733a1e30e4e39e7b32cb83a7172610ef4448cfe189034d30bfad250dd",
+    "sha256": "49477b1030537d69aee5607f866df22b09b8cf4a63fab5d76f95dea60c31d0b8"
+  },
+  "foto-telegram-ikona": {
+    "src": "/assets/zinas/foto/telegram-ikona.jpg",
+    "alt": "“Telegram” ikona ar baltu papīra lidmašīnu tālruņa ekrānā.",
+    "author": "Yuri Samoilov",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Telegram_app_icon_on_smartphone_screen_(perspective_render)_(49896396508).jpg",
+    "originalSha256": "02c419fe297f48d570a88cecb2cca53509a09cfbb585299a932f063f5e6ac95c",
+    "authorUrl": "https://yuri.samoilov.online/",
+    "sha256": "ec69ac260070cc6a0b121155d4856c820d1de44cc70986a12cf4d853c239842d"
+  },
+  "foto-ziemassvetku-skrejiens": {
+    "src": "/assets/zinas/foto/ziemassvetku-skrejiens.jpg",
+    "alt": "Skrējēji sarkanās cepurēs pie Liverpūles “Santa Dash” starta 2009. gada decembrī.",
+    "author": "Ben Kidlington",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liverpool_Santa_Dash_2009.jpg",
+    "originalSha256": "394819815f3975898d1fd5c52bfbd4e14a210b2ef796fc0c3786eff3c1f39864",
+    "sha256": "e6d3e2a9ce0890c861698848bcb156078a4b60920b6c5411bc168ca43e6fc416"
+  },
+  "foto-satiksmes-uzraudziba": {
+    "src": "/assets/zinas/foto/satiksmes-uzraudziba.jpg",
+    "alt": "Policisti un dienesta automašīna pie ielas Rīgā 2011. gadā.",
+    "author": "Calle Eklund/V-wolf",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Police_officers_Riga.jpg",
+    "originalSha256": "4284775bbb8827fbb51d2fae0f95de03074043c60306645a3df0c0a2df1de792",
+    "sha256": "063cf0e7ff85b5579f2e3e053328a98fb32b51833dcac1ebb2fbe32d2f1b8144"
+  },
+  "foto-edgars-tavars": {
+    "src": "/assets/zinas/foto/edgars-tavars.jpg",
+    "alt": "Edgars Tavars neformālajā ministru sanāksmē 2017. gada jūlijā.",
+    "author": "Arno Mikkor (EU2017EE)",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Informal_meeting_of_competitiveness_and_telecommunications_ministers._Arrivals_Edgars_Tavars_(35866986341).jpg",
+    "originalSha256": "26ab4ef908d75ae84a47e0e42532f322e30b2c08e166c6c8f5467322d44bd0f2",
+    "sha256": "33ae6545abf575aee1080a6d88baabdc906503d0a9e21115b2be273bc38879d8"
+  },
+  "foto-sostka-brivibas-parks": {
+    "src": "/assets/zinas/foto/sostka-brivibas-parks.jpg",
+    "alt": "Strūklaka Šostkas Brīvības parkā Ukrainā 2016. gada augustā.",
+    "author": "Дмитро Загорулько",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shostka_Park_Svobody.jpg",
+    "originalSha256": "81d4aa2e46b70884fa22f2eb9f721eeb5963f88cfbfc757433aac4e6cfc6b0c6",
+    "sha256": "1ade5c853e6c6b90711022d7be484f8003e553a6a007a5a129ec3e6f2739372a"
+  },
+  "foto-vokala-mikrofons": {
+    "src": "/assets/zinas/foto/vokala-mikrofons.jpg",
+    "alt": "Skaņas ierakstam sagatavots vokāla mikrofons uz statīva.",
+    "author": "Zzubnik",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Microphone_studio.jpg",
+    "originalSha256": "f3505245838c9457412384411d140d04d8571eaa5a131297c87a6d9b9c381997",
+    "sha256": "7585405f1e2699d75bc9917f7c2a5c76ae57342034dd69fdbf7a691ffad65470"
+  },
+  "foto-rail-baltica-riga": {
+    "src": "/assets/zinas/foto/rail-baltica-riga.jpg",
+    "alt": "Dzelzceļa projekta “Rail Baltica” būvlaukums Rīgā 2023. gada jūlijā.",
+    "author": "Cirkulis11",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Construction_of_Rail_Baltica_in_Riga_-_July_2023.jpg",
+    "originalSha256": "4d6319fa5aa58605117dc72482ad3fc96129f475e6fa1f70185dc9272fb1b2e6",
+    "sha256": "d378f1bc82a6f957682cf164ca71519c9ca2bf7f48fb306d73fe8543b2f9b0d0"
+  },
+  "foto-antoniu-guterress-cop30": {
+    "src": "/assets/zinas/foto/antoniu-guterress-cop30.jpg",
+    "alt": "ANO ģenerālsekretārs Antoniu Gutērrešs uzrunā COP30 dalībniekus Brazīlijā 2025. gada novembrī.",
+    "author": "Xuthoria",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:COP30_-_Ant%C3%B3nio_Guterres_06.jpg",
+    "originalSha256": "6bd6b36a48fc7b4650b0757d19b84c7e16d927c7b870bad68b79db02ea7ed2ac",
+    "sha256": "df2ba221124a730d6167f47d5c237df1267f719cecf637bb623cdf7ca040c6b4"
+  },
+  "foto-havanas-malecon": {
+    "src": "/assets/zinas/foto/havanas-malecon.jpg",
+    "alt": "Havanas piekrastes promenāde Malecón Kubā 2019. gada decembrī.",
+    "author": "RenaatPeeters",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg",
+    "originalSha256": "7902df41d94404c2cf231bc88f8d5899afce1d655e791b2cd4052e6d0b3e00d5",
+    "sha256": "18d1ad19b545c09494c3e451e41b57608b5d080c92791ff52a754f56b14668b6"
+  },
+  "foto-uzkrajumi-eiro": {
+    "src": "/assets/zinas/foto/uzkrajumi-eiro.jpg",
+    "alt": "Eiro banknotes rozā krājkasītē.",
+    "author": "Eureka Slide",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:EURO_3_-_everyday_euro_(P-002561-00-12).jpg",
+    "originalSha256": "a82d63b34e12aa3a6721d4887412facc7dbb608949cdeee3314b62505ffd8251",
+    "sha256": "2df3639095a228f0c9465a8af4fe17c038c6529c35fcb2231308d19b90f57165"
+  },
+  "foto-ugunosana-riga": {
+    "src": "/assets/zinas/foto/ugunosana-riga.jpg",
+    "alt": "Uguņošana virs Daugavas Rīgas 815. gadadienas svinībās 2016. gada augustā.",
+    "author": "Kārlis Dambrāns",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C4%ABgai_815_sal%C5%ABts_(28356529164).jpg",
+    "originalSha256": "21eca1e2b90c398b1f501174d7cb60ecf9d1e26fc1ed43549dbfa74613c12c46",
+    "sha256": "503182325da329ac3d183a718b52e77afc453645194cb9ef30d79a9f0696c455"
+  },
+  "foto-maksas-autostavvieta-riga": {
+    "src": "/assets/zinas/foto/maksas-autostavvieta-riga.jpg",
+    "alt": "Iebrauktuve maksas autostāvvietā Rīgā.",
+    "author": "Imants",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latvia,_Riga_-_Paid_parking_WMID4051268.jpg",
+    "originalSha256": "8182ca2c223bc851f28e0ba5ece4992310bccf939da29d35c0f5ce3483f5f909",
+    "sha256": "2c84e4a216f3ed83d582449e509d67b76be15cb14ce8743a2a020f2b9ce24a2d"
+  },
+  "foto-rigas-tramvajs": {
+    "src": "/assets/zinas/foto/rigas-tramvajs.jpg",
+    "alt": "“Rīgas satiksmes” zemās grīdas tramvajs pie pieturas.",
+    "author": "Benca",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:15T_Riga.jpg",
+    "originalSha256": "5ba72ffe184018816fbbe68fde60db32c8466d71ba246b821bf4cda9cb2b3e96",
+    "sha256": "dcffb0bc04e2d026bfea08cd3d7ae69808168267a9aed32152fa2cb07d2ea5e2"
+  },
+  "foto-vagnera-zale": {
+    "src": "/assets/zinas/foto/vagnera-zale.jpg",
+    "alt": "Riharda Vāgnera ielas 4. nama fasāde Vecrīgā 2009. gada decembrī.",
+    "author": "Alma Pater",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riharda_V%C4%81gnera_iela_4_02.JPG",
+    "originalSha256": "5b6fc21a17b218cd3c9d0260ed62a35a4df75e421bcf261827a893a436da492d",
+    "sha256": "4e9420d5368b0dc2dc403c0772633460954239cdeeb456b8b3c5b9a6b6b1060f"
+  },
+  "foto-bolderaja-tilts": {
+    "src": "/assets/zinas/foto/bolderaja-tilts.jpg",
+    "alt": "Tilts starp Bolderāju un Daugavgrīvu, skats no ūdensmalas.",
+    "author": "Raivisf",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bridge_Between_Bolderaja_and_Daugavgriva_Riga.jpg",
+    "originalSha256": "3fab20c251176939c07de8b007fcc15129a532764dc6c60dd20eef4dec77a17a",
+    "sha256": "e6ddcd744c44a7e60e3d5b0136a75a2fd488af517f8d3e6b45a0a2dee62deb98"
+  },
+  "foto-apledojis-cels": {
+    "src": "/assets/zinas/foto/apledojis-cels.jpg",
+    "alt": "Plāna ledus kārta uz gājēju celiņa ziemā.",
+    "author": "Triplec85",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023-01-19_Pl%C3%B6tzliches_Glatteis_und_gefrorene_Pf%C3%BCtzen_in_Tauberbischofsheim.jpg",
+    "originalSha256": "7908c70a76408c1904a0f424bad8a07f9e974a69511ff96a6e6d0aea1cfd10fb",
+    "sha256": "1621da924ab0e100ec1397a716f8eb596a6ce6f6096121ff38a78ea0b9b919d4"
+  },
+  "foto-datoru-klase": {
+    "src": "/assets/zinas/foto/datoru-klase.jpg",
+    "alt": "Datoru klase ar rindās izvietotiem monitoriem Rīgā.",
+    "author": "Luuseens at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computers_in_IB_Diploma_Programme_class_in_Riga,_Latvia.jpg",
+    "originalSha256": "88641ba4c47187b79c1b9beb69c8bda840ef7ad94376027c4637588831844dbd",
+    "sha256": "0363d8411f6e242c5ae2323b2e1a9453344a85a2c24c3fe52de6515b4c4ba27f"
+  },
+  "foto-handbola-trenins": {
+    "src": "/assets/zinas/foto/handbola-trenins.jpg",
+    "alt": "Handbolisti treniņā izspēlē uzbrukumu āra laukumā.",
+    "author": "Godstime Elijah",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Handball_game_simulation_training_8.jpg",
+    "originalSha256": "f5eea6fddb520d6b628c63a2c2e2bd59b702d420ccd8ba1a79ed0377f94b6ce7",
+    "sha256": "191ef447aa68dc054b90036b8a9665501025b67fe32b38a847849b11269d27ce"
+  },
+  "foto-skonto-stadions": {
+    "src": "/assets/zinas/foto/skonto-stadions.jpg",
+    "alt": "Skats no “Skonto” stadiona tribīnēm Rīgā 2025. gada oktobrī.",
+    "author": "Bendžamins",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skonto_stadium_(20.10.2025.).jpg",
+    "originalSha256": "72de0193d5671a3e21ab83b2452066a56999fc370d0096fc56fe0c80ba9ae680",
+    "sha256": "a488b78d2ae37cc9bd45f1c96c54bb05a7fc841dcb2f9af9ba1d464da3cd3660"
+  },
+  "foto-siguldas-renes-viraza": {
+    "src": "/assets/zinas/foto/siguldas-renes-viraza.jpg",
+    "alt": "Siguldas bobsleja, kamaniņu un skeletona trases virāža.",
+    "author": "Kallerna",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sigulda_bobsleigh,_luge,_and_skeleton_track_3.jpg",
+    "originalSha256": "e84c273328650cef7007841ca4f469ea23c9577072fd4df8621ca9afba9e8514",
+    "sha256": "c0b8b8c9735eb8dceab53258555fa688eef157ae3a75e8072fd01412365f9bcc"
+  },
+  "foto-latvijas-florbola-izlase": {
+    "src": "/assets/zinas/foto/latvijas-florbola-izlase.jpg",
+    "alt": "Latvijas un Zviedrijas florbolisti pasaules čempionātā 2018. gadā.",
+    "author": "Rolandhino1",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:WFC2018_Sweden_vs_Latvia_Mattias_Samuelsson_and_Klavs_Jansons.jpg",
+    "originalSha256": "5997dd64be8fcacce68b35fd150cba2e1f83bc81f84d87650912f606374e4bcd",
+    "sha256": "33fb0b4034c9ca48869c8f9369364e3520fd8fb955d2a6d965ff16dc707c4724"
+  },
+  "foto-florbola-laukums": {
+    "src": "/assets/zinas/foto/florbola-laukums.jpg",
+    "alt": "Šveices un Slovēnijas trīs pret trīs florbola spēle 2025. gadā.",
+    "author": "Gyokuro-du-Rhin",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IFF_3v3_WFC_2025_Semifinal_Men_2_(cropped).jpg",
+    "originalSha256": "c9bc98143e080a03f662efed720e7712af164b8a9847fd3ac1b6e30a6efd8fa3",
+    "sha256": "813a802e2276577cc45db35170938e4a3911ac4d6e822316133fd4aec3efcfee"
+  },
+  "foto-atkritumu-skirosanas-laukums": {
+    "src": "/assets/zinas/foto/atkritumu-skirosanas-laukums.jpg",
+    "alt": "Šķiroto atkritumu nodošanas laukums ar atsevišķiem konteineriem zem nojumes.",
+    "author": "Asurnipal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sulz-ASZ_Vorderland-waste_collection_center-container-01ASD.jpg",
+    "originalSha256": "5f26f8e943c1ece5d70a428447def169b14f5f55b29df88b78a1c44fc6c020ba",
+    "sha256": "91a3755eef28aff6e96c929571761fbb6bc6e99e246d77103bd7ab61bbd94156"
+  },
+  "foto-atkritumu-konteineri": {
+    "src": "/assets/zinas/foto/atkritumu-konteineri.jpg",
+    "alt": "Dažādu krāsu konteineri dalītai atkritumu savākšanai.",
+    "author": "Oto Zapletal",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Containers_for_separated_waste_in_Doln%C3%BD_Kub%C3%ADn,_Slovakia.jpg",
+    "originalSha256": "a207003990b2a6873ab799cd0ad1f3e6a5e6c56f1aa0fcb1154d1b44ea9cdcd4",
+    "sha256": "b3e3cb7e54677b10f69f047998081b0d3c7427e0501512dbeeab63852449c15b"
+  },
+  "foto-slokas-baznica": {
+    "src": "/assets/zinas/foto/slokas-baznica.jpg",
+    "alt": "Slokas evaņģēliski luteriskā baznīca Raiņa ielā Jūrmalā.",
+    "author": "M.Strīķis",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slokas_eva%C5%86%C4%A3%C4%93liski_luterisk%C4%81_bazn%C4%ABca,_Rai%C5%86a_iela_4,_J%C5%ABrmala_-_panoramio.jpg",
+    "originalSha256": "9338a9f58a977f194b346cfcb37245ae2d71983067114535af94a525218a8366",
+    "sha256": "e3eca396c04abfb8f4349770246e18e29ddb22ccbff6089df3356ccee2c7ac1a"
+  },
+  "foto-raznas-ezers": {
+    "src": "/assets/zinas/foto/raznas-ezers.jpg",
+    "alt": "Rāznas ezers aiz pļavām un koku puduriem Mākoņkalna pagastā.",
+    "author": "M.Strīķis",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C4%81znas_ezers,_M%C4%81ko%C5%86kalna_pagasts,_R%C4%93zeknes_novads,_Latvia_-_panoramio.jpg",
+    "originalSha256": "5af6d6403a2bf322da41be1a7cba0960ad839942ce021e3bf051f719e48621c9",
+    "sha256": "ba9a80aca5466261fa54e33022ff4d2c4373624df3f96e7f459d962d01f7ebab"
+  },
+  "foto-lauris-reiniks": {
+    "src": "/assets/zinas/foto/lauris-reiniks.jpg",
+    "alt": "Dziedātājs un televīzijas raidījumu vadītājs Lauris Reiniks 2023. gadā.",
+    "author": "Rigaonline",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lauris_Reiniks_-_musician,_TV_host,_actor.jpg",
+    "originalSha256": "c116f2e09eb1ae285eb1254881c0580b39b5206500cf8f7fcd22ae813d0b01e2",
+    "sha256": "7c07f720043b8d089868bf00f34fc81a97b810d6eaa09053de2953efc3ebad40"
+  },
+  "foto-avizu-izdevumi": {
+    "src": "/assets/zinas/foto/avizu-izdevumi.jpg",
+    "alt": "Salocītu laikrakstu kaudze ar redzamām lappušu malām.",
+    "author": "Daniel R. Blume",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_stack_of_newspapers.jpg",
+    "originalSha256": "3641e013d4c60a90a802fae7f5ec2413ec076dc076dd329cdd9b87e07d64bf98",
+    "sha256": "8a44b3432a621af62903d0924f39b446b02db4b0b48371347f8f61069b0da527"
+  },
+  "foto-ziemas-sniegs-riga": {
+    "src": "/assets/zinas/foto/ziemas-sniegs-riga.jpg",
+    "alt": "Pēc snigšanas Rīgas Bastejkalnā sniegs klāj koku zarus un celiņu malas.",
+    "author": "Edgars Košovojs",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bastejkalns_ziema.jpg",
+    "originalSha256": "a8b32844e94c755ab43cf8579089a2c550b6c0a825037c880d76b06422c0a5d0",
+    "sha256": "9b71616cec9e8dd0f475db235cf6b321de532f22a8e3bad57b81614ceff296c7"
+  },
+  "foto-lietus-laukums": {
+    "src": "/assets/zinas/foto/lietus-laukums.jpg",
+    "alt": "Lietus lāses un šļakatas uz slapja ielas seguma Rīgā.",
+    "author": "Daiga Ellaby daiga_ellaby",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C4%ABgas_pils%C4%93ta_rain_splashes_(Unsplash).jpg",
+    "originalSha256": "bae295db4bcbcf1e5aa7a635849f5c57e34791d00527e1f25d19835f0205a974",
+    "sha256": "07497c53a508f01a03a7e2d4120cef482454b4266a5360f9860ccd4e08e0d86b"
+  },
+  "foto-makoni-virs-rigas": {
+    "src": "/assets/zinas/foto/makoni-virs-rigas.jpg",
+    "alt": "Mākoņainas debesis virs Rīgas dzīvojamajiem namiem.",
+    "author": "mechanik",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latvia,_Riga_-_%C2%AB%D0%9A%D1%80%D1%83%D0%B3%D0%BB%D0%B0%D1%8F_%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%BA%D0%B0%C2%BB_(%D0%A0%D0%B8%D0%B3%D0%B0)_WMID6106873.jpg",
+    "originalSha256": "5df663b8ba750285be82b8a32352d6f5e651b94d1e3f3a3c896b7445567fc8fd",
+    "sha256": "348c7632042adf196658efb3279fd070ed292a84bff43d71fe54dbf5665e40ae"
+  },
+  "foto-austinas-stastu-klausisanai": {
+    "src": "/assets/zinas/foto/austinas-stastu-klausisanai.jpg",
+    "alt": "Austiņas ar vadu uz galda.",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Audio_Technica_headphones_01.jpg",
+    "originalSha256": "e02defa7a4d50409c34f5d17a842babbcb985bba7f7fd9251258d6af11d2fdca",
+    "sha256": "5bb5e63460f98868891b8593dab368df91bfc7fbd2a2892fdbfdcbb444ee18bc"
+  },
+  "foto-koki-rigas-iela": {
+    "src": "/assets/zinas/foto/koki-rigas-iela.jpg",
+    "alt": "Koku rinda gar Vārves ielu Rīgā 2016. gada aprīlī.",
+    "author": "Evita wiki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:V%C4%81rves_iela,_R%C4%ABga,_Latvija.JPG",
+    "originalSha256": "6c71ab4028315e11fafe80503e7278d756284cec668daf7c77d69e7fb69c2e38",
+    "sha256": "3567a8ff070ead35c929893731cb79d8c7c4aee3a42ee5eea03c0252898a71c2"
+  },
+  "foto-hokeja-nuja-un-ripa": {
+    "src": "/assets/zinas/foto/hokeja-nuja-un-ripa.jpg",
+    "alt": "Hokeja nūja un melna ripa uz ledus.",
+    "author": "Santeri Viinamäki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ice_hockey_stick_and_puck_20181220.jpg",
+    "originalSha256": "3b37809b8d21daf9bc2485949e27c8c703378b2c30efe95f79c472f268351729",
+    "sha256": "75645060751a819094195c0ed81c6ddeade76ba50301f9728f7818e48678be73"
+  },
+  "foto-vecrigas-tirdzins": {
+    "src": "/assets/zinas/foto/vecrigas-tirdzins.jpg",
+    "alt": "Rīgas Ziemassvētku tirdziņa namiņi 2022. gada decembrī.",
+    "author": "Rīgas pašvaldības aģentūra “Rīgas investīciju un tūrisma aģentūra”",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riga_Christmas_Market_stalls.jpg",
+    "originalSha256": "265440e9143a4fc6d70d1758ae499a9cfcfaef5eb83c0e671a2290a07361d42a",
+    "sha256": "e60779d194b239c316794e5800d5733cdddb026b44aabf91768872562b1936d1"
+  },
+  "foto-televizora-pults": {
+    "src": "/assets/zinas/foto/televizora-pults.jpg",
+    "alt": "Televīzijas skatītājs ar tālvadības pulti rokā.",
+    "author": "Shixart1985",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Person_uses_remote_control_to_watch_TV_at_home.jpg",
+    "originalSha256": "b91406df79f2651ac0657d8ab519504dd706c455008ffa81ab1fe102b4e04fb9",
+    "sha256": "ad85365a6a2af85422cbde1927f7138954ba0a15e4a353c79252f79be0c5f1bf"
+  },
+  "foto-eglites-pec-svetkiem": {
+    "src": "/assets/zinas/foto/eglites-pec-svetkiem.jpg",
+    "alt": "Pēc svētkiem savākto eglīšu kaudze Ņujorkā 2012. gada janvārī.",
+    "author": "Marianne O'Leary",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Discarded_Christmas_trees_Stuyvesant_Town,_New_York.jpg",
+    "originalSha256": "c461f2cd02f745f6b86ecbc7eff84e04a2df6c52fc585e1556dcf6453387bce9",
+    "sha256": "d3790b90d245eb9d6ed3056faeb3c502af88ee9447965b26f292d8b86d610cf2"
+  },
+  "foto-vingrosana-baseina": {
+    "src": "/assets/zinas/foto/vingrosana-baseina.jpg",
+    "alt": "Ūdens aerobikas dalībnieki baseinā seko treneres kustībām.",
+    "author": "Narodziny",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aqua_Aerobik_z_Figur%C4%85_2.jpg",
+    "originalSha256": "a385863177ff52a3f3c3fc3b58f1e74c1fad8e5f2116a43ca5c58557a14555a8",
+    "sha256": "ce362c4fc660419cbbd69ddd58b7fc75111e1f7c1309fd7272207513b3458373"
+  },
+  "foto-liepajas-muzeja-fasade": {
+    "src": "/assets/zinas/foto/liepajas-muzeja-fasade.jpg",
+    "alt": "Liepājas muzeja ēkas fasāde 2018. gada februārī.",
+    "author": "Augustadels",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saulain%C4%81_diena.jpg",
+    "originalSha256": "9652d1057a3dc3e253bd2b613af2ff777319902632fddb940c0ca83a5c105070",
+    "sha256": "cf465c999714884ec7d4e479da0d925c4c9cc1d888eb8a7ad91f23ccd827a6a8"
+  },
+  "foto-kauguru-kulturas-nams": {
+    "src": "/assets/zinas/foto/kauguru-kulturas-nams.jpg",
+    "alt": "Kauguru Kultūras nams Raiņa ielā Jūrmalā 2011. gada martā.",
+    "author": "M. Strīķis",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kauguru_kult%C5%ABras_nams,_Rai%C5%86a_iela_110,_J%C5%ABrmala.jpg",
+    "originalSha256": "4add4758e91f601b0262c15a3ca94f25a5e80c42d71c978766291dfe89d52061",
+    "sha256": "f916cd3f79afcc4a78a3927339918c1006f446537938ec56544b80cd259eee8c"
+  },
+  "foto-saluts-nakti": {
+    "src": "/assets/zinas/foto/saluts-nakti.jpg",
+    "alt": "Uguņošana naksnīgās debesīs virs skatītāju siluetiem.",
+    "author": "CTracy0803",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fireworks_Burst_Through_the_Night_Sky.jpg",
+    "originalSha256": "896eb4fe773258fc153bd68339486086c30cfee14db9bade853e31d1100e6f3a",
+    "sha256": "d3419c63098c14502ff4889a14017418b0ba3a022fc7c2d102967211a989e6dd"
+  },
+  "foto-zizele-zua": {
+    "src": "/assets/zinas/foto/zizele-zua.jpg",
+    "alt": "Portugāļu fado dziedātāja Žizele Žuāu uz skatuves 2013. gadā.",
+    "author": "HM Música Marketing",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gisela_Jo%C3%A3o.jpg",
+    "originalSha256": "43b360e1501fe394052a213b8b4274670e585ac528188b34c711de0aeae0857d",
+    "sha256": "4522e385eab7152079cdca4bce7a8c827cc944bae710eb99df75467d9c490ed4"
+  },
+  "foto-konteineri-rigas-osta": {
+    "src": "/assets/zinas/foto/konteineri-rigas-osta.jpg",
+    "alt": "Kravas konteineri Rīgas ostā 2018. gada septembrī.",
+    "author": "Егор Журавлёв",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Port_of_Riga._Containers_(44944083721).jpg",
+    "originalSha256": "6c5460660dfa76bda8b85fef0016658900f392f3e61ea9d61d5c20f0834e1258",
+    "sha256": "6242ef21a4d9e0f3efd71f05e75a0efaa247c36e2a57e051c1d4b1b934eccb15"
+  },
+  "foto-lmt-eka-riga": {
+    "src": "/assets/zinas/foto/lmt-eka-riga.jpg",
+    "alt": "Tramvajs pie LMT administrācijas ēkas Ropažu ielā Rīgā 2010. gada augustā.",
+    "author": "Jānis Vilniņš (ScAvenger)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:6._tramvajs_pie_LMT_%C4%93kas.JPG",
+    "originalSha256": "3be06fa280ac42216c007a366fd4edaaa57aecb1f0fc10094a5067455a4ab560",
+    "sha256": "63eb1e909616b64d2e9f00cf990ad4fca01b79c5005c42de9e1e3b339628d229"
+  },
+  "foto-senioru-aprupe": {
+    "src": "/assets/zinas/foto/senioru-aprupe.jpg",
+    "alt": "Vecmāmiņa ar mazdēlu sadevušies rokās.",
+    "author": "Levi Clancy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holding_my_grandmother%27s_hand_when_she_was_87_and_I_was_27.jpg",
+    "originalSha256": "61e4501c8d7a292eb740b8bb4640de220031b108f5416b809e6dda352ac29e98",
+    "sha256": "79ec37948514825686973ac0ff78487122f1d4ec7fde4db538a6da24a6312713"
+  },
+  "foto-nmpd-automasinas": {
+    "src": "/assets/zinas/foto/nmpd-automasinas.jpg",
+    "alt": "Neatliekamās medicīniskās palīdzības automašīnas Rīgā 2024. gada jūlijā.",
+    "author": "Tony Webster",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ambulance_-_Riga_-_Latvia_(53929015460).jpg",
+    "originalSha256": "1a023aab669375be52419e3759dbda28dfea5b5b2a056dc630e993c7797e1602",
+    "sha256": "a2cfa91269f7a6c2d5d4a6182ae728468235de5399469dd60258d05d39ed432e"
+  },
+  "foto-zakusalas-tv-tornis": {
+    "src": "/assets/zinas/foto/zakusalas-tv-tornis.jpg",
+    "alt": "Zaķusalas televīzijas tornis, skats no Zilo kalnu skatu torņa.",
+    "author": "Romāns Kolduns",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C4%ABga_un_Za%C4%B7usalas_TV_tornis,_skats_no_Zilo_kalnu_skatu_tor%C5%86a_-_panoramio.jpg",
+    "originalSha256": "f66d327168d149199a758c0babca2fe53b1ed6652b5a4bd05170b567f31e19d5",
+    "sha256": "9b30b3117719773fb53315d42f453c574e5a7e907cc2a2101f3f1044c0f73169"
+  },
+  "foto-latgales-vestnieciba": {
+    "src": "/assets/zinas/foto/latgales-vestnieciba.jpg",
+    "alt": "Latgales vēstniecības GORS ēka Rēzeknē 2016. gada vasarā.",
+    "author": "AgrisR",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embassy_of_Latgale_GORS_(2).jpg",
+    "originalSha256": "f11d3c48fadd6caf5487df3a31a18d48fbf15500a716c6867c68dd52e6036b0d",
+    "sha256": "fc526c173d7c2a48263cdf8beb43be950fd367874926d6923e09cee4e6c41b8b"
+  },
+  "foto-parbaudes-darbs": {
+    "src": "/assets/zinas/foto/parbaudes-darbs.jpg",
+    "alt": "Pārbaudes darba dalībnieks ar pildspalvu aizpilda atbilžu lapu.",
+    "author": "Pokéfan95",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_student_answering_a_test.jpg",
+    "originalSha256": "cc7eb0364d2f796962ca6f2b3d2e0839176222337dd4a3df81ff497864bf4736",
+    "sha256": "21d5258f07fadee16f647463e12e2666ffc948d7fcd57205a29ccda41a729535"
+  },
+  "foto-ugunsdzesibas-aparats": {
+    "src": "/assets/zinas/foto/ugunsdzesibas-aparats.jpg",
+    "alt": "Sarkans ugunsdzēsības aparāts pie biroja sienas.",
+    "author": "Wasiul Bahar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fire_extinguisher_at_office_3.jpg",
+    "originalSha256": "be623e3e6626bb94ef5cee40956e842b90b2ceb594d2529e5e3b159b9184d125",
+    "sha256": "b15bff7d6f592fe37cbc9e3e6e3173425caf0dbea36930d8de69cba516ee18f4"
+  },
+  "foto-gaujas-pali": {
+    "src": "/assets/zinas/foto/gaujas-pali.jpg",
+    "alt": "Pārplūdusī Gauja pie Valkas un Smiltenes ceļa tilta 2013. gada aprīlī.",
+    "author": "Minnekon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flooding_Gauja_river.jpg",
+    "originalSha256": "e9a5d6a1164e3062f614bd68c123c3fd58df876524933b4a4aa14dcd39f682dd",
+    "sha256": "3b44a1932d917574b6f43cb9d9c9e2937ef2ad677bd34491ce0e5ed1e7302aa6"
+  },
+  "foto-udrs": {
+    "src": "/assets/zinas/foto/udrs.jpg",
+    "alt": "Eirāzijas ūdrs (Lutra lutra).",
+    "author": "Bernard Landgraf",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fischotter,_Lutra_Lutra.JPG",
+    "originalSha256": "7425f594aec064ee87f9fe535a78e32350172287db2c11edbe6538dcde93cdd3",
+    "sha256": "a35417405f67dc2358e278eb37cb656eed5f895f2431d86bcfb1814278f533d7"
+  },
+  "foto-blue-shock-race": {
+    "src": "/assets/zinas/foto/blue-shock-race.jpg",
+    "alt": "Uzņēmuma “Blue Shock Race” elektriskais sacīkšu kartings 2018. gadā.",
+    "author": "ArtisDaugins",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blue_Shock_Race_-_worlds_fastest_electric_sports_kart.jpg",
+    "originalSha256": "30061dbf2f17cdd597c82bcab35c54d304dcaec4891680640b220e497ed01460",
+    "sha256": "5c33ae4d5e6170521c85aedb7a777292a2db254c7491a13e81373e09682b54c9"
+  },
+  "foto-veja-parks-jura": {
+    "src": "/assets/zinas/foto/veja-parks-jura.jpg",
+    "alt": "Vēja turbīnas un apakšstacija jūras vēja parkā “Alpha Ventus” Ziemeļjūrā.",
+    "author": "SteKrueBe",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpha_Ventus_Windmills.JPG",
+    "originalSha256": "82af77398d8d6e3457e2080cee6466835bfae3d0b40015cba0248542c36a8d0e",
+    "sha256": "72c8c9bb73de87e4f36f874ab88e7757a683a47cf9d586826eb197b7ae026390"
+  },
+  "foto-jelgavas-pareizticigo-katedrale": {
+    "src": "/assets/zinas/foto/jelgavas-pareizticigo-katedrale.jpg",
+    "alt": "Ikonostass Jelgavas Svētā Simeona un Svētās Annas pareizticīgo katedrālē 2015. gadā.",
+    "author": "Igors Jefimovs",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St._Simeon_and_St._Ann_Orthodox_Cathedral_Iconostasis.jpg",
+    "originalSha256": "b42a480f55cadc83075d29e0d26148f8612f4884fd402a0656115d54ed7d5a4a",
+    "sha256": "80d7bd0cd7bc1f732f48bfd2d0ad143cb194849bd93cd248d512ecb1735412ee"
+  },
+  "foto-valmieras-piekta-vidusskola": {
+    "src": "/assets/zinas/foto/valmieras-piekta-vidusskola.jpg",
+    "alt": "Valmieras 5. vidusskolas ēka 2017. gada maijā.",
+    "author": "Vidaga Āboliņa",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Valmieras_5.vidusskola.jpg",
+    "originalSha256": "8a588574ad324bcda5710d7734f6711824c51214e831a2080af6c728ce2b5bca",
+    "sha256": "3010b76cc8f1131ccd3b846f13ab4bc78e5ac715fde19328a3bde20f127adef6"
+  },
+  "foto-ziemassvetki-doma-laukuma": {
+    "src": "/assets/zinas/foto/ziemassvetki-doma-laukuma.jpg",
+    "alt": "Izgaismota egle pie Rīgas Ziemassvētku tirdziņa namiņiem 2022. gada decembrī.",
+    "author": "Rīgas pašvaldības aģentūra “Rīgas investīciju un tūrisma aģentūra”",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riga_Christmas_Market.jpg",
+    "originalSha256": "4035aaf1321f3dd3af6ea9fa57d392d9b86c4f0f52e67133917b1d50051378f8",
+    "sha256": "16966a22a049cfcedf9b066f478b6918cf111ac52772ea8a46add3cf979d6c8a"
+  },
+  "foto-martins-freimanis": {
+    "src": "/assets/zinas/foto/martins-freimanis.jpg",
+    "alt": "Dziedātājs un dziesmu autors Mārtiņš Freimanis 2009. gadā.",
+    "author": "GreenZeb",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Martins_Freimanis_2009.jpg",
+    "originalSha256": "897a5a073e17a34ea1fd21fd566563a4209ff68b1d35a952c754293d09e827ed",
+    "sha256": "b4a919aa7955e788563a9d6d1e38b9ce10ad54bc13eaeb4c73672894617eea3f"
+  },
+  "foto-ligatnes-dabas-takas": {
+    "src": "/assets/zinas/foto/ligatnes-dabas-takas.jpg",
+    "alt": "Skats caur kokiem uz lāču voljeru Līgatnes dabas takās 2010. gada septembrī.",
+    "author": "mikroskops",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C4%81%C4%8Du_voljers.jpg",
+    "originalSha256": "e4746551d62b7e36807d96247bca2585f31327c89f5f3a2117c7a67fac3e9c3f",
+    "sha256": "3a3a878586797b906a2164edf746963e9bd30db1f67136d56ddb75919b599ab6"
+  },
+  "foto-meza-seski": {
+    "src": "/assets/zinas/foto/meza-seski.jpg",
+    "alt": "Meža seski kopā atpūšas dzīvnieku parkā Zviedrijas dienvidos.",
+    "author": "David Castor (dcastor)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mustela_putorius-1.jpg",
+    "originalSha256": "eb1b5fb5809e5a4829997ba2398f13cb8c50ad796e676916c8c0ef9e8953a443",
+    "sha256": "ef98904e9637b959adf7e5a20bc10b6799b3ec4a55e7a1d2781d57975de44d5f"
+  },
+  "foto-raznas-ezera-ainava": {
+    "src": "/assets/zinas/foto/raznas-ezera-ainava.jpg",
+    "alt": "Rāznas ezera krasts ar niedrēm un koku zariem priekšplānā.",
+    "author": "Karlisjm",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C4%81znas_ezers.jpg",
+    "originalSha256": "a6a25a668f8cd9a850490e1228e96a35493eee3d558c8e650357adc6211685af",
+    "sha256": "f043a42ac34f137fcb2f044b520a163677086bd66332d6379f31a2adfa1d8aa7"
+  },
+  "foto-raznas-krasts": {
+    "src": "/assets/zinas/foto/raznas-krasts.jpg",
+    "alt": "Rāznas ezera piekraste pie Ezerkrastiem 2015. gada augustā.",
+    "author": "Kikos",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C4%81znas_ezers_pie_Ezerkrastiem.jpg",
+    "originalSha256": "2ee7b0db596d5c435fcf8b4ead0a70f8b30ed515fdaec66f38078349c9c07231",
+    "sha256": "071b254106145d7ca068e98dd2506e9b4d5a2badbb74bf1c07f39eeb5d633ae0"
+  },
+  "foto-ogres-novada-dome": {
+    "src": "/assets/zinas/foto/ogres-novada-dome.jpg",
+    "alt": "Cielavas skulptūra pie Ogres novada domes ēkas 2026. gada martā.",
+    "author": "Baisulis",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogres_cielava_un_dome.jpg",
+    "originalSha256": "18e94a3a3cc3c193cc893245bf35f53f6cc558b23027a519fe1842b048ce3933",
+    "sha256": "d86f51f9c0a251fb805bdac4cad1054f3451a179da084547cdb2fdb97b5efcf7"
+  },
+  "foto-edmontonas-hokeja-arena": {
+    "src": "/assets/zinas/foto/edmontonas-hokeja-arena.jpg",
+    "alt": "Edmontonas arēnas “Rogers Place” fasāde Kanādā 2016. gada septembrī.",
+    "author": "Alexscuccato",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rogers_Place_Arena.jpg",
+    "originalSha256": "a5859c4c3c1aab4593c85ba2f58c2d121af2f628cf0295984d5ecdf44acd128a",
+    "sha256": "df6caa96c12bef49dea9d13ecba64ed87c0358914b4c9742abf348b45d92f59a"
+  },
+  "foto-maxima-riga": {
+    "src": "/assets/zinas/foto/maxima-riga.jpg",
+    "alt": "Veikala “Maxima” fasāde un stāvlaukums Rīgā 2012. gada aprīlī.",
+    "author": "Edgars Košovojs",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maxima_store_in_Riga.JPG",
+    "originalSha256": "4811c0e07c491b13d2ce128cacba1e639f268cf27db19ed705d80d2cf0a97cd3",
+    "sha256": "d62fd2a5ac07d5d73eac3bb6a68b081854e749505ab914e6b6cbe081047f708b"
+  },
+  "foto-berna-un-pieaugusa-rokas": {
+    "src": "/assets/zinas/foto/berna-un-pieaugusa-rokas.jpg",
+    "alt": "Maza bērna plauksta pieaugušā rokā.",
+    "author": "Steve Evans",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Family_(2384588608).jpg",
+    "originalSha256": "fc679f92a88aa58b8fd582f2ebf323f945e67e9ebc6b8a9515cc89f335ceb092",
+    "sha256": "f74c21022b6f39349eefbb415a06fffcec182bb22c1b5d896000e38d93befc6b"
+  },
+  "foto-latvijas-siers": {
+    "src": "/assets/zinas/foto/latvijas-siers.jpg",
+    "alt": "Šķēlēs sagriezts Latvijas siers ar garšvielām.",
+    "author": "Ken Eckert",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Latvian_Cheese.jpg",
+    "originalSha256": "2030ab54cfc23123f1584a6b406ae01fb56e7a1aaa5ac305e849bbd5ad01b22c",
+    "sha256": "8d385050a3c95621aca2693daee18da2545b9698246efaf2dc386a251c8bff47"
+  },
+  "foto-mikroklimata-sensors": {
+    "src": "/assets/zinas/foto/mikroklimata-sensors.jpg",
+    "alt": "Digitālais temperatūras un mitruma sensors DHT22 uz plates.",
+    "author": "Suyash Dwivedi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DHT22_digital_temperature_and_humidity_sensor_module_pcb.jpg",
+    "originalSha256": "0235e5efb72fd59f6d9490ec8d6f89c71c8db2bdc0cc4d825e2c8bd2de9906ca",
+    "sha256": "bb261103ff89b5c5376ab599191b6a7ba426c403dc97c192ad43d2680c8162c0"
+  },
+  "foto-nogurums-biblioteka": {
+    "src": "/assets/zinas/foto/nogurums-biblioteka.jpg",
+    "alt": "Lasītājs, nolicis galvu uz rokām, aizmidzis pie galda bibliotēkā.",
+    "author": "Quinn Dombrowski",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asleep_on_a_study_desk_(2341911944).jpg",
+    "originalSha256": "3a4d2e3c02a27593f26fc02d4b81c6da51fb0d88eb961e473e22c01d74c73fa0",
+    "sha256": "906c040782a721bc6b634ae2fa818de635889a34bcca8eb68bd23027b34dfb9a"
+  },
+  "foto-filmu-kamera": {
+    "src": "/assets/zinas/foto/filmu-kamera.jpg",
+    "alt": "“Panavision” kinokamera ar objektīvu uz statīva.",
+    "author": "Bubba73 (Jud McCranie)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panavision_movie_camera.JPG",
+    "originalSha256": "ad4b08c4499891f8c70c3708355c86a0c3f7a5590ebcb0eeb0be0784f26d5532",
+    "sha256": "ce5041613a448ecf0dbf38fbe5629a0d3695af5ce3abc68530d80fbdd2531fe1"
+  },
+  "foto-gors-rezekne": {
+    "src": "/assets/zinas/foto/gors-rezekne.jpg",
+    "alt": "Koncertzāles GORS ieeja Rēzeknē 2015. gada vasarā.",
+    "author": "European1",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gors_Rezekne_2015.jpg",
+    "originalSha256": "1d935d248d31ad45062e6f0dceff6e62d4057f4f53f49bc203ab7d57908e900e",
+    "sha256": "7455a095a9867ab2f3e52980bfe011f9314dc1b19934993a83b4b707d33e40a1"
+  },
+  "foto-ierakstu-studija": {
+    "src": "/assets/zinas/foto/ierakstu-studija.jpg",
+    "alt": "Skaņu režisora darba vieta ierakstu studijā.",
+    "author": "DavidABalch",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Control-room2.jpg",
+    "originalSha256": "7f1f9fd0ada4b127951beac7c51fd48b7343c5eda76dcf8d3884bd365a62932d",
+    "sha256": "338cd8a58c907b6aad6f36be3e4684d7c25483818741356256d8b95dbe69b53e"
+  },
+  "foto-rogers-place-ledus": {
+    "src": "/assets/zinas/foto/rogers-place-ledus.jpg",
+    "alt": "Ledus laukums un tribīnes Edmontonas arēnā “Rogers Place” 2016. gada septembrī.",
+    "author": "IQremix",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_of_Rogers_Place.jpg",
+    "originalSha256": "6d49f4e5f02152af405c8f30adb603cf840ea85007a11424119107e8b90622ec",
+    "sha256": "fa9e7428435bdf98dcb79d716bcd0e1a8a9e55f9929d01b4b35409a0a36e2da8"
+  },
+  "foto-satiksmes-barjeras": {
+    "src": "/assets/zinas/foto/satiksmes-barjeras.jpg",
+    "alt": "Sarkanbalti ceļa nožogojumi pie slēgta ielas posma.",
+    "author": "J. Triepke",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Road_block_(16890013557).jpg",
+    "originalSha256": "a02d213d1a203b327fbdcfbfd1d8ed6f332abff14617d43ca70b0370b83decca",
+    "sha256": "0fda21f215f7cf54bd389a7a57352bd43af992982236613ad801b79ee5af9fbd"
+  },
+  "foto-baltijas-valstu-karogi": {
+    "src": "/assets/zinas/foto/baltijas-valstu-karogi.jpg",
+    "alt": "Baltijas valstu karogi Baltijas Asamblejas medaļu pasniegšanas ceremonijā 2012. gada novembrī.",
+    "author": "Ernests Dinka, Saeimas Kanceleja",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baltijas_Asamblejas_31.sesija_(8167452311).jpg",
+    "originalSha256": "7d1a6c59a8e9f39f84a84450c3e91c7c8b32acd68333860b1ec56431abe4053c",
+    "sha256": "e92f7df8ce811d1281b3045ae49e8707913c5ba8703e00928c2ef28fecdee951"
+  },
+  "foto-patvertnes-buvnieciba-ukraina": {
+    "src": "/assets/zinas/foto/patvertnes-buvnieciba-ukraina.jpg",
+    "alt": "Skolas patvertnes būvlaukums Harkivas apgabalā Ukrainā 2024. gada janvārī. Attēlā redzams cits projekts.",
+    "author": "Kharkiv Regional State Administration",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Construction_of_an_underground_school-shelter_in_Kharkiv_Oblast,_2024-01-26.jpg",
+    "originalSha256": "535a4b5235231dc42327c7d94c1f527e5769018857a2ccd2ebf29606cab88b6e",
+    "sha256": "f79d51a8907b3591fa583b1497f51e32d43258f13ce779f7eacf7bd5c491622d"
+  },
+  "foto-lasisana": {
+    "src": "/assets/zinas/foto/lasisana.jpg",
+    "alt": "Bērns tur atvērtu grāmatu un lasa.",
+    "author": "Shixart1985",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Child_reading_a_book_while_sitting_on_a_soft_surface.jpg",
+    "originalSha256": "a68c14ac32e2ce7c0ba62062d1c4f4232807e7c39729c9d0934da8ab66782df7",
+    "sha256": "dd5f854c56c36cf44fd1e31363b3711db24ed9c34fe0c0e2a4c675011f2d8074"
+  },
+  "foto-laboratorijas-darbs": {
+    "src": "/assets/zinas/foto/laboratorijas-darbs.jpg",
+    "alt": "Pētniecības darbs ar pipeti un mēģenēm universitātes bioloģijas laboratorijā.",
+    "author": "Laurence Livermore",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lancaster_University_Biology_253_Lab.jpg",
+    "originalSha256": "aad184d4860851980252bbf8c3408a222c2b4311bb941e978367d940194a1413",
+    "sha256": "7580b60e31716df4c10ddf32fb459e9a8c271d5f11971c4d5a7958a61cede121"
+  },
+  "foto-brunais-lacis": {
+    "src": "/assets/zinas/foto/brunais-lacis.jpg",
+    "alt": "Brūnais lācis Neinkirhenes zoodārzā Vācijā 2018. gada jūnijā.",
+    "author": "Flocci Nivis",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20180613_Ursus_arctos.jpg",
+    "originalSha256": "8815aa3db65260c5e031961d7f06a6ad25f2bb8563543e5cee020588a5d34ab0",
+    "sha256": "3f0d8809f1597786c5a6589236c01052039312ab68af2b5d59a0490742384d95"
+  },
+  "foto-rotata-svetku-egle": {
+    "src": "/assets/zinas/foto/rotata-svetku-egle.jpg",
+    "alt": "Ar spuldzītēm un krāsainām bumbiņām izrotāti Ziemassvētku egles zari.",
+    "author": "FASTILY",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christmas_Tree_Closeup_11_2017-12-27.jpg",
+    "originalSha256": "fb256909e07e5888f53a89a5ef82cd53bcc272d0c10707e0581af204bfae00ec",
+    "sha256": "a26f26e0edfd2523a3b349434dd9f8d3d839a7f52680d9c2bdcc481d08066883"
+  },
+  "foto-pretterorisma-macibas": {
+    "src": "/assets/zinas/foto/pretterorisma-macibas.jpg",
+    "alt": "Latvijā notikušo drošības mācību dalībnieki, tostarp pretterorisma vienības “Omega” pārstāvji, 2023. gada janvārī.",
+    "author": "Petty Officer 2nd Class James Hong, U.S. Marine Corps",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FASTEUR_U_S_Embassy_Security_Exercise_in_Latvia_(7618304).jpg",
+    "originalSha256": "df54c8fb9c209c73b99739a98d4a8f86f1dbefce0692d73de6d5349b5383eb53",
+    "sha256": "254c2de4f89d87fa104be32857cf8e7a88012fd5e5ab69e8a509886010ec2a9a"
+  },
+  "foto-pumpuru-vidusskola-jurmala": {
+    "src": "/assets/zinas/foto/pumpuru-vidusskola-jurmala.jpg",
+    "alt": "Pumpuru vidusskolas ēka Jūrmalā 2017. gada augustā.",
+    "author": "Evita wiki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pumpuru_vidusskola,_J%C5%ABrmala.jpg",
+    "originalSha256": "e13028260934b1db2bd63c4826a894e85217afd63ddc6994763c6047dad4870d",
+    "sha256": "44c9d0962cffdb67513a0291990263b398bc1c4d5e60d5c622088dc26cca9c01"
+  },
+  "foto-norobezots-sporta-laukums": {
+    "src": "/assets/zinas/foto/norobezots-sporta-laukums.jpg",
+    "alt": "Ar lentēm norobežotas vingrošanas iekārtas parkā 2020. gadā. Attēlam ir ilustratīva nozīme.",
+    "author": "Tricia63",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Outdoor_gym.jpg",
+    "originalSha256": "965ac645941361f82c8a0faa315aa5c96afc125747fae7f5734aca9339fcef50",
+    "sha256": "5e286fe31bea670d5a3f0b982e714af488a2309e25504e0cd8cb2499a3a3f76c"
+  },
+  "foto-sena-jelgava": {
+    "src": "/assets/zinas/foto/sena-jelgava.jpg",
+    "alt": "Jelgavas iela pirms Pirmā pasaules kara. Mūsdienās šīs ielas vairs nav.",
+    "author": "Autors nav zināms",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jelgavas_iela_pirms_Pirm%C4%81_pasaules_kara.jpg",
+    "originalSha256": "7453b4a2ac05534e3364577ca1cfc1c1bcb663c1b21426e0543fcd7b48d87f7c",
+    "sha256": "d58b02a5c900063aa3a93e36bfa789f3e04968dcc1c92d4fc41c1045f1b8222a"
+  },
+  "foto-plastilina-darbnica": {
+    "src": "/assets/zinas/foto/plastilina-darbnica.jpg",
+    "alt": "Bērns ar plastmasas nazīti veido zilu plastilīnu uz oranža galda.",
+    "author": "Shixart1985",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Child_playing_with_blue_plasticine_on_an_orange_table_during_a_fun_activity_at_home.jpg",
+    "originalSha256": "9993f325db7d8b4ddeedcc215bdc025216e09144977bc1ba96a5b1fbb9c93a0e",
+    "sha256": "cf9219ca87a99a91be9991b5cad55f96459e40aba92b89d8491950214e2cb8ab"
+  },
+  "foto-civilas-aizsardzibas-zime": {
+    "src": "/assets/zinas/foto/civilas-aizsardzibas-zime.jpg",
+    "alt": "Zils trijstūris uz oranža fona pie patvertnes durvīm Somijā. Latvijā lietoto zīmju paraugi ir VUGD vadlīnijās.",
+    "author": "Santeri Viinamäki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:V%C3%A4est%C3%B6nsuoja_20171109.jpg",
+    "originalSha256": "c251736b137e918dcc9cfe885dfcaca6999b29c93f471e012c557625ae96e3fa",
+    "sha256": "75ee5bd5cee38b8db2c185030a00445c8f781326b94a7261bfffd39ae6bc6293"
   }
 }

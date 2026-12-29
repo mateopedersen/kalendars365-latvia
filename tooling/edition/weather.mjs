@@ -1,4 +1,5 @@
 
+import {weatherPhoto} from '../../lib/edition/photo-choice.mjs';
 import {daylight} from '../../assets/laiks/core.mjs';
 import {hours} from '../../lib/lv-weather/met.mjs';
 import {dayKey,dayShort,hour} from '../../lib/edition/topics.mjs';
@@ -195,7 +196,7 @@ export function weatherStory(rows,from,now){
   'MET Norway prognozes katrai pilsētai aprēķinātas pēc tās koordinātām. Nokrišņus saskaitām par divpadsmit secīgām stundām. Temperatūras ailēs redzam zemāko un augstāko no stundu vērtībām šajā pašā periodā. Tās var atšķirties no pilnas kalendāra dienas minimuma un maksimuma. Ja galamērķis ir ārpus pilsētas, atrodi to visu vietu sarakstā un atver stundu prognozi.'];
  return {slug:'laika-prognoze-latvijas-pilsetas-'+day,section:'laikapstakli',title,lead,body,kind:'forecast',auto:true,detail,anchors,
   highlights:[f(cold.min)+' °C',f(warm.max)+' °C',wettest?f(wettest.rain)+' mm':'0,1 mm',...(winds.length?[f(winds[0].gust)+' m/s']:[])],
-  kicker:'Prognoze 12 stundām',location:'riga',photo:'lv-riga',met:{rows,from,end},
+  kicker:'Prognoze 12 stundām',location:'riga',photo:weatherPhoto(rows),met:{rows,from,end},
   links:[['https://api.met.no/weatherapi/locationforecast/2.0/documentation','MET Norway'],['https://creativecommons.org/licenses/by/4.0/','CC BY 4.0']]};
 }
 export async function regions(db,now){

@@ -21,8 +21,11 @@ test('The news cover has distinct stories, local photos, quick search and a comp
   assert.match(src,/^\/assets\/zinas\/kartites\/[a-f0-9]+\.webp$/);
   assert.ok(fs.statSync('.'+src).size<46000,src);
  }
- const cards=[...page.matchAll(/<article class="zn-card"><a href="([^"]+)"/g)];
- const links=[...cards.map(m=>m[1]),...[...latest.matchAll(/<li><a href="([^"]+)"/g)].map(m=>m[1])];
+ const cards=[...page.matchAll(/<article class="zn-card"><div class="zn-card-main"><img [^>]+><small>[^<]*<\/small><h[23]><a class="zn-title-link" href="([^"]+)">([^<]+)<\/a>/g)];
+ assert.equal(cards.length,page.match(/<article class="zn-card">/g).length);
+ const small=[...latest.matchAll(/<a class="zn-title-link" href="([^"]+)">([^<]+)<\/a>/g)];
+ assert.equal(small.length,6);
+ const links=[...cards,...small].map(m=>m[1]);
  assert.ok(links.length>=26);
  assert.equal(new Set(links).size,links.length);
  for(const link of links)assert.ok(manual.has(link),link);

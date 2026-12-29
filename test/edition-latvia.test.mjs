@@ -7,6 +7,14 @@ import {onRequest} from '../functions/zinas/[[path]].js';
 test('Local articles cite Latvian newsrooms, associations or institutions',()=>{
  const approved=new Set(['sportacentrs.com','www.sportazinas.com','biathlonmadona.com','rimirigamarathon.com','www.riga-airport.com','liepaja.travel','www.dienvidkurzeme.travel','visittalsi.com']);
  const supplements=new Set(['www.delfi.lt','www.iihf.com','www.nba.com','www.nhl.com','www.zuzeum.com','lkl.lt','sodra.lt','socmin.lrv.lt','eur-lex.europa.eu','vilnius.lt','rothkomuseum.com','www.ynet.co.il','zalgiris.lt','www.world.tennis']);
+ // Supplement the local report with its exact international source.
+ const reports=new Map([
+  ['https://www.nhl.com/news/jack-adams-award-winner-gerard-gallant-of-vegas-golden-knights-299141798','/zinas/sports/toronto-maple-leafs-hillers-galans-treneru-maina/'],
+  ['https://www.nhl.com/panthers/news/recap-lundell-goes-shelf-top-in-overtime-as-panthers-beat-predators','/zinas/sports/balinskis-vilmanis-panthers-predators-uzvara-pagarinajuma/'],
+  ['https://www.pravda.com.ua/news/2026/12/28/8069806/','/zinas/ukraina/sostka-sumu-apgabals-dronu-uzbrukums-28-decembris/'],
+  ['https://interfax.com.ua/news/general/1258994.html','/zinas/ukraina/sostka-sumu-apgabals-dronu-uzbrukums-28-decembris/'],
+  ['https://www.unep.org/en/inc-plastic-pollution/sessions/fourth-part-fifth-session','/zinas/vide/ano-guterress-atklata-jura-plastmasas-piesarnojums-2027/']
+ ]);
  const latvian=host=>host.endsWith('.lv')||approved.has(host);
  for(const [path,a]of manual){
   assert(!retired.has(path),path);
@@ -14,7 +22,7 @@ test('Local articles cite Latvian newsrooms, associations or institutions',()=>{
   for(const [u]of a.links){
    const url=new URL(u);
    assert(url.protocol==='https:'&&!url.username&&!url.password&&!url.port);
-   assert(latvian(url.hostname)||(a.longform&&!a.auto&&supplements.has(url.hostname)),u);
+   assert(latvian(url.hostname)||(!a.auto&&(a.longform&&supplements.has(url.hostname)||reports.get(u)===path)),u);
   }
   for(const [label,target]of a.anchors||[]){
    if(typeof target==='number')assert(a.links[target],label);

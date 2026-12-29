@@ -2851,5 +2851,734 @@
   "archive":true,
   "preview":"/assets/zinas/foto/kolegu-darba-sanaksme-480.jpg",
   "previewWidth":480
+ },
+ "foto-latvijas-pasta-kaste":{
+  "src":"/assets/zinas/foto/latvijas-pasta-kaste.jpg",
+  "alt":"Latvijas Pasta dzeltenā vēstuļu kastīte Rīgas pasažieru ostā 2018. gadā.",
+  "width":1280,
+  "height":1130,
+  "archive":true
+ },
+ "foto-latvijas-zinatnu-akademija":{
+  "src":"/assets/zinas/foto/latvijas-zinatnu-akademija.jpg",
+  "alt":"Latvijas Zinātņu akadēmijas augstceltne Rīgā, skats uz fasādi un torni 2016. gadā.",
+  "width":1500,
+  "height":1713,
+  "archive":true
+ },
+ "foto-vija-celmina-2023":{
+  "src":"/assets/zinas/foto/vija-celmina-2023.jpg",
+  "alt":"Māksliniece Vija Celmiņa Baltajā namā 2023. gada septembrī.",
+  "width":798,
+  "height":1174,
+  "archive":true
+ },
+ "foto-liepajas-stadions-daugava":{
+  "src":"/assets/zinas/foto/liepajas-stadions-daugava.jpg",
+  "alt":"Skrejceļš un tribīnes Liepājas stadionā “Daugava” 2019. gadā.",
+  "width":1280,
+  "height":721,
+  "archive":true
+ },
+ "foto-sadigusi-ziemas-kviesi":{
+  "src":"/assets/zinas/foto/sadigusi-ziemas-kviesi.jpg",
+  "alt":"Sadīguši ziemas kvieši oktobrī Ohaio štatā, ASV.",
+  "width":1280,
+  "height":851,
+  "archive":true
+ },
+ "foto-ogre-pie-zelta-liepas":{
+  "src":"/assets/zinas/foto/ogre-pie-zelta-liepas.jpg",
+  "alt":"Kafejnīcas “Pie Zelta Liepas” ēka Ogrē 2022. gada aprīlī.",
+  "width":1280,
+  "height":853,
+  "archive":true
+ },
+ "foto-tiesu-pils-riga":{
+  "src":"/assets/zinas/foto/tiesu-pils-riga.jpg",
+  "alt":"Sniegā klātais laukums pie Tiesu pils Brīvības bulvārī Rīgā.",
+  "width":1280,
+  "height":720,
+  "archive":true
+ },
+ "foto-robeza-kraslavas-novada":{
+  "src":"/assets/zinas/foto/robeza-kraslavas-novada.jpg",
+  "alt":"Latvijas un Baltkrievijas robežas nožogojums Krāslavas novadā 2023. gada augustā.",
+  "width":1500,
+  "height":1002,
+  "archive":true
+ },
+ "foto-radio-fm":{
+  "src":"/assets/zinas/foto/radio-fm.jpg",
+  "alt":"Portatīvais radio ar FM frekvenču skalu un regulēšanas pogu.",
+  "width":1280,
+  "height":851,
+  "archive":true
+ },
+ "foto-whatsapp-telefona":{
+  "src":"/assets/zinas/foto/whatsapp-telefona.jpg",
+  "alt":"Lietotnes “WhatsApp” ikona tālruņa ekrānā.",
+  "width":900,
+  "height":556,
+  "archive":true
+ },
+ "foto-valsts-policijas-buss":{
+  "src":"/assets/zinas/foto/valsts-policijas-buss.jpg",
+  "alt":"Valsts policijas mikroautobuss Rīgā 2024. gada jūlijā.",
+  "width":1280,
+  "height":826,
+  "archive":true
+ },
+ "foto-bolt-drive-medemciems":{
+  "src":"/assets/zinas/foto/bolt-drive-medemciems.jpg",
+  "alt":"“Bolt Drive” koplietošanas automašīnas Medemciemā 2024. gada maijā.",
+  "width":1280,
+  "height":964,
+  "archive":true
+ },
+ "foto-telefonu-litija-akumulatori":{
+  "src":"/assets/zinas/foto/telefonu-litija-akumulatori.jpg",
+  "alt":"Dažādu modeļu mobilajiem tālruņiem paredzētie litija jonu akumulatori.",
+  "width":800,
+  "height":689,
+  "archive":true
+ },
+ "foto-handbola-metiens":{
+  "src":"/assets/zinas/foto/handbola-metiens.jpg",
+  "alt":"Handbolists izdara metienu pa vārtiem sporta zālē.",
+  "width":1280,
+  "height":853,
+  "archive":true
+ },
+ "foto-jelgavas-slimnica":{
+  "src":"/assets/zinas/foto/jelgavas-slimnica.jpg",
+  "alt":"Jelgavas pilsētas slimnīcas ēka un piebraucamais ceļš.",
+  "width":1200,
+  "height":767,
+  "archive":true
+ },
+ "foto-zerars-galans":{
+  "src":"/assets/zinas/foto/zerars-galans.jpg",
+  "alt":"Treneris Žerārs Galāns pie Vegasas “Golden Knights” soliņa 2018. gada februārī.",
+  "width":1280,
+  "height":1255,
+  "archive":true
+ },
+ "foto-havirzovas-hokeja-halle":{
+  "src":"/assets/zinas/foto/havirzovas-hokeja-halle.jpg",
+  "alt":"Havīržovas hokeja halles ieeja Čehijā 2008. gadā.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-akordeona-taustini":{
+  "src":"/assets/zinas/foto/akordeona-taustini.jpg",
+  "alt":"Mūziķa roka uz akordeona taustiņiem.",
+  "width":1280,
+  "height":914,
+  "archive":true
+ },
+ "foto-telegram-ikona":{
+  "src":"/assets/zinas/foto/telegram-ikona.jpg",
+  "alt":"“Telegram” ikona ar baltu papīra lidmašīnu tālruņa ekrānā.",
+  "illustration":true,
+  "width":1500,
+  "height":1002,
+  "archive":true
+ },
+ "foto-ziemassvetku-skrejiens":{
+  "src":"/assets/zinas/foto/ziemassvetku-skrejiens.jpg",
+  "alt":"Skrējēji sarkanās cepurēs pie Liverpūles “Santa Dash” starta 2009. gada decembrī.",
+  "width":912,
+  "height":684,
+  "archive":true
+ },
+ "foto-satiksmes-uzraudziba":{
+  "src":"/assets/zinas/foto/satiksmes-uzraudziba.jpg",
+  "alt":"Policisti un dienesta automašīna pie ielas Rīgā 2011. gadā.",
+  "width":1280,
+  "height":853,
+  "archive":true
+ },
+ "foto-edgars-tavars":{
+  "src":"/assets/zinas/foto/edgars-tavars.jpg",
+  "alt":"Edgars Tavars neformālajā ministru sanāksmē 2017. gada jūlijā.",
+  "width":1500,
+  "height":1000,
+  "archive":true
+ },
+ "foto-sostka-brivibas-parks":{
+  "src":"/assets/zinas/foto/sostka-brivibas-parks.jpg",
+  "alt":"Strūklaka Šostkas Brīvības parkā Ukrainā 2016. gada augustā.",
+  "width":1000,
+  "height":666,
+  "archive":true
+ },
+ "foto-vokala-mikrofons":{
+  "src":"/assets/zinas/foto/vokala-mikrofons.jpg",
+  "alt":"Skaņas ierakstam sagatavots vokāla mikrofons uz statīva.",
+  "width":1500,
+  "height":1231,
+  "archive":true
+ },
+ "foto-rail-baltica-riga":{
+  "src":"/assets/zinas/foto/rail-baltica-riga.jpg",
+  "alt":"Dzelzceļa projekta “Rail Baltica” būvlaukums Rīgā 2023. gada jūlijā.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-antoniu-guterress-cop30":{
+  "src":"/assets/zinas/foto/antoniu-guterress-cop30.jpg",
+  "alt":"ANO ģenerālsekretārs Antoniu Gutērrešs uzrunā COP30 dalībniekus Brazīlijā 2025. gada novembrī.",
+  "width":1280,
+  "height":720,
+  "archive":true
+ },
+ "foto-havanas-malecon":{
+  "src":"/assets/zinas/foto/havanas-malecon.jpg",
+  "alt":"Havanas piekrastes promenāde Malecón Kubā 2019. gada decembrī.",
+  "width":1500,
+  "height":844,
+  "archive":true
+ },
+ "foto-uzkrajumi-eiro":{
+  "src":"/assets/zinas/foto/uzkrajumi-eiro.jpg",
+  "alt":"Eiro banknotes rozā krājkasītē.",
+  "width":1280,
+  "height":859,
+  "archive":true
+ },
+ "foto-ugunosana-riga":{
+  "src":"/assets/zinas/foto/ugunosana-riga.jpg",
+  "alt":"Uguņošana virs Daugavas Rīgas 815. gadadienas svinībās 2016. gada augustā.",
+  "width":1280,
+  "height":853,
+  "archive":true
+ },
+ "foto-maksas-autostavvieta-riga":{
+  "src":"/assets/zinas/foto/maksas-autostavvieta-riga.jpg",
+  "alt":"Iebrauktuve maksas autostāvvietā Rīgā.",
+  "width":1500,
+  "height":994,
+  "archive":true
+ },
+ "foto-rigas-tramvajs":{
+  "src":"/assets/zinas/foto/rigas-tramvajs.jpg",
+  "alt":"“Rīgas satiksmes” zemās grīdas tramvajs pie pieturas.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-vagnera-zale":{
+  "src":"/assets/zinas/foto/vagnera-zale.jpg",
+  "alt":"Riharda Vāgnera ielas 4. nama fasāde Vecrīgā 2009. gada decembrī.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-bolderaja-tilts":{
+  "src":"/assets/zinas/foto/bolderaja-tilts.jpg",
+  "alt":"Tilts starp Bolderāju un Daugavgrīvu, skats no ūdensmalas.",
+  "width":1280,
+  "height":720,
+  "archive":true
+ },
+ "foto-apledojis-cels":{
+  "src":"/assets/zinas/foto/apledojis-cels.jpg",
+  "alt":"Plāna ledus kārta uz gājēju celiņa ziemā.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-datoru-klase":{
+  "src":"/assets/zinas/foto/datoru-klase.jpg",
+  "alt":"Datoru klase ar rindās izvietotiem monitoriem Rīgā.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-handbola-trenins":{
+  "src":"/assets/zinas/foto/handbola-trenins.jpg",
+  "alt":"Handbolisti treniņā izspēlē uzbrukumu āra laukumā.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-skonto-stadions":{
+  "src":"/assets/zinas/foto/skonto-stadions.jpg",
+  "alt":"Skats no “Skonto” stadiona tribīnēm Rīgā 2025. gada oktobrī.",
+  "width":1280,
+  "height":720,
+  "archive":true
+ },
+ "foto-siguldas-renes-viraza":{
+  "src":"/assets/zinas/foto/siguldas-renes-viraza.jpg",
+  "alt":"Siguldas bobsleja, kamaniņu un skeletona trases virāža.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-latvijas-florbola-izlase":{
+  "src":"/assets/zinas/foto/latvijas-florbola-izlase.jpg",
+  "alt":"Latvijas un Zviedrijas florbolisti pasaules čempionātā 2018. gadā.",
+  "width":1280,
+  "height":918,
+  "archive":true
+ },
+ "foto-florbola-laukums":{
+  "src":"/assets/zinas/foto/florbola-laukums.jpg",
+  "alt":"Šveices un Slovēnijas trīs pret trīs florbola spēle 2025. gadā.",
+  "width":1280,
+  "height":1121,
+  "archive":true
+ },
+ "foto-atkritumu-skirosanas-laukums":{
+  "src":"/assets/zinas/foto/atkritumu-skirosanas-laukums.jpg",
+  "alt":"Šķiroto atkritumu nodošanas laukums ar atsevišķiem konteineriem zem nojumes.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-atkritumu-konteineri":{
+  "src":"/assets/zinas/foto/atkritumu-konteineri.jpg",
+  "alt":"Dažādu krāsu konteineri dalītai atkritumu savākšanai.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-slokas-baznica":{
+  "src":"/assets/zinas/foto/slokas-baznica.jpg",
+  "alt":"Slokas evaņģēliski luteriskā baznīca Raiņa ielā Jūrmalā.",
+  "width":1280,
+  "height":850,
+  "archive":true
+ },
+ "foto-raznas-ezers":{
+  "src":"/assets/zinas/foto/raznas-ezers.jpg",
+  "alt":"Rāznas ezers aiz pļavām un koku puduriem Mākoņkalna pagastā.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-lauris-reiniks":{
+  "src":"/assets/zinas/foto/lauris-reiniks.jpg",
+  "alt":"Dziedātājs un televīzijas raidījumu vadītājs Lauris Reiniks 2023. gadā.",
+  "width":1280,
+  "height":1743,
+  "archive":true
+ },
+ "foto-avizu-izdevumi":{
+  "src":"/assets/zinas/foto/avizu-izdevumi.jpg",
+  "alt":"Salocītu laikrakstu kaudze ar redzamām lappušu malām.",
+  "width":800,
+  "height":600,
+  "archive":true
+ },
+ "foto-ziemas-sniegs-riga":{
+  "src":"/assets/zinas/foto/ziemas-sniegs-riga.jpg",
+  "alt":"Pēc snigšanas Rīgas Bastejkalnā sniegs klāj koku zarus un celiņu malas.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-lietus-laukums":{
+  "src":"/assets/zinas/foto/lietus-laukums.jpg",
+  "alt":"Lietus lāses un šļakatas uz slapja ielas seguma Rīgā.",
+  "width":1280,
+  "height":853,
+  "archive":true
+ },
+ "foto-makoni-virs-rigas":{
+  "src":"/assets/zinas/foto/makoni-virs-rigas.jpg",
+  "alt":"Mākoņainas debesis virs Rīgas dzīvojamajiem namiem.",
+  "width":1308,
+  "height":551,
+  "archive":true
+ },
+ "foto-austinas-stastu-klausisanai":{
+  "src":"/assets/zinas/foto/austinas-stastu-klausisanai.jpg",
+  "alt":"Austiņas ar vadu uz galda.",
+  "width":1280,
+  "height":964,
+  "archive":true
+ },
+ "foto-koki-rigas-iela":{
+  "src":"/assets/zinas/foto/koki-rigas-iela.jpg",
+  "alt":"Koku rinda gar Vārves ielu Rīgā 2016. gada aprīlī.",
+  "width":1500,
+  "height":999,
+  "archive":true
+ },
+ "foto-hokeja-nuja-un-ripa":{
+  "src":"/assets/zinas/foto/hokeja-nuja-un-ripa.jpg",
+  "alt":"Hokeja nūja un melna ripa uz ledus.",
+  "width":1280,
+  "height":932,
+  "archive":true
+ },
+ "foto-vecrigas-tirdzins":{
+  "src":"/assets/zinas/foto/vecrigas-tirdzins.jpg",
+  "alt":"Rīgas Ziemassvētku tirdziņa namiņi 2022. gada decembrī.",
+  "width":1280,
+  "height":853,
+  "archive":true
+ },
+ "foto-televizora-pults":{
+  "src":"/assets/zinas/foto/televizora-pults.jpg",
+  "alt":"Televīzijas skatītājs ar tālvadības pulti rokā.",
+  "width":1200,
+  "height":1800,
+  "archive":true
+ },
+ "foto-eglites-pec-svetkiem":{
+  "src":"/assets/zinas/foto/eglites-pec-svetkiem.jpg",
+  "alt":"Pēc svētkiem savākto eglīšu kaudze Ņujorkā 2012. gada janvārī.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-vingrosana-baseina":{
+  "src":"/assets/zinas/foto/vingrosana-baseina.jpg",
+  "alt":"Ūdens aerobikas dalībnieki baseinā seko treneres kustībām.",
+  "width":1280,
+  "height":853,
+  "archive":true
+ },
+ "foto-liepajas-muzeja-fasade":{
+  "src":"/assets/zinas/foto/liepajas-muzeja-fasade.jpg",
+  "alt":"Liepājas muzeja ēkas fasāde 2018. gada februārī.",
+  "width":1280,
+  "height":853,
+  "archive":true
+ },
+ "foto-kauguru-kulturas-nams":{
+  "src":"/assets/zinas/foto/kauguru-kulturas-nams.jpg",
+  "alt":"Kauguru Kultūras nams Raiņa ielā Jūrmalā 2011. gada martā.",
+  "width":1280,
+  "height":850,
+  "archive":true
+ },
+ "foto-saluts-nakti":{
+  "src":"/assets/zinas/foto/saluts-nakti.jpg",
+  "alt":"Uguņošana naksnīgās debesīs virs skatītāju siluetiem.",
+  "width":1280,
+  "height":720,
+  "archive":true
+ },
+ "foto-zizele-zua":{
+  "src":"/assets/zinas/foto/zizele-zua.jpg",
+  "alt":"Portugāļu fado dziedātāja Žizele Žuāu uz skatuves 2013. gadā.",
+  "width":1500,
+  "height":844,
+  "archive":true
+ },
+ "foto-konteineri-rigas-osta":{
+  "src":"/assets/zinas/foto/konteineri-rigas-osta.jpg",
+  "alt":"Kravas konteineri Rīgas ostā 2018. gada septembrī.",
+  "width":1280,
+  "height":720,
+  "archive":true
+ },
+ "foto-lmt-eka-riga":{
+  "src":"/assets/zinas/foto/lmt-eka-riga.jpg",
+  "alt":"Tramvajs pie LMT administrācijas ēkas Ropažu ielā Rīgā 2010. gada augustā.",
+  "width":1500,
+  "height":1125,
+  "archive":true
+ },
+ "foto-senioru-aprupe":{
+  "src":"/assets/zinas/foto/senioru-aprupe.jpg",
+  "alt":"Vecmāmiņa ar mazdēlu sadevušies rokās.",
+  "width":1280,
+  "height":851,
+  "archive":true
+ },
+ "foto-nmpd-automasinas":{
+  "src":"/assets/zinas/foto/nmpd-automasinas.jpg",
+  "alt":"Neatliekamās medicīniskās palīdzības automašīnas Rīgā 2024. gada jūlijā.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-zakusalas-tv-tornis":{
+  "src":"/assets/zinas/foto/zakusalas-tv-tornis.jpg",
+  "alt":"Zaķusalas televīzijas tornis, skats no Zilo kalnu skatu torņa.",
+  "width":1500,
+  "height":1000,
+  "archive":true
+ },
+ "foto-latgales-vestnieciba":{
+  "src":"/assets/zinas/foto/latgales-vestnieciba.jpg",
+  "alt":"Latgales vēstniecības GORS ēka Rēzeknē 2016. gada vasarā.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-parbaudes-darbs":{
+  "src":"/assets/zinas/foto/parbaudes-darbs.jpg",
+  "alt":"Pārbaudes darba dalībnieks ar pildspalvu aizpilda atbilžu lapu.",
+  "width":1280,
+  "height":720,
+  "archive":true
+ },
+ "foto-ugunsdzesibas-aparats":{
+  "src":"/assets/zinas/foto/ugunsdzesibas-aparats.jpg",
+  "alt":"Sarkans ugunsdzēsības aparāts pie biroja sienas.",
+  "width":1280,
+  "height":853,
+  "archive":true
+ },
+ "foto-gaujas-pali":{
+  "src":"/assets/zinas/foto/gaujas-pali.jpg",
+  "alt":"Pārplūdusī Gauja pie Valkas un Smiltenes ceļa tilta 2013. gada aprīlī.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-udrs":{
+  "src":"/assets/zinas/foto/udrs.jpg",
+  "alt":"Eirāzijas ūdrs (Lutra lutra).",
+  "width":908,
+  "height":497,
+  "archive":true
+ },
+ "foto-blue-shock-race":{
+  "src":"/assets/zinas/foto/blue-shock-race.jpg",
+  "alt":"Uzņēmuma “Blue Shock Race” elektriskais sacīkšu kartings 2018. gadā.",
+  "width":1076,
+  "height":1080,
+  "archive":true
+ },
+ "foto-veja-parks-jura":{
+  "src":"/assets/zinas/foto/veja-parks-jura.jpg",
+  "alt":"Vēja turbīnas un apakšstacija jūras vēja parkā “Alpha Ventus” Ziemeļjūrā.",
+  "width":1350,
+  "height":1800,
+  "archive":true
+ },
+ "foto-jelgavas-pareizticigo-katedrale":{
+  "src":"/assets/zinas/foto/jelgavas-pareizticigo-katedrale.jpg",
+  "alt":"Ikonostass Jelgavas Svētā Simeona un Svētās Annas pareizticīgo katedrālē 2015. gadā.",
+  "width":1280,
+  "height":1394,
+  "archive":true
+ },
+ "foto-valmieras-piekta-vidusskola":{
+  "src":"/assets/zinas/foto/valmieras-piekta-vidusskola.jpg",
+  "alt":"Valmieras 5. vidusskolas ēka 2017. gada maijā.",
+  "width":680,
+  "height":510,
+  "archive":true
+ },
+ "foto-ziemassvetki-doma-laukuma":{
+  "src":"/assets/zinas/foto/ziemassvetki-doma-laukuma.jpg",
+  "alt":"Izgaismota egle pie Rīgas Ziemassvētku tirdziņa namiņiem 2022. gada decembrī.",
+  "width":1280,
+  "height":853,
+  "archive":true
+ },
+ "foto-martins-freimanis":{
+  "src":"/assets/zinas/foto/martins-freimanis.jpg",
+  "alt":"Dziedātājs un dziesmu autors Mārtiņš Freimanis 2009. gadā.",
+  "width":1045,
+  "height":1265,
+  "archive":true
+ },
+ "foto-ligatnes-dabas-takas":{
+  "src":"/assets/zinas/foto/ligatnes-dabas-takas.jpg",
+  "alt":"Skats caur kokiem uz lāču voljeru Līgatnes dabas takās 2010. gada septembrī.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-meza-seski":{
+  "src":"/assets/zinas/foto/meza-seski.jpg",
+  "alt":"Meža seski kopā atpūšas dzīvnieku parkā Zviedrijas dienvidos.",
+  "width":1280,
+  "height":853,
+  "archive":true
+ },
+ "foto-raznas-ezera-ainava":{
+  "src":"/assets/zinas/foto/raznas-ezera-ainava.jpg",
+  "alt":"Rāznas ezera krasts ar niedrēm un koku zariem priekšplānā.",
+  "width":1280,
+  "height":1600,
+  "archive":true
+ },
+ "foto-raznas-krasts":{
+  "src":"/assets/zinas/foto/raznas-krasts.jpg",
+  "alt":"Rāznas ezera piekraste pie Ezerkrastiem 2015. gada augustā.",
+  "width":1280,
+  "height":720,
+  "archive":true
+ },
+ "foto-ogres-novada-dome":{
+  "src":"/assets/zinas/foto/ogres-novada-dome.jpg",
+  "alt":"Cielavas skulptūra pie Ogres novada domes ēkas 2026. gada martā.",
+  "width":1280,
+  "height":853,
+  "archive":true
+ },
+ "foto-edmontonas-hokeja-arena":{
+  "src":"/assets/zinas/foto/edmontonas-hokeja-arena.jpg",
+  "alt":"Edmontonas arēnas “Rogers Place” fasāde Kanādā 2016. gada septembrī.",
+  "width":1500,
+  "height":1000,
+  "archive":true
+ },
+ "foto-maxima-riga":{
+  "src":"/assets/zinas/foto/maxima-riga.jpg",
+  "alt":"Veikala “Maxima” fasāde un stāvlaukums Rīgā 2012. gada aprīlī.",
+  "width":1500,
+  "height":1125,
+  "archive":true
+ },
+ "foto-berna-un-pieaugusa-rokas":{
+  "src":"/assets/zinas/foto/berna-un-pieaugusa-rokas.jpg",
+  "alt":"Maza bērna plauksta pieaugušā rokā.",
+  "width":1500,
+  "height":1000,
+  "archive":true
+ },
+ "foto-latvijas-siers":{
+  "src":"/assets/zinas/foto/latvijas-siers.jpg",
+  "alt":"Šķēlēs sagriezts Latvijas siers ar garšvielām.",
+  "width":1500,
+  "height":1125,
+  "archive":true
+ },
+ "foto-mikroklimata-sensors":{
+  "src":"/assets/zinas/foto/mikroklimata-sensors.jpg",
+  "alt":"Digitālais temperatūras un mitruma sensors DHT22 uz plates.",
+  "width":1500,
+  "height":1000,
+  "archive":true
+ },
+ "foto-nogurums-biblioteka":{
+  "src":"/assets/zinas/foto/nogurums-biblioteka.jpg",
+  "alt":"Lasītājs, nolicis galvu uz rokām, aizmidzis pie galda bibliotēkā.",
+  "width":1280,
+  "height":960,
+  "archive":true
+ },
+ "foto-filmu-kamera":{
+  "src":"/assets/zinas/foto/filmu-kamera.jpg",
+  "alt":"“Panavision” kinokamera ar objektīvu uz statīva.",
+  "width":1280,
+  "height":1119,
+  "archive":true
+ },
+ "foto-gors-rezekne":{
+  "src":"/assets/zinas/foto/gors-rezekne.jpg",
+  "alt":"Koncertzāles GORS ieeja Rēzeknē 2015. gada vasarā.",
+  "width":1500,
+  "height":828,
+  "archive":true
+ },
+ "foto-ierakstu-studija":{
+  "src":"/assets/zinas/foto/ierakstu-studija.jpg",
+  "alt":"Skaņu režisora darba vieta ierakstu studijā.",
+  "width":950,
+  "height":400,
+  "archive":true
+ },
+ "foto-rogers-place-ledus":{
+  "src":"/assets/zinas/foto/rogers-place-ledus.jpg",
+  "alt":"Ledus laukums un tribīnes Edmontonas arēnā “Rogers Place” 2016. gada septembrī.",
+  "width":1280,
+  "height":853,
+  "archive":true
+ },
+ "foto-satiksmes-barjeras":{
+  "src":"/assets/zinas/foto/satiksmes-barjeras.jpg",
+  "alt":"Sarkanbalti ceļa nožogojumi pie slēgta ielas posma.",
+  "width":1350,
+  "height":1800,
+  "archive":true
+ },
+ "foto-baltijas-valstu-karogi":{
+  "src":"/assets/zinas/foto/baltijas-valstu-karogi.jpg",
+  "alt":"Baltijas valstu karogi Baltijas Asamblejas medaļu pasniegšanas ceremonijā 2012. gada novembrī.",
+  "width":1280,
+  "height":853,
+  "archive":true
+ },
+ "foto-patvertnes-buvnieciba-ukraina":{
+  "src":"/assets/zinas/foto/patvertnes-buvnieciba-ukraina.jpg",
+  "alt":"Skolas patvertnes būvlaukums Harkivas apgabalā Ukrainā 2024. gada janvārī. Attēlā redzams cits projekts.",
+  "width":1280,
+  "height":851,
+  "archive":true
+ },
+ "foto-lasisana":{
+  "src":"/assets/zinas/foto/lasisana.jpg",
+  "alt":"Bērns tur atvērtu grāmatu un lasa.",
+  "width":1202,
+  "height":1800,
+  "archive":true
+ },
+ "foto-laboratorijas-darbs":{
+  "src":"/assets/zinas/foto/laboratorijas-darbs.jpg",
+  "alt":"Pētniecības darbs ar pipeti un mēģenēm universitātes bioloģijas laboratorijā.",
+  "width":1500,
+  "height":1125,
+  "archive":true
+ },
+ "foto-brunais-lacis":{
+  "src":"/assets/zinas/foto/brunais-lacis.jpg",
+  "alt":"Brūnais lācis Neinkirhenes zoodārzā Vācijā 2018. gada jūnijā.",
+  "width":1280,
+  "height":853,
+  "archive":true
+ },
+ "foto-rotata-svetku-egle":{
+  "src":"/assets/zinas/foto/rotata-svetku-egle.jpg",
+  "alt":"Ar spuldzītēm un krāsainām bumbiņām izrotāti Ziemassvētku egles zari.",
+  "width":1280,
+  "height":853,
+  "archive":true
+ },
+ "foto-pretterorisma-macibas":{
+  "src":"/assets/zinas/foto/pretterorisma-macibas.jpg",
+  "alt":"Latvijā notikušo drošības mācību dalībnieki, tostarp pretterorisma vienības “Omega” pārstāvji, 2023. gada janvārī.",
+  "width":1280,
+  "height":720,
+  "archive":true
+ },
+ "foto-pumpuru-vidusskola-jurmala":{
+  "src":"/assets/zinas/foto/pumpuru-vidusskola-jurmala.jpg",
+  "alt":"Pumpuru vidusskolas ēka Jūrmalā 2017. gada augustā.",
+  "width":1280,
+  "height":720,
+  "archive":true
+ },
+ "foto-norobezots-sporta-laukums":{
+  "src":"/assets/zinas/foto/norobezots-sporta-laukums.jpg",
+  "alt":"Ar lentēm norobežotas vingrošanas iekārtas parkā 2020. gadā. Attēlam ir ilustratīva nozīme.",
+  "width":1500,
+  "height":1125,
+  "archive":true
+ },
+ "foto-sena-jelgava":{
+  "src":"/assets/zinas/foto/sena-jelgava.jpg",
+  "alt":"Jelgavas iela pirms Pirmā pasaules kara. Mūsdienās šīs ielas vairs nav.",
+  "width":800,
+  "height":509,
+  "archive":true
+ },
+ "foto-plastilina-darbnica":{
+  "src":"/assets/zinas/foto/plastilina-darbnica.jpg",
+  "alt":"Bērns ar plastmasas nazīti veido zilu plastilīnu uz oranža galda.",
+  "width":1280,
+  "height":854,
+  "archive":true
+ },
+ "foto-civilas-aizsardzibas-zime":{
+  "src":"/assets/zinas/foto/civilas-aizsardzibas-zime.jpg",
+  "alt":"Zils trijstūris uz oranža fona pie patvertnes durvīm Somijā. Latvijā lietoto zīmju paraugi ir VUGD vadlīnijās.",
+  "width":1280,
+  "height":960,
+  "archive":true
  }
 }
