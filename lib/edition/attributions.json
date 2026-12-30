@@ -2187,7 +2187,11 @@
   "author": "Roman Bonnefoy (Romanceor)",
   "license": "https://creativecommons.org/licenses/by-sa/3.0/",
   "source": "https://commons.wikimedia.org/wiki/File:Projecteur_cin%C3%A9matographique_35mm.jpg",
-  "terms": "CC BY-SA 3.0"
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Roman Bonnefoy"
+  }
  },
  "foto-skarnu-iela": {
   "credit": "zinas-foto-skarnu-iela",
@@ -2387,7 +2391,11 @@
   "author": "ПринцШотландии",
   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source": "https://commons.wikimedia.org/wiki/File:Police_car_in_Riga.jpg",
-  "terms": "CC BY-SA 4.0"
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "ПринцШотландии"
+  }
  },
  "foto-mihals-probezs": {
   "credit": "zinas-foto-mihals-probezs",
@@ -2507,7 +2515,11 @@
   "author": "Valmieras Olimpiskais centrs",
   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source": "https://commons.wikimedia.org/wiki/File:Valmieras_Olimpiskais_centrs.jpg",
-  "terms": "CC BY-SA 4.0"
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Organization",
+   "name": "Valmieras Olimpiskais centrs"
+  }
  },
  "foto-saldus-centrs": {
   "credit": "zinas-foto-saldus-centrs",
@@ -2757,7 +2769,11 @@
   "author": "Chris06",
   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "source": "https://commons.wikimedia.org/wiki/File:2025_Riga_Latvian_Academy_of_Arts_(2).jpg",
-  "terms": "CC BY-SA 4.0"
+  "terms": "CC BY-SA 4.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Chris06"
+  }
  },
  "foto-ivana-dorna-koncerta-publika": {
   "credit": "zinas-foto-ivana-dorna-koncerta-publika",
@@ -3200,7 +3216,11 @@
   "author": "Yuri Samoilov",
   "license": "https://creativecommons.org/licenses/by/2.0/",
   "source": "https://commons.wikimedia.org/wiki/File:Telegram_app_icon_on_smartphone_screen_(perspective_render)_(49896396508).jpg",
-  "terms": "CC BY 2.0"
+  "terms": "CC BY 2.0",
+  "creator": {
+   "@type": "Person",
+   "name": "Yuri Samoilov"
+  }
  },
  "foto-ziemassvetku-skrejiens": {
   "credit": "zinas-foto-ziemassvetku-skrejiens",
@@ -3368,7 +3388,11 @@
   "author": "M.Strīķis",
   "license": "https://creativecommons.org/licenses/by-sa/3.0/",
   "source": "https://commons.wikimedia.org/wiki/File:Slokas_eva%C5%86%C4%A3%C4%93liski_luterisk%C4%81_bazn%C4%ABca,_Rai%C5%86a_iela_4,_J%C5%ABrmala_-_panoramio.jpg",
-  "terms": "CC BY-SA 3.0"
+  "terms": "CC BY-SA 3.0",
+  "creator": {
+   "@type": "Person",
+   "name": "M.Strīķis"
+  }
  },
  "foto-raznas-ezers": {
   "credit": "zinas-foto-raznas-ezers",
