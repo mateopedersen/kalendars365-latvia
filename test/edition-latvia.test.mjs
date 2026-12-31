@@ -9,6 +9,7 @@ test('Local articles cite Latvian newsrooms, associations or institutions',()=>{
  const supplements=new Set(['www.delfi.lt','www.iihf.com','www.nba.com','www.nhl.com','www.zuzeum.com','lkl.lt','sodra.lt','socmin.lrv.lt','eur-lex.europa.eu','vilnius.lt','rothkomuseum.com','www.ynet.co.il','zalgiris.lt','www.world.tennis']);
  // Supplement the local report with its exact international source.
  const reports=new Map([
+  ['https://www.nhl.com/gamecenter/buf-vs-fla/2026/12/30/2026020638/boxscore','/zinas/sports/uvis-balinskis-soda-metiens-23-sekunde-panthers-sabres/'],
   ['https://yle.fi/a/74-20264335','/zinas/pasaule/somija-dronu-radari-80-miljoni-eiro/'],
   ['https://www.presidentti.fi/tp-utva-kasitteli-venalaisen-risteilyohjuksen-tapausta-seka-kuuban-tilannetta/','/zinas/pasaule/somija-dronu-radari-80-miljoni-eiro/'],
   ['https://www.presidentti.fi/presidentti-stubb-kavi-puhelinkeskustelun-presidentti-putinin-kanssa/','/zinas/pasaule/somija-dronu-radari-80-miljoni-eiro/'],

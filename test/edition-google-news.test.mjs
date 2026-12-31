@@ -267,3 +267,21 @@ test('Selected photographs identify the actual subject and keep sourced illustra
  assert.equal(weatherPhoto([{min:-3,rain:3,scene:{symbol:'heavysnow'}}]),'foto-ziemas-sniegs-riga');
  assert.equal(weatherPhoto([{min:1,rain:1}]),'foto-lietus-laukums');
 });
+
+test('31 December local briefs retain their article structure, sources and archive photographs',()=>{
+ const briefs=[...manual.values()].filter(a=>a.sourceDay==='2026-12-31'&&!a.longform);
+ assert(briefs.length>=4);
+ const d=combine({},now);
+ for(const a of briefs){
+  const copy=a.body.flatMap(x=>x.slice(1)).join(' ');
+  assert(copy.length>=1500&&writtenText(a).length<=2000,a.slug);
+  const html=story(a,d);
+  assert.equal(html.match(/<h1>/g)?.length,1);
+  for(const tag of ['<h2 ','<h3>','<table>','<strong>'])assert(html.includes(tag),a.slug+' '+tag);
+  assert(cover(a).src.match(/\.(jpg|webp)$/));
+  for(const [label,v] of a.anchors){
+   const url=typeof v==='number'?a.links[v][0]:v;
+   assert(html.includes('href="'+url+'"'),label);
+  }
+ }
+});

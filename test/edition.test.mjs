@@ -214,3 +214,36 @@ test('Only production weather pages drop inherited indexing blocks, including pe
   }
  }
 });
+
+test('Each local chart links its own design credit and licence terms, including Malta',async()=>{
+ const {pageGraph}=await import('../lib/edition/shell.mjs');
+ const page=fs.readFileSync('_includes/weather-photo-credits.html','utf8');
+ assert(page.includes('id="vietu-klimata-grafiki"')&&page.includes('href="/kontakti/"'));
+ for(const slug of ['malta-maltas-pagasts','riga','dienvidkurzemes-novads','abableva']){
+  const place=places.get(slug);
+  const graph=pageGraph({crumbs:[],path:'/laikapstakli/'+slug+'/',place,climate:placeData(place)},visualPath(place));
+  const entry=graph['@graph'].find(x=>x['@type']==='ImageObject');
+  assert.equal(entry.creator.name,'Kalendārs365');
+  assert.match(entry.copyrightNotice,/Kalendārs365/);
+  assert.equal(entry.license,'https://kalendars365.lv/pilsetas-un-fotografijas/#vietu-klimata-grafiki');
+  assert.equal(entry.acquireLicensePage,entry.license);
+  assert.equal(entry.contentUrl,'https://kalendars365.lv'+visualPath(place));
+ }
+});
+
+test('Public sections only retry temporary template outages once',async()=>{
+ const {shell}=await import('../lib/edition/shell.mjs');
+ for(const hub of ['/zinas/','/laikapstakli/']){
+  for(const status of [0,404,429,503]){
+   let n=0;
+   const ctx={request:new Request('https://kalendars365.lv'+hub),env:{ASSETS:{fetch:async()=>{
+    n++;
+    if(n>1)return new Response('<html></html>',{headers:{'content-type':'text/html'}});
+    if(!status)throw new TypeError('network');
+    return new Response(null,{status});
+   }}}};
+   if(!status||status===503){assert.equal((await shell(ctx,hub)).source,'<html></html>');assert.equal(n,2);}
+   else{await assert.rejects(()=>shell(ctx,hub),/Missing section shell/);assert.equal(n,1);}
+  }
+ }
+});
