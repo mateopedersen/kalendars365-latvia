@@ -195,3 +195,22 @@ test('Kopīgošanas oriģināli, lasīšanas laiks un jautājumu navigācija',as
  assert(html.match(/class="zn-inline" href="\//g).length>=3);
  assert(d.all.every((a,i)=>i===0||a.published<=d.all[i-1].published));
 });
+
+test('Only production weather pages drop inherited indexing blocks, including period views',async()=>{
+ const {shell}=await import('../lib/edition/shell.mjs');
+ const markup='<html><head><meta name="robots" content="noindex,follow,max-image-preview:large"><meta content="none" name="googlebot"></head><body>noindex</body></html>';
+ const env={ASSETS:{fetch:async()=>new Response(markup,{headers:{'Content-Type':'text/html','X-Robots-Tag':'googlebot: noindex, noarchive'}})}};
+ for(const method of ['GET','HEAD']){
+  for(const path of ['/laikapstakli/','/laikapstakli/adazi/','/laikapstakli/zvieri/?dienas=15']){
+   const run=host=>shell({env,request:new Request('https://'+host+path,{method})},'/laikapstakli/');
+   const live=await run('kalendars365.lv');
+   assert.equal(live.headers.get('X-Robots-Tag'),'googlebot: index, noarchive');
+   assert.match(live.source,/index,follow,max-image-preview:large/);
+   assert.doesNotMatch(live.source.split('</head>')[0],/noindex|none/);
+   assert.match(live.source,/<body>noindex/);
+   const preview=await run('preview.example.pages.dev');
+   assert.equal(preview.headers.get('X-Robots-Tag'),'googlebot: noindex, noarchive');
+   assert.equal(preview.source,markup);
+  }
+ }
+});
