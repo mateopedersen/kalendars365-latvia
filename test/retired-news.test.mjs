@@ -1,18 +1,13 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import test from 'node:test';
-import { retiredNews } from '../lib/retired-news.mjs';
 import { places } from '../lib/lv-weather/places.mjs';
 
-const origin = 'https://kalendars365.lv';
-test('news pages, articles, feeds and API no longer serve content', async () => {
-  for (const route of ['/zinas', '/zinas/', '/zinas/sports/', '/zinas/latvija/vecs-raksts/',
-    '/zinas/karte.xml', '/zinas/jaunumi.xml', '/zinas/rss.xml', '/api/zinas?saturs=meklet']) {
-    const response = retiredNews(new Request(origin + route));
-    assert.equal(response.status, 410, route);
-    assert.equal(response.headers.get('X-Robots-Tag'), 'noindex', route);
+test('retired news, sitemap and feed addresses have no Pages Function', () => {
+  for (const path of ['functions/zinas.js', 'functions/zinas/[[path]].js', 'functions/api/zinas.js',
+    'assets/zinas', 'generated/zinas', '_site/zinas']) {
+    assert.equal(existsSync(path), false, path);
   }
-  assert.equal(retiredNews(new Request(origin + '/zinas/', { method: 'HEAD' })).body, null);
 });
 
 test('home and sitemap discovery keep the public weather directory', () => {

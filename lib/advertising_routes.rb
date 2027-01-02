@@ -3,7 +3,7 @@ require 'json'
 require 'pathname'
 require 'uri'
 module AdvertisingRoutes
-  def self.generate(root:, output:, existing_routes: [])
+  def self.generate(root:, output:, existing_routes: [], excluded_routes: [])
     output = Pathname.new(output)
     paths = Dir[output.join('**/index.html')].select { |file| File.read(file).include?('data-advertising-slot') }.map do |file|
       relative = Pathname.new(file).relative_path_from(output).to_s.delete_suffix('index.html')
@@ -19,8 +19,8 @@ module AdvertisingRoutes
     includes = candidates.reject do |path|
       wildcards.any? { |rule| rule != path && path.start_with?(rule.delete_suffix('*')) }
     end
-    raise 'Cloudflare advertising route limit exceeded' if includes.size > 100
-    raise 'Cloudflare advertising rule too long' if includes.any? { |rule| rule.bytesize > 100 }
-    File.write(output.join('_routes.json'), JSON.generate({version: 1, include: includes, exclude: []}) + "\n")
+    raise 'Cloudflare advertising route limit exceeded' if includes.size + excluded_routes.size > 100
+    raise 'Cloudflare advertising rule too long' if (includes + excluded_routes).any? { |rule| rule.bytesize > 100 }
+    File.write(output.join('_routes.json'), JSON.generate({version: 1, include: includes, exclude: excluded_routes}) + "\n")
   end
 end

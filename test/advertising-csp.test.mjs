@@ -62,7 +62,9 @@ test('published HTML contains no old provider tags or scripts',()=>{
 test('generated Functions routing preserves APIs, horoscope handlers and exact PDF routes',()=>{
  const routing=JSON.parse(fs.readFileSync(new URL('../_site/_routes.json',import.meta.url),'utf8'));
  assert.equal(routing.version,1);assert(routing.include.includes('/api/*'));assert(routing.include.includes('/horoskops/*'));
- assert(!routing.include.includes('/*'));assert(routing.include.length<=100);
+ assert(!routing.include.includes('/*'));assert(routing.include.length+routing.exclude.length<=100);
+ assert(routing.exclude.includes('/api/zinas'));
+ assert(!routing.include.some(path=>path.startsWith('/zinas')));
  assert.deepEqual(routing.include.filter(path=>path.startsWith('/assets')),['/assets/fonts/DM-Sans-OFL.txt']);
  for(const path of routing.include){
   assert(path.length<=100);
