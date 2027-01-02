@@ -80,8 +80,10 @@ test('all current page-bound social covers and accepted calendar Image downloads
 test('robots and static response headers permit crawling all public image formats and pages', () => {
   const text = read(path.join(site, 'robots.txt'));
   assert.match(text, /User-agent: \*\nAllow: \/\n/);
-  assert.deepEqual(text.split(/\r?\n/).filter(line => /^\s*disallow\s*:/i.test(line)),
+  const publicGroup = text.split(/\r?\n\r?\n/).find(group => /^User-agent: \*$/m.test(group));
+  assert.deepEqual(publicGroup.split(/\r?\n/).filter(line => /^\s*disallow\s*:/i.test(line)),
     ['Disallow: /cdn-cgi/l/email-protection']);
+  assert.match(text, /User-agent: Epochal-Search\nUser-agent: MJ12bot\nUser-agent: ElevenlabsCrawler\nUser-agent: tphotobot\nDisallow: \/\n/);
   assert(text.includes('Sitemap: ' + origin + '/sitemap.xml'));
   assert(text.includes('Sitemap: ' + origin + '/image-sitemap.xml'));
   const exclusions = [];
@@ -117,6 +119,10 @@ test('build guard rejects unintended noindex, unsafe URLs and missing images whi
     end
     expected = File.read('_site/robots.txt')
     raise if CalendarIndexingPolicy.public_crawl_blocked?(expected)
+    %w[* Googlebot Googlebot-Image bingbot].each do |protected_agent|
+      mixed_group = expected + "\nUser-agent: MJ12bot\nUser-agent: #{protected_agent}\nDisallow: /\n"
+      raise "Protected agent blocked: #{protected_agent}" unless CalendarIndexingPolicy.public_crawl_blocked?(mixed_group)
+    end
     %w[/ /assets/ /downloads/ /cdn-cgi/ /kalendars/2027/].each do |path|
       raise "Unsafe restriction accepted: #{path}" unless CalendarIndexingPolicy.public_crawl_blocked?(expected + "\n  Disallow: #{path}\n")
     end

@@ -11,10 +11,28 @@ module CalendarIndexingPolicy
   # which crawlers discard, so the bare URL has no document to index.
   EMAIL_PROXY = '/cdn-cgi/l/email-protection'
 
+  RESTRICTED_CRAWLERS = %w[Epochal-Search MJ12bot ElevenlabsCrawler tphotobot].freeze
+
   def self.public_crawl_blocked?(robots)
+    approved = RESTRICTED_CRAWLERS.map(&:downcase)
+    agents = []
+    rules_started = false
     robots.each_line.any? do |line|
-      path = line[/\A\s*disallow\s*:\s*([^\s#]+)/i, 1]
-      path && path != EMAIL_PROXY
+      directive, value = line.split('#', 2).first.to_s.strip.split(':', 2)
+      value = value.to_s.strip
+      case directive.to_s.downcase
+      when 'user-agent'
+        agents = [] if rules_started
+        rules_started = false
+        agents << value.downcase
+        false
+      when 'allow', 'disallow'
+        rules_started = true
+        directive.casecmp?('disallow') && !value.empty? && value != EMAIL_PROXY &&
+          (agents.empty? || !(agents - approved).empty?)
+      else
+        false
+      end
     end
   end
 
