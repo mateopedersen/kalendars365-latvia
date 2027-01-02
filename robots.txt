@@ -1,6 +1,12 @@
 ---
 layout: null
 ---
+User-agent: Epochal-Search
+User-agent: MJ12bot
+User-agent: ElevenlabsCrawler
+User-agent: tphotobot
+Disallow: /
+
 User-agent: *
 Allow: /
 Disallow: /cdn-cgi/l/email-protection

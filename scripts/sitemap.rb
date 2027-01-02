@@ -58,7 +58,9 @@ module CalendarSitemap
 
   def write_source!(manifest, source: '.')
     File.write(File.join(source, 'sitemap.xml'), "---\nlayout: null\n---\n" + page_xml(manifest))
-    robots = +"---\nlayout: null\n---\nUser-agent: *\nAllow: /\n"
+    robots = +"---\nlayout: null\n---\n"
+    robots << "User-agent: Epochal-Search\nUser-agent: MJ12bot\nUser-agent: ElevenlabsCrawler\nUser-agent: tphotobot\nDisallow: /\n\n"
+    robots << "User-agent: *\nAllow: /\n"
     robots << "Disallow: #{CalendarIndexingPolicy::EMAIL_PROXY}\n"
     (FILES+EDITIONS).each { |name| robots << "Sitemap: {{ site.url }}/#{name}\n" }
     File.write(File.join(source, 'robots.txt'), robots)
