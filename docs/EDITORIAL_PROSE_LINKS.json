@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "scope": "Inline links within explanatory paragraphs, excluding navigation and recommendations",
-  "linkedPages": 956,
-  "linkOccurrences": 2346,
+  "linkedPages": 955,
+  "linkOccurrences": 2344,
   "pages": {
     "/": {
       "family": "hub",
@@ -16496,21 +16496,6 @@
           "paragraph": 3,
           "text": "saule Liepājā riet",
           "url": "/saullekts-saulriets/liepaja/"
-        }
-      ]
-    },
-    "/zinas/": {
-      "family": "news_hub",
-      "links": [
-        {
-          "paragraph": 2,
-          "text": "pieteikšanās termiņu",
-          "url": "/datumu-kalkulators/"
-        },
-        {
-          "paragraph": 3,
-          "text": "svētku dienā",
-          "url": "/svetku-dienas/"
         }
       ]
     }

@@ -124,8 +124,3 @@
 .footer-redesign .footer-origin-signature{padding:8px 12px;font-size:12px;white-space:normal}
 @media(max-width:1000px){.footer-redesign .footer-legal-links{grid-column:1/-1;justify-content:center}.footer-redesign .footer-origin{grid-column:1/-1;grid-row:3;justify-content:center}}
 @media(max-width:600px){.footer-redesign .footer-legal-row{grid-template-columns:minmax(0,1fr);gap:16px;padding:24px 0}.footer-redesign .footer-copyright{grid-column:1;grid-row:1;align-items:center;justify-self:center;text-align:center}.footer-redesign .footer-back-top{grid-column:1;grid-row:2;justify-self:center}.footer-redesign .footer-legal-links{grid-column:1;grid-row:3;justify-content:center;gap:2px 16px}.footer-redesign .footer-origin{grid-column:1;grid-row:4}.footer-redesign .footer-copyright-year{font-size:23px}}
-.footer-redesign .footer-fresh{display:flex;align-items:center;max-width:545px;gap:0 20px;flex-wrap:wrap;margin:7px 0 0}
-.footer-redesign .footer-fresh a{display:inline-flex;align-items:center;min-height:44px;gap:7px;color:#7d1e38;font-size:14px;font-weight:750;line-height:1.32;text-decoration:none}
-.footer-redesign .footer-fresh img{flex:none;width:23px;height:23px;object-fit:contain}
-.footer-redesign .footer-fresh a:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:4px}
-@media(max-width:389px){.footer-redesign .footer-fresh{gap:0 10px}.footer-redesign .footer-fresh a{font-size:13px;gap:4px}.footer-redesign .footer-fresh img{width:19px;height:19px}}

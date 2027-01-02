@@ -200,7 +200,7 @@ def audit(site, source, today=None):
     # files are checked separately so static page and image coverage stay exact.
     rolling = ()
     if (source / 'assets/laiks/vietas.json').is_file() or (source / 'scripts/izdevums.rb').is_file():
-        rolling = ('laikapstakli/karte.xml','zinas/karte.xml','zinas/jaunumi.xml')
+        rolling = ('laikapstakli/karte.xml',)
         try:
             points = json.loads((source / 'assets/laiks/vietas.json').read_text())
             expected_places = {ORIGIN+'/laikapstakli/'+p[1]+'/' for p in points}

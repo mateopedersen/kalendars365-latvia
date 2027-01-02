@@ -101,7 +101,7 @@ test('each public non-blog route shows its own question, complete worked answer 
   const pages=routes.filter(({url})=>!url.startsWith('/blogs/'));
   const additions=pages.filter(p=>p.family.startsWith('lv_'));
   const live=pages.filter(p=>['news_hub','weather_hub'].includes(p.family));
-  assert.deepEqual(live.map(p=>p.url).sort(),['/laikapstakli/','/zinas/']);
+  assert.deepEqual(live.map(p=>p.url).sort(),['/laikapstakli/']);
   assert.equal(pages.length,913+additions.length+live.length);
   assert.ok(!pages.some(p=>p.url==='/adventes-kalendars/2026/'));
   const destinations=new Set(routes.map(r=>r.url)),titles=new Set(),answers=new Set();

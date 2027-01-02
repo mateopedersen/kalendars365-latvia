@@ -32,7 +32,7 @@ export function safePublicUrl(input,{date,view,year,month}={}){
  }
  return url.href;
 }
-const editionPoster=/^\/(?:zinas\/(?:[a-z0-9-]+\/){0,2}|laikapstakli\/(?:[a-z-]+\/)?)og-[a-z0-9]{1,7}\.png$/;
+const editionPoster=/^\/laikapstakli\/(?:[a-z-]+\/)?og-[a-z0-9]{1,7}\.png$/;
 export function safeShareImage(input){
  const u=new URL(input,ORIGIN);
  const staticImage=/^\/(?:assets|downloads)\/.*[.](?:jpe?g|png|webp|svg)$/i.test(u.pathname);

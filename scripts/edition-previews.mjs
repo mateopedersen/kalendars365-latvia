@@ -1,12 +1,11 @@
 import {mkdir,readFile,writeFile} from 'node:fs/promises';
 import {dirname} from 'node:path';
 import {crc32} from '../assets/studio/binary-exports.mjs';
-import {manual,cover,publicEntry} from '../lib/edition/content.mjs';
 import {places,url,ancestors,kindName} from '../lib/lv-weather/places.mjs';
 import data from '../lib/lv-weather/datasets.cjs';
 import manifest from '../lib/edition/social-data.cjs';
 import {decodeFont,renderPanel,pack} from '../lib/edition/png.mjs';
-import {coverPath,newsCard,weatherCard} from '../lib/edition/social.mjs';
+import {coverPath,weatherCard} from '../lib/edition/social.mjs';
 import {panelFile,readPanel} from '../lib/edition/preview-pack.mjs';
 
 const groups=new Map();
@@ -16,8 +15,6 @@ function add(page,card){
  groups.get(file).push([path,card]);
 }
 for(const p of places.values())add(url(p),weatherCard(p,ancestors(p),data.geo.points[p.slug],kindName[p.kind]));
-const now=Date.now();
-for(const [path,a] of manual)if(publicEntry(a,now))add(path,newsCard(a.title,a,cover(a),'Latvija'));
 const font=await decodeFont(await readFile('_site/assets/priekskats/'+manifest.master+'.bin'));
 await mkdir(dirname('_site'+panelFile('/')),{recursive:true});
 const pending=groups.entries();

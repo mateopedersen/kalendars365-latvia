@@ -75918,60 +75918,6 @@
           }
         ]
       ]
-    },
-    "/zinas/": {
-      "heading": "Kurš datums ziņā ir svarīgākais?",
-      "paragraphs": [
-        "Ziņas publicēšanas brīdis un paziņotā notikuma datums var atšķirties. Piemēram, transporta uzņēmums par jaunu kustības grafiku mēdz informēt vairākas dienas iepriekš. Ceļam pieraksti pirmo dienu, kad mainās tieši tavs reiss, un pirms brauciena pārbaudi sarakstu.",
-        "Svētku dienās iestāžu un biļešu kasu darba laiks mēdz mainīties. Ja pasākumam jāpiesakās, noskaidro gan pieteikšanās termiņu, gan norises sākumu. Vairāku dienu pasākumā pārbaudi arī to, kurā datumā un vietā paredzēta tevi interesējošā daļa.",
-        "Ja koncerts ir svētku dienā un sākas plkst. 18.00, bet ceļš aizņem 40 minūtes un pie ieejas vajadzīgas vēl 15, izbrauc līdz plkst. 17.05. Pirms došanās pārbaudi brīvdienu kustības sarakstu."
-      ],
-      "sources": [],
-      "icon": "culture",
-      "related": [
-        {
-          "url": "/svetku-dienas/",
-          "title": "Svētku dienas Latvijā"
-        }
-      ],
-      "caseHeading": "Kad ieplānot izbraukšanu uz svētku koncertu?",
-      "caseLinks": [
-        {
-          "text": "svētku dienā",
-          "url": "/svetku-dienas/"
-        }
-      ],
-      "linkedParagraphs": [
-        [
-          {
-            "text": "Ziņas publicēšanas brīdis un paziņotā notikuma datums var atšķirties. Piemēram, transporta uzņēmums par jaunu kustības grafiku mēdz informēt vairākas dienas iepriekš. Ceļam pieraksti pirmo dienu, kad mainās tieši tavs reiss, un pirms brauciena pārbaudi sarakstu."
-          }
-        ],
-        [
-          {
-            "text": "Svētku dienās iestāžu un biļešu kasu darba laiks mēdz mainīties. Ja pasākumam jāpiesakās, noskaidro gan "
-          },
-          {
-            "text": "pieteikšanās termiņu",
-            "url": "/datumu-kalkulators/"
-          },
-          {
-            "text": ", gan norises sākumu. Vairāku dienu pasākumā pārbaudi arī to, kurā datumā un vietā paredzēta tevi interesējošā daļa."
-          }
-        ],
-        [
-          {
-            "text": "Ja koncerts ir "
-          },
-          {
-            "text": "svētku dienā",
-            "url": "/svetku-dienas/"
-          },
-          {
-            "text": " un sākas plkst. 18.00, bet ceļš aizņem 40 minūtes un pie ieejas vajadzīgas vēl 15, izbrauc līdz plkst. 17.05. Pirms došanās pārbaudi brīvdienu kustības sarakstu."
-          }
-        ]
-      ]
     }
   }
 }

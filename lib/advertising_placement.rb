@@ -10,7 +10,7 @@ module AdvertisingPlacement
     'holidays' => %w[holiday_year holiday_month long_weekends memorial_year occasion latvia_cultural],
     'work' => %w[work_month work_year school_year_calendar school_academic lv_tool],
     'names' => %w[name_calendar name_day_month],
-    'guides' => %w[news_hub blog_article blog_index event_guide garden garden_month horoscope benefit_guide lv_guide],
+    'guides' => %w[blog_article blog_index event_guide garden garden_month horoscope benefit_guide lv_guide],
     'directory' => %w[hub latvia_special city_photos lv_hub]
   }.freeze
   # Only the public path chooses this mode. Never inspect inputs, birth data,

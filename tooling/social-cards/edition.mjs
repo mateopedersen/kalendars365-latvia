@@ -7,7 +7,6 @@ import {createHash} from 'node:crypto';
 import {Resvg} from '@resvg/resvg-js';
 import opentype from 'opentype.js';
 import sharp from 'sharp';
-import newsroom from '../../lib/edition/datasets.cjs';
 import weather from '../../lib/lv-weather/datasets.cjs';
 import {weatherSprite} from '../../assets/laiks/sprite.mjs';
 import {W,split,sizes,ink,pack,tag} from '../../lib/edition/png.mjs';
@@ -186,7 +185,7 @@ async function make(key,src){
  .png({palette:true,colours:256,dither:.45,effort:2,compressionLevel:3}).toBuffer();
  return file(pngPart(bytes),hash);
 }
-const entries=Object.entries(heroFiles(newsroom.photos,weather));
+const entries=Object.entries(heroFiles({},weather));
 const queue=[...entries];
 async function worker(){
  while(queue.length){

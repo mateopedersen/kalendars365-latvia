@@ -9,14 +9,12 @@ function worker(fail=false){
   fetch:async url=>{
    calls.push(url);
    if(fail)throw Error('offline');
-   if(url==='/api/zinas?saturs=meklet')return {ok:true,json:async()=>[['/zinas/latvija/jauna-zina/','Šobrīd Latvijas virsrakstos','Latvija','Atvērts tilts','',Date.now()]]};
    const u=new URL(url);
    assert.equal(u.origin,origin);
    assert.equal(u.search,'?v=revision');
    const data={
     '/assets/search-index.json':[{url:'/skolas-brivlaiki/',title:'Skolas brīvlaiki',content:'Ziemas atpūta'}],
     '/assets/laiks/vietas.json':[[1,'cesis','Cēsis','p',57,25,0]],
-    '/assets/zinas/meklet.json':[['/zinas/kultura/raksts/','Koncerti 2027','Kultūra','Biļetes','',1]]
    };
    assert(u.pathname in data);
    return{ok:true,json:async()=>data[u.pathname]};
@@ -25,12 +23,12 @@ function worker(fail=false){
  vm.runInContext(fs.readFileSync('assets/search-worker.js','utf8'),context);
  return{messages,imports,calls,send:data=>context.self.onmessage({data})};
 }
-test('worker shares queries and loads three static indexes and the latest news only once',async()=>{
+test('worker shares queries and loads the calendar and place indexes only once',async()=>{
  const w=worker();
  await w.send({type:'warm'});
- const jobs=[['sk','/skolas-brivlaiki/'],['ziemas atputa','/skolas-brivlaiki/'],['Laiks Cēsīs','/laikapstakli/cesis/'],['Koncerti 2027','/zinas/kultura/raksts/'],['Šobrīd Latvijas virsrakstos','/zinas/latvija/jauna-zina/']];
+ const jobs=[['sk','/skolas-brivlaiki/'],['ziemas atputa','/skolas-brivlaiki/'],['Laiks Cēsīs','/laikapstakli/cesis/']];
  await Promise.all(jobs.map(([query],id)=>w.send({type:'search',id,query})));
- assert.equal(w.calls.length,4);assert.equal(new Set(w.calls).size,4);
+ assert.equal(w.calls.length,2);assert.equal(new Set(w.calls).size,2);
  assert(w.imports[0].endsWith('search-core.js?v=revision'));
  assert(w.imports[1].endsWith('search-catalog.js?v=revision'));
  assert.equal(w.messages.length,jobs.length);

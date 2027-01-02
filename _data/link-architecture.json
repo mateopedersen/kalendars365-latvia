@@ -141,8 +141,7 @@
     "/apsveikumi-varda-diena/": "/varda-dienas/",
     "/apsveikumi-dzimsanas-diena/": "/dzimsanas-dienu-kalendars/",
     "/drukajamas-veidnes/": "/pdf-kalendari/",
-    "/laikapstakli/": "/",
-    "/zinas/": "/"
+    "/laikapstakli/": "/"
   },
   "labels": {
     "/": "Sākums",
@@ -261,8 +260,7 @@
     "/apsveikumi-varda-diena/": "Vārda dienas kartītes",
     "/apsveikumi-dzimsanas-diena/": "Dzimšanas dienas kartītes",
     "/drukajamas-veidnes/": "A4 veidnes",
-    "/laikapstakli/": "Laikapstākļi",
-    "/zinas/": "Ziņas"
+    "/laikapstakli/": "Laikapstākļi"
   },
   "related": {
     "/": [
@@ -1113,14 +1111,7 @@
     "/laikapstakli/": [
       "/saullekts-saulriets/",
       "/dienas-garums/",
-      "/gadalaiki/",
-      "/zinas/"
-    ],
-    "/zinas/": [
-      "/laikapstakli/",
-      "/blogs/",
-      "/svetku-dienas/",
-      "/darba-dienu-kalendars/"
+      "/gadalaiki/"
     ]
   },
   "discover": {

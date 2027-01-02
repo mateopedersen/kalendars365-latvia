@@ -16,7 +16,6 @@ const inUpcoming=n=>{for(let p=n.parent;p;p=p.parent)if('data-upcoming-events' i
 const inside=(n,name)=>{for(let p=n.parent;p;p=p.parent)if(hasClass(p,name))return true;return false;};
 const routes=new Set(JSON.parse(fs.readFileSync('docs/route-manifest.json')).map(r=>r.url));
 
-for(const [url] of JSON.parse(fs.readFileSync('assets/zinas/meklet.json')))routes.add(url);
 
 test('home content offers each canonical destination once without changing global navigation',()=>{
  const links=findAll(n=>n.name==='a'&&n.attribs.href?.startsWith('/')&&!n.attribs.href?.startsWith('//')&&!('data-week-link' in n.attribs)&&!inUpcoming(n)&&!inside(n,'page-reading'),[main],true);
@@ -57,7 +56,7 @@ test('home footer keeps one brand, the requested named copyright and distinct di
  assert.equal(findAll(n=>hasClass(n,'footer-copyright')&&textContent(n).includes('Kalendārs365'),[footer],true).length,1);
  const links=findAll(n=>n.name==='a'&&n.attribs.href?.startsWith('/')&&n.attribs.href!=='/'&&!('data-week-link' in n.attribs)&&!inUpcoming(n),[main,footer],true);
  const shortcuts=links.filter(n=>inside(n,'footer-today')).map(n=>n.attribs.href);
- assert.deepEqual(shortcuts,['/zinas/','/laikapstakli/','/kalendars/','/horoskops/','/varda-dienas/','/visi-riki/']);
+ assert.deepEqual(shortcuts,['/laikapstakli/','/kalendars/','/horoskops/','/varda-dienas/','/visi-riki/']);
  for(const url of shortcuts)assert(routes.has(url),url);
  const paths=links.filter(n=>!inside(n,'footer-today')&&!inside(n,'page-reading')).map(n=>n.attribs.href.split(/[?#]/)[0]);
  assert.equal(new Set(paths).size,paths.length,'Discovery destinations should not repeat');

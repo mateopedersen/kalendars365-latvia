@@ -10,7 +10,6 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24.22.1'
-      - run: node --test test/edition.test.mjs
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: |
@@ -19,6 +18,7 @@ jobs:
           key: ${{ runner.os }}-ubuntu24.04-${{ runner.arch }}-ruby-4.0.9-${{ hashFiles('scripts/bootstrap-ruby.sh') }}-${{ hashFiles('Gemfile.lock') }}
           restore-keys: |
             ${{ runner.os }}-ubuntu24.04-${{ runner.arch }}-ruby-4.0.9-${{ hashFiles('scripts/bootstrap-ruby.sh') }}-
+      - run: node --test test/retired-news.test.mjs test/search-worker.test.cjs
       - name: Install Ruby compilation headers
         shell: bash
         run: |

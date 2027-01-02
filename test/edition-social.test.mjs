@@ -2,16 +2,13 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync,existsSync} from 'node:fs';
 import {inflateSync} from 'node:zlib';
-import {manual,directories,retired,cover} from '../lib/edition/content.mjs';
 import {heroFiles} from '../lib/edition/hero-files.mjs';
-import registry from '../lib/edition/datasets.cjs';
 import data from '../lib/lv-weather/datasets.cjs';
 import {ancestors,kindName,places,url} from '../lib/lv-weather/places.mjs';
-import {newsCard,weatherCard,social} from '../lib/edition/social.mjs';
+import {weatherCard,social} from '../lib/edition/social.mjs';
 import {decodeFont} from '../lib/edition/png.mjs';
 import manifest from '../lib/edition/social-data.cjs';
 import {safeShareImage} from '../assets/share-core.mjs';
-import {onRequest as news} from '../functions/zinas/[[path]].js';
 import {onRequest as weather} from '../functions/laikapstakli/[[path]].js';
 
 const root='https://kalendars365.lv';
@@ -53,8 +50,8 @@ async function validate(handler,src){
  const cached=await handler(context(path,{headers:{'If-None-Match':tag}}));
  assert.equal(cached.status,304);
 }
-test('every credited source, locality and article has a dedicated social preview',async()=>{
- const keys=Object.keys(heroFiles(registry.photos,data));
+test('every weather locality has a dedicated social preview',async()=>{
+ const keys=Object.keys(heroFiles({},data));
  assert.deepEqual(Object.keys(manifest.photos),keys);
  for(const id of new Set(Object.values(manifest.photos)))assert.ok(existsSync(stage+id+'.bin'),id);
  const images=new Set();
@@ -68,18 +65,15 @@ test('every credited source, locality and article has a dedicated social preview
   assert.equal(item.src.slice(0,path.length),path);
   assert.ok(!images.has(item.src));images.add(item.src);
  };
- for(const [path,a] of manual)check(path,newsCard(a.title,a,cover(a)));
  for(const p of places.values()){
   assert.ok(data.geo.points[p.slug]);
   check(url(p),weatherCard(p,ancestors(p),data.geo.points[p.slug],kindName[p.kind]));
  }
- assert.equal(images.size,places.size+manual.size);
+ assert.equal(images.size,places.size);
 });
-test('article schema keeps its actual photograph and the public share UI gets the new poster',async()=>{
- const longest=[...manual].sort((a,b)=>b[1].title.length-a[1].title.length)[0];
- const first=manual.entries().next().value;
- for(const path of ['/zinas/','/zinas/sports/basketbols/',first[0],longest[0],'/laikapstakli/']){
-  const h=path.startsWith('/zinas/')?news:weather;
+test('weather schema and sharing use the national poster',async()=>{
+ for(const path of ['/laikapstakli/']){
+  const h=weather;
   const resp=await h(context(path));
   const html=await resp.text();
   assert.equal(resp.status,200,path);
@@ -93,14 +87,8 @@ test('article schema keeps its actual photograph and the public share UI gets th
    const poster=graph['@graph'].find(item=>item['@type']==='ImageObject');
    assert.equal(poster.url,src);assert.equal(poster.contentUrl,src);
   }
-  if(manual.has(path)){
-   const graph=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
-   const story=graph['@graph'].find(s=>s['@type']==='NewsArticle'||s['@type']==='Article');
-   assert.deepEqual(story.image,[root+cover(manual.get(path)).src]);
-  }
   await validate(h,src);
  }
- assert.ok(directories.size>1);
 });
 test('weather posters use local map data without calling a provider',async()=>{
  for(const kind of Object.keys(kindName)){
@@ -110,10 +98,7 @@ test('weather posters use local map data without calling a provider',async()=>{
  }
 });
 test('invalid or withdrawn names cannot generate arbitrary images',async()=>{
- const old=[...retired][0];
- if(old)assert.equal((await news(context(old+'og-old.png'))).status,410);
  assert.equal((await weather(context('/laikapstakli/riga/og-test.png'))).status,302);
  assert.equal((await weather(context('/laikapstakli/nonexistent/og-test.png'))).status,404);
- assert.equal((await news(context('/zinas/og-x.png',{method:'POST'}))).status,405);
  for(const invalid of ['https://example.com/zinas/og-ab.png','/zinas/hack.png','/zinas/a/b/c/og-ab.png','/laikapstakli/og.svg','/zinas/../og-aaa.png'])assert.throws(()=>safeShareImage(invalid));
 });

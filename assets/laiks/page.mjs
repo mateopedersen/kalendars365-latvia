@@ -65,7 +65,7 @@ export function directory(list,media) {
   const outline=media&&list.some(p=>!'pn'.includes(p.kind))?`<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><path id="wx-country" fill="#b1cbc8" stroke="#719998" stroke-width="7" d="${media.geo.land}"/></defs></svg>`:'';
   return `<section class="wx-block wx-directory">${outline}<h2>Vietas šajā teritorijā</h2>${group}</section>`;
 }
-export function detailPage(model,children=[],news='',media,period=5) {
+export function detailPage(model,children=[],media,period=5) {
   const {meta,data,now}=model;
   return `<div class="wx" data-weather>${weatherSprite}
     <div class="wx-line wx-where">${breadcrumbs(crumbs(meta))}
@@ -74,7 +74,7 @@ export function detailPage(model,children=[],news='',media,period=5) {
     <div class="wx-place-top">${search('vieta')}<a href="/laikapstakli/">Visas vietas Latvijā →</a></div>
     <div data-live>${forecastMarkup(model,period)}</div>
     <!--edition-slot-->
-    ${directory(children,media)}${nearby(meta)}${visit(meta)}${news}${sources(model)}
+    ${directory(children,media)}${nearby(meta)}${visit(meta)}${sources(model)}
     <script type="application/json" id="weather-data">${serialise({meta,data,now})}</script>
   </div>`;
 }

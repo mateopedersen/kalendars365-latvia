@@ -8476,12 +8476,12 @@
     "indexable": true,
     "status": "ready",
     "description": "Kā Kalendārs365 izvēlas avotus, nošķir oficiālus datumus no aprēķiniem un labo pamanītas kļūdas Latvijas kalendāra datos.",
-    "lastmod": "2026-12-30",
+    "lastmod": "2027-01-02",
     "canonicalPath": "/redakcijas-politika/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2026-12-30"
+    "significantModifiedAt": "2027-01-02"
   },
   {
     "url": "/saules-aptumsums/",
@@ -13362,12 +13362,12 @@
     "indexable": false,
     "status": "owner_noindex",
     "description": "Latvijas pilsētu, svētku, festivālu, augstskolu un kultūraugu fotogrāfijas ar autoriem, avota failiem un licencēm.",
-    "lastmod": "2027-01-01",
+    "lastmod": "2027-01-02",
     "canonicalPath": "/pilsetas-un-fotografijas/",
     "locale": "lv-LV",
     "pageType": "WebPage",
     "primaryIntent": "use-calendar-tool",
-    "significantModifiedAt": "2027-01-01"
+    "significantModifiedAt": "2027-01-02"
   },
   {
     "url": "/blogs/",
@@ -13751,27 +13751,12 @@
     "description": "Laika prognoze 15 dienām Latvijas pilsētās, novados, pagastos un ciemos. Salīdzini divas vietas, apskati nokrišņus, vēju, gaisa kvalitāti un ceļu stāvokli.",
     "indexable": true,
     "status": "ready",
-    "lastmod": "2026-12-26",
+    "lastmod": "2027-01-02",
     "contentSha256": "b60747f4467cd426ef934af7a9de85e98d095c031ab9001b800461608aebcf33",
     "canonicalPath": "/laikapstakli/",
     "locale": "lv-LV",
     "pageType": "CollectionPage",
     "primaryIntent": "compare-local-weather",
-    "significantModifiedAt": "2026-12-26"
-  },
-  {
-    "url": "/zinas/",
-    "family": "news_hub",
-    "title": "Jaunākās ziņas Latvijā",
-    "description": "Latvijas pilsētu un novadu ziņas, sports, kultūra un satiksme. Pārbaudi, kad gaidāmas pārmaiņas, kur tās skars iedzīvotājus un kā plānot savu dienu.",
-    "indexable": true,
-    "status": "ready",
-    "lastmod": "2027-01-02",
-    "contentSha256": "b521f8077cd199ac44f7c1584d27c1df93534e1f7fca71917fc2f402cfac6f0a",
-    "canonicalPath": "/zinas/",
-    "locale": "lv-LV",
-    "pageType": "CollectionPage",
-    "primaryIntent": "read-latvian-news",
     "significantModifiedAt": "2027-01-02"
   }
 ]

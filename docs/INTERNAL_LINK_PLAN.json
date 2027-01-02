@@ -140,8 +140,7 @@
     "/apsveikumi-varda-diena/": "/varda-dienas/",
     "/apsveikumi-dzimsanas-diena/": "/dzimsanas-dienu-kalendars/",
     "/drukajamas-veidnes/": "/pdf-kalendari/",
-    "/laikapstakli/": "/",
-    "/zinas/": "/"
+    "/laikapstakli/": "/"
   },
   "pages": {
     "/": {
@@ -54146,52 +54145,6 @@
         {
           "url": "/gadalaiki/",
           "title": "Gadalaiku sākums",
-          "kind": "related"
-        },
-        {
-          "url": "/zinas/",
-          "title": "Ziņas",
-          "kind": "related"
-        }
-      ],
-      "pagination": [],
-      "reading": [],
-      "discover": null,
-      "blogRelated": [],
-      "context": null
-    },
-    "/zinas/": {
-      "parent": "/",
-      "breadcrumbs": [
-        {
-          "url": "/",
-          "title": "Sākums"
-        },
-        {
-          "url": "/zinas/",
-          "title": "Ziņas"
-        }
-      ],
-      "heading": "Saistītie kalendāri un skaidrojumi",
-      "related": [
-        {
-          "url": "/laikapstakli/",
-          "title": "Laikapstākļi",
-          "kind": "related"
-        },
-        {
-          "url": "/blogs/",
-          "title": "Kalendāra blogs",
-          "kind": "related"
-        },
-        {
-          "url": "/svetku-dienas/",
-          "title": "Latvijas svētku dienas",
-          "kind": "related"
-        },
-        {
-          "url": "/darba-dienu-kalendars/",
-          "title": "Darba dienu kalendārs",
           "kind": "related"
         }
       ],

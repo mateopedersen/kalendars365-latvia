@@ -170,7 +170,7 @@ export function visit(meta) {
     <div class="wx-suggest">
       <h3>Kad dosies ceļā?</h3>
       ${[['sun','#stundas','Šodien','Prognoze pa stundām'],['rain','#15-dienam','Laika prognoze 15 dienām','Temperatūra, vējš un nokrišņi',15],['part','#90-dienam','Laikapstākļi 90 dienām','Prognoze, klimats un saules laiki',90]].map(([id,href,label,sub,n])=>`<a href="${href}"${n?' data-period="'+n+'"':''}>${icon(id)}<span><strong>${label}</strong><small>${sub}</small></span>${chevron}</a>`).join('')}
-      <div class="wx-inline"><a href="/saullekts-saulriets/${city.slug}/">Saullēkts un saulriets · ${et(city.name)}</a><a href="/zinas/">Jaunākās ziņas</a></div>
+      <div class="wx-inline"><a href="/saullekts-saulriets/${city.slug}/">Saullēkts un saulriets · ${et(city.name)}</a></div>
     </div>
     <article class="wx-visit">
       <figure><img src="${et(photo.img)}" srcset="${et(photo.small)} 480w, ${et(photo.img)} 960w" sizes="(max-width: 740px) 95vw, 47vw" width="960" height="520" loading="lazy" decoding="async" alt="${et(photo.alt)}">

@@ -15,7 +15,7 @@ module CalendarSitemap
   MAX_URLS = 50_000
   MAX_BYTES = 50 * 1024 * 1024
   FILES = %w[sitemap.xml image-sitemap.xml].freeze
-  EDITIONS = %w[laikapstakli/karte.xml zinas/karte.xml zinas/jaunumi.xml].freeze
+  EDITIONS = %w[laikapstakli/karte.xml].freeze
   module_function
 
   def absolute(path)

@@ -72,21 +72,20 @@
 .home-page .home-tool-countdown:hover{border-color:#b995a0;background:#fffaf7}
 .home-page .home-tool-countdown:focus-visible{outline:3px solid #9a6d3c;outline-offset:3px}
 
-/* The two destinations stay visible without a script or a data connection. */
+/* The weather shortcut stays visible without a script or a data connection. */
 @media screen {
   .home-page .home-hero:has(~ .today-lv){margin-bottom:0}
   .home-page main .week-glance[data-week-glance]:has(+.today-lv){margin-bottom:0}
-  .today-lv{box-sizing:border-box;max-width:var(--page-max);margin:0 auto;display:grid;grid-template-columns:1fr repeat(2,minmax(0,13.5rem)) 1fr;gap:12px;align-items:center;padding:4px var(--gutter) 15px}
+  .today-lv{box-sizing:border-box;max-width:var(--page-max);margin:0 auto;display:grid;grid-template-columns:1fr minmax(0,13.5rem) 1fr;gap:12px;align-items:center;padding:4px var(--gutter) 15px}
   .today-lv::before,.today-lv::after{content:"";border-top:1px solid #dfd6ce}
   .today-lv a{min-width:0;display:flex;gap:10px;align-items:center;justify-content:center;line-height:1.2;font-size:1.12rem;letter-spacing:-.02em;font-weight:750;text-decoration:none;padding:6px 12px;border:1px solid var(--rule);border-radius:12px;background:var(--paper);color:var(--label)}
-  .today-lv .today-paper{--rule:#e4c9c8;--paper:#fffafa;--label:#821b30}
   .today-lv .today-sky{--rule:#c3d9e3;--paper:#f5fbff;--label:#174a64}
   .today-lv img{width:44px;height:44px;object-fit:contain;flex:none}
   .today-lv a:is(:hover,:focus-visible){border-color:currentColor;background:white}
   .today-lv a:is(:hover,:focus-visible) span{text-decoration:underline;text-underline-offset:.21em}
   .today-lv a:focus-visible{outline:3px solid currentColor;outline-offset:2px}
   @media(max-width:620px){
-    .today-lv{grid-template-columns:minmax(0,1fr) minmax(0,1.21fr);gap:8px;padding-block:6px 12px}
+    .today-lv{grid-template-columns:minmax(0,15rem);justify-content:center;gap:8px;padding-block:6px 12px}
     .today-lv::before,.today-lv::after{content:none}
     .today-lv a{font-size:1.06rem;padding:6px 3px;gap:6px}
     .today-lv img{width:clamp(32px,9vw,40px);height:clamp(32px,9vw,40px)}
