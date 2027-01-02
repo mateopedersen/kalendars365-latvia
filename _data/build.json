@@ -1,6 +1,6 @@
 {
-  "asset_version": "390eff5e6407a2d4",
-  "sha256": "390eff5e6407a2d4244808b2451921ce1e75a3f53f893bb7ac8e9f6bd54487c2",
+  "asset_version": "577e3df14474d601",
+  "sha256": "577e3df14474d601a2787f42efccdf52c734686040fe68be8f12bff1fc75c71f",
   "files": {
     "assets/a3-gallery.css": "1889edd3db55a0a1473cc6711268699d2b19129115f3ab0f59d11f1aa9374c37",
     "assets/action-icons.js": "4527242b10cdfe3992943ef06d2d62288024237a3c29c0221f00f8277f11ad97",
@@ -3020,7 +3020,7 @@
     "assets/home-year-overview.svg": "6fe53434ff9a84233b388ac74a03c7d650cb12098642dfa13e0590d620f66ef1",
     "assets/horoscope-data.mjs": "e40fdb7de237472ca4e7c6a6a50dbfd78461b183bd634fa3d43df5fde3a238b4",
     "assets/horoscope.css": "f7c051b4055a5823ae39fef17bdcabbe4d82ba9a2a51a768f2a50f6c132c1599",
-    "assets/horoscopes.json": "c5c2a0096d2138fda071333bb9b2495ce16fad9bf4e7a684a3295db8224aeb14",
+    "assets/horoscopes.json": "cd3746fe6237046a995701ddf65594859609b2a746d66bec073ce8ba11595b54",
     "assets/hub-pages.css": "92aa35c39a1320e77217138e61595c359a56a60c2f42b9d4ac48807a973fa6c2",
     "assets/hub-pages.js": "46f29e7ef2a5cad339dee2f2be3fa2834a640917b90d3da6ac5cd3379200f9ea",
     "assets/internal-navigation.css": "a0f9e2f1790357dab5e5b18e652d5e55c120c0a2b18d868c2c4f39a2510ee698",
@@ -6619,7 +6619,7 @@
     "assets/school.css": "4ee55af1804161d14633b283ce690a50a2cc6e3c23fff4069231141fb8ae2fb0",
     "assets/search-catalog.js": "d4e89d7b8476a6f5f4efe0c6090d8bcaf91adc35e6ae6848688239a59020dbc3",
     "assets/search-core.js": "57f6430d0173f67560e2c3099fcbee020f8541b735539babdeec03b0307e8e91",
-    "assets/search-index.json": "a36f3e60e4a8d9cf72785f0b01301f97177e3c4d4bb192016a99e8314e23838e",
+    "assets/search-index.json": "b78e422003ad9457ebb9301275dc9a0f0f7cbbb10ec77dfc5b3ed2a60606286c",
     "assets/search-worker.js": "eba50d8994f1c9d71f117bcb5e7cdd89e4613463bef43e90fb1be87876cd105f",
     "assets/search.css": "c4dd1c8a5728b47bf4d609a01ea34c42f7c5aaa203b2cd4251713134d8b31749",
     "assets/season-cards.mjs": "a5daf693a9d9aa17068c2540f6c3b14da5e922d9c919fced48fc0ced0e98dd6a",
